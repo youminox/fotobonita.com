@@ -1,0 +1,133 @@
+{
+  "path": "/camaras-polaroid/solucion-fallos-comunes-polaroid-now-gen-2/",
+  "slug": "solucion-fallos-comunes-polaroid-now-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Fallos Frecuentes de la Polaroid Now Gen 2: Diagnóstico Rápido y Arreglo",
+  "seoTitle": "Polaroid Now Gen 2: Problemas Comunes y Soluciones",
+  "metaDescription": "Guía práctica de problemas y soluciones para Polaroid Now Gen 2: códigos LED (c, L, b), atascos i-Type, limpieza de rodillos y carga USB-C de 5V.",
+  "primaryKeyword": "problemas soluciones polaroid now gen 2",
+  "requiresImage": false,
+  "quickAnswer": "La mayoría de los fallos en la Polaroid Now Gen 2 se resuelven con tres comprobaciones: carga su batería interna de 3,7 V con un cargador USB-C estándar de 5 V/1 A, limpia los rodillos metálicos con un paño húmedo ante rayas químicas y ejecuta un reinicio manteniendo el botón de encendido ocho segundos con la puerta frontal abierta.",
+  "keyPoints": [
+    "El visor trasero informa fallos concretos: «c» por distancia menor a 550 mm, «L» por atasco de lente dual y «b» por batería baja de 3,7 V.",
+    "Carga la cámara con adaptadores estándar USB-C de 5 V / 1 A o 5 V / 2 A; los cargadores rápidos PD (9 V–20 V) suelen bloquear la recarga.",
+    "Respeta las dos zonas ópticas (94,96 mm de 0,55 a 1,3 m y 102,35 mm de 0,6 m a infinito) y compensa con +½ EV o -½ EV en escenas difíciles.",
+    "Limpia los rodillos metálicos y de goma solo con agua destilada para evitar manchas repetitivas sin dañar el arrastre de película.",
+    "Revela las copias boca abajo de 10 a 15 minutos dentro del rango de 13 °C a 27 °C sin agitarlas ni doblarlas."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o Código LED",
+      "Causa Técnica Probable",
+      "Solución Recomendada",
+      "Dato Técnico Clave"
+    ],
+    "rows": [
+      [
+        "Código «c» en el visor",
+        "Sujeto por debajo de la distancia mínima de enfoque",
+        "Retrocede hasta situarte a más de 60 cm y presiona a medias para enfocar",
+        "Lente cercana (94,96 mm): mínimo 550 mm (0,55 m)"
+      ],
+      [
+        "Código «L» fijo o parpadeante",
+        "Bloqueo del selector mecánico del autofoco dual",
+        "Abre la puerta frontal y mantén ON/OFF >8 s para hacer Hard Reset",
+        "Lentes duales: 94,96 mm y 102,35 mm"
+      ],
+      [
+        "Código «b» (5 parpadeos) o no carga",
+        "Batería descargada o cargador USB-C PD incompatible",
+        "Usa adaptador estándar 5 V / 1 A con cable USB-A a USB-C durante 2 h",
+        "Batería interna Li-ion 3,7 V (750 mAh / 2,775 Wh)"
+      ],
+      [
+        "Código «door» o guion «-» fijo",
+        "Puerta mal encajada o darkslide sin expulsar",
+        "Cierra la compuerta hasta el clic o verifica carga antes de disparar",
+        "Cartucho cuadrado: 88 × 107 mm (imagen 79 × 79 mm)"
+      ],
+      [
+        "Manchas blancas o bandas repetitivas",
+        "Pasta reveladora seca adherida a los rodillos internos",
+        "Limpia rodillos metálicos y de goma con microfibra y agua destilada",
+        "Película i-Type y 600: sensibilidad ISO 640"
+      ],
+      [
+        "Tonos azulados/verdosos o rojizos",
+        "Revelado fuera de rango térmico o exposición al sol",
+        "Mantén la foto boca abajo entre 13 °C y 27 °C sin agitarla",
+        "Revelado completo: 10 a 15 minutos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara protagonista"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type recomendada"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película compatible con pila 6V"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi Polaroid Now Gen 2 no carga con el cargador rápido del móvil?",
+      "a": "Sí, siempre que utilices un adaptador estándar USB-A a USB-C de 5 V/1 A o 5 V/2 A. Los cargadores rápidos USB-C Power Delivery (PD) de 9 V a 20 V para portátiles o móviles suelen fallar en el protocolo de negociación con la placa de 3,7 V de la cámara, impidiendo que el LED de carga parpadee."
+    },
+    {
+      "q": "¿Qué significa el error «c» en la pantalla trasera de la Polaroid Now Gen 2?",
+      "a": "Indica que el objeto está a menos de 550 mm (0,55 m) de la lente de primer plano (94,96 mm) y el sistema de autofoco no puede enfocarlo. Da un paso atrás hasta superar los 60 cm y pulsa el disparador suavemente hasta que desaparezca la «c» del visor trasero."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid 600 en lugar de i-Type para evitar fallos de alimentación?",
+      "a": "Ambos comparten formato cuadrado de 88 × 107 mm y sensibilidad ISO 640, por lo que son 100 % compatibles. La diferencia es que el cartucho i-Type no lleva pila integrada (usa la batería interna de 3,7 V de la cámara y resulta más económico), mientras que el Polaroid 600 incluye una batería de 6 V pensada para modelos vintage."
+    },
+    {
+      "q": "¿Cómo hago un reinicio de fábrica si se queda bloqueada con el código «L»?",
+      "a": "Abre la compuerta frontal del cartucho, mantén pulsado el botón de encendido ON/OFF durante más de 8 segundos seguidos y vuelve a cerrar la puerta. Si hay película dentro, realiza este paso únicamente en un cuarto completamente a oscuras para no velar el resto de exposiciones."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-codigos-led-traseros-y-reinicio-de-emergencia",
+      "text": "1. Códigos LED traseros y reinicio de emergencia"
+    },
+    {
+      "id": "2-alimentacion-carga-usb-c-de-5-v-y-diferencia-con-pilas-aa",
+      "text": "2. Alimentación, carga USB-C de 5 V y diferencia con pilas AA"
+    },
+    {
+      "id": "3-autofoco-dual-94-96-mm-y-102-35-mm-y-exposicion-iso-640",
+      "text": "3. Autofoco dual (94,96 mm y 102,35 mm) y exposición ISO 640"
+    },
+    {
+      "id": "4-atascos-de-cartucho-y-limpieza-de-rodillos",
+      "text": "4. Atascos de cartucho y limpieza de rodillos"
+    },
+    {
+      "id": "5-tiempos-de-revelado-y-control-termico",
+      "text": "5. Tiempos de revelado y control térmico"
+    },
+    {
+      "id": "6-errores-comunes-que-arruinan-tus-fotografias",
+      "text": "6. Errores comunes que arruinan tus fotografías"
+    }
+  ],
+  "html": "<p>Diagnosticar con precisión los <strong>problemas y soluciones de la Polaroid Now Gen 2</strong> evita desperdiciar cartuchos de ocho fotos y protege el obturador paso a paso. Con un cuerpo de 150,2 × 112,2 × 94 mm y 455,8 gramos, esta cámara instantánea combina medición electrónica con arrastre mecánico para película cuadrada de 88 × 107 mm (área útil de 79 × 79 mm).</p> <p>Cuando una copia sale negra, borrosa o se frena en la ranura de salida, el origen casi siempre responde a cuatro variables comprobables: código LED trasero, voltaje de carga USB-C, distancia del autofoco dual o temperatura de revelado.</p> <h2 id=\"1-codigos-led-traseros-y-reinicio-de-emergencia\">1. Códigos LED traseros y reinicio de emergencia</h2> <p>El visor numérico posterior funciona como panel de diagnóstico. Antes de abrir la compuerta frontal, comprueba qué indica el contador junto al LED lateral de energía:</p> <ul> <li><strong>1 al 8 y 0:</strong> exposiciones restantes en el cartucho; el 0 confirma que está vacío.</li> <li><strong>Guion (-):</strong> el cartón protector (darkslide) permanece dentro y debe expulsarse al cerrar la puerta.</li> <li><strong>Código «c»:</strong> sujeto situado por debajo del enfoque mínimo de 550 mm (0,55 m). Aléjate al menos 60 cm.</li> <li><strong>Código «L»:</strong> bloqueo del selector mecánico entre las dos lentes del autofoco.</li> <li><strong>Código «b» (5 parpadeos):</strong> batería baja sin voltaje suficiente para el motor o el flash.</li> <li><strong>Texto «door»:</strong> la puerta frontal del compartimento no ha cerrado en su pestillo.</li> <li><strong>Dígitos «1» o «2» parpadeando:</strong> modo de doble exposición esperando la primera o segunda toma.</li>\n</ul> <blockquote><p><strong>Reinicio maestro (Hard Reset):</strong> si aparece «L» o «c» de forma persistente, abre la puerta frontal, mantén pulsado el botón ON/OFF durante más de 8 segundos y ciérrala de nuevo para restablecer la placa lógica.</p></blockquote> <h2 id=\"2-alimentacion-carga-usb-c-de-5-v-y-diferencia-con-pilas-aa\">2. Alimentación, carga USB-C de 5 V y diferencia con pilas AA</h2> <p>La Polaroid Now Gen 2 integra una batería interna de ion de litio de <strong>3,7 V (750 mAh y 2,775 Wh)</strong>, con autonomía para unos 15 cartuchos tras 2 horas de carga. El LED lateral indica verde al estar completa, naranja en nivel medio y rojo fijo o parpadeante cuando necesita corriente.</p> <p>El error más común es enchufarla a cargadores rápidos USB-C Power Delivery (PD) de 20 W a 65 W. El circuito interno espera <strong>5 V / 1 A o 5 V / 2 A</strong> por cable USB-A a USB-C; los adaptadores PD que negocian 9 V, 15 V o 20 V suelen bloquear la carga y dejan el LED apagado. Si el fallo continúa con un cargador básico de 5 V, consulta <a href=\"/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/\">Polaroid No Carga: Causas Comunes y Soluciones Efectivas para tu Cámara</a>.</p> <p>Aunque este modelo no lleva pilas externas, conviene distinguirlo de cámaras alimentadas por celdas AA: en ellas, usar recargables NiMH de <strong>1,2 V</strong> en lugar de alcalinas de <strong>1,5 V</strong> reduce la tensión total y provoca cortes de motor, como detallamos en <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-lomo-instant-wide/\">Polaroid Now Gen 2 vs Lomo'Instant Wide: Comparativa de Óptica, Película y Costo por Foto</a>. En la Now Gen 2, los cartuchos <strong>i-Type</strong> prescinden de pila integrada, mientras que los <strong>Polaroid 600</strong> incluyen una batería de 6 V igualmente compatible.</p> <h2 id=\"3-autofoco-dual-94-96-mm-y-102-35-mm-y-exposicion-iso-640\">3. Autofoco dual (94,96 mm y 102,35 mm) y exposición ISO 640</h2> <p>La cámara utiliza un sistema automático de dos lentes acrílicas y de policarbonato recubiertas (campo de visión de 41° vertical por 40° horizontal):</p> <ul> <li><strong>Lente 1 (primer plano):</strong> focal de <strong>94,96 mm</strong> con enfoque nítido entre 0,55 m y 1,3 m.</li> <li><strong>Lente 2 (distancia estándar):</strong> focal de <strong>102,35 mm</strong> enfocada de 0,6 m a infinito.</li>\n</ul> <p>Disparar a menos de 550 mm activa el código «c» o desenfoca el sujeto. Al encuadrar escenas descentradas, presiona a medias el disparador apuntando al motivo principal para fijar foco y exposición antes de recomponer.</p> <p>La película i-Type y 600 trabaja a <strong>ISO 640</strong> efectivos bajo un obturador electrónico automático (hasta 1/200 s) y diafragma variable de <strong>f/11 a f/64</strong>. En interiores sin flash o a contraluz aparecerá subexposición o trepidación. Mantén pulsado el botón del flash para alternar la compensación entre <strong>+½ EV, Normal y -½ EV</strong>. Si necesitas control manual de velocidad y apertura por Bluetooth, revisa <a href=\"/camaras-polaroid/solucion-fallos-comunes-polaroid-now-plus-gen-2/\">Fallos Frecuentes de la Polaroid Now+ Gen 2: Diagnóstico Rápido y Arreglo</a>.</p> <h2 id=\"4-atascos-de-cartucho-y-limpieza-de-rodillos\">4. Atascos de cartucho y limpieza de rodillos</h2> <h3>Cómo liberar una foto atrapada</h3> <p>Si el darkslide o una copia se detiene a mitad de expulsión, <strong>nunca tires con fuerza</strong>: doblarías el brazo de arrastre (pick arm) o romperías las bolsas de reactivo. Recarga primero la batería con un adaptador de 5 V / 1 A y vuelve a pulsar el obturador. Si persiste el bloqueo mecánico, entra en un cuarto totalmente oscuro, abre la compuerta frontal, extrae el cartucho y desliza la hoja atascada con suavidad.</p> <h3>Limpieza de los rodillos de arrastre</h3> <p>La pasta reveladora reseca sobre los rodillos metálicos y de goma provoca puntos blancos repetitivos o bandas sin revelar a lo largo de los 79 × 79 mm de imagen. Con la puerta abierta y la cámara vacía, gira los rodillos con los dedos y límpialos con un paño sin pelusas humedecido en agua destilada, evitando alcohol sobre la goma. Déjalos secar por completo antes de insertar otro paquete.</p> <h2 id=\"5-tiempos-de-revelado-y-control-termico\">5. Tiempos de revelado y control térmico</h2> <p>Las emulsiones Polaroid necesitan entre <strong>10 y 15 minutos</strong> para completar el revelado químico. Mantén cada fotografía recién salida bajo la lengüeta negra protectora durante unos segundos y colócala después boca abajo sobre una superficie plana lejos de luz solar directa.</p> <p>La ventana térmica recomendada va de <strong>13 °C a 27 °C</strong> (55 °F a 80 °F):</p> <ul> <li><strong>Menos de 13 °C:</strong> el frío frena la química, apaga el contraste y tiñe la foto de azul o verde. Guarda la copia en un bolsillo interior junto al cuerpo durante los 15 minutos.</li> <li><strong>Más de 27 °C:</strong> el calor acelera la reacción y genera dominantes rojizas o amarillas. Almacena los cartuchos sin abrir entre 4 °C y 18 °C (nunca congelados) y atempéralos antes de disparar.</li>\n</ul> <h2 id=\"6-errores-comunes-que-arruinan-tus-fotografias\">6. Errores comunes que arruinan tus fotografías</h2> <ul> <li><strong>Agitar o doblar la foto recién expulsada:</strong> separa las capas químicas y deja manchas permanentes.</li> <li><strong>Usar cargadores USB-C PD de portátil:</strong> impiden la carga correcta de la celda de 3,7 V.</li> <li><strong>Apagar el flash en interiores:</strong> con ISO 640 y apertura máxima f/11, la luz ambiental suele ser insuficiente.</li> <li><strong>Abrir la puerta con cartucho cargado a plena luz:</strong> vela la emulsión superior y estropea el resto del paquete.</li>\n</ul>",
+  "words": 1594,
+  "image": null
+}

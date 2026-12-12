@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/fotos-salen-totalmente-blancas-en-polaroid-now-y-now-plus/",
+  "slug": "fotos-salen-totalmente-blancas-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Por Qué las Fotos Salen Totalmente Blancas en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Fotos Blancas en Polaroid Now y Now+: Causas y Solución",
+  "metaDescription": "¿Tus fotos salen totalmente blancas en Polaroid Now o Now+? Aprende a diagnosticar códigos LED, obturador, rodillos, batería y temperatura paso a paso.",
+  "primaryKeyword": "fotos salen totalmente blancas polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "Cuando las fotos salen totalmente blancas en Polaroid Now o Now+, la causa suele ser sobreexposición por obturador atascado, modo manual activo en la app, apertura de la compuerta a mitad del cartucho o película i-Type ISO 640 caducada o revelada bajo frío extremo (<13 °C). Carga la batería al 100 %, ajusta -1/2 EV, limpia los rodillos y prueba en oscuridad.",
+  "keyPoints": [
+    "Película i-Type y 600 (ISO 640, 88 × 107 mm): el blanco puro indica sobreexposición severa, fuga de luz o fallo en la opacificación química.",
+    "Códigos LED clave: «door» alerta de compuerta abierta (velado inmediato), «b» de batería baja (<3,4 V) y «L» de bloqueo en las lentes de 95/103 mm.",
+    "Polaroid Now+ en exterior: la app Bluetooth puede dejar velocidades de hasta 30 s o f/11 activas; fija -1/2 EV bajo sol directo.",
+    "Batería interna Li-Ion 3,7 V (750 mAh): no admite pilas AA (1,5 V ni NiMH 1,2 V); cárgala 2 horas por USB-C antes de probar.",
+    "Ventana térmica y revelado: dispara entre 13 °C y 28 °C y deja revelar boca abajo de 10 a 15 minutos bajo el film shield."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma / Código LED",
+      "Causa técnica probable",
+      "Parámetro afectado",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Foto 100 % blanca tras expulsión normal",
+        "Obturador atascado o exceso de luz EV 15",
+        "Velocidad 1/200 s – 1 s / f/11–f/64",
+        "Probar disparo a oscuras; fijar -1/2 EV en exterior"
+      ],
+      [
+        "Blanco total en Polaroid Now+ de día",
+        "Modo manual o Bulb activo vía app",
+        "Exposición hasta 30 s en ISO 640",
+        "Desconectar app Bluetooth y reiniciar modo auto"
+      ],
+      [
+        "Código «door» + copias superiores blancas",
+        "Apertura de compuerta tras sacar darkslide",
+        "Entrada directa de luz al cartucho",
+        "No abrir nunca hasta que el contador marque «0»"
+      ],
+      [
+        "Código «b» (5 parpadeos) o LED rojo",
+        "Caída de voltaje por debajo de 3,3–3,4 V",
+        "Batería Li-Ion 3,7 V (750 mAh) o 6 V en 600",
+        "Cargar 2 h vía USB-C (5 V) o usar cartucho reciente"
+      ],
+      [
+        "Copia lechosa, pálida o con tono azulado",
+        "Frío intenso o película caducada (>12 meses)",
+        "Temperatura < 13 °C / reactivo espeso",
+        "Aclimatación a 18–24 °C y revelado 10–15 min en bolsillo"
+      ],
+      [
+        "Bandas blancas y manchas marrones",
+        "Pasta seca en los rodillos metálicos",
+        "Extensión desigual sobre 79 × 79 mm",
+        "Limpiar rodillos con agua destilada y paño sin pelusa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara analizada (USB-C y doble lente)"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Versión avanzada con app Bluetooth"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película compatible ISO 640"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo saber en 30 segundos si el obturador de mi Polaroid Now está averiado?",
+      "a": "Entra en una habitación completamente a oscuras o cubre herméticamente la lente de 95/103 mm y el flash con cartulina opaca negra y realiza un disparo. Si el obturador cierra correctamente, la copia saldrá totalmente negra; si vuelve a salir blanca, hay una fuga de luz en el cuerpo, fallo electrónico del obturador o un cartucho ya velado."
+    },
+    {
+      "q": "¿Puedo usar pilas AA alcalinas de 1,5 V o NiMH de 1,2 V en la Polaroid Now o Now+?",
+      "a": "No. A diferencia de cámaras Instax o modelos vintage, la Polaroid Now y la Now+ no tienen compartimento para pilas AA: funcionan con una batería interna recargable de iones de litio de 3,7 V y 750 mAh (puerto USB-C). Si usas película Polaroid 600, además incorpora su propia pila de 6 V dentro del cartucho."
+    },
+    {
+      "q": "¿Por qué mis fotos salen blancas aunque uso película i-Type nueva en invierno?",
+      "a": "Por debajo de 13 °C la pasta reveladora de las películas ISO 640 pierde fluidez y la capa opacificante tarda en bloquear la luz ambiental tras la expulsión. Mantén el cartucho nuevo templado antes de disparar y guarda la foto recién expulsada boca abajo en un bolsillo interior durante los 10 a 15 minutos de revelado."
+    },
+    {
+      "q": "Si abrí por accidente la puerta del cartucho a la mitad, ¿puedo salvar las fotos restantes?",
+      "a": "La primera hoja expuesta directamente a la luz (y a menudo las dos primeras por filtración lateral) quedará totalmente blanca, pero las láminas inferiores del paquete suelen salvarse si cerraste la compuerta de inmediato. El contador volverá a expulsar una hoja como si fuera la darkslide al detectar el cierre."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-diagnostico-rapido-segun-los-codigos-led-y-sintomas",
+      "text": "1. Diagnóstico rápido según los códigos LED y síntomas"
+    },
+    {
+      "id": "2-sobreexposicion-en-polaroid-now-modo-app-fotometro-y-flash",
+      "text": "2. Sobreexposición en Polaroid Now+: modo app, fotómetro y flash"
+    },
+    {
+      "id": "3-voltaje-bateria-interna-y-limpieza-de-los-rodillos-metalicos",
+      "text": "3. Voltaje, batería interna y limpieza de los rodillos metálicos"
+    },
+    {
+      "id": "4-temperatura-tiempos-de-revelado-y-conservacion",
+      "text": "4. Temperatura, tiempos de revelado y conservación"
+    },
+    {
+      "id": "5-solucion-paso-a-paso-antes-de-cargar-otro-cartucho",
+      "text": "5. Solución paso a paso antes de cargar otro cartucho"
+    }
+  ],
+  "html": "<p>Que las <strong>fotos salen totalmente blancas en Polaroid Now</strong> o Now+ es uno de los fallos más frustrantes al disparar película instantánea de formato cuadrado (88 × 107 mm, con área de imagen útil de 79 × 79 mm). A diferencia de otros sistemas donde una toma sin luz queda negra, en la emulsión positiva integral i-Type y 600 (ISO 640) el blanco puro indica que demasiada luz alcanzó el negativo, que el revelador químico no opacificó la capa sensible o que la reacción se interrumpió antes de formar imagen.</p> <p>Para resolverlo sin desperdiciar cartuchos de 8 exposiciones, conviene separar los fallos ópticos y electrónicos (obturador, fotómetro, modo Bluetooth de la Now+ o caída de voltaje) de los errores químicos y térmicos. Aquí tienes el diagnóstico técnico completo y los pasos exactos para recuperar exposiciones equilibradas.</p> <h2 id=\"1-diagnostico-rapido-segun-los-codigos-led-y-sintomas\">1. Diagnóstico rápido según los códigos LED y síntomas</h2> <p>El contador trasero de puntos LED de la Polaroid Now y Now+ muestra alertas inmediatas antes de seguir disparando un paquete ya velado o bloqueado:</p> <ul>\n<li><strong>Código «door» en pantalla:</strong> la compuerta del cartucho no cerró bien o se abrió tras expulsar la cartulina protectora (darkslide, indicada brevemente con un guion «-»). Abrirla a mitad de carga vela las láminas superiores y las vuelve blancas.</li>\n<li><strong>Letra «b» parpadeando 5 veces o LED rojo:</strong> tensión insuficiente en la batería para completar el ciclo del motor paso a paso del obturador y los rodillos.</li>\n<li><strong>Letra «L» fija o parpadeante:</strong> error en el cambio del sistema de doble lente autofocus (94,96 mm para retrato cercano y 102,35 mm para larga distancia).</li>\n<li><strong>Números «1» o «2» parpadeando:</strong> modo de doble exposición activado por error, sumando dos descargas de luz sobre una película ISO 640 muy sensible.</li>\n<li><strong>Letras «c» o «F»:</strong> sujeto demasiado cerca (por debajo de 0,40–0,55 m según generación) o fuera del alcance útil del flash.</li>\n</ul> <blockquote><strong>Prueba definitiva de obturador en 30 segundos:</strong> entra en una habitación totalmente a oscuras o tapa las lentes de 95/103 mm y la ventana del flash con cartulina opaca, y dispara. Una cámara sana expulsará una foto negra; si sigue saliendo blanca, existe fuga de luz interna o película degradada.</blockquote> <h2 id=\"2-sobreexposicion-en-polaroid-now-modo-app-fotometro-y-flash\">2. Sobreexposición en Polaroid Now+: modo app, fotómetro y flash</h2> <p>La Polaroid Now+ comparte óptica con la Now estándar (apertura de f/11 a f/64 y velocidades automáticas de 1/200 s a 1 s), pero añade control Bluetooth desde el smartphone. Esa flexibilidad genera muchos cartuchos blancos cuando se olvida restablecer la configuración manual.</p> <h3>Ajustes críticos en la Now+ y compensación EV</h3> <p>Mediante la aplicación, la Now+ permite ampliar la obturación hasta <strong>30 segundos</strong> y usar el modo Bulb. Si cerraste la app dejando fijada una prioridad de apertura en f/11 o una exposición larga pensada para interiores, el siguiente disparo diurno quemará la emulsión ISO 640 y devolverá un cuadro blanco sin detalle.</p> <p>Incluso en automático, el fotómetro de la Now y Now+ tiende a sobreexponer entre +0,5 y +1 EV bajo sol directo (EV 14–15), donde 1/200 s y f/64 trabajan al límite. Mantén el selector físico de exposición en posición negativa (<strong>-1/2 EV</strong>) en exteriores luminosos y evita disparar el flash a menos de 0,55 m. Si además buscas superponer tomas sin quemar las luces altas, revisa cómo miden la luz las <a href=\"/guias-y-soluciones/camaras-instantaneas-con-doble-exposicion/\">Mejores Cámaras Instantáneas con Modo Doble Exposición Creativa</a>.</p> <h2 id=\"3-voltaje-bateria-interna-y-limpieza-de-los-rodillos-metalicos\">3. Voltaje, batería interna y limpieza de los rodillos metálicos</h2> <p>Quienes vienen de cámaras Fujifilm Instax o modelos analógicos antiguos suelen buscar compartimentos para pilas. Conviene aclararlo: aunque otros sistemas dependen de pilas alcalinas AA de <strong>1,5 V</strong> (y fallan o pierden velocidad al usar recargables NiMH de <strong>1,2 V</strong> por caída de tensión), las Polaroid Now y Now+ no admiten pilas AA. Integran una batería interna de iones de litio de <strong>3,7 V nominales y 750 mAh</strong> (2,775 Wh) recargable por USB-C en unas 2 horas, con autonomía de hasta 15 cartuchos.</p> <p>Cuando esa celda de 3,7 V cae por debajo de 3,3–3,4 V —o si empleas película Polaroid 600 cuya batería integrada de <strong>6 V</strong> lleva años almacenada y baja de 5,4 V—, el motor paso a paso pierde par. Un obturador que cierra tarde o unos rodillos que avanzan a tirones provocan velados blancos y bandas sobreexpuestas.</p> <h3>Rodillos sucios y fallo de extensión del reactivo</h3> <p>Al expulsar cada copia, dos rodillos metálicos aplastan los depósitos de pasta reveladora del borde inferior blanco y la extienden por los 79 × 79 mm de la imagen. Si queda reactivo seco pegado de paquetes previos, los rodillos patinan: aparecen zonas lechosas, manchas marrones sin revelar o arrastres desiguales. Límpialos cada dos o tres cartuchos con agua destilada y paños sin pelusa o con herramientas de <a href=\"/guias-y-soluciones/mejores-kits-limpieza-rodillos-camaras-instantaneas/\">Mejores Kits de Limpieza para Rodillos y Lentes de Cámaras Instantáneas</a>.</p> <h2 id=\"4-temperatura-tiempos-de-revelado-y-conservacion\">4. Temperatura, tiempos de revelado y conservación</h2> <p>La química integral Polaroid exige un rango térmico estricto entre <strong>13 °C y 28 °C</strong>, con un óptimo entre 18 °C y 24 °C:</p> <ul>\n<li><strong>Por debajo de 13 °C:</strong> los reactivos pierden fluidez, la capa opacificante sella tarde y la foto sale lavada, casi blanca o con dominante azulada.</li>\n<li><strong>Por encima de 28 °C:</strong> el revelado se acelera, quema luces altas y vira hacia tonos rosados o cálidos.</li>\n<li><strong>Tiempos de revelado reales:</strong> la película en color i-Type y 600 necesita entre <strong>10 y 15 minutos</strong> para estabilizarse (los primeros trazos surgen tras 60–120 segundos); en blanco y negro basta de 5 a 10 minutos.</li>\n</ul> <p>No retires jamás la lengüeta negra protectora (film shield) de la ranura: resguarda el fotograma recién aplastado durante los primeros 5 a 10 segundos críticos. Al extraerla, déjala boca abajo en un bolsillo templado sin agitarla y comprueba que el cartucho no supere los <strong>12 meses</strong> desde su fabricación (consérvalo en horizontal en nevera a 4–8 °C y aclimátalo 1–2 horas antes de usarlo). Si viajas en avión o zonas cálidas, consulta nuestras recomendaciones sobre <a href=\"/trucos/como-tomar-polaroid-para-viajes/\">Cómo Tomar Polaroid para Viajes: Consejos y Trucos Esenciales</a>.</p> <h2 id=\"5-solucion-paso-a-paso-antes-de-cargar-otro-cartucho\">5. Solución paso a paso antes de cargar otro cartucho</h2> <p>Ejecuta esta secuencia en orden para evitar perder un segundo paquete:</p> <ul>\n<li><strong>Paso 1 — Carga completa de 3,7 V:</strong> conecta la cámara a un cargador USB-C de 5 V durante 2 horas hasta ver el LED verde fijo o apagado, eliminando el aviso «b».</li>\n<li><strong>Paso 2 — Reinicio de app y compensación EV:</strong> en la Now+, cierra la app Polaroid, desactiva la doble exposición y ajusta el selector en -1/2 EV bajo luz solar.</li>\n<li><strong>Paso 3 — Limpieza óptica y mecánica:</strong> con la compuerta vacía, gira los rodillos y límpialos con agua destilada junto con la ventana del fotómetro y las lentes de 95/103 mm.</li>\n<li><strong>Paso 4 — Revisión de fecha y temperatura:</strong> confirma película i-Type o 600 con menos de un año y reposada entre 18 °C y 24 °C.</li>\n<li><strong>Paso 5 — Carga sellada:</strong> inserta el cartucho, cierra hasta escuchar el clic, deja salir la darkslide (el visor pasa de «-» a «8») y no abras la tapa hasta llegar a «0».</li>\n</ul> <p>Si tras completar estos pasos la cámara sigue expulsando copias blancas en interiores suaves o mantiene el código «L», el conjunto del obturador o el sensor fotométrico requiere revisión técnica oficial.</p>",
+  "words": 1716,
+  "image": null
+}

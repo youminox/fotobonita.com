@@ -1,0 +1,122 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-instax-mini-link-3/",
+  "slug": "calibracion-color-y-brillo-instax-mini-link-3",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Instax Mini Link 3",
+  "seoTitle": "Ajustar color en la app Instax Mini Link 3: guía técnica",
+  "metaDescription": "Aprende a ajustar color en la app Instax Mini Link 3: modos Rich y Natural, brillo, contraste, bordes, revelado en 90 s, temperatura y códigos LED.",
+  "primaryKeyword": "ajustar color app instax mini link 3",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar el color en la app Instax Mini Link 3, abre tu foto en Simple Print, elige instax-Natural para tonos fieles o instax-Rich para mayor saturación, y pulsa Editar. Sube el brillo entre +1 y +3 para compensar la pantalla del móvil, ajusta el contraste, añade bordes en Frame Print y verifica el encuadre de 62 × 46 mm antes de imprimir.",
+  "keyPoints": [
+    "El cabezal OLED expone a 318 ppp (800 × 600 puntos) sobre película ISO 800 de 86 × 54 mm (imagen útil de 62 × 46 mm).",
+    "Usa instax-Natural para retratos y pieles fieles, e instax-Rich para paisajes o gráficos de color intenso.",
+    "Compensa la pantalla OLED del smartphone subiendo el brillo entre +1 y +3 y bajando la luminancia del teléfono al 50 % al editar.",
+    "Controla el entorno químico: expulsión en 15 s, revelado completo en 90 s a 20 °C y rango seguro de 5 °C a 40 °C.",
+    "La batería interna Li-ion USB-C ofrece unas 100 copias estables sin las caídas de voltaje de pilas AA 1,5 V frente a NiMH 1,2 V."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario fotográfico",
+      "Modo recomendado",
+      "Brillo / Contraste / Saturación",
+      "Borde o función útil",
+      "Temperatura y revelado óptimo"
+    ],
+    "rows": [
+      [
+        "Retrato en interior con luz cálida",
+        "instax-Natural",
+        "Brillo +2 / Contraste 0 / Sat. 0",
+        "Simple Print (62 × 46 mm)",
+        "20–25 °C · 90 s boca abajo"
+      ],
+      [
+        "Paisaje diurno o arquitectura",
+        "instax-Rich",
+        "Brillo +1 / Contraste +1 / Sat. 0",
+        "Frame Print fino o sin marco",
+        "15–30 °C · 90 s sin agitar"
+      ],
+      [
+        "Contraluz fuerte o escena nocturna",
+        "instax-Natural",
+        "Brillo +3 / Contraste -1 / Auto activado",
+        "Simple Print con recorte 3:4",
+        "15–25 °C · evitar < 10 °C"
+      ],
+      [
+        "Collage grupal o evento rápido",
+        "instax-Rich",
+        "Brillo +1 / Contraste -1 / Sat. +1",
+        "Click to Collage (4 viñetas)",
+        "20 °C · esperar 15 s entre copias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora analizada"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película ISO 800 compatible"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Archivo y protección de copias"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué diferencia hay entre instax-Rich e instax-Natural en la app Instax Mini Link 3?",
+      "a": "El modo instax-Natural reproduce tonos de piel más suaves y fieles, evitando que rojos y naranjas se saturen en exceso. El modo instax-Rich eleva el contraste y la viveza cromática, por lo que conviene reservarlo para paisajes, objetos coloridos o gráficas."
+    },
+    {
+      "q": "¿Por qué mis fotos impresas salen más oscuras que en la pantalla del móvil?",
+      "a": "Porque la pantalla OLED del teléfono emite luz propia de hasta 1.200 nits, mientras la película ISO 800 trabaja por luz reflejada en un área de 62 × 46 mm. Subir el brillo entre +1 y +3 y bajar la luminancia del móvil al 50 % al editar evita sombras empastadas."
+    },
+    {
+      "q": "¿Qué significan los colores de las luces LED en la Instax Mini Link 3?",
+      "a": "Un LED verde parpadeante indica carga por USB-C y verde fijo carga completa; cian intermitente señala transferencia Bluetooth; magenta pulsante muestra impresión activa; azul intermitente indica actualización de firmware; amarillo fijo durante 3 segundos avisa batería crítica y amarillo parpadeante alerta de error de expulsión."
+    },
+    {
+      "q": "¿Cuánto tarda en revelar la película y qué temperatura es la adecuada?",
+      "a": "La impresora expulsa la hoja de 86 × 54 mm en unos 15 segundos y el revelado químico completo tarda aproximadamente 90 segundos a 20 °C. Por debajo de 10 °C el proceso se ralentiza hacia tonos fríos, y sobre 35 °C pierde detalle en sombras."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-tus-copias-cambian-respecto-a-la-pantalla-del-movil",
+      "text": "Por qué tus copias cambian respecto a la pantalla del móvil"
+    },
+    {
+      "id": "modos-instax-rich-vs-instax-natural-y-calibracion-paso-a-paso",
+      "text": "Modos instax-Rich vs. instax-Natural y calibración paso a paso"
+    },
+    {
+      "id": "como-anadir-bordes-marcos-y-collages-sin-perder-nitidez",
+      "text": "Cómo añadir bordes, marcos y collages sin perder nitidez"
+    },
+    {
+      "id": "temperatura-tiempos-de-revelado-energia-y-codigos-led",
+      "text": "Temperatura, tiempos de revelado, energía y códigos LED"
+    },
+    {
+      "id": "errores-comunes-que-arruinan-el-ajuste-de-color",
+      "text": "Errores comunes que arruinan el ajuste de color"
+    }
+  ],
+  "html": "<h2 id=\"por-que-tus-copias-cambian-respecto-a-la-pantalla-del-movil\">Por qué tus copias cambian respecto a la pantalla del móvil</h2>\n<p>Al <strong>ajustar color en la app Instax Mini Link 3</strong>, el primer reto técnico no reside en la impresora, sino en la física de la luz. La pantalla OLED de un smartphone moderno emite luz propia entre 800 y 1.200 nits con espacios cromáticos amplios. En cambio, esta impresora portátil proyecta una barra de exposición OLED de tres colores a <strong>318 ppp</strong> (12,5 puntos/mm, paso de punto de 80 µm y matriz de 800 × 600 puntos) sobre película química Fujifilm Instax Mini de sensibilidad <strong>ISO 800</strong>.</p>\n<p>Esta película trabaja por luz reflejada dentro de una hoja de <strong>86 × 54 mm</strong> con un área útil de imagen de <strong>62 × 46 mm</strong>. Si imprimes un archivo JPEG, PNG, HEIF o DNG directamente sin calibrar, las sombras profundas se empastan y las altas luces pierden detalle. Conocer cómo interpreta cada deslizador la aplicación resulta esencial, igual que entender las diferencias frente a la sublimación térmica que detallamos en <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-polaroid-hi-print-gen-2/\">Instax Mini Link 3 vs Polaroid Hi-Print Gen 2: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"modos-instax-rich-vs-instax-natural-y-calibracion-paso-a-paso\">Modos instax-Rich vs. instax-Natural y calibración paso a paso</h2>\n<p>Antes de tocar ajustes individuales, define el perfil base en la configuración general de la app Instax Mini Link (iOS y Android mediante Bluetooth 5.1). Fujifilm integra dos curvas de renderizado bien diferenciadas:</p>\n<ul> <li><strong>Modo instax-Rich (predeterminado):</strong> refuerza la saturación en canales primarios y aporta mayor microcontraste. Rinde mejor en paisajes diurnos, arquitectura, fotografía gastronómica y gráficos con colores vivos.</li> <li><strong>Modo instax-Natural:</strong> suaviza la respuesta cromática y contiene los rojos y naranjas, emulando el acabado clásico de una cámara instantánea óptica. Es la elección más fiable para retratos y tonos de piel.</li>\n</ul> <h3>Secuencia práctica para calibrar brillo, contraste y saturación</h3>\n<p>Con el perfil elegido, abre <strong>Simple Print</strong> (Impresión sencilla) y sigue este orden para evitar sobrecorrecciones:</p>\n<ul> <li><strong>1. Recorte 3:4 (62 × 46 mm):</strong> encuadra en formato vertical u horizontal. Ten en cuenta que las fotos 16:9 del teléfono pierden cerca de un 25 % lateral al adaptarse al cartucho.</li> <li><strong>2. Brillo (+1 a +3):</strong> como el papel químico subexpone los medios tonos oscuros frente a un panel retroiluminado, sube el brillo ligeramente (+1 o +2 en exteriores; +3 en interiores).</li> <li><strong>3. Contraste (-1 a +2):</strong> subir el brillo puede lavar los negros. Compénsalo con +1 de contraste en escenas planas o bájalo a -1 bajo sol duro de mediodía.</li> <li><strong>4. Saturación y filtros:</strong> mantén la saturación en 0 con <em>instax-Rich</em> y súbela a +1 solo si ves tonos apagados en <em>instax-Natural</em>. Puedes aplicar filtros <strong>Monocromo</strong> o <strong>Sepia</strong>, o activar <strong>Auto (Image Intelligence)</strong> en contraluces complejos.</li>\n</ul>\n<blockquote>Consejo de calibración: baja el brillo de tu móvil al 50 % mientras editas en la app. Así igualas la luminancia del panel con la reflectancia del papel y evitas copias subexpuestas.</blockquote> <h2 id=\"como-anadir-bordes-marcos-y-collages-sin-perder-nitidez\">Cómo añadir bordes, marcos y collages sin perder nitidez</h2>\n<p>La aplicación ofrece funciones creativas para personalizar márgenes y composiciones aprovechando los 800 × 600 puntos nativos del cabezal OLED:</p>\n<ul> <li><strong>Frame Print (Marcos y bordes):</strong> superpone marcos decorativos, textos, fechas o pegatinas. Si usas un borde grueso, revisa la vista previa para que no tape rostros u ojos dentro del rectángulo de 62 × 46 mm.</li> <li><strong>Click to Collage:</strong> divide el área útil en 2, 4 o 6 capturas en ráfaga (cada 3 segundos). Al imprimir 4 o 6 viñetas, baja el contraste a -1 para preservar la legibilidad en rostros pequeños.</li> <li><strong>instax AiR Studio:</strong> inserta objetos 3D de realidad aumentada en tiempo real. Trabaja con iluminación uniforme para evitar contornos artificiales alrededor del sujeto.</li>\n</ul>\n<p>Si aparecen líneas verticales blancas o bandas sobre bordes sólidos, el origen suele ser suciedad en los rodillos y no un fallo de color. Consulta el protocolo de limpieza en <a href=\"/impresoras-portatiles/solucion-rayas-y-atascos-instax-mini-link-2/\">Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Instax Mini Link 2</a>, válido para este mismo mecanismo de arrastre.</p> <h2 id=\"temperatura-tiempos-de-revelado-energia-y-codigos-led\">Temperatura, tiempos de revelado, energía y códigos LED</h2>\n<p>La calibración en software depende directamente del entorno físico. La impresora tarda unos <strong>15 segundos</strong> en transferir los datos y expulsar la hoja, mientras que el revelado químico completo dura alrededor de <strong>90 segundos</strong> a 20 °C. El margen operativo seguro va de <strong>5 °C a 40 °C</strong>: por debajo de 10 °C el revelado se ralentiza y vira hacia tonos cian o verdosos; por encima de 35 °C acelera en exceso y empasta las sombras.</p>\n<p>En alimentación también destaca frente a las cámaras Instax básicas con pilas AA: mientras aquellas dependen de celdas alcalinas de <strong>1,5 V</strong> (3,0 V totales) y sufren caídas de tensión si se usan recargables <strong>NiMH de 1,2 V</strong> (2,4 V), la Instax Mini Link 3 (90,0 × 37,3 × 125,0 mm y 210 g) incorpora batería interna de ion de litio por USB-C a 5 V. Ofrece corriente estable para unas <strong>100 copias por carga</strong> (recarga en 1,5 a 2,0 horas) sin variaciones de exposición.</p>\n<p>Vigila los <strong>tres LED frontales</strong> para diagnosticar el equipo al instante:</p>\n<ul> <li><strong>Cian intermitente:</strong> transferencia Bluetooth activa desde el smartphone.</li> <li><strong>Magenta pulsante:</strong> exposición OLED e impresión o reimpresión en curso.</li> <li><strong>Verde intermitente / verde fijo:</strong> cargando por USB-C / carga completa al 100 %.</li> <li><strong>Azul intermitente:</strong> actualización de firmware (no apagues el equipo).</li> <li><strong>Amarillo fijo 3 segundos / parpadeante:</strong> batería crítica o fallo de carga / error de expulsión de película.</li>\n</ul> <h2 id=\"errores-comunes-que-arruinan-el-ajuste-de-color\">Errores comunes que arruinan el ajuste de color</h2>\n<p>Incluso con una calibración precisa en la aplicación, pequeños descuidos físicos alteran el resultado químico final sobre el papel instantáneo. Evita estos cuatro fallos frecuentes al preparar tus copias:</p>\n<ul> <li><strong>Agitar la copia recién expulsada:</strong> sacudir la hoja de 86 × 54 mm durante los primeros 90 segundos puede provocar manchas internas o separación de capas en los bordes. Déjala reposar boca abajo sobre una superficie plana.</li> <li><strong>Sumar Image Intelligence sobre fotos ya editadas:</strong> activar el modo Auto tras retocar en Lightroom o VSCO aplica doble contraste y satura en exceso los tonos cálidos y las luces altas.</li> <li><strong>Abrir la puerta trasera con el cartucho a medias:</strong> aunque solo se pierda la hoja superior, la entrada de luz vela parcialmente la siguiente lámina e introduce halos amarillentos en el borde.</li> <li><strong>Exponer cartuchos a rayos X modernos:</strong> la emulsión ISO 800 es sensible a los escáneres CT aeroportuarios. Protege tus paquetes siguiendo <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-rainbow/\">Cómo Proteger Instax Mini Rainbow de los Escáneres de Rayos X y CT en Aeropuertos</a>.</li>\n</ul>",
+  "words": 1475,
+  "image": null
+}

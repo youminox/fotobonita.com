@@ -1,0 +1,122 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-instax-mini-link-3/",
+  "slug": "solucion-rayas-y-atascos-instax-mini-link-3",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Instax Mini Link 3",
+  "seoTitle": "Limpiar Cabezal, Rayas y Atascos en Instax Mini Link 3",
+  "metaDescription": "Aprende a limpiar rodillos y óptica de tu Instax Mini Link 3, eliminar rayas, resolver atascos de película e interpretar sus códigos LED sin dañar copias.",
+  "primaryKeyword": "solucionar rayas atascos instax mini link 3",
+  "requiresImage": false,
+  "quickAnswer": "La Instax Mini Link 3 no usa cabezal térmico, sino una barra OLED de tres colores y dos rodillos de revelado. Para eliminar rayas, espera a agotar el cartucho ISO 800, sopla polvo de la ventana óptica y limpia los rodillos con alcohol isopropílico al 99 %. Ante un atasco con LED amarillo parpadeante, nunca tires de la foto; usa el botón Reset.",
+  "keyPoints": [
+    "La Instax Mini Link 3 expone película ISO 800 (62 × 46 mm de imagen) con una barra OLED RGB a 318 ppp, no con un cabezal térmico ZINK.",
+    "Las rayas verticales continuas apuntan a polvo en la rendija óptica OLED; las marcas repetidas cada 25–30 mm indican pasta reveladora seca en los rodillos.",
+    "Agota siempre el cartucho hasta «0» antes de abrir la tapa y limpia los rodillos exclusivamente con alcohol isopropílico al 90–99 % y bastoncillos sin pelusa.",
+    "Un LED amarillo parpadeante señala atasco de expulsión: nunca tires de la foto; recarga por USB-C, retira la hoja a oscuras y pulsa Reset."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o código LED",
+      "Causa técnica probable",
+      "Parámetro de referencia",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Raya vertical continua de 62 mm",
+        "Polvo o fibra en la ventana óptica OLED",
+        "Paso de punto OLED: 80 µm (318 ppp)",
+        "Soplar con pera de aire y pasar bastoncillo seco sin pelusa al agotar el cartucho"
+      ],
+      [
+        "Puntos o bandas cada 25–30 mm",
+        "Pasta reveladora seca adherida a un rodillo",
+        "Lámina: 86 × 54 mm; revelado: ~90 s",
+        "Limpiar los rodillos 360° con bastoncillo apenas humedecido en alcohol isopropílico 99 %"
+      ],
+      [
+        "LED amarillo parpadeante",
+        "Atasco físico o lámina doblada en la ranura",
+        "Eyección: ~15 s desde el envío Bluetooth 5.1",
+        "No tirar de la foto; abrir en cuarto oscuro, retirar lámina y pulsar Reset junto al USB-C"
+      ],
+      [
+        "LED amarillo fijo (se apaga en 3 s)",
+        "Batería Li-ion agotada o caída de tensión bajo carga",
+        "Carga completa: 1,5 a 2 h (~100 copias)",
+        "Cargar por USB-C al menos 30 min antes de reintentar la impresión"
+      ],
+      [
+        "Esquinas blancas o tonos lavados",
+        "Viscosidad alta del reactivo por frío extremo",
+        "Rango operativo: +5 °C a +40 °C (20–80 % HR)",
+        "Aclimatar impresora y película ISO 800 sobre 15 °C y revelar en bolsillo cálido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora analizada"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película oficial ISO 800"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa sublimación"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede usar una hoja limpiadora térmica ZINK en la Instax Mini Link 3?",
+      "a": "No. A diferencia de las impresoras ZINK, la Instax Mini Link 3 expone película química ISO 800 mediante una barra LED/OLED RGB de 318 ppp y extiende el revelador con dos rodillos metálicos. Lo que requiere limpieza son esos rodillos y la rendija óptica, nunca con limpiadores de cabezales de tinta."
+    },
+    {
+      "q": "¿Puedo abrir la tapa trasera para desatascar una foto sin perder el resto del cartucho?",
+      "a": "Solo si realizas la operación dentro de un cuarto totalmente a oscuras sin pantallas ni testigos luminosos, aunque la primera hoja expuesta superior suele quedar inservible. A plena luz del día, abrir la compuerta vela al instante todas las copias restantes del paquete."
+    },
+    {
+      "q": "¿Qué hago si el LED amarillo parpadea y la foto queda asomando por la ranura?",
+      "a": "Apaga el equipo y carga la batería interna durante 30 minutos por USB-C para descartar una parada por bajo voltaje. Si el fallo continúa, retira el cartucho atascado a oscuras y presiona 2 segundos el botón empotrado Reset junto al puerto USB-C con un pin extractor de SIM."
+    },
+    {
+      "q": "¿Cuándo indica una raya vertical un daño permanente en la barra OLED?",
+      "a": "Si tras limpiar rodillos y ventana OLED y probar un cartucho nuevo de lote vigente la línea reaparece exactamente en el mismo milímetro, existe un fallo físico en la matriz OLED que no puede corregirse por firmware ni desde la aplicación móvil."
+    }
+  ],
+  "toc": [
+    {
+      "id": "tiene-cabezal-termico-la-instax-mini-link-3-asi-funciona-su-sist",
+      "text": "¿Tiene cabezal térmico la Instax Mini Link 3? Así funciona su sistema de impresión"
+    },
+    {
+      "id": "diagnostico-de-rayas-y-marcas-segun-su-geometria",
+      "text": "Diagnóstico de rayas y marcas según su geometría"
+    },
+    {
+      "id": "como-limpiar-los-rodillos-y-la-ventana-oled-paso-a-paso",
+      "text": "Cómo limpiar los rodillos y la ventana OLED paso a paso"
+    },
+    {
+      "id": "como-desatascar-la-instax-mini-link-3-e-interpretar-sus-codigos-",
+      "text": "Cómo desatascar la Instax Mini Link 3 e interpretar sus códigos LED"
+    },
+    {
+      "id": "errores-frecuentes-que-estropean-la-optica-y-cuando-cambiar-de-e",
+      "text": "Errores frecuentes que estropean la óptica y cuándo cambiar de equipo"
+    }
+  ],
+  "html": "<h2 id=\"tiene-cabezal-termico-la-instax-mini-link-3-asi-funciona-su-sist\">¿Tiene cabezal térmico la Instax Mini Link 3? Así funciona su sistema de impresión</h2>\n<p>Quien busca limpiar el cabezal de una Fujifilm Instax Mini Link 3 suele confundir esta impresora portátil con modelos térmicos ZINK o de sublimación. En realidad, la Mini Link 3 carece de resistencias térmicas e inyectores: utiliza una barra de exposición OLED de tres colores (RGB) a 12,5 puntos/mm (318 ppp, paso de punto de 80 µm) para exponer película instantánea química Instax Mini de sensibilidad ISO 800.</p>\n<p>En los 15 segundos aproximados que tarda en iniciarse la salida de cada copia, el módulo OLED proyecta la imagen sobre un área útil de 62 × 46 mm (dentro de una lámina de 86 × 54 mm). A continuación, dos rodillos metálicos motorizados aplastan la bolsa de reactivo situada en la base de la foto y extienden la pasta reveladora de manera uniforme, arrancando un revelado químico que tarda unos 90 segundos a temperatura ambiente.</p>\n<p>Como detallamos en la comparativa <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-canon-selphy-qx20-vs-zoemini/\">Instax Mini Link 3 vs Canon SELPHY QX20 vs Zoemini 2: ¿Cuál Imprime Mejor?</a>, esta arquitectura evita atascos de cinta o quemaduras térmicas, aunque expone el equipo a suciedad óptica y residuos químicos.</p> <h2 id=\"diagnostico-de-rayas-y-marcas-segun-su-geometria\">Diagnóstico de rayas y marcas según su geometría</h2>\n<p>Antes de abrir el chasis, compara dos copias consecutivas. La orientación y periodicidad de cada defecto señalan qué pieza necesita limpieza.</p> <h3>Rayas verticales continuas de 62 mm (paralelas a la expulsión)</h3>\n<p>Una línea fina y recta —blanca, negra o de color dominante— que atraviesa la fotografía de abajo arriba indica obstrucción en la ventana de exposición óptica OLED. Una mota de polvo o una fibra sobre la rendija fija bloquea la luz mientras la lámina avanza.</p> <h3>Bandas horizontales o puntos cada 25 a 30 mm</h3>\n<p>Las manchas repetidas a intervalos idénticos corresponden al perímetro de los rodillos de presión. Ocurren cuando una gota seca de pasta reveladora alcalina, procedente de un cartucho perforado o antiguo, queda adherida al cilindro y marca la película en cada vuelta completa.</p> <h3>Zonas sin revelar o velos irregulares</h3>\n<p>Las esquinas blanquecinas o con tonos lavados suelen deberse a fallos químicos por temperatura extrema. La película Instax exige trabajar entre +5 °C y +40 °C (20 % a 80 % de humedad sin condensación). Por debajo de +5 °C la pasta se espesa y no cubre los 62 mm de altura; revisa cómo evitarlo en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-macaron/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Macaron</a>.</p> <h2 id=\"como-limpiar-los-rodillos-y-la-ventana-oled-paso-a-paso\">Cómo limpiar los rodillos y la ventana OLED paso a paso</h2>\n<p>Regla innegociable: agota el cartucho actual hasta que el contador marque «0» antes de abrir la tapa trasera. Si abres el compartimento con hojas ISO 800 sin exponer, la luz ambiental las velará al instante dejándolas blancas.</p> <h3>Material necesario y precauciones</h3>\n<ul>\n<li><strong>Pera de aire manual:</strong> expulsa partículas sin riesgo. Evita botes de aire comprimido inclinados, porque su propelente helado puede dañar recubrimientos ópticos.</li>\n<li><strong>Bastoncillos de espuma sin pelusa:</strong> el algodón doméstico corriente desprende hebras que agravan las rayas verticales.</li>\n<li><strong>Alcohol isopropílico (90 % a 99 %):</strong> disuelve pasta química seca sin dejar residuos ni resecar elastómeros. Prohibido usar acetona o limpiacristales.</li>\n<li><strong>Gamuza de microfibra seca:</strong> sirve para girar los rodillos con suavidad y secar restos.</li>\n</ul> <h3>Limpieza segura del compartimento</h3>\n<p>Apaga la impresora (mide 90,0 × 37,3 × 125,0 mm y pesa 210 g) y abre la compuerta de película. Aplica tres o cuatro ráfagas de pera de aire sobre las guías laterales y la estrecha rendija de emisión OLED. Después, humedece muy ligeramente un bastoncillo con alcohol isopropílico —nunca empapado— y limpia a lo ancho ambos rodillos de revelado. Gíralos con la gamuza seca hasta completar los 360 grados de su circunferencia. Sobre la ventana OLED pasa únicamente un bastoncillo seco sin presionar. Espera de 5 a 10 minutos a que evapore todo rastro de alcohol antes de cargar un cartucho nuevo haciendo coincidir ambas marcas amarillas.</p> <blockquote>Advertencia técnica: nunca raspes pasta química seca de los rodillos con destornilladores o cúteres. Una microfisura en la superficie dejará una marca fija en todas tus futuras impresiones.</blockquote> <h2 id=\"como-desatascar-la-instax-mini-link-3-e-interpretar-sus-codigos-\">Cómo desatascar la Instax Mini Link 3 e interpretar sus códigos LED</h2>\n<p>La barra LED frontal informa del estado exacto del equipo antes de intervenir:</p>\n<ul>\n<li><strong>Blanco fijo:</strong> impresora encendida y lista.</li>\n<li><strong>Cian parpadeante:</strong> transferencia Bluetooth 5.1 en curso.</li>\n<li><strong>Magenta pulsante:</strong> exposición OLED e impresión activas.</li>\n<li><strong>Azul parpadeante:</strong> actualización de firmware (no apagar).</li>\n<li><strong>Amarillo fijo (se apaga a los 3 s):</strong> batería baja o fallo de carga USB-C.</li>\n<li><strong>Amarillo parpadeante:</strong> atasco físico o error de expulsión.</li>\n</ul>\n<p>Si parpadea en amarillo, <strong>jamás tires de la lámina asomada</strong> con pinzas o fuerza bruta: romperás los dientes plásticos del reductor del motor. Conecta primero el cable USB-C durante 30 minutos; la batería interna de iones de litio tarda de 1,5 a 2 horas en cargarse para unas 100 copias. Cuando cae la tensión bajo carga al aplastar la bolsa química, el motor pierde par y detiene la foto a mitad de salida, un fallo análogo al que sufren cámaras Instax con pilas al usar NiMH de 1,2 V frente a alcalinas de 1,5 V, como analizamos en <a href=\"/curiosidades/cuanto-dura-la-instax-mini-11/\">Todo sobre la Instax Mini 11: ¿Cuánto Tiempo Dura?</a>.</p>\n<p>Si tras cargar el LED amarillo sigue parpadeando, entra en una habitación completamente a oscuras para intentar preservar el resto del paquete, abre la tapa, retira suavemente la hoja trabada y revisa que no queden restos de plástico negro en la ranura. A continuación, presiona durante dos segundos el botón empotrado <strong>Reset</strong> junto al puerto USB-C usando un pin de tarjeta SIM.</p> <h2 id=\"errores-frecuentes-que-estropean-la-optica-y-cuando-cambiar-de-e\">Errores frecuentes que estropean la óptica y cuándo cambiar de equipo</h2>\n<p>Evita presionar el centro del cartucho al cargarlo —dobla las láminas y perfora el sobre químico—, comprobar cuántas fotos quedan abriendo la tapa o dejar la impresora dentro del coche a más de 40 °C. Si tras limpiar rodillos, verificar la carga y estrenar película fresca persiste una línea fina siempre en el mismo milímetro exacto, indica fallo de un píxel o línea OLED sin calibración por app. En ese caso conviene tramitar garantía o evaluar formatos superiores como explicamos en <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-instax-link-wide/\">Instax Mini Link 3 vs Instax Link Wide: Comparativa de Calidad de Color y Costo por Copia</a>.</p>",
+  "words": 1511,
+  "image": null
+}

@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/fotos-salen-totalmente-blancas-en-instax-mini-evo-y-liplay/",
+  "slug": "fotos-salen-totalmente-blancas-en-instax-mini-evo-y-liplay",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Por Qué las Fotos Salen Totalmente Blancas en Instax Mini Evo y LiPlay: Solución Paso a Paso",
+  "seoTitle": "Fotos Blancas en Instax Mini Evo y LiPlay: Cómo Arreglarlo",
+  "metaDescription": "¿Tus fotos salen totalmente blancas en Instax Mini Evo o LiPlay? Aprende a diagnosticar fugas de luz, exposición OLED, voltaje y película ISO 800.",
+  "primaryKeyword": "fotos salen totalmente blancas instax mini evo liplay",
+  "requiresImage": false,
+  "quickAnswer": "Cuando las fotos salen totalmente blancas en una Instax Mini Evo o LiPlay, la causa suele ser una fuga de luz en el cartucho ISO 800 por abrir la tapa trasera, sobreexposición superior a +1,5 EV, película caducada o no aguardar los 90 segundos de revelado. Comprueba primero la imagen en la pantalla LCD para distinguir un error digital de uno físico.",
+  "keyPoints": [
+    "Compara siempre la foto en la pantalla LCD frente a la copia impresa para distinguir sobreexposición digital de un fallo físico de película o del cabezal OLED.",
+    "En película Instax Mini (ISO 800, 86 × 54 mm), abrir la compuerta trasera antes de llegar a 0 vela la lámina superior y deja la copia totalmente blanca.",
+    "Toda copia sale blanca durante los primeros 10-20 segundos; a 20-25 °C tarda unos 90 segundos en revelarse y hasta 5 minutos por debajo de 10 °C.",
+    "Revisa el dial físico (-2 a +2 EV) en Mini Evo o el menú EV en LiPlay y evita imprimir con la batería Li-ion de 3,7 V por debajo del 15 % o con parpadeo LED rojo/naranja rápido.",
+    "Limpia los rodillos con microfibra seca, comprueba la espuma selladora y realiza una toma de prueba a 20-25 °C con un cartucho sin caducar ni dañado por rayos X."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma observado",
+      "Estado en pantalla LCD",
+      "Causa técnica probable",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Copia blanca tras expulsión (tapa abierta antes de 0)",
+        "Imagen nítida y correcta",
+        "Velado físico de la película ISO 800 por entrada de luz",
+        "Desechar la hoja velada y no abrir la compuerta hasta llegar a 0"
+      ],
+      [
+        "Copia totalmente blanca en los primeros 20 segundos",
+        "Imagen nítida y correcta",
+        "Revelado en curso (90 s a 20-25 °C; hasta 5 min bajo 10 °C)",
+        "Esperar boca abajo sin agitar ni doblar la lámina de 86 × 54 mm"
+      ],
+      [
+        "Copia quemada o blanca sin detalle en altas luces",
+        "Imagen ya quemada en blanco",
+        "Compensación +1,5 a +2 EV, exceso de brillo o filtro agresivo",
+        "Ajustar dial/menú EV a 0 y restablecer efectos en Mini Evo"
+      ],
+      [
+        "Copia blanca parcial con parpadeo LED naranja/rojo rápido",
+        "Imagen nítida y correcta",
+        "Batería Li-ion baja (< 3,5 V) o temperatura fuera de 5-40 °C",
+        "Cargar a más del 50 % por USB 5 V y templar entre 20 °C y 25 °C"
+      ],
+      [
+        "Copia blanquecina lavada con manchas o bordes velados",
+        "Imagen nítida y correcta",
+        "Cartucho caducado, expuesto a > 35 °C o dañado por rayos X CT",
+        "Probar cartucho Instax Mini nuevo conservado por debajo de 25 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida recomendada"
+    },
+    {
+      "id": "instax-mini-liplay",
+      "role": "Cámara híbrida compacta"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Cartuchos de repuesto ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué la foto sale totalmente blanca si en la pantalla de la Mini Evo o LiPlay se ve bien?",
+      "a": "Indica que la captura digital del sensor CMOS es correcta y el fallo ocurre en la fase de impresión o en la película. Las causas habituales son haber abierto la compuerta trasera velando el cartucho ISO 800, no esperar los 90 segundos completos de revelado (o hasta 5 minutos con frío inferior a 10 °C) o sufrir una caída de tensión en la batería durante los 16 segundos de exposición del cabezal OLED."
+    },
+    {
+      "q": "¿Cuántas fotos se pierden si abro la tapa trasera de la Instax Mini LiPlay por error?",
+      "a": "Como la película Instax Mini tiene una sensibilidad alta de ISO 800, abrir la puerta trasera aunque sea medio segundo suele velar por completo la hoja situada frente a la ventana de 62 × 46 mm y dañar los bordes de las 2 o 3 copias siguientes. Las hojas inferiores del cartucho suelen salvarse si cierras la tapa de inmediato."
+    },
+    {
+      "q": "¿Cuánto tarda en aparecer la imagen en una Instax Mini y por qué en invierno sale blanca?",
+      "a": "Al salir de la cámara todas las fotos aparecen blancas durante unos 10 a 20 segundos debido a la capa opacificadora de dióxido de titanio. A temperatura normal (20 °C a 25 °C) tardan unos 90 segundos en revelarse; en invierno o por debajo de 10 °C la pasta química se espesa y el revelado puede alargarse entre 3 y 6 minutos."
+    },
+    {
+      "q": "¿Usan pilas AA de 1,5 V la Instax Mini Evo y la LiPlay o pueden fallar por batería baja?",
+      "a": "No. A diferencia de las Instax Mini 12 o Mini 40 que utilizan pilas AA (y fallan con recargables NiMH de 1,2 V frente a alcalinas de 1,5 V), tanto la Mini Evo como la LiPlay integran una batería interna de litio de 3,7 V. Debes cargarlas con un adaptador USB estándar de 5 V y 1–2 A antes de imprimir si el LED parpadea rápido en naranja o rojo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-diagnostico-inicial-pantalla-lcd-frente-a-copia-impresa",
+      "text": "1. Diagnóstico inicial: pantalla LCD frente a copia impresa"
+    },
+    {
+      "id": "2-fugas-de-luz-y-velado-del-cartucho-instax-mini-iso-800",
+      "text": "2. Fugas de luz y velado del cartucho Instax Mini (ISO 800)"
+    },
+    {
+      "id": "3-el-falso-blanco-del-revelado-y-el-rango-termico-5-c-a-40-c",
+      "text": "3. El «falso blanco» del revelado y el rango térmico (5 °C a 40 °C)"
+    },
+    {
+      "id": "4-sobreexposicion-digital-cabezal-oled-voltaje-y-codigos-led",
+      "text": "4. Sobreexposición digital, cabezal OLED, voltaje y códigos LED"
+    },
+    {
+      "id": "5-solucion-paso-a-paso-y-errores-comunes-a-evitar",
+      "text": "5. Solución paso a paso y errores comunes a evitar"
+    }
+  ],
+  "html": "<p>Si tus <strong>fotos salen totalmente blancas en Instax Mini Evo o LiPlay</strong>, el origen del fallo difiere bastante del de una cámara instantánea analógica tradicional. Tanto la Fujifilm Instax Mini Evo como la LiPlay son cámaras híbridas digitales: capturan la escena con un sensor CMOS de 1/5 de pulgada (2560 × 1920 píxeles, lente equivalente a 28 mm f/2.0) y la exponen después sobre película Instax Mini (86 × 54 mm) mediante un cabezal OLED interno de 318 ppp.</p>\n<p>En la emulsión ISO 800 de Fujifilm, la saturación de luz bloquea la difusión de tintes cian, magenta y amarillo, dejando la copia en blanco puro. Es el efecto inverso a la subexposición mecánica que analizamos en nuestra guía sobre <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-600-vintage/\">por qué las fotos salen completamente negras en Polaroid 600 vintage</a>.</p> <h2 id=\"1-diagnostico-inicial-pantalla-lcd-frente-a-copia-impresa\">1. Diagnóstico inicial: pantalla LCD frente a copia impresa</h2>\n<p>Antes de desechar un cartucho de 10 hojas, usa la pantalla trasera (3,0 pulgadas en la Mini Evo y 2,7 pulgadas en la LiPlay) para aislar el fallo en el archivo digital:</p>\n<ul>\n<li><strong>La foto se ve blanca o quemada en el LCD:</strong> el problema ocurre durante la captura. El sensor sobreexpuso la toma por compensación EV positiva, un filtro agresivo o reflejos directos sobre la óptica f/2.0.</li>\n<li><strong>La foto se ve correcta en el LCD, pero el papel sale blanco:</strong> el archivo es válido. El defecto reside en el cartucho (velado por luz), un revelado incompleto, temperatura extrema o caída eléctrica del cabezal OLED.</li>\n</ul>\n<blockquote>Regla de diagnóstico: si la vista previa en pantalla conserva detalle en luces y sombras, no repitas impresiones seguidas sin revisar antes la compuerta trasera y la temperatura ambiente.</blockquote> <h2 id=\"2-fugas-de-luz-y-velado-del-cartucho-instax-mini-iso-800\">2. Fugas de luz y velado del cartucho Instax Mini (ISO 800)</h2>\n<p>La causa más común de copias blancas con buena vista previa es la entrada de luz en la película. Los cartuchos Instax Mini trabajan a <strong>ISO 800</strong>, una sensibilidad alta que se vela al instante fuera del sello opaco.</p>\n<h3>Apertura accidental de la compuerta trasera</h3>\n<p>Abrir la tapa trasera antes de que el contador llegue a «0», incluso medio segundo bajo luz interior, satura los haluros de plata de la primera hoja en su ventana de 62 × 46 mm y suele velar los bordes de las dos láminas siguientes, expulsando copias totalmente blancas.</p>\n<h3>Cartuchos presionados, caducados o dañados por rayos X</h3>\n<p>El chasis plástico de 86 × 54 mm protege las hojas mediante una lengüeta flexible superior tras expulsar la tapa negra inicial. Si presionas esa ranura al cargarlo, si la compuerta tiene holgura en la espuma selladora o si el paquete atravesó escáneres CT aeroportuarios, la emulsión ISO 800 quedará velada. Para probar con recambios fiables, consulta qué <a href=\"/peliculas-y-papel/camaras-compatibles-y-alternativas-instax-mini-contact-sheet/\">cámaras usan Instax Mini Contact Sheet y alternativas compatibles</a>.</p> <h2 id=\"3-el-falso-blanco-del-revelado-y-el-rango-termico-5-c-a-40-c\">3. El «falso blanco» del revelado y el rango térmico (5 °C a 40 °C)</h2>\n<p>Al salir de la ranura superior, toda copia Instax muestra una superficie completamente blanca durante los primeros <strong>10 a 20 segundos</strong>. No es un error: corresponde a la capa opacificadora de dióxido de titanio mientras la pasta alcalina comienza a liberar los tintes.</p>\n<p>Entre 20 °C y 25 °C, los contornos surgen hacia los 25 segundos y el revelado principal tarda unos <strong>90 segundos</strong> (estabilizándose hasta los 4 minutos). Fuera del rango operativo oficial de <strong>5 °C a 40 °C</strong> aparecen dos síntomas claros:</p>\n<ul>\n<li><strong>Frío inferior a 10 °C:</strong> la pasta reveladora se vuelve viscosa y la imagen permanece blanca o muy pálida entre 3 y 6 minutos; resguarda la copia en un bolsillo templado sin doblarla.</li>\n<li><strong>Calor superior a 35 °C o 40 °C:</strong> la alcalinidad excesiva y el envejecimiento térmico de la emulsión queman los tonos medios hacia un blanco lavado.</li>\n</ul> <h2 id=\"4-sobreexposicion-digital-cabezal-oled-voltaje-y-codigos-led\">4. Sobreexposición digital, cabezal OLED, voltaje y códigos LED</h2>\n<p>Descartados el velado físico y la temperatura, conviene inspeccionar los ajustes de exposición y la estabilidad eléctrica durante la impresión.</p>\n<h3>Compensación EV, obturación y transferencia Bluetooth</h3>\n<p>La Mini Evo cuenta con una rueda física de compensación de <strong>-2 EV a +2 EV</strong> (en tercios de paso) fácil de mover por accidente al guardarla; en la LiPlay, este parámetro está en el menú digital (-2.0 a +2.0 EV). Con apertura fija f/2.0 y obturador máximo de 1/8000 s, disparar al sol en +1,5 EV o +2 EV recorta el archivo a blanco puro. Comprueba también los anillos de efectos de la Mini Evo y el brillo de las fotos enviadas por Bluetooth desde el móvil.</p>\n<h3>Voltaje eléctrico (AA 1,5 V vs NiMH 1,2 V frente a Li-ion) y códigos LED</h3>\n<p>El cabezal OLED necesita unos <strong>16 segundos</strong> continuos de exposición mientras arrastra la hoja. Mientras cámaras analógicas como la Instax Mini 12 o Mini 40 dependen de 2 pilas AA —y fallan si montas recargables NiMH de <strong>1,2 V</strong> en vez de alcalinas de <strong>1,5 V</strong>—, la Mini Evo y la LiPlay integran una batería de litio de <strong>3,7 V</strong> cargada por USB a 5 V. Imprimir por debajo del 15 % de carga o con una celda envejecida (&lt; 3,5 V bajo carga) desestabiliza la exposición.</p>\n<p>Vigila los <strong>códigos LED</strong>: un parpadeo naranja o rojo rápido indica batería crítica, temperatura fuera de 5–40 °C o atasco mecánico; el parpadeo lento señala carga o transferencia. Si el cartucho ni siquiera avanza, revisa qué hacer cuando una <a href=\"/guias-y-soluciones/instax-mini-no-imprime-soluciones/\">Instax Mini no imprime y cómo resolverlo</a>.</p> <h2 id=\"5-solucion-paso-a-paso-y-errores-comunes-a-evitar\">5. Solución paso a paso y errores comunes a evitar</h2>\n<p>Aplica este protocolo en orden antes de dar por averiada la cámara:</p>\n<ul>\n<li><strong>Paso 1. Reinicia la exposición digital:</strong> sitúa la compensación EV en <code>0</code>, restablece los efectos de lente y película en la Mini Evo a «Normal» y haz una prueba en interior para validar el LCD.</li>\n<li><strong>Paso 2. Carga la batería por encima del 50 %:</strong> usa un adaptador USB estable de 5 V / 1–2 A hasta apagar el LED de carga, garantizando corriente constante durante los 16 segundos del OLED.</li>\n<li><strong>Paso 3. Limpia rodillos y verifica el sello trasero:</strong> con la cámara vacía, pasa un paño seco de microfibra por los rodillos superiores y comprueba que la pestaña de la puerta y la espuma opaca cierren sin holguras.</li>\n<li><strong>Paso 4. Prueba un cartucho nuevo a 20–25 °C:</strong> carga película sin caducar, confirma la expulsión de la tapa negra e imprime una foto de contraste medio esperando 90 segundos boca abajo.</li>\n</ul>\n<p>Evita tres errores habituales: abrir la compuerta para «comprobar» cuántas hojas quedan, agitar la foto recién impresa (puede fracturar las capas químicas) y dejar la cámara en el coche por encima de 40 °C.</p>",
+  "words": 1678,
+  "image": null
+}

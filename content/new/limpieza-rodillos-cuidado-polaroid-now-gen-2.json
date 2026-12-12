@@ -1,0 +1,127 @@
+{
+  "path": "/camaras-polaroid/limpieza-rodillos-cuidado-polaroid-now-gen-2/",
+  "slug": "limpieza-rodillos-cuidado-polaroid-now-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Limpiar los Rodillos y Proteger el Objetivo de la Polaroid Now Gen 2",
+  "seoTitle": "Cómo limpiar rodillos Polaroid Now Gen 2 y objetivo",
+  "metaDescription": "Aprende a limpiar los rodillos de tu Polaroid Now Gen 2 paso a paso, proteger su doble lente y evitar marcas químicas, atascos y códigos LED de error.",
+  "primaryKeyword": "limpiar rodillos polaroid now gen 2",
+  "requiresImage": false,
+  "quickAnswer": "Para limpiar los rodillos de la Polaroid Now Gen 2, apaga la cámara, abre la compuerta frontal y humedece un paño sin pelusa solo con agua limpia. Limpia ambos rodillos metálicos girando el engranaje lateral negro para cubrir toda su circunferencia, sin usar alcohol ni disolventes. Déjalos secar por completo antes de cerrar y limpia el objetivo únicamente con microfibra seca.",
+  "keyPoints": [
+    "Revisa los rodillos al terminar cada paquete de 8 fotos (107 × 88 mm, ISO 640) y límpialos cada 2 o 3 cartuchos solo con paño sin pelusa y agua limpia.",
+    "Rota manualmente el engranaje plástico negro lateral para limpiar los 360° de ambos cilindros metálicos y deja secar entre 5 y 10 minutos antes de cerrar.",
+    "Protege las lentes de policarbonato y acrílico recubiertas (94,96 mm y 102,35 mm) usando pera de aire previa y microfibra seca, sin alcohol ni disolventes.",
+    "Respeta la lengüeta Film Shield durante 5 segundos tras el disparo y revela boca abajo en rango térmico de 13 °C a 28 °C (10-15 min color, 5-10 min B/N).",
+    "Mantén la batería Li-ion de 3,7 V (750 mAh) cargada por USB-C a 5 V / 1 A para evitar caídas de par motor equivalentes al bajón de voltaje de pilas NiMH 1,2 V frente a AA 1,5 V."
+  ],
+  "comparison": {
+    "columns": [
+      "Subsistema / Síntoma",
+      "Especificación o Código LED",
+      "Causa Técnica Probable",
+      "Acción de Mantenimiento / Solución"
+    ],
+    "rows": [
+      [
+        "Rodillos con manchas repetidas cada giro",
+        "Pasta seca ≥ 0,1 mm sobre el acero",
+        "Restos de reactivo alcalino filtrados de cartuchos previos",
+        "Limpiar con paño sin pelusa y agua tibia girando el engranaje negro lateral cada 2-3 paquetes"
+      ],
+      [
+        "Sistema óptico de doble lente",
+        "94,96 mm (0,55-1,3 m) y 102,35 mm (0,6 m-∞); código c (<0,55 m) o L",
+        "Policarbonato/acrílico recubierto sensible a abrasivos; enfoque fuera de rango",
+        "Soplar polvo con pera de aire, limpiar con microfibra seca y respetar la distancia mínima de 0,55 m"
+      ],
+      [
+        "Lengüeta Film Shield y revelado",
+        "5 s bajo lengüeta; 10-15 min color / 5-10 min B/N; óptimo 13-28 °C",
+        "Exposición temprana a luz directa o viscosidad alterada por frío/calor",
+        "Dejar 5 s bajo el protector, revelar boca abajo en plano y resguardar del frío en bolsillo interior"
+      ],
+      [
+        "Alimentación USB-C y voltaje de arrastre",
+        "Li-ion 3,7 V (750 mAh); código b (5 parpadeos) o LED rojo intermitente",
+        "Caída de voltaje que reduce el par del motor de rodillos (similar a NiMH 1,2 V frente a AA 1,5 V)",
+        "Cargar ~2 h con adaptador 5 V / 1 A hasta apagar el LED; evitar puertos USB de baja corriente"
+      ],
+      [
+        "Atasco en boca de salida o fallo de compuerta",
+        "Animación de expulsión o código door en pantalla trasera",
+        "Compuerta mal encajada, rodillo pegajoso o carga insuficiente al expulsar",
+        "Reencajar el pestillo frontal, revisar batería y limpiar ambos rodillos dejándolos secar 5-10 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara instantánea principal"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type compatible"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película 600 compatible"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se pueden limpiar los rodillos de la Polaroid Now Gen 2 con un cartucho de película dentro?",
+      "a": "Sí, la Polaroid Now Gen 2 permite abrir la compuerta frontal y limpiar ambos rodillos con el cartucho colocado sin velar las fotos restantes, porque el paquete cuenta con una lámina protectora opaca en la ranura superior. No obstante, trabajar cuando el contador marca 0 y el compartimento está vacío resulta más cómodo y evita roces accidentales con el marco superior."
+    },
+    {
+      "q": "¿Puedo usar alcohol isopropílico para limpiar los rodillos o el objetivo?",
+      "a": "No. El alcohol isopropílico, la acetona y los limpiacristales atacan los sellos plásticos internos del tren de arrastre y degradan el recubrimiento antirreflejo de las lentes de policarbonato y acrílico. Para los rodillos usa únicamente agua limpia o destilada en un paño sin pelusa; para el objetivo, microfibra seca tras soplar el polvo."
+    },
+    {
+      "q": "¿Por qué salen manchas blancas o líneas repetidas en la misma posición de cada foto?",
+      "a": "La aparición de nubes, líneas o puntos blancos repetidos a intervalos regulares a lo largo del eje vertical de la fotografía indica casi siempre pasta reveladora seca adherida a uno de los rodillos. Basta con limpiar toda su circunferencia girando manualmente el engranaje plástico negro lateral para eliminar el patrón."
+    },
+    {
+      "q": "¿Cómo proteger el objetivo acrílico de la Polaroid Now Gen 2 frente a rayaduras y polvo?",
+      "a": "La lente frontal está protegida dentro del cuerpo (150,2 × 112,2 × 94 mm), pero es acrílica recubierta y se raya con polvo en seco. Transpórtala siempre en una funda acolchada libre de arena, usa pera de aire antes de pasar la microfibra y mantén los cartuchos cerrados entre 4 °C y 18 °C para evitar fugas de pasta sobre los rodillos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-como-funciona-el-sistema-de-rodillos-y-por-que-acumula-residuo",
+      "text": "1. Cómo funciona el sistema de rodillos y por qué acumula residuos"
+    },
+    {
+      "id": "2-guia-paso-a-paso-para-limpiar-los-rodillos-de-la-polaroid-now-",
+      "text": "2. Guía paso a paso para limpiar los rodillos de la Polaroid Now Gen 2"
+    },
+    {
+      "id": "3-proteccion-y-limpieza-del-sistema-optico-de-doble-lente",
+      "text": "3. Protección y limpieza del sistema óptico de doble lente"
+    },
+    {
+      "id": "4-lengueta-film-shield-temperaturas-y-tiempos-de-revelado",
+      "text": "4. Lengüeta Film Shield, temperaturas y tiempos de revelado"
+    },
+    {
+      "id": "5-alimentacion-voltaje-y-diagnostico-por-codigos-led",
+      "text": "5. Alimentación, voltaje y diagnóstico por códigos LED"
+    },
+    {
+      "id": "6-errores-comunes-que-danan-los-rodillos-y-el-objetivo",
+      "text": "6. Errores comunes que dañan los rodillos y el objetivo"
+    }
+  ],
+  "html": "<p>Mantener en perfecto estado el tren de expulsión y la óptica de tu cámara marca la diferencia entre obtener copias nítidas con color fiel o perder cartuchos enteros por manchas químicas. Si necesitas <strong>limpiar rodillos polaroid now gen 2</strong> sin comprometer la mecánica interna ni los recubrimientos ópticos, conviene entender primero cómo trabajan los ejes de acero, la pasta alcalina y el bloque de doble lente.</p> <h2 id=\"1-como-funciona-el-sistema-de-rodillos-y-por-que-acumula-residuo\">1. Cómo funciona el sistema de rodillos y por qué acumula residuos</h2>\n<p>Al disparar, el motor paso a paso de la Polaroid Now Gen 2 empuja cada hoja (formato de 107 × 88 mm con área de imagen de 79 × 79 mm y sensibilidad ISO 640 tanto en película i-Type como 600) entre dos rodillos metálicos calibrados. La presión rompe la bolsa sellada inferior y distribuye la pasta reveladora de forma uniforme sobre toda la emulsión.</p>\n<p>Con el uso, pequeños restos de pasta se filtran por los bordes laterales, se secan al aire y forman costras blanquecinas sobre el metal. Una partícula endurecida de apenas 0,1 mm altera la separación entre ejes y provoca defectos periódicos: líneas paralelas, esquinas sin revelar o nubes químicas repetidas cada vuelta del rodillo. Inspecciona los cilindros al acabar cada paquete de 8 fotos y límpialos cada 2 o 3 cartuchos.</p> <h2 id=\"2-guia-paso-a-paso-para-limpiar-los-rodillos-de-la-polaroid-now-\">2. Guía paso a paso para limpiar los rodillos de la Polaroid Now Gen 2</h2>\n<p>El mantenimiento lleva menos de cinco minutos, pero exige herramientas adecuadas para no rayar el acabado pulido de los cilindros ni dañar la carcasa de policarbonato y ABS.</p> <h3>Materiales seguros y productos prohibidos</h3>\n<ul>\n<li><strong>Usa únicamente:</strong> paño suave sin pelusa (microfibra limpia o gasa fina), bastoncillos prensados para esquinas y agua limpia o destilada.</li>\n<li><strong>Evita siempre:</strong> alcohol isopropílico, acetona, limpiacristales o toallitas húmedas. Los disolventes resecan los sellos plásticos y reaccionan con los restos alcalinos.</li>\n</ul> <h3>Procedimiento completo con rotación por engranaje</h3>\n<ul>\n<li><strong>Paso 1:</strong> Apaga la cámara y revisa el contador LED trasero (apagado o en <strong>0</strong> si el cartucho terminó). Puedes limpiar con película cargada, aunque trabajar con el compartimento vacío reduce el riesgo de tocar la lámina superior.</li>\n<li><strong>Paso 2:</strong> Desliza el pestillo lateral para abrir la compuerta frontal y dejar visibles ambos rodillos paralelos junto a la ranura de salida.</li>\n<li><strong>Paso 3:</strong> Humedece ligeramente una punta del paño con agua (sin gotear) y pásala a lo largo del rodillo superior e inferior retirando polvo y costras secas.</li>\n<li><strong>Paso 4:</strong> Gira manualmente el pequeño engranaje plástico negro lateral para rotar los rodillos 360° y limpiar toda su circunferencia metálica sin dejar zonas opacas.</li>\n<li><strong>Paso 5:</strong> Seca con el extremo seco del paño y deja la compuerta abierta de 5 a 10 minutos antes de cerrarla o cargar película nueva.</li>\n</ul> <h2 id=\"3-proteccion-y-limpieza-del-sistema-optico-de-doble-lente\">3. Protección y limpieza del sistema óptico de doble lente</h2>\n<p>La Polaroid Now Gen 2 (150,2 × 112,2 × 94 mm y 455,8 g) integra un enfoque automático por zonas con dos lentes de policarbonato y acrílico recubiertas: primer plano de 94,96 mm (0,55 m a 1,3 m) y distancia de 102,35 mm (0,6 m a infinito), con campo de visión de 40° horizontales y 41° verticales.</p>\n<p>Este plástico óptico se micro-raya con mucha más facilidad que el vidrio mineral si frotas polvo seco con la ropa o papel. Para conservar su nitidez sin generar destellos parásitos:</p>\n<ul>\n<li><strong>Soplado previo:</strong> utiliza una pera de aire antes de rozar la lente para retirar arena o partículas duras.</li>\n<li><strong>Limpieza en seco:</strong> pasa una microfibra óptica limpia con movimientos circulares suaves del centro al borde.</li>\n<li><strong>Huellas grasas:</strong> aplica una gota mínima de líquido óptico <strong>sin alcohol</strong> sobre el paño, nunca directamente sobre el barrilete.</li>\n</ul>\n<p>Si las copias siguen blandas con la lente limpia, consulta estos <a href=\"/trucos/trucos-para-que-tus-fotos-instantaneas-no-salgan-borrosas/\">10 Trucos Infalibles para que tus Fotos Instantáneas No Salgan Borrosas</a> y compara su comportamiento frente a otras ópticas en <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-lomo-instant-automat/\">Polaroid Now Gen 2 vs Lomo'Instant Automat: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"4-lengueta-film-shield-temperaturas-y-tiempos-de-revelado\">4. Lengüeta Film Shield, temperaturas y tiempos de revelado</h2>\n<p>La boca de expulsión incorpora la lengüeta negra enrollable Film Shield, que protege la foto de la luz durante los primeros 5 segundos críticos mientras la capa opacificadora sella la emulsión. No tires de ella con fuerza ni uses disolventes si se mancha; límpiala solo con un paño apenas húmedo en agua. Retira la copia por los bordes blancos y déjala boca abajo en plano sin agitarla: tarda <strong>10 a 15 minutos en color</strong> y <strong>5 a 10 minutos en blanco y negro</strong>.</p>\n<p>La temperatura óptima de disparo y revelado está entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C la pasta espesa exige más esfuerzo a los rodillos y produce tonos azulados con bajo contraste; en frío guarda la copia recién salida en un bolsillo interior. Por encima de 28 °C la reacción se acelera con dominantes rojizas o amarillas. Almacena los paquetes cerrados entre 4 °C y 18 °C sin congelar. Si alternas con formatos sin pasta húmeda ni rodillos de presión, revisa la <a href=\"/peliculas-y-papel/guia-compra-pelicula-fujifilm-instax/\">Guía de Compra de Papel Fotográfico para Cámaras Instantáneas Fujifilm: Todo lo que Necesitas Saber</a>.</p> <h2 id=\"5-alimentacion-voltaje-y-diagnostico-por-codigos-led\">5. Alimentación, voltaje y diagnóstico por códigos LED</h2>\n<p>Aunque admite película 600 (con batería de 6 V en el cartucho) e i-Type (sin batería), la Polaroid Now Gen 2 se alimenta de una celda interna de litio de <strong>3,7 V y 750 mAh (2,775 Wh)</strong> recargable por USB-C a 5 V / 1 A en unas 2 horas (hasta 15 cartuchos por carga).</p>\n<p>La estabilidad eléctrica protege el arrastre mecánico. En cámaras instantáneas con pilas AA, las alcalinas de 1,5 V mantienen mejor el par motor inicial que las NiMH recargables de 1,2 V, cuyo menor voltaje nominal puede frenar los rodillos a mitad de expulsión. En la Now Gen 2 pasa algo similar cuando disparas con carga crítica o recargas desde puertos USB de portátil con poca corriente: el motor pierde fuerza uniforme y favorece atascos.</p>\n<blockquote><p><strong>Códigos clave en la pantalla LED trasera:</strong> guion <strong>-</strong> (cartulina protectora aún dentro); <strong>1</strong> a <strong>8</strong> (fotos restantes); <strong>0</strong> (cartucho vacío); <strong>door</strong> (compuerta abierta); <strong>c</strong> (sujeto a menos de 0,55 m); <strong>L</strong> (fallo en el selector de doble lente); <strong>b</strong> parpadeando 5 veces o LED de carga rojo intermitente (batería crítica); animación de expulsión (atasco en rodillos).</p></blockquote> <h2 id=\"6-errores-comunes-que-danan-los-rodillos-y-el-objetivo\">6. Errores comunes que dañan los rodillos y el objetivo</h2>\n<ul>\n<li><strong>Girar rodillos con pinzas metálicas:</strong> cualquier muesca en el acero dejará una marca fija en cada fotografía; usa siempre el engranaje plástico negro lateral.</li>\n<li><strong>Cerrar con humedad residual:</strong> oxida los cojinetes y puede adherir la primera lámina del paquete nuevo.</li>\n<li><strong>Disparar con aviso b o LED rojo:</strong> el bajo voltaje detiene la copia entre los rodillos y derrama pasta química.</li>\n<li><strong>Limpiar la lente acrílica con alcohol o en seco con polvo:</strong> daña el recubrimiento antirreflejo de las lentes de 94,96 mm y 102,35 mm.</li>\n</ul>",
+  "words": 1707,
+  "image": null
+}

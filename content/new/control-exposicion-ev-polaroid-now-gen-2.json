@@ -1,0 +1,122 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-polaroid-now-gen-2/",
+  "slug": "control-exposicion-ev-polaroid-now-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Now Gen 2",
+  "seoTitle": "Compensación de Exposición EV en Polaroid Now Gen 2",
+  "metaDescription": "Aprende a regular la compensación (+/- EV) en la Polaroid Now Gen 2 paso a paso: botón del flash, barras LED, ISO 640, temperatura y códigos de error.",
+  "primaryKeyword": "compensacion exposicion polaroid now gen 2",
+  "requiresImage": false,
+  "quickAnswer": "Para regular la compensación de exposición (+/- EV) en la Polaroid Now Gen 2, enciende la cámara y mantén pulsado el botón del flash durante dos segundos hasta ver una barra horizontal en el contador LED. Pulsa brevemente para alternar entre barra superior (+1/2 EV), central (0 EV) o inferior (-1/2 EV) y dispara o espera dos segundos para fijarla.",
+  "keyPoints": [
+    "Mantén pulsado el botón del flash unos 2 segundos para abrir el menú EV en el visor LED trasero y alterna entre barra superior (+1/2 EV), central (0 EV) e inferior (-1/2 EV).",
+    "La Polaroid Now Gen 2 trabaja con película ISO 640 (i-Type y 600), apertura automática f/11–f/64, obturador de 1/200 s a 1 s y doble lente autofocus de 94,96 mm y 102,35 mm desde 0,55 m.",
+    "Usa +1/2 EV en contraluces o interiores sin flash y -1/2 EV en nieve, sol cenital o retratos cercanos con flash entre 0,6 m y 1,1 m; el ajuste se reinicia a 0 EV al apagar la cámara.",
+    "Su batería interna de litio de 750 mAh (3,7 V) por USB-C evita las caídas de tensión de pilas AA (1,5 V) o NiMH (1,2 V) y rinde hasta 15 cartuchos por carga.",
+    "Respeta la temperatura óptima de 13 °C a 28 °C y un revelado en oscuridad sin agitar de 10–15 minutos en color (5–10 minutos en blanco y negro)."
+  ],
+  "comparison": {
+    "columns": [
+      "Ajuste EV y flash",
+      "Indicador LED trasero",
+      "Variación sobre ISO 640",
+      "Escenarios recomendados",
+      "Distancia óptima de trabajo"
+    ],
+    "rows": [
+      [
+        "+1/2 EV (con flash activo)",
+        "Barra horizontal superior",
+        "+0,5 pasos de luz (aclara sombras)",
+        "Contraluz frente a ventanas, sombra abierta o sujetos oscuros bajo cielo brillante",
+        "1,2 m a 2,5 m (evitar menos de 1 m)"
+      ],
+      [
+        "+1/2 EV (sin flash — 1 o 2 toques)",
+        "Barra superior + flash apagado",
+        "+0,5 pasos con obturación larga hasta 1 s",
+        "Interiores con buena luz natural o escenas nocturnas estáticas con apoyo firme",
+        "0,55 m a infinito (sujetar firme o usar trípode)"
+      ],
+      [
+        "0 EV (Neutro / Por defecto)",
+        "Barra horizontal central",
+        "Lectura estándar f/11–f/64 y 1/200–1 s",
+        "Luz diurna equilibrada, días nublados o retratos frontales en exterior o interior común",
+        "0,55 m a 2,5 m con flash; 1,3 m+ en lente 102,35 mm"
+      ],
+      [
+        "-1/2 EV (con o sin flash)",
+        "Barra horizontal inferior",
+        "-0,5 pasos de luz (protege luces altas)",
+        "Nieve, arena clara, muros blancos al sol o retratos cercanos con flash directo",
+        "0,6 m a 1,1 m con flash; desde 0,55 m con luz solar directa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara instantánea analizada"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type ISO 640 compatible"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Alternativa con control manual por app"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Polaroid Now Gen 2 guarda el ajuste +/- EV cuando la apago?",
+      "a": "No. La Polaroid Now Gen 2 reinicia automáticamente la compensación de exposición a la posición central (0 EV) cada vez que se apaga. Si quieres seguir disparando con +1/2 EV o -1/2 EV en una sesión posterior, debes volver a mantener pulsado el botón del flash durante dos segundos al encenderla."
+    },
+    {
+      "q": "¿Cómo ajusto el +/- EV sin apagar el flash por accidente?",
+      "a": "La diferencia está en la duración de la pulsación. Una pulsación corta apaga el flash para la siguiente foto, una doble pulsación rápida lo desactiva de forma continua y mantener pulsado el botón del flash durante unos dos segundos abre el menú de compensación EV con las barras LED sin cambiar el modo de flash al soltarlo."
+    },
+    {
+      "q": "¿La compensación de exposición funciona igual con película i-Type que con Polaroid 600?",
+      "a": "La cámara acepta cartuchos Polaroid i-Type (sin batería integrada) y Polaroid 600 (con pila interna de 6 V), ambos con sensibilidad ISO 640 y formato de 88 × 107 mm. El ajuste +/- EV actúa exactamente igual sobre el obturador (1/200 s a 1 s) y la apertura (f/11 a f/64) con cualquiera de los dos tipos de película."
+    },
+    {
+      "q": "¿Por qué mis fotos salen oscuras o quemadas incluso después de ajustar el +/- EV?",
+      "a": "Si la temperatura ambiente baja de 13 °C, la química se ralentiza y oscurece la copia con tonos azul-verdosos; si supera los 28 °C, aparecen velos rosados o altas luces quemadas. Antes de corregir el +/- EV, mantén los cartuchos en el rango térmico de 13 °C a 28 °C y deja revelar la foto de 10 a 15 minutos en oscuridad sin agitarla."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-fotometro-y-la-compensacion-ev-en-la-polaroid-n",
+      "text": "Cómo funciona el fotómetro y la compensación +/- EV en la Polaroid Now Gen 2"
+    },
+    {
+      "id": "paso-a-paso-para-activar-y-ajustar-el-control-ev-con-el-boton-de",
+      "text": "Paso a paso para activar y ajustar el control +/- EV con el botón del flash"
+    },
+    {
+      "id": "cuando-usar-1-2-ev-0-ev-o-1-2-ev-segun-la-escena-y-el-flash",
+      "text": "Cuándo usar +1/2 EV, 0 EV o -1/2 EV según la escena y el flash"
+    },
+    {
+      "id": "alimentacion-temperatura-y-revelado-variables-que-alteran-la-exp",
+      "text": "Alimentación, temperatura y revelado: variables que alteran la exposición"
+    },
+    {
+      "id": "codigos-led-del-contador-trasero-y-errores-habituales-al-compens",
+      "text": "Códigos LED del contador trasero y errores habituales al compensar"
+    }
+  ],
+  "html": "<h2 id=\"como-funciona-el-fotometro-y-la-compensacion-ev-en-la-polaroid-n\">Cómo funciona el fotómetro y la compensación +/- EV en la Polaroid Now Gen 2</h2>\n<p>Con un cuerpo de <strong>150,2 × 112,2 × 94 mm</strong> y un peso de <strong>455,8 g</strong>, la Polaroid Now Gen 2 monta un obturador motorizado paso a paso con velocidades automáticas de <strong>1/200 s a 1 s</strong> y un sistema autofocus de doble lente que conmuta entre <strong>94,96 mm</strong> para primeros planos (desde <strong>0,55 m</strong>) y <strong>102,35 mm</strong> para distancia, variando su apertura entre <strong>f/11 y f/64</strong> sobre película i-Type o 600 de sensibilidad nominal <strong>ISO 640</strong>.</p>\n<p>Como la emulsión instantánea integral apenas ofrece entre 5 y 6 pasos de rango dinámico sin margen de edición posterior, su fotómetro ponderado al centro puede equivocarse ante nieve, fachadas blancas o contraluces intensos. Ajustar manualmente <strong>+1/2 EV</strong> o <strong>-1/2 EV</strong> permite recuperar detalle en sombras densas o proteger altas luces antes de disparar. Si necesitas control total de apertura y obturación mediante Bluetooth y aplicación móvil, revisa nuestra guía específica sobre <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-now-plus-gen-2/\">Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Now+ Gen 2</a>.</p> <h2 id=\"paso-a-paso-para-activar-y-ajustar-el-control-ev-con-el-boton-de\">Paso a paso para activar y ajustar el control +/- EV con el botón del flash</h2>\n<p>A diferencia de modelos clásicos con palanca frontal bajo el objetivo, el ajuste de <strong>compensación de exposición polaroid now gen 2</strong> se realiza exclusivamente desde el botón trasero del rayo situado junto al visor LED de siete segmentos:</p>\n<ul>\n<li><strong>1. Enciende la cámara:</strong> pulsa el botón lateral hasta que el contador trasero muestre el número de copias restantes del cartucho (del 1 al 8).</li>\n<li><strong>2. Entra en el modo EV:</strong> mantén pulsado el botón del flash durante unos <strong>2 segundos</strong> hasta que el dígito desaparezca y se ilumine una única barra horizontal.</li>\n<li><strong>3. Selecciona la posición LED:</strong> realiza pulsaciones cortas sobre el mismo botón para alternar cíclicamente entre la <strong>barra central (0 EV)</strong> de exposición neutra, la <strong>barra superior (+1/2 EV)</strong> para aclarar medio paso y la <strong>barra inferior (-1/2 EV)</strong> para oscurecer medio paso.</li>\n<li><strong>4. Fija el ajuste y dispara:</strong> espera 2 segundos sin tocar ningún control o presiona directamente el disparador rojo. La pantalla regresará al contador numérico parpadeando suavemente la barra seleccionada como recordatorio activo.</li>\n</ul>\n<p>Conviene distinguir bien los tres gestos del botón del flash para no desactivar el destello por error: una pulsación corta apaga el flash solo para la siguiente toma, una doble pulsación rápida lo desactiva de forma continua hasta volver a pulsarlo, y únicamente la <strong>pulsación prolongada</strong> abre el selector +/- EV. Ten en cuenta que la cámara restablece la compensación a <strong>0 EV</strong> automáticamente cada vez que la apagas.</p> <h2 id=\"cuando-usar-1-2-ev-0-ev-o-1-2-ev-segun-la-escena-y-el-flash\">Cuándo usar +1/2 EV, 0 EV o -1/2 EV según la escena y el flash</h2>\n<p>Evaluar el contraste real de la escena antes de presionar el disparador evita desperdiciar cartuchos de 8 hojas y mantiene estables los tonos de piel tanto en exterior como en estudio doméstico.</p> <h3>Escenarios para +1/2 EV (barra superior)</h3>\n<p>Activa <strong>+1/2 EV</strong> cuando un fondo muy luminoso engañe al sensor y deje subexpuesto al sujeto principal: retratos a contraluz frente a ventanas, escenas bajo sombra abierta o tomas en interiores con el flash apagado donde prime la luz ambiental. Si también trabajas con formatos instantáneos más compactos en estancias cerradas, encontrarás referencias útiles de distancia y medición en <a href=\"/trucos/como-tomar-instax-mini-en-interiores/\">Cómo Tomar Fotos Perfectas con Instax Mini en Interiores: Guía Definitiva</a>.</p> <h3>Escenarios para -1/2 EV (barra inferior)</h3>\n<p>Baja a <strong>-1/2 EV</strong> en paisajes nevados, playas de arena blanca, paredes claras bajo sol directo de mediodía o retratos cercanos (entre <strong>0,6 m y 1,1 m</strong>) con el flash activado, donde la descarga del tubo de xenón sobre película ISO 640 suele quemar la frente o las mejillas. Frente a cámaras híbridas con previsualización digital como las analizadas en <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-kodak-mini-shot-3-retro/\">Polaroid Now Gen 2 vs Kodak Mini Shot 3 Retro: Comparativa de Óptica, Película y Costo por Foto</a>, anticipar este recorte de medio paso evita cielos completamente blancos.</p> <h2 id=\"alimentacion-temperatura-y-revelado-variables-que-alteran-la-exp\">Alimentación, temperatura y revelado: variables que alteran la exposición</h2>\n<p>Buena parte de las fotos aparentemente mal expuestas no provienen del ajuste EV, sino de caídas de tensión o del comportamiento químico del cartucho. En cámaras instantáneas alimentadas por pilas <strong>AA alcalinas de 1,5 V</strong> o recargables <strong>NiMH de 1,2 V</strong> (donde cuatro celdas entregan 4,8 V nominales frente a 6,0 V), el descenso de voltaje bajo carga alarga el reciclado del condensador del flash y provoca disparos irregulares. La Polaroid Now Gen 2 elimina esa inestabilidad mediante una batería interna de iones de litio de <strong>750 mAh y 3,7 V (2,775 Wh)</strong> recargable por USB-C, capaz de alimentar hasta <strong>15 cartuchos</strong> por carga y accionar el obturador sin depender de la pila plana de <strong>6 V</strong> que integran los cartuchos Polaroid 600.</p>\n<p>La temperatura ambiente también transforma el resultado final. El rango óptimo de la emulsión i-Type y 600 es de <strong>13 °C a 28 °C</strong>. Por debajo de 13 °C los reactivos se vuelven más viscosos: la copia tarda más en aparecer, pierde contraste y adquiere una dominante azul-verdosa que suele confundirse con subexposición. Por encima de 28 °C la reacción química se acelera en exceso, lavando las altas luces con tonos cálidos o rosados que imitan una sobreexposición.</p>\n<p>Al expulsarse la fotografía, déjala unos segundos bajo la lengüeta protectora frontal y guárdala boca abajo en un bolsillo oscuro durante todo el tiempo de revelado: <strong>10 a 15 minutos</strong> para película a color y <strong>5 a 10 minutos</strong> para blanco y negro. Cada hoja conserva el formato clásico de <strong>88 × 107 mm</strong> con un área útil de imagen de <strong>79 × 79 mm</strong>, dimensiones que comparamos frente a otros sistemas en <a href=\"/peliculas-y-papel/medidas-fotos-instantaneas-instax-polaroid-kodak/\">Dimensiones Reveladas: ¿Qué Tamaño Tienen las Fotos de una Cámara Instantánea?</a>.</p> <h2 id=\"codigos-led-del-contador-trasero-y-errores-habituales-al-compens\">Códigos LED del contador trasero y errores habituales al compensar</h2>\n<p>El visor LED de siete segmentos actúa como panel de diagnóstico rápido antes de que desperdicies una toma:</p>\n<ul>\n<li><strong>Código «c»:</strong> sujeto situado por debajo de la distancia mínima de <strong>0,55 m</strong>; retrocede hasta que desaparezca para que enfoque la lente de 94,96 mm.</li>\n<li><strong>Código «-» (guion central):</strong> cartón protector (darkslide) todavía alojado en el cartucho nuevo.</li>\n<li><strong>Códigos «0» y «door»:</strong> cartucho sin copias disponibles o compuerta frontal mal cerrada.</li>\n<li><strong>Códigos «L» y «b» (5 parpadeos):</strong> fallo de conmutación en la doble lente o batería baja pendiente de carga USB-C.</li>\n</ul> <h3>Errores comunes al usar el +/- EV</h3>\n<p>El fallo más repetido es asumir que la cámara conserva la compensación tras apagarla: al encenderla de nuevo habrá vuelto a <strong>0 EV</strong>. Tampoco conviene combinar <strong>+1/2 EV</strong> con el flash activo a menos de un metro, ya que quemarás el rostro del sujeto, ni agitar la fotografía recién expulsada durante el revelado, porque las sacudidas separan la pasta química y generan manchas blanquecinas imposibles de corregir con la exposición.</p>",
+  "words": 1635,
+  "image": null
+}

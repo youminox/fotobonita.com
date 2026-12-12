@@ -69,7 +69,6 @@ const nextConfig: NextConfig = {
       { source: "/wp-json/:path*", destination: "/", statusCode: 301 },
       { source: "/wp-sitemap.xml", destination: "/sitemap-index.xml", statusCode: 301 },
       { source: "/wp-sitemap-:rest.xml", destination: "/sitemap-index.xml", statusCode: 301 },
-      { source: "/sitemap.xml", destination: "/sitemap-index.xml", statusCode: 301 },
       { source: "/sitemap_index.xml", destination: "/sitemap-index.xml", statusCode: 301 },
       { source: "/feed/", destination: "/", statusCode: 301 },
       { source: "/comments/feed/", destination: "/", statusCode: 301 },

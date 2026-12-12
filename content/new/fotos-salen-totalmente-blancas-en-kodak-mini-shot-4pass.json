@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/fotos-salen-totalmente-blancas-en-kodak-mini-shot-4pass/",
+  "slug": "fotos-salen-totalmente-blancas-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Por Qué las Fotos Salen Totalmente Blancas en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Fotos Blancas en Kodak Mini Shot 4PASS: Cómo Arreglarlo",
+  "metaDescription": "¿Tus fotos salen totalmente blancas en Kodak Mini Shot 4PASS? Revisa la cinta ribbon, limpia el cabezal térmico y soluciona el fallo paso a paso.",
+  "primaryKeyword": "fotos salen totalmente blancas kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Cuando las fotos salen totalmente blancas en Kodak Mini Shot 4PASS, los rodillos mueven el papel pero no hay transferencia térmica de tinta. El fallo suele venir de una cinta ribbon destensada o rota, una tapa mal cerrada, suciedad en el cabezal o batería baja. Extrae el cartucho, tensa la bobina, limpia el cabezal con alcohol isopropílico y reinicia.",
+  "keyPoints": [
+    "La tecnología 4PASS imprime por sublimación térmica en 4 pasadas (50–60 s); una hoja blanca indica fallo de transferencia de tinte y no velado por luz.",
+    "Enviar una foto oscura por Bluetooth permite distinguir en un minuto si el error viene de una toma digital sobreexpuesta o del cartucho.",
+    "Tensar el engranaje de la cinta ribbon, cerrar la compuerta hasta el clic y limpiar el cabezal con alcohol isopropílico al 99 % resuelve la mayoría de casos.",
+    "Baterías Li-Po (3,7 V / 1.250 mAh) por debajo del 20 % o temperaturas inferiores a 10 °C cortan la alimentación del cabezal mientras los rodillos siguen girando.",
+    "Nunca tires de la lámina durante el ciclo ni abras la tapa con el LED blanco parpadeando, ya que rasga la banda de color."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma observado",
+      "Indicador LED",
+      "Causa técnica probable",
+      "Acción correctiva inmediata"
+    ],
+    "rows": [
+      [
+        "Completa las 4 pasadas (50–60 s) y sale totalmente blanca",
+        "Blanco parpadeante normal",
+        "Cinta ribbon destensada, agotada o cabezal térmico sucio",
+        "Tensar el engranaje del cartucho y limpiar el cabezal con alcohol isopropílico al 99 %"
+      ],
+      [
+        "Expulsa la hoja blanca en 1 sola pasada rápida",
+        "Rojo parpadeante rápido",
+        "Atasco parcial, hoja mal orientada o tapa sin cerrar a ras",
+        "Extraer hojas sueltas, comprobar cara brillante hacia arriba y cerrar hasta el clic"
+      ],
+      [
+        "Sale blanca desde la cámara, pero imprime bien por Bluetooth",
+        "Blanco parpadeante normal",
+        "Sobreexposición extrema en el sensor digital (escena quemada)",
+        "Revisar la pantalla LCD de 1,7 pulgadas antes de imprimir y evitar contraluces directos"
+      ],
+      [
+        "Impresión muy pálida o con franjas blancas verticales",
+        "Blanco parpadeante normal",
+        "Suciedad localizada en resistencias del cabezal o batería por debajo del 20 %",
+        "Limpiar la barra térmica en un sentido y cargar la Li-Po 3,7 V hasta LED verde fijo"
+      ],
+      [
+        "Se detiene a mitad del ciclo con temperatura inferior a 10 °C",
+        "Rojo fijo o apagado súbito",
+        "Caída de tensión en batería Li-Po 1.250 mAh por frío ambiental",
+        "Aclimatar la cámara 15 minutos en interior y recargar por USB a 5 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho todo-en-uno 4PASS (60 hojas)"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4PASS 76 × 76 mm"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora portátil 4PASS de sobremesa"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede aprovechar un cartucho 4PASS después de que salgan fotos blancas?",
+      "a": "No. Si la cinta ribbon quedó destensada pero conserva paneles intactos, puedes girar el engranaje lateral del cartucho para tensarla y reutilizar el resto de hojas. En cambio, si la banda plástica está rota o las hojas pasaron sin tinta por un cabezal desconectado, no debes reintroducir láminas usadas porque su capa laminada ya se selló y puede atascar los rodillos."
+    },
+    {
+      "q": "¿El papel Kodak 4PASS sale blanco si se expone al sol o a rayos X?",
+      "a": "No. El sistema 4PASS utiliza sublimación térmica de tinta sólida, no emulsión de haluros de plata. Las hojas de 54 × 86 mm o 76 × 76 mm son inmunes a la luz solar y a los escáneres de rayos X; el color blanco siempre responde a falta de transferencia térmica o a una toma digital completamente sobreexpuesta."
+    },
+    {
+      "q": "¿Afecta el frío a la impresión en Kodak Mini Shot 4PASS?",
+      "a": "No exactamente: aunque la ficha oficial permite operar de 0 °C a 40 °C, por debajo de 10 °C la batería Li-Po de 3,7 V sufre caídas de tensión durante los picos de calentamiento del cabezal térmico. Para asegurar las cuatro pasadas de color a 291 × 300 ppp, mantén la cámara en un bolsillo templado antes de imprimir."
+    },
+    {
+      "q": "¿Cómo limpiar de forma segura el cabezal térmico sin dañarlo?",
+      "a": "Espera 5 minutos a que se enfríe tras el último intento, humedece un bastoncillo sin pelusa con alcohol isopropílico al 99 % y deslízalo suavemente por la barra oscura del cabezal en un solo sentido. Deja evaporar durante 2 minutos antes de insertar el cartucho y nunca utilices agua ni disolventes agresivos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-imprime-el-sistema-4pass-y-por-que-aparece-la-hoja-en-blanc",
+      "text": "Cómo imprime el sistema 4PASS y por qué aparece la hoja en blanco"
+    },
+    {
+      "id": "diagnostico-previo-sensor-digital-frente-a-fallo-de-impresion-te",
+      "text": "Diagnóstico previo: sensor digital frente a fallo de impresión térmica"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-kodak-mini-shot-4pass",
+      "text": "Solución paso a paso para Kodak Mini Shot 4PASS"
+    },
+    {
+      "id": "bateria-voltaje-y-temperatura-los-factores-que-cortan-la-tinta",
+      "text": "Batería, voltaje y temperatura: los factores que cortan la tinta"
+    },
+    {
+      "id": "errores-comunes-y-cuando-sospechar-de-averia-interna",
+      "text": "Errores comunes y cuándo sospechar de avería interna"
+    }
+  ],
+  "html": "<p>Cuando las <strong>fotos salen totalmente blancas en Kodak Mini Shot 4PASS</strong>, el problema desconcierta porque el equipo parece operar con normalidad: los rodillos atrapan la hoja, la introducen cuatro veces seguidas y la expulsan sin una gota de color. En ese escenario, el mecanismo de arrastre funciona bien, pero ha fallado la transferencia térmica entre el cartucho de cinta y el papel fotográfico.</p> <h2 id=\"como-imprime-el-sistema-4pass-y-por-que-aparece-la-hoja-en-blanc\">Cómo imprime el sistema 4PASS y por qué aparece la hoja en blanco</h2>\n<p>A diferencia de la película instantánea química —donde la luz impresiona una emulsión con sensibilidad ISO 640 o ISO 800 y los reactivos tardan de 90 segundos a 15 minutos en revelar—, la tecnología 4PASS emplea sublimación térmica. Cada cartucho reúne las láminas y una cinta plástica (ribbon) con paneles sucesivos de amarillo, magenta, cian y laminado protector. Durante un ciclo de 50 a 60 segundos, el papel pasa cuatro veces bajo un cabezal térmico de 291 × 300 ppp.</p>\n<p>Si quieres comparar ambos mundos, consulta nuestra <a href=\"/curiosidades/como-se-llama-el-papel-para-camara-instantanea/\">Guía Completa: ¿Cómo se llama el papel para cámara instantánea?</a>. Tanto en la Mini Shot 2 Retro (cuerpo de 132,4 × 78,2 × 25,8 mm y copias de 54 × 86 mm) como en la Mini Shot 3 Retro (134 × 104 × 30 mm y copias de 76 × 76 mm), la lámina no es fotosensible ni se daña con los escáneres de aeropuerto que analizamos en <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-clasica/\">Cómo Proteger Instax Mini Clásica de los Escáneres de Rayos X y CT en Aeropuertos</a>. Por eso, una salida blanca nunca es velado por luz: indica falta de calor o de avance en la cinta.</p> <h2 id=\"diagnostico-previo-sensor-digital-frente-a-fallo-de-impresion-te\">Diagnóstico previo: sensor digital frente a fallo de impresión térmica</h2>\n<p>Antes de abrir el cartucho, comprueba si el blanco viene de la cámara o del módulo impresor. Al pertenecer al grupo de <a href=\"/guias-y-soluciones/camaras-instantaneas-que-no-desperdician-pelicula/\">Cámaras Instantáneas que No Desperdician Película: Híbridas con Previsualización</a>, su pantalla LCD de 1,7 pulgadas permite verificar la toma antes de imprimir. Si disparaste frente a un foco intenso sin revisar la vista previa, el sensor digital pudo sobreexponer la escena hasta quemarla en blanco puro.</p>\n<p>Para salir de dudas, envía por Bluetooth una foto oscura desde la app Kodak Photo Printer y observa el LED de estado:</p>\n<ul>\n<li><strong>LED blanco parpadeante:</strong> arranque del sistema, envío de datos, actualización de firmware o ciclo de impresión en curso.</li>\n<li><strong>LED verde fijo:</strong> batería cargada al 100 %.</li>\n<li><strong>LED rojo fijo:</strong> batería cargando por USB o bloqueo interno de cartucho si luce durante la operación.</li>\n<li><strong>LED rojo parpadeante rápido:</strong> atasco físico o error del sensor óptico de paso de papel.</li>\n</ul>\n<p>Si el LED blanco parpadea durante el minuto habitual y el resultado sigue siendo blanco, el origen es puramente térmico o mecánico en el cartucho.</p> <h2 id=\"solucion-paso-a-paso-para-kodak-mini-shot-4pass\">Solución paso a paso para Kodak Mini Shot 4PASS</h2>\n<p>Aplica estas cuatro comprobaciones en orden antes de descartar un cartucho completo:</p> <h3>1. Tensa la cinta ribbon y revisa el engranaje</h3>\n<p>Abre la compuerta lateral y extrae el cartucho con cuidado. Observa la banda plástica central: si está floja, destensada o arrugada, el papel entra y sale sin arrastrar la lámina de color. Gira suavemente la rueda dentada lateral del cartucho hasta que la cinta recupere tensión sin forzarla. Si aparece cortada o ya no quedan paneles intactos de amarillo, magenta y cian, sustituye el cartucho por uno nuevo del formato exacto (54 × 86 mm o 76 × 76 mm).</p> <h3>2. Revisa el cierre de la tapa y la orientación del papel</h3>\n<p>Nunca reutilices hojas sueltas colocándolas al revés: la cara brillante debe mirar hacia el cabezal térmico, o la máquina calentará el reverso impermeable sin transferir tinta. Comprueba también que no haya dos hojas pegadas y presiona el cartucho hasta escuchar un clic nítido. La puerta lateral debe encajar a ras; una holgura de apenas 1 mm impide la presión necesaria sobre el rodillo impresor.</p> <h3>3. Limpia el cabezal térmico con alcohol isopropílico</h3>\n<p>Los restos de tinte fundido y polvo forman una película aislante sobre la barra oscura del cabezal térmico. Espera 5 minutos tras el último intento para que se enfríe, humedece un bastoncillo sin pelusa en alcohol isopropílico al 99 % y pásalo de un extremo a otro en un único sentido. Deja evaporar 2 minutos antes de reinsertar el cartucho.</p>\n<blockquote><strong>Consejo técnico:</strong> si necesitas varias copias seguidas, deja reposar la cámara 30 segundos entre impresiones para evitar sobrecalentamiento y desgaste prematuro de la capa protectora de la cinta.</blockquote> <h3>4. Reinicia por hardware y depura la conexión Bluetooth</h3>\n<p>Un paquete de datos corrupto puede activar los rodillos sin disparar las resistencias térmicas. Inserta un clip en el orificio de reinicio lateral durante 3 a 5 segundos para forzar el apagado, cierra por completo la app Kodak Photo Printer, borra su caché y vuelve a vincular el Bluetooth antes de imprimir una imagen distinta.</p> <h2 id=\"bateria-voltaje-y-temperatura-los-factores-que-cortan-la-tinta\">Batería, voltaje y temperatura: los factores que cortan la tinta</h2>\n<p>Quienes vienen de cámaras analógicas suelen asociar los fallos de arrastre a la diferencia de voltaje entre pilas AA alcalinas de 1,5 V y recargables NiMH de 1,2 V. Aunque la Kodak Mini Shot 4PASS no usa pilas AA sino una batería interna Li-Po de 3,7 V y 1.250 mAh cargada por USB a 5 V, sufre un fenómeno equivalente: sublimar tinte a 300 ppp genera picos de consumo elevados. Con menos del 20 % de carga, el sistema mueve los rodillos pero corta la corriente al cabezal para evitar un apagón.</p>\n<p>El entorno térmico también influye. Aunque el fabricante especifica un rango de 0 °C a 40 °C, imprimir entre 0 °C y 10 °C eleva la resistencia interna de la batería Li-Po y dificulta la transferencia del colorante. Aclimata la cámara 15 minutos en un lugar templado y cárgala hasta que el LED marque verde fijo.</p> <h2 id=\"errores-comunes-y-cuando-sospechar-de-averia-interna\">Errores comunes y cuándo sospechar de avería interna</h2>\n<ul>\n<li><strong>Tirar de la foto durante las 4 pasadas:</strong> desalinea o rasga la cinta ribbon y arruina el resto del cartucho.</li>\n<li><strong>Abrir la compuerta con el LED blanco parpadeando:</strong> interrumpe el ciclo térmico y descuadra la bobina.</li>\n<li><strong>Usar agua, acetona o cartuchos genéricos caducados:</strong> los minerales y disolventes dañan el cabezal y las cintas secas no transfieren tinte.</li>\n</ul>\n<p>Si después de tensar la cinta, limpiar el cabezal y cargar la batería al 100 % el papel sigue saliendo blanco —el síntoma inverso al explicado en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-instax-square-sq1-y-sq40/\">Por Qué las Fotos Salen Completamente Negras en Instax Square SQ1 y SQ40: Solución Paso a Paso</a>—, una caída previa puede haber soltado el cable flex interno del cabezal térmico o quemado su módulo controlador. En ese escenario la reparación supera el valor del equipo y conviene tramitar garantía o valorar una unidad nueva.</p>",
+  "words": 1631,
+  "image": null
+}
