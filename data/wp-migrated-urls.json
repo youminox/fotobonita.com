@@ -1,0 +1,4258 @@
+{
+  "generatedAt": "2026-12-12T14:33:31.716Z",
+  "summary": {
+    "totalWpUrls": 772,
+    "keep_and_boost": 102,
+    "change_url_301": 32,
+    "merge_301": 270,
+    "delete_prune": 368,
+    "survivingWpArticles": 129,
+    "totalRedirects301": 353,
+    "totalPruned410": 323
+  },
+  "urls": [
+    {
+      "path": "/privacy-policy/",
+      "expect": 301,
+      "target": "/politica-de-privacidad/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/aviso-legal/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/politica-de-cookies/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/hola-hablamos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-configurar-la-impresora-para-imprimir-en-papel-fotografico/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-cuidar-las-fotos-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-funciona-la-camara-de-fotografias-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-funciona-la-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-funciona-una-camara-instantanea-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/como-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-funcionan-las-camaras-de-fotos-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-funcionan-las-camaras-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-hacer-fotos-de-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-hacer-mis-fotos-en-polaroid/",
+      "expect": 301,
+      "target": "/camaras-polaroid/guia-principiantes-como-hacer-fotos-polaroid/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/como-hacer-para-que-las-fotos-salgan-nitidas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-hacer-para-que-no-se-danen-las-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-hacer-que-las-fotos-no-se-vean-borrosas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-hacer-que-las-fotos-salgan-mas-claras/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-hacer-que-tus-fotos-parezcan-polaroid/",
+      "expect": 301,
+      "target": "/impresoras-portatiles/como-hacer-fotos-estilo-polaroid-desde-celular/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/como-imprimen-las-camaras-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-puedo-cargar-la-bateria-de-mi-camara-sin-el-cargador/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-puedo-hacer-para-que-mis-fotos-salgan-bien/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-saber-cuantas-fotos-le-quedan-a-la-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-saber-si-la-bateria-de-la-camara-esta-cargada/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-saber-si-mi-camara-instantanea-ya-no-sirve/",
+      "expect": 301,
+      "target": "/curiosidades/como-saber-si-mi-instax-esta-danada/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-saber-si-mi-instax-esta-danada/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-sacar-buenas-fotos-rapido/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-sacar-fotos-sin-que-salgan-borrosas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-salen-las-fotos-de-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-salen-las-fotos-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-salen-las-fotos-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/como-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-carga-la-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-se-le-dicen-a-las-fotos-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-le-llama-a-la-camara-rapida/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-rollo-de-fotos-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/como-se-llama-el-papel-para-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-rollo-de-la-camara-instax/",
+      "expect": 301,
+      "target": "/curiosidades/como-se-llama-el-papel-para-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-papel-que-se-usa-para-tomar-fotos/",
+      "expect": 301,
+      "target": "/curiosidades/como-se-llama-el-papel-para-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-aplicacion-para-arreglar-fotos-borrosas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-papel-donde-se-imprimen-las-fotos/",
+      "expect": 301,
+      "target": "/curiosidades/como-se-llama-el-papel-para-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-papel-de-camara-instax/",
+      "expect": 301,
+      "target": "/curiosidades/como-se-llama-el-papel-para-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-papel-fotografico-en-la-impresora-epson/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-papel-para-fotos-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/que-tipo-de-papel-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-mejor-camara-para-tomar-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-maquina-que-saca-fotos-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llaman-los-cartuchos-para-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/como-se-llama-el-papel-para-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-camara-de-revelado-instantaneo/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-el-papel-para-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-camara-que-saca-las-fotos-al-instante/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-las-fotos-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/como-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-camara-que-imprime-las-fotos/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-camara-que-saca-fotos-instantaneamente/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-pone-el-cartucho-de-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-se-llaman-las-camaras-que-toman-fotos-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-llama-la-mejor-camara-para-tomar-fotos-2/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-pelicula-utiliza-la-camara-instax-mini-evo/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/que-pelicula-usa-instax-mini-evo/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-papel-son-las-fotos-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-trae-la-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-papel-se-usa-para-fotos-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/que-tipo-de-papel-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-significa-la-p-en-la-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-camara-usan-los-fotografos-profesionales/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-papel-usan-las-camaras-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-significa-la-s-en-la-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-impresora-necesito-para-imprimir-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-impresora-se-necesita-para-imprimir-en-papel-fotografico/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-pasa-si-saco-el-cartucho-de-una-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-tan-lejos-puede-grabar-una-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-tamano-tienen-las-fotos-de-una-camara-instantanea/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/medidas-fotos-instantaneas-instax-polaroid-kodak/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-usan-las-camaras-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/como-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-tan-buena-es-polaroid/",
+      "expect": 301,
+      "target": "/camaras-polaroid/vale-la-pena-comprar-camara-polaroid/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-significa-50-megapixeles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-pasa-si-las-fotos-de-la-instax-salen-blancas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-tipo-de-camara-es-recomendable/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-quiere-decir-fotos-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/como-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-tan-caro-es-revelar-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-pasa-si-se-moja-un-rollo-fotografico/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-papel-se-utiliza-para-fotos-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/que-tipo-de-papel-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-significa-que-la-camara-sea-reflex/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-significa-la-luz-roja-en-la-camara-instax/",
+      "expect": 301,
+      "target": "/curiosidades/que-pasa-si-la-instax-mini-11-parpadea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-pasa-si-la-instax-mini-11-parpadea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-es-mejor-para-tomar-fotos-una-camara-o-un-celular/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-pasa-si-abro-el-rollo-de-mi-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-pasa-si-dejo-cargando-la-bateria-de-la-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-marca-es-mejor-en-mini-camaras-instantaneas/",
+      "expect": 301,
+      "target": "/camaras-instax/mejor-marca-mini-camaras-instantaneas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-incluye-la-camara-instax-mini-12/",
+      "expect": 301,
+      "target": "/camaras-instax/instax-mini-12-opinion-que-incluye/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-pasa-cuando-la-instax-no-toma-fotos/",
+      "expect": 301,
+      "target": "/curiosidades/por-que-no-salen-las-fotos-de-mi-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-se-usan-las-camaras-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-hacer-para-que-las-fotos-no-se-vean-borrosas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-marca-de-camaras-son-buenas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-papel-usa-la-instax-mini-11/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/que-pelicula-usa-instax-mini-11/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-incluye-la-camara-instax-mini-11/",
+      "expect": 301,
+      "target": "/camaras-instax/instax-mini-11-caracteristicas-que-incluye/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-instax-mini-es-mejor/",
+      "expect": 301,
+      "target": "/camaras-instax/que-instax-mini-comprar/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-estilo-de-camara-imprime-fotografias-inmediatamente/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-es-una-camara-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/como-son-las-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-impresora-se-usa-para-el-papel-fotografico/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-es-mas-barato-hacer-una-impresion-o-una-fotocopia/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-diferencia-hay-entre-una-fotografia-de-rollo-y-una-digital/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-hace-la-camara-rapida/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-papel-le-sirve-a-la-instax-mini-12/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/que-pelicula-usa-instax-mini-12/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-camara-toma-fotografias-instantaneas/",
+      "expect": 301,
+      "target": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-es-mejor-en-una-camara-mas-o-menos-megapixeles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-hacer-si-se-moja-la-camara-digital/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-pasa-cuando-la-instax-no-toma-fotos-2/",
+      "expect": 301,
+      "target": "/curiosidades/por-que-no-salen-las-fotos-de-mi-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-hacer-para-que-las-fotos-no-se-vean-borrosas-2/",
+      "expect": 301,
+      "target": "/curiosidades/por-que-las-fotos-de-mi-instax-salen-borrosas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/por-que-se-ve-borrosa-la-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/por-que-se-llama-camara-desechable/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/donde-poner-las-fotos-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/por-que-mi-camara-instax-parpadea-y-no-toma-fotos/",
+      "expect": 301,
+      "target": "/curiosidades/que-pasa-si-la-instax-mini-11-parpadea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-diferencia-hay-entre-la-camara-instax-mini-11-y-12/",
+      "expect": 301,
+      "target": "/camaras-instax/instax-mini-11-vs-mini-12/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/que-debo-saber-antes-de-comprar-una-camara-profesional/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-camara-puedo-comprar-si-soy-principiante/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/que-camara-de-fotos-me-compro/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cuantos-cartuchos-trae-la-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantos-disparos-tiene-una-instax-mini-11/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/por-que-las-fotos-salen-desenfocadas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/donde-puedo-imprimir-fotos-como-polaroid/",
+      "expect": 301,
+      "target": "/impresoras-portatiles/como-imprimir-fotos-estilo-polaroid/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/cuanto-tarda-en-revelar-instax/",
+      "expect": 301,
+      "target": "/curiosidades/cuanto-se-tarda-en-revelar-una-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/por-que-las-fotos-de-mi-instax-salen-borrosas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/donde-es-mejor-comprar-una-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/donde-guardar-las-fotos-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantos-megapixeles-tiene-que-tener-una-buena-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cuantos-anos-puede-durar-una-camara-de-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cuanto-te-cobran-por-revelar-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/por-que-no-salen-las-fotos-de-mi-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/que-camara-me-recomiendan-para-empezar-con-la-fotografia/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cuanto-dura-la-carga-de-una-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cuanto-valen-las-camaras-instax-mini-11/",
+      "expect": 301,
+      "target": "/camaras-instax/precio-instax-mini-11-vale-la-pena/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-trae-el-rollo-de-la-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuanto-se-tarda-en-revelar-una-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuanto-tiempo-tarda-en-revelarse-una-instax/",
+      "expect": 301,
+      "target": "/curiosidades/cuanto-se-tarda-en-revelar-una-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/que-camara-es-buena-para-tomar-fotos-profesionales/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cuanto-dura-la-bateria-de-la-instax-mini-evo/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-trae-el-cartucho-de-instax/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuanto-dura-un-carrete-de-fotos/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-se-pueden-sacar-con-un-rollo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuanto-dura-la-impresora-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuanto-dura-la-camara-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantos-modelos-de-instax-hay/",
+      "expect": 301,
+      "target": "/camaras-instax/todos-los-modelos-fujifilm-instax/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/cuanto-dura-la-instax-mini-11/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-son-las-fotos-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-va-el-cartucho-de-la-instax/",
+      "expect": 301,
+      "target": "/curiosidades/como-se-pone-el-cartucho-de-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cual-es-el-ultimo-modelo-de-instax/",
+      "expect": 301,
+      "target": "/camaras-instax/cual-es-la-instax-mas-nueva/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/como-tomar-fotos-en-camara-rapida/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cual-es-la-camara-mas-reciente-de-instax/",
+      "expect": 301,
+      "target": "/camaras-instax/cual-es-la-instax-mas-nueva/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cual-es-el-tamano-de-las-fotos-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/como-tomar-fotos-en-camara-rapida-2/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/curiosidades/cual-es-la-mejor-marca-de-papel-fotografico/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/mejores-marcas-papel-fotografico-instantaneo/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-imprime-la-impresora-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-saca-una-camara-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-cartucho-de-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-puede-tomar-una-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-se-pueden-tomar-con-un-rollo-fotografico/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-se-pueden-sacar-con-un-rollo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuando-sale-la-instax-mini-12/",
+      "expect": 301,
+      "target": "/camaras-instax/instax-mini-12-opinion-que-incluye/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-tiene-una-camara-instantanea/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-toma-la-instax-mini/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-se-pueden-sacar-con-una-camara-desechable/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-saca-la-instax-mini-12/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cual-es-la-instax-mas-actual/",
+      "expect": 301,
+      "target": "/camaras-instax/cual-es-la-instax-mas-nueva/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-tiene-un-cartucho-de-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-se-pueden-hacer-con-una-camara-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-cartucho-de-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-se-pueden-sacar-con-un-rollo/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cual-es-la-diferencia-entre-la-instax-mini-9-y-11/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-instax/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuales-son-las-fotos-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-tiene-un-rollo-de-polaroid/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-tiene-un-cartucho-de-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/curiosidades/cuantas-fotos-da-un-rollo/",
+      "expect": 301,
+      "target": "/curiosidades/cuantas-fotos-se-pueden-sacar-con-un-rollo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/consejos-para-mejorar-la-calidad-de-tus-fotos-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-para-fotos-con-camara-instantanea/",
+      "expect": 301,
+      "target": "/inspiracion/como-hacer-un-diario-visual-con-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/fundas-protectoras-para-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/que-hacer-si-tu-camara-instantanea-no-imprime/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-usar-tu-camara-instantanea-en-interiores-sin-flash/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/accesorios-imprescindibles-para-tu-camara-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/errores-comunes-al-tomar-fotos-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/como-solucionar-fotos-borrosas-en-camaras-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/tipos-de-papel-fotografico-para-camaras-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/como-crear-un-mural-con-tus-fotos-instantaneas/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-habitaciones-juveniles/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-que-tus-fotos-instantaneas-no-salgan-borrosas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/donde-comprar-albumes-para-fotos-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-lograr-una-buena-exposicion-con-tu-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/problemas-y-soluciones/mi-camara-instantanea-no-enciende-posibles-causas-y-soluciones/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/tips-para-encuadrar-mejor-con-una-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/mejores-estuches-para-camaras-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/como-elegir-los-mejores-fundas-para-instax-mini/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-evitar-que-tus-fotos-instantaneas-se-arruinen-con-el-tiempo/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/formas-originales-de-decorar-con-fotos-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/por-que-las-fotos-salen-oscuras-en-tu-camara-instantanea/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/recomendaciones-para-tomar-fotos-instantaneas-en-la-playa/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/problemas-y-soluciones/la-tapa-de-mi-camara-instantanea-no-cierra-como-arreglarlo/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/que-hacer-si-tu-camara-instantanea-imprime-muy-oscuro/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-el-papel-fotografico-ideal-para-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/consejos-para-usar-camaras-instantaneas-en-fiestas-infantiles/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/ideas-de-albumes-personalizados-para-tus-fotos-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/accesorios-creativos-para-tus-fotos-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/problemas-y-soluciones/solucion-para-papel-atascado-en-camaras-instantaneas/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-de-noche/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/marcos-para-fotos-instantaneas-que-puedes-hacer-tu-mismo/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/como-reparar-una-camara-instantanea-que-no-toma-fotos/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/errores-frecuentes-de-funcionamiento-en-camaras-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/como-hacer-un-collage-con-fotos-de-camara-instantanea/",
+      "expect": 301,
+      "target": "/inspiracion/como-hacer-un-diario-visual-con-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/como-elegir-los-mejores-fundas-para-instax-mini/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/errores-frecuentes-de-funcionamiento-en-camaras-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/inspiracion-para-fotos-instantaneas-en-blanco-y-negro/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-fujifilm-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-en-bodas/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/mi-camara-instax-no-responde-guia-de-soluciones/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-kodak-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-instax-square/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/que-hacer-si-el-flash-de-tu-camara-instantanea-no-funciona/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/como-usar-fotos-instantaneas-para-decorar-una-habitacion/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-habitaciones-juveniles/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-fotos-instantaneas-con-ninos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-de-noche/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/ideas-romanticas-con-fotos-instantaneas-en-pareja/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-en-exteriores/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-en-interiores/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-en-cumpleanos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-fundas-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/estilos-de-scrapbooking-con-fotos-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-guia-rapida/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-para-viajes/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-en-bodas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-en-eventos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/como-elegir-los-mejores-fundas-para-instax-mini/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/como-hacer-un-diario-visual-con-fotos-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-con-poca-luz/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-fujifilm-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-con-ninos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-kodak-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-polaroid-en-navidad/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-bodas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-reparacion-basica/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-instax-square/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-de-noche/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-en-exteriores/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-en-interiores/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-cumpleanos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-en-cumpleanos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-para-viajes/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-en-bodas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-habitaciones-juveniles/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-con-poca-luz/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-camaras-polaroid/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-imprime-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-con-ninos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-instax-mini/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/guia-compra-pelicula-instax-mini/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-albumes-de-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-instax-mini-en-navidad/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/guia-compra-pelicula-fujifilm-instax/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-como-solucionarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-de-noche/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/guia-compra-papel-kodak-zink-4pass/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-fiestas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/guia-compra-pelicula-fotos-cuadradas-square/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-en-cumpleanos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-guia-rapida/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-regalar-a-tu-pareja/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-romanticas-con-fotos-instantaneas-en-pareja/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-en-bodas/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-para-llevar-a-eventos/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-eventos-especiales/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-papel-fotografico-compatibles-con-camaras-instantaneas/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-fujifilm-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-fotos-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-de-noche/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-decorar-tu-oficina/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-habitaciones-juveniles/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-instax-mini/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-fotos-instax-mini/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-interiores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-camaras-fujifilm/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-camaras-kodak-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-embellecer-tu-cuarto/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-fotos-cuadradas-square/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-viajes-con-camara-instantanea/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-hacer-regalos-personalizados/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-romanticas-con-fotos-instantaneas-en-pareja/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-organizar-tus-fotos/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-camara-kodak-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-polaroid-para-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-como-solucionarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-exteriores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-albumes-de-fotos-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-polaroid-para-cumpleanos/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-polaroid-para-habitaciones-juveniles/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-habitaciones-juveniles/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-con-ninos/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-polaroid-para-albumes-de-viajes/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-de-albumes-personalizados-para-tus-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotos-instantaneas-en-navidad/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-reparacion-basica/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-polaroid-para-fiestas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-para-llevar-a-eventos/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-marcos-decorativos-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-polaroid-para-regalar-a-tu-pareja/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-pegatinas-para-fotos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-pegatinas-para-fotos-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-pegatinas-para-fotos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-polaroid-para-eventos-especiales/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/como-tomar-fotografia-instantanea-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-pegatinas-para-fotos-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-instantanea-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-instax-mini-para-embellecer-tu-cuarto/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-carga-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/como-elegir-los-mejores-fundas-para-instax-mini/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-fujifilm-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-carga-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-kodak-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-instantanea-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-instax-mini-para-hacer-regalos-personalizados/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-romanticas-con-fotos-instantaneas-en-pareja/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-instantanea-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-instax-square/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-de-noche/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-exteriores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-interiores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-cumpleanos/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-para-llevar-a-eventos/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-en-cumpleanos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-guia-rapida/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-estuches-rigidos-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-para-viajes/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-para-viajes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-en-bodas/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-bodas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-habitaciones-juveniles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-instax-mini/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-con-poca-luz/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-camaras-instantaneas-fujifilm/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-albumes-de-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-fotos-instantaneas-con-ninos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-camaras-kodak-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-polaroid-en-navidad/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-fotos-cuadradas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-de-noche/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-fiestas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-exteriores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-interiores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-en-cumpleanos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-regalar-a-tu-pareja/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-para-viajes/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-para-viajes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-en-bodas/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-bodas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-baterias-portatiles-compatibles-con-camaras-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-eventos-especiales/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-fotos-instantaneas-con-ninos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-instax-mini/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-instax-mini-en-navidad/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-como-solucionarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-camaras-instantaneas-fujifilm/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-decorar-tu-oficina/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-de-noche/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-interiores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-fotos-cuadradas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-embellecer-tu-cuarto/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-guia-rapida/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-instantanea-fujifilm-para-hacer-regalos-personalizados/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-cargadores-compatibles-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-fujifilm-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-reparacion-basica/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-de-noche/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-instax-mini/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-camaras-kodak-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-para-viajes/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-fotos-cuadradas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-habitaciones-juveniles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-atasca-el-papel-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-atasca-el-papel-solucion-paso-a-paso/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-albumes-de-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-camara-kodak-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-como-solucionarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-de-noche/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-fiestas/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/guia-de-compra-de-tripodes-pequenos-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-polaroid/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-guia-rapida/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-instax-mini/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-regalar-a-tu-pareja/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-fujifilm-instax/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-kodak-instantaneas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-eventos-especiales/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-creativas-con-fotos-instantaneas-para-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-con-poca-luz/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-instax-square/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotos-instantaneas-en-navidad/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-reparacion-basica/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-proteger-tu-camara/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-decorar-tu-oficina/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-para-llevar-a-eventos/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-embellecer-tu-cuarto/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-fundas-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-para-viajes/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-fotografias-instantaneas-para-hacer-regalos-personalizados/",
+      "expect": 301,
+      "target": "/inspiracion/ideas-romanticas-con-fotos-instantaneas-en-pareja/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/como-elegir-los-mejores-fundas-para-instax-mini/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-fujifilm-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-kodak-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografia-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-instax-square/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-guia-rapida/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-habitaciones-juveniles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/accesorios/guia-de-compra-de-papel-fotografico-para-camaras-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-albumes-de-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-instax-mini/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/errores-al-usar-disparos-con-camara-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-reparacion-basica/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/guia-compra-pelicula-fujifilm-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-fiestas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/guia-compra-papel-kodak-zink-4pass/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/peliculas-y-papel/guia-compra-pelicula-fotos-cuadradas-square/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-regalar-a-tu-pareja/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-eventos-especiales/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-marca-error-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-marca-error-como-solucionarlo/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-fotos-instantaneas-con-ninos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-papel-fotografico-compatibles-con-camaras-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-capturar-momentos-con-camara-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-como-solucionarlo/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-fotos-polaroid/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-decorar-tu-oficina/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-instax-mini/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-fotos-instax-mini/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-que-hacer/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-camaras-fujifilm/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-embellecer-tu-cuarto/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-guia-rapida/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-camaras-kodak-instantaneas/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-albumes-fotos-cuadradas-square/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-solucion-paso-a-paso/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-camara-kodak-instantanea-para-hacer-regalos-personalizados/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-problemas-comunes-y-soluciones/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/errores-al-usar-fotografias-instantaneas-creativas-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-reparacion-basica/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-albumes-de-fotos-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-como-evitarlo/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-recomendaciones-utiles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-habitaciones-juveniles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-trucos-para-arreglarlo/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-no-responde-al-presionar-el-boton-causas-y-soluciones/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-albumes-de-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-como-solucionarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-de-noche/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-fiestas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-exteriores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-interiores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-en-cumpleanos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-marcos-decorativos-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-regalar-a-tu-pareja/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-para-viajes/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-para-viajes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-en-bodas/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-bodas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-eventos-especiales/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-con-poca-luz/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-fotos-instantaneas-con-ninos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-reparacion-basica/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-polaroid-en-navidad/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/accesorios/adhesivos-decorativos-para-fotos-de-camara-instantanea/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-decorar-tu-oficina/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-de-noche/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-en-exteriores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-exteriores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-interiores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-embellecer-tu-cuarto/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-en-cumpleanos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-cumpleanos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-para-viajes/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-para-viajes/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-en-bodas/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-polaroid-en-bodas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-imagenes-de-camara-instantanea-para-hacer-regalos-personalizados/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-pegatinas-para-fotos-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-en-eventos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-con-poca-luz/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-de-noche/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-con-ninos/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-fotos-instantaneas-con-ninos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-como-solucionarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-instax-mini-en-navidad/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-eventos/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-camaras-kodak-instantaneas/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-que-hacer/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-en-interiores/",
+      "expect": 301,
+      "target": "/trucos/como-tomar-instax-mini-en-interiores/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-fotos-cuadradas/",
+      "expect": 301,
+      "target": "/accesorios/pinzas-y-cuerdas-para-colgar-fotos-instantaneas/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "expect": 200,
+      "action": "keep_and_boost"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-habitaciones-juveniles/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-solucion-paso-a-paso/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-problemas-comunes-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-albumes-de-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-cintas-y-pinzas-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-reparacion-basica/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-fujifilm-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-camaras-polaroid/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-fiestas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-instax-mini/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-como-evitarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/",
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-recomendaciones-utiles/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-camaras-kodak-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-regalar-a-tu-pareja/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-fotos-cuadradas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-trucos-para-arreglarlo/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-en-bodas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-viajes-con-camara-instantanea/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-en-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-eventos-especiales/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-causas-y-soluciones/",
+      "expect": 301,
+      "target": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-con-poca-luz/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-proteger-tu-camara/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-con-ninos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-organizar-tus-fotos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/instax-mini-no-imprime-como-solucionarlo/",
+      "expect": 301,
+      "target": "/guias-y-soluciones/instax-mini-no-imprime-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-camara-kodak-instantanea-en-navidad/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-para-llevar-a-eventos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-decorar-tu-oficina/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-fotos-instantaneas-de-noche/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-kits-de-limpieza-compatibles-con-camaras-instantaneas/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/instax-mini-no-imprime-que-hacer/",
+      "expect": 301,
+      "target": "/guias-y-soluciones/instax-mini-no-imprime-soluciones/",
+      "action": "change_url_301"
+    },
+    {
+      "path": "/trucos/trucos-para-fotos-instantaneas-en-exteriores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/trucos/trucos-para-fotos-instantaneas-en-interiores/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-rigidos-para-camaras-polaroid/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-polaroid/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/inspiracion/ideas-creativas-con-papel-fotografico-instantaneo-para-embellecer-tu-cuarto/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/problemas-y-soluciones/instax-mini-no-imprime-guia-rapida/",
+      "expect": 301,
+      "target": "/guias-y-soluciones/instax-mini-no-imprime-soluciones/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-fotos-instantaneas-en-cumpleanos/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-rigidos-para-instax-mini/",
+      "expect": 301,
+      "target": "/accesorios/como-elegir-los-mejores-fundas-para-instax-mini/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/trucos/trucos-para-fotos-instantaneas-para-viajes/",
+      "expect": 410,
+      "action": "delete_prune"
+    },
+    {
+      "path": "/accesorios/como-elegir-los-mejores-estuches-rigidos-para-camaras-instantaneas-fujifilm/",
+      "expect": 301,
+      "target": "/albumes-y-accesorios/mejores-fundas-camaras-fujifilm-instax/",
+      "action": "merge_301"
+    },
+    {
+      "path": "/blog/",
+      "expect": 301,
+      "target": "/",
+      "action": "legacy_category_301"
+    },
+    {
+      "path": "/category/blog/",
+      "expect": 301,
+      "target": "/",
+      "action": "legacy_category_301"
+    },
+    {
+      "path": "/mejores-marcas/",
+      "expect": 301,
+      "target": "/camaras-instax/",
+      "action": "legacy_category_301"
+    },
+    {
+      "path": "/category/mejores-marcas/",
+      "expect": 301,
+      "target": "/camaras-instax/",
+      "action": "legacy_category_301"
+    },
+    {
+      "path": "/resenas/",
+      "expect": 301,
+      "target": "/camaras-polaroid/",
+      "action": "legacy_category_301"
+    },
+    {
+      "path": "/category/resenas/",
+      "expect": 301,
+      "target": "/camaras-polaroid/",
+      "action": "legacy_category_301"
+    }
+  ]
+}

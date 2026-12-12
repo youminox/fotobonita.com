@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "camaras-instax",
+    "name": "Cámaras Instantáneas Instax",
+    "shortName": "Instax",
+    "description": "Análisis técnicos, comparativas reales y guías de uso de toda la gama Fujifilm Instax Mini, Square y Wide (analógicas e híbridas digitales).",
+    "cluster": "camaras-instax",
+    "icon": "camera",
+    "legacyWp": false
+  },
+  {
+    "slug": "camaras-polaroid",
+    "name": "Cámaras Polaroid y Retro",
+    "shortName": "Polaroid",
+    "description": "Comparativas y reseñas de Polaroid Now, Now+, Go, I-2, Kodak Mini Shot, Printomatic y Lomography con foco en óptica, exposición y costo por disparo.",
+    "cluster": "camaras-polaroid",
+    "icon": "aperture",
+    "legacyWp": false
+  },
+  {
+    "slug": "impresoras-portatiles",
+    "name": "Impresoras Fotográficas Portátiles",
+    "shortName": "Impresoras",
+    "description": "Guías de compra y pruebas de impresoras de bolsillo para celular: Instax Link, Canon Selphy CP1500 y QX20, Zoemini, Polaroid Hi-Print, Kodak Dock y Xiaomi.",
+    "cluster": "impresoras-portatiles",
+    "icon": "printer",
+    "legacyWp": false
+  },
+  {
+    "slug": "peliculas-y-papel",
+    "name": "Películas y Papel Fotográfico",
+    "shortName": "Películas",
+    "description": "Compatibilidad exacta de cartuchos, packs ahorro más baratos por foto, medidas en mm y conservación de películas Instax, Polaroid i-Type/600, ZINK y 4PASS.",
+    "cluster": "peliculas-y-papel",
+    "icon": "film",
+    "legacyWp": false
+  },
+  {
+    "slug": "camaras-infantiles-y-eventos",
+    "name": "Cámaras Infantiles y Eventos",
+    "shortName": "Niños y Bodas",
+    "description": "Cámaras instantáneas térmicas sin tinta para niños, packs de cámaras desechables Kodak y Fujifilm para bodas y cómo montar un rincón de firmas inolvidable.",
+    "cluster": "camaras-infantiles-y-eventos",
+    "icon": "sparkles",
+    "legacyWp": false
+  },
+  {
+    "slug": "albumes-y-accesorios",
+    "name": "Álbumes, Fundas y Marcos WiFi",
+    "shortName": "Álbumes y Accesorios",
+    "description": "Álbumes libres de ácido por formato exacto en mm, fundas rígidas, filtros close-up, kits regalo y marcos digitales WiFi para conservar y exhibir tus recuerdos.",
+    "cluster": "albumes-y-accesorios",
+    "icon": "book",
+    "legacyWp": false
+  },
+  {
+    "slug": "guias-y-soluciones",
+    "name": "Guías Técnicas y Solución de Fallos",
+    "shortName": "Guías y Fallos",
+    "description": "Diagnóstico de luces LED parpadeantes, limpieza de rodillos, control de flash, viajes con rayos X en aeropuertos y digitalización de copias instantáneas.",
+    "cluster": "guias-y-soluciones",
+    "icon": "wrench",
+    "legacyWp": false
+  },
+  {
+    "slug": "curiosidades",
+    "name": "Preguntas y Curiosidades Instantáneas",
+    "shortName": "Curiosidades",
+    "description": "Respuestas verificadas sobre capacidad de cartuchos, tiempos de revelado, medidas exactas de fotos instantáneas y dudas clave de fotografía analógica.",
+    "cluster": "guias-y-soluciones",
+    "icon": "help",
+    "legacyWp": true
+  },
+  {
+    "slug": "problemas-y-soluciones",
+    "name": "Problemas y Soluciones Polaroid e Instax",
+    "shortName": "Soluciones",
+    "description": "Guías rápidas de reparación y diagnóstico cuando tu cámara Polaroid o Instax atasca el papel, quema fotos, no carga o no dispara.",
+    "cluster": "guias-y-soluciones",
+    "icon": "wrench",
+    "legacyWp": true
+  },
+  {
+    "slug": "trucos",
+    "name": "Trucos y Técnica de Disparo",
+    "shortName": "Trucos",
+    "description": "Técnicas probadas para fotografiar de noche, en exteriores, interiores, viajes y celebraciones con Instax Mini y Polaroid sin desperdiciar película.",
+    "cluster": "guias-y-soluciones",
+    "icon": "lightbulb",
+    "legacyWp": true
+  },
+  {
+    "slug": "accesorios",
+    "name": "Accesorios y Papel Fotográfico",
+    "shortName": "Accesorios",
+    "description": "Selección curada de papel fotográfico compatible, pinzas, cuerdas decorativas, fundas y complementos esenciales para fotografía instantánea.",
+    "cluster": "albumes-y-accesorios",
+    "icon": "book",
+    "legacyWp": true
+  },
+  {
+    "slug": "inspiracion",
+    "name": "Inspiración y Proyectos Creativos",
+    "shortName": "Inspiración",
+    "description": "Ideas prácticas para diarios visuales, libros de firmas de bodas, decoración de habitaciones y álbumes personalizados con fotografías instantáneas.",
+    "cluster": "camaras-infantiles-y-eventos",
+    "icon": "sparkles",
+    "legacyWp": true
+  }
+]
