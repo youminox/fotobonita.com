@@ -1,0 +1,121 @@
+{
+  "path": "/guias-y-soluciones/error-paralaje-retratos-descentrados-en-instax-mini-evo-y-liplay/",
+  "slug": "error-paralaje-retratos-descentrados-en-instax-mini-evo-y-liplay",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-06",
+  "datePublished": "2027-07-06",
+  "dateModified": "2027-07-06",
+  "title": "Cómo Corregir el Error de Paralaje en Retratos Cercanos en Instax Mini Evo y LiPlay: Solución Paso a Paso",
+  "seoTitle": "Error de Paralaje en Instax Mini Evo y LiPlay: Solución",
+  "metaDescription": "Corrige el paralaje y los retratos descentrados en tu Instax Mini Evo o LiPlay. Ajusta distancia, espejo selfie, visor y pantalla paso a paso.",
+  "primaryKeyword": "error paralaje retratos descentrados instax mini evo liplay",
+  "requiresImage": false,
+  "quickAnswer": "Para corregir el paralaje y los retratos descentrados en Instax Mini Evo y LiPlay, encuadra mediante la pantalla LCD trasera situando el rostro entre 50 y 80 cm. Si empleas el espejo selfie frontal o un visor externo en zapata, compensa sus 20 a 40 mm de desplazamiento y verifica el encuadre digital antes de imprimir.",
+  "keyPoints": [
+    "La pantalla LCD de Instax Mini Evo y LiPlay usa Live View directo del sensor (28 mm f/2.0), evitando el paralaje óptico tradicional.",
+    "El descentrado en primeros planos proviene del espejo selfie frontal (20–25 mm), visores en zapata fría (38–42 mm) y el recorte OLED del 3–5 %.",
+    "Mantén los retratos entre 50 y 80 cm con la retícula activada y compensación flash de -1/3 a 0 EV para fijar el AF sin distorsión.",
+    "La película ISO 800 revela en ~90 s entre 20 °C y 25 °C; no dispares con la batería Li-Ion de 3,7 V bajo el 15 %."
+  ],
+  "comparison": {
+    "columns": [
+      "Modo o cámara",
+      "Desfase físico",
+      "Distancia óptima",
+      "Riesgo de paralaje",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Mini Evo / LiPlay (Pantalla LCD)",
+        "0 mm (Live View TTL)",
+        "50 – 80 cm (mín. 10 cm)",
+        "Muy bajo (solo 3–5 % recorte OLED)",
+        "Activar retícula y dejar 10 % aire superior"
+      ],
+      [
+        "Mini Evo / LiPlay (Espejo selfie)",
+        "20 – 25 mm lateral",
+        "40 – 65 cm",
+        "Medio-Alto bajo 40 cm",
+        "Mirar al objetivo 28 mm, no al espejo"
+      ],
+      [
+        "Mini Evo + Visor en zapata fría",
+        "38 – 42 mm vertical",
+        "Más de 100 cm",
+        "Alto en primeros planos",
+        "Volver a la pantalla LCD por debajo de 1 m"
+      ],
+      [
+        "Instax Mini 12 / 40 / 99 (Analógica)",
+        "35 – 45 mm diagonal",
+        "30 – 50 cm (Modo Close-Up)",
+        "Alto sin corrección óptica",
+        "Activar modo Close-Up o marcas de visor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida con pantalla 3\" y zapata fría"
+    },
+    {
+      "id": "instax-mini-liplay",
+      "role": "Cámara híbrida compacta con control Bluetooth"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Pack de 40 cargas Instax Mini ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Instax Mini Evo y la LiPlay tienen error de paralaje en su pantalla LCD?",
+      "a": "No en el visor digital: la pantalla trasera muestra la imagen real del sensor de 28 mm. El desfase solo aparece al usar el espejo selfie frontal (20–25 mm) o un visor óptico en la zapata."
+    },
+    {
+      "q": "¿Cuál es la distancia mínima recomendable para retratos sin deformación?",
+      "a": "Aunque enfocan desde 10 cm para objetos, en retratos conviene situarse entre 50 y 80 cm. Así evitas la distorsión del gran angular de 28 mm y reduces el desvío angular del espejo selfie."
+    },
+    {
+      "q": "¿Por qué sale recortado el borde superior aunque en pantalla se veía bien?",
+      "a": "Al convertir la captura 4:3 del sensor al cabezal OLED (800 × 600 puntos) sobre el área útil de 62 × 46 mm, se recorta entre un 3 % y un 5 % del perímetro. Deja un 10 % de margen arriba."
+    },
+    {
+      "q": "¿Puedo usar pilas recargables NiMH de 1,2 V en la Mini Evo o LiPlay?",
+      "a": "No, ambos modelos integran una batería interna recargable de ion-litio de 3,7 V. Las pilas AA de 1,5 V o NiMH de 1,2 V solo aplican a modelos analógicos como la Instax Mini 12 o Mini 40."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-salen-retratos-descentrados-y-error-de-paralaje-en-insta",
+      "text": "Por qué salen retratos descentrados y error de paralaje en Instax Mini Evo y LiPlay"
+    },
+    {
+      "id": "como-corregir-el-error-de-paralaje-en-retratos-cercanos-paso-a-p",
+      "text": "Cómo corregir el error de paralaje en retratos cercanos paso a paso"
+    },
+    {
+      "id": "exposicion-voltajes-y-codigos-led-en-primeros-planos",
+      "text": "Exposición, voltajes y códigos LED en primeros planos"
+    },
+    {
+      "id": "temperatura-y-tiempos-de-revelado-de-la-pelicula-iso-800",
+      "text": "Temperatura y tiempos de revelado de la película ISO 800"
+    },
+    {
+      "id": "errores-comunes-al-encuadrar-retratos-de-cerca-y-como-evitarlos",
+      "text": "Errores comunes al encuadrar retratos de cerca y cómo evitarlos"
+    }
+  ],
+  "html": "<h2 id=\"por-que-salen-retratos-descentrados-y-error-de-paralaje-en-insta\">Por qué salen retratos descentrados y error de paralaje en Instax Mini Evo y LiPlay</h2>\n<p>La <strong>Instax Mini Evo</strong> y la <strong>Instax Mini LiPlay</strong> son cámaras híbridas con sensor CMOS de 1/5 de pulgada (2560 × 1920 px), lente equivalente a <strong>28 mm f/2.0</strong> con enfoque mínimo de 10 cm (100 mm) y pantalla trasera TFT LCD (3,0\" en la Evo y 2,7\" en la LiPlay). Al componer por lectura directa del sensor (Live View), eliminan el paralaje óptico clásico de las cámaras analógicas.</p>\n<p>Aun así, los retratos cercanos salen descentrados por tres causas técnicas: el <strong>espejo selfie frontal</strong> está desplazado unos 20–25 mm respecto al eje del objetivo; acoplar un visor óptico en la <strong>zapata fría</strong> de la Mini Evo genera de 38 a 42 mm de paralaje vertical; y la conversión del sensor 4:3 al cabezal OLED (800 × 600 puntos a 318 ppp) sobre la película Instax Mini de 86 × 54 mm (área útil de 62 × 46 mm y borde inferior de ~16 mm) recorta un 3–5 % de los márgenes.</p> <h2 id=\"como-corregir-el-error-de-paralaje-en-retratos-cercanos-paso-a-p\">Cómo corregir el error de paralaje en retratos cercanos paso a paso</h2>\n<h3>1. Mantén la distancia de retrato entre 50 y 80 cm</h3>\n<p>Aunque ambas cámaras enfocan a 10 cm, esa distancia sirve para objetos macro, no para rostros. Con un angular de 28 mm (~75°), disparar a menos de 40 cm distorsiona los rasgos y convierte un desfase físico de 25 mm en un desvío superior a 4°. Situarte entre <strong>50 y 80 cm</strong> reduce ese error geométrico a la mitad dentro del marco de 62 × 46 mm.</p> <h3>2. Activa la retícula en pantalla y compensa el espejo selfie</h3>\n<p>Para retratos estándar, encuadra siempre por la pantalla LCD con la cuadrícula activada y evita el visor de zapata por debajo de 1 metro. En selfies sin pantalla a la vista, mira directo al aro de la lente de 28 mm, desplaza la referencia del rostro unos 20 mm hacia el objetivo respecto al espejo y deja un 10 % de aire sobre la cabeza.</p> <h3>3. Usa el disparo remoto por Bluetooth</h3>\n<p>Tanto la Mini Evo como la LiPlay se enlazan por Bluetooth con su aplicación oficial para disparar a distancia, previsualizar el encuadre y ajustar el recorte antes de imprimir, además de ofrecer temporizador de 2 y 10 segundos. Apoyar la cámara a la altura de los ojos (60–75 cm) evita el giro de muñeca que inclina los retratos a pulso.</p> <h3>4. Revisa la captura digital antes de imprimir en ISO 800</h3>\n<p>Al guardar cada toma en memoria interna o microSD antes de exponer la película, puedes repetir o centrar el plano sin gastar copias.</p>\n<blockquote><p>Ventaja híbrida: puedes probar varios encuadres y gastar un solo cartucho, frente a los disparos cerrados analizados en <a href=\"/curiosidades/cuantas-fotos-se-pueden-sacar-con-una-camara-desechable/\">¿Cuántas Fotos Puedes Tomar con una Cámara Desechable? - Descúbrelo Aquí</a> o en lotes como <a href=\"/peliculas-y-papel/mejores-ofertas-polaroid-i-type-b-n-20-40-60/\">Polaroid i-Type B&amp;N en Packs de 20, 40 y 60 Fotos: Comparativa de Ahorro Real</a>.</p></blockquote> <h2 id=\"exposicion-voltajes-y-codigos-led-en-primeros-planos\">Exposición, voltajes y códigos LED en primeros planos</h2>\n<p>La película Instax Mini tiene sensibilidad nativa <strong>ISO 800</strong>, mientras el sensor gestiona entre <strong>ISO 100 y 1600</strong> con obturación de <strong>1/4 s a 1/8000 s</strong>. Entre 50 y 90 cm en interior, la baja luz retrasa el enfoque automático único y provoca desplazamientos si mueves el brazo antes de confirmar el marco verde. Activa el flash de relleno con compensación de <strong>-1/3 EV a 0 EV</strong> (rango de -2 a +2 EV) para bloquear el foco al instante.</p>\n<p>En alimentación, cámaras analógicas como la Mini 12 o Mini 40 usan dos pilas AA de <strong>1,5 V (3,0 V)</strong> y pierden potencia con recargables NiMH de <strong>1,2 V (2,4 V)</strong>. La Mini Evo y la LiPlay montan batería interna Li-Ion de <strong>3,7 V</strong>, pero caen en rendimiento si las cargas por debajo de 5 V / 1 A o disparas con menos del 15 % de carga. Controla el LED frontal: fijo indica carga, el pulso rápido marca el temporizador y un parpadeo lento con bloqueo exige revisar la guía sobre <a href=\"/guias-y-soluciones/luz-parpadea-lento-y-no-dispara-en-instax-mini-evo-y-liplay/\">Qué Hacer si la Luz Parpadea Lento y el Obturador No Dispara en Instax Mini Evo y LiPlay: Solución Paso a Paso</a>. Para comparar alertas en otros sistemas, consulta <a href=\"/guias-y-soluciones/luz-naranja-parpadea-rapido-en-polaroid-now-y-now-plus/\">Qué Significa el Parpadeo Rápido de Luz Naranja o Roja en Polaroid Now y Now+: Solución Paso a Paso</a>.</p> <h2 id=\"temperatura-y-tiempos-de-revelado-de-la-pelicula-iso-800\">Temperatura y tiempos de revelado de la película ISO 800</h2>\n<p>El cabezal OLED tarda ~12 segundos en la LiPlay y ~16 segundos en la Evo en transferir la toma antes de expulsarla sobre la hoja asimétrica (borde superior de ~8 mm, laterales de ~4 mm e inferior de ~16 mm). Entre <strong>20 °C y 25 °C</strong>, la película revela en unos <strong>90 segundos</strong>. El rango operativo seguro va de <strong>5 °C a 40 °C</strong>: bajo 10 °C, el proceso se alarga a 150–240 segundos con dominantes verdosas que oscurecen los márgenes; sobre 35 °C pierde contraste y funde luces con el borde blanco. Guarda la copia plana en un bolsillo templado sin doblarla ni agitarla.</p> <h2 id=\"errores-comunes-al-encuadrar-retratos-de-cerca-y-como-evitarlos\">Errores comunes al encuadrar retratos de cerca y cómo evitarlos</h2>\n<p>Evita estos cinco fallos habituales en sesiones cercanas:</p>\n<ul>\n<li><strong>Centrar la cara en el espejo selfie:</strong> suma el desfase lateral de 20–25 mm con la distorsión del angular de 28 mm.</li>\n<li><strong>Usar visor óptico en la zapata de la Evo bajo 1 metro:</strong> introduce ~40 mm de paralaje vertical sin marcas de corrección.</li>\n<li><strong>Retratar al límite mínimo de 10 cm:</strong> deforma los rasgos y amplifica cualquier inclinación de la cámara.</li>\n<li><strong>Imprimir sin revisar la pantalla LCD:</strong> desperdicia la ventaja híbrida de repetir tomas en digital antes de exponer película.</li>\n<li><strong>Disparar con batería bajo el 15 % y poca luz:</strong> ralentiza el autoenfoque y descentra el plano tras pulsar el obturador.</li>\n</ul>",
+  "words": 1339,
+  "image": null
+}

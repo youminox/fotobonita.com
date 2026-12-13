@@ -1,0 +1,123 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-hp-sprocket-select/",
+  "slug": "solucion-rayas-y-atascos-hp-sprocket-select",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-26",
+  "datePublished": "2027-06-26",
+  "dateModified": "2027-06-26",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en HP Sprocket Select",
+  "seoTitle": "Limpiar cabezal, rayas y atascos en HP Sprocket Select",
+  "metaDescription": "Aprende a limpiar el cabezal térmico, usar la tarjeta Smart Sheet y solucionar rayas o atascos en tu HP Sprocket Select sin dañar los rodillos.",
+  "primaryKeyword": "solucionar rayas atascos hp sprocket select",
+  "requiresImage": false,
+  "quickAnswer": "Para solucionar rayas o atascos en la HP Sprocket Select, apágala, retira la tapa magnética y extrae el papel sin tirar con fuerza. Limpia el cabezal térmico y los rodillos con alcohol isopropílico, espera dos minutos a que seque y carga diez hojas de 58x87 mm colocando la tarjeta azul Smart Sheet debajo, boca abajo, para recalibrar y limpiar el mecanismo.",
+  "keyPoints": [
+    "La HP Sprocket Select usa papel ZINK exclusivo de 58 × 87 mm (2,3 × 3,4\"), incompatible con el formato 50 × 76 mm (2 × 3\") de la Sprocket estándar.",
+    "Limpia la barra térmica y los rodillos de goma solo con alcohol isopropílico ≥90 % y deja secar 2 minutos antes de recargar.",
+    "Coloca siempre la tarjeta azul Smart Sheet en la base del taco (máx. 10 hojas) con el código de barras boca abajo para calibrar el lote.",
+    "Trabaja entre 15 °C y 32 °C con batería por encima del 15 % (cargador 5 V / 1 A) para evitar bandas cromáticas y cortes térmicos.",
+    "Nunca tires con fuerza de una hoja atascada: usa el ciclo de encendido, tracción paralela suave y el botón Reset de 3 segundos si el LED rojo persiste."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o indicador LED",
+      "Causa técnica probable",
+      "Parámetro o medida clave",
+      "Acción correctiva recomendada"
+    ],
+    "rows": [
+      [
+        "Raya blanca vertical fija en todas las copias",
+        "Grasa o adhesivo adherido a la barra térmica ZINK",
+        "Cabezal 321 × 600 ppp; secado 2 min",
+        "Limpiar barra cerámica con alcohol isopropílico ≥90 % y pasar Smart Sheet nueva"
+      ],
+      [
+        "LED frontal rojo fijo o parpadeante tras cargar papel",
+        "Atasco de hoja, tapa mal cerrada o papel incompatible",
+        "Papel 58 × 87 mm; máx. 10 hojas + 1 tarjeta",
+        "Apagar, retirar tapa magnética, extraer sin tirones y verificar orientación boca abajo"
+      ],
+      [
+        "Bandas horizontales claras o paradas a mitad de foto",
+        "Batería baja o alimentación USB inestable",
+        "Carga Li-ion 5 V / 1 A; umbral mínimo >15 %",
+        "Cargar hasta LED trasero verde (90-100 %) o ámbar medio con cargador regulado"
+      ],
+      [
+        "Tonos pálidos, dominantes frías o corte térmico",
+        "Ambiente fuera del rango térmico ZINK recomendado",
+        "Óptimo 15 °C a 32 °C (límite 5 °C a 40 °C)",
+        "Aclimatar impresora y papel 15 minutos antes de imprimir"
+      ],
+      [
+        "Impresora bloqueada o error de enlace Bluetooth",
+        "Estado congelado del controlador o perfil corrupto",
+        "Reset pinhole 3 s / Fábrica botón 7 s",
+        "Pulsar Reset 3 s; si persiste, Factory Reset 7 s y reemparejar en app HP Sprocket"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK de bolsillo"
+    },
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Alternativa térmica por sublimación"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa película instantánea Instax"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar papel de 2 × 3 pulgadas de la Sprocket normal en la Sprocket Select?",
+      "a": "No. El papel de la HP Sprocket estándar mide 50 × 76 mm (2 × 3 pulgadas), mientras que la HP Sprocket Select requiere papel exclusivo de 58 × 87 mm (2,3 × 3,4 pulgadas). Cargar hojas más pequeñas provoca desalineación en los rodillos, bordes cortados y atascos frecuentes."
+    },
+    {
+      "q": "¿Sirve reutilizar la misma tarjeta Smart Sheet de un paquete anterior?",
+      "a": "No es recomendable. La tarjeta azul Smart Sheet está calibrada específicamente para la densidad térmica del lote de 10 o 20 hojas que viene en esa caja. Usar una tarjeta vieja o dañada puede desajustar el perfil de color o dejar más suciedad en la barra térmica."
+    },
+    {
+      "q": "¿Cómo sé si el cabezal térmico está sucio o definitivamente dañado?",
+      "a": "Si después de dos limpiezas con alcohol isopropílico ≥90 %, imprimir a unos 22 °C con más del 50 % de batería y pasar una Smart Sheet nueva sigue saliendo una línea blanca idéntica en la misma coordenada, hay un microelemento resistivo quemado en el cabezal y el módulo requiere reemplazo."
+    },
+    {
+      "q": "¿Cuántas hojas se pueden cargar a la vez y cuánta batería necesito para evitar rayas?",
+      "a": "Cada paquete de 10 hojas tarda unos 68 segundos por fotografía a 321 × 600 ppp y exige una entrega estable de energía. Conviene evitar imprimir por debajo del 15 % de carga (LED trasero rojo parpadeante) usando un cargador regulado de 5 V / 1 A para que el cabezal no pierda temperatura durante el paso del papel."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-rayas-y-atascos-en-la-hp-sprocket-select",
+      "text": "Por qué aparecen rayas y atascos en la HP Sprocket Select"
+    },
+    {
+      "id": "diagnostico-por-codigos-led-y-temperatura-de-trabajo",
+      "text": "Diagnóstico por códigos LED y temperatura de trabajo"
+    },
+    {
+      "id": "como-limpiar-el-cabezal-termico-y-los-rodillos-paso-a-paso",
+      "text": "Cómo limpiar el cabezal térmico y los rodillos paso a paso"
+    },
+    {
+      "id": "como-desatascar-el-papel-y-reiniciar-la-impresora-sin-danarla",
+      "text": "Cómo desatascar el papel y reiniciar la impresora sin dañarla"
+    },
+    {
+      "id": "errores-comunes-y-cuando-cambiar-de-sistema-de-impresion",
+      "text": "Errores comunes y cuándo cambiar de sistema de impresión"
+    }
+  ],
+  "html": "<p>Cuando aparecen líneas verticales blancas, bandas desvaídas o el papel se frena a medio recorrido, <strong>solucionar rayas atascos hp sprocket select</strong> exige actuar sobre la barra calefactora ZINK y los rodillos de goma. Este modelo portátil no usa tinta líquida ni inyectores: imprime aplicando pulsos de calor sobre microcristales integrados en el propio papel.</p> <p>Cualquier mota de polvo, resto adhesivo o caída de tensión durante los ~68 segundos que dura cada copia a 321 × 600 ppp altera la transferencia térmica. A continuación tienes el protocolo técnico para diagnosticar errores LED, limpiar el cabezal sin rayarlo y liberar atascos sin romper los engranajes.</p> <h2 id=\"por-que-aparecen-rayas-y-atascos-en-la-hp-sprocket-select\">Por qué aparecen rayas y atascos en la HP Sprocket Select</h2> <p>La tecnología ZINK (Zero Ink) activa cristales cian, magenta y amarillo sellados bajo un polímero protector. Frente a la película instantánea tradicional —como Instax de <strong>ISO 800</strong> (revelado en ~90 segundos a 20 °C) o Polaroid i-Type de <strong>ISO 640</strong> (10 a 15 minutos en oscuridad)—, la copia ZINK sale seca al instante, pero cualquier obstáculo en el cabezal queda marcado en toda la longitud de la foto.</p> <ul> <li><strong>Suciedad en la barra térmica:</strong> Grasa dactilar o adhesivo carbonizado bloquean el calor en un punto fijo y crean una línea blanca vertical continua.</li> <li><strong>Rodillos cristalizados:</strong> El polvo reduce la fricción del eje de goma; la hoja patina, entra inclinada y dispara el sensor de atasco.</li> <li><strong>Papel incompatible o exceso de carga:</strong> La Select usa exclusivamente papel de <strong>58 × 87 mm</strong> (2,3 × 3,4 pulgadas), mayor que el formato <strong>50 × 76 mm</strong> (2 × 3 pulgadas) de la Sprocket estándar. Cargar papel más pequeño o superar las 10 hojas provoca doble alimentación.</li>\n</ul> <h2 id=\"diagnostico-por-codigos-led-y-temperatura-de-trabajo\">Diagnóstico por códigos LED y temperatura de trabajo</h2> <h3>Lectura de los LED de estado y carga</h3> <p>El <strong>LED de carga</strong> trasero (con el cable desconectado) marca verde fijo del 90 % al 100 %, ámbar del 16 % al 89 % y rojo parpadeante del 4 % al 15 %. En el frontal, el <strong>LED de estado</strong> permanece blanco fijo en reposo, parpadea al transferir o imprimir y cambia a <strong>rojo fijo o intermitente</strong> por tapa abierta, falta de papel, atasco o batería crítica.</p> <h3>Temperatura operativa y estabilidad de voltaje</h3> <p>El equipo opera entre <strong>5 °C y 40 °C</strong>, con un rango óptimo de <strong>15 °C a 32 °C</strong>. Por debajo de 15 °C los cristales térmicos pierden respuesta y aparecen bandas pálidas, una sensibilidad ambiental equivalente a la analizada en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-polaroid-go-black-frame/\">Cómo Afecta el Frío o Calor al Revelado de Polaroid Go Black Frame</a>. Por encima de 40 °C el cabezal corta la impresión por seguridad.</p> <p>Vigila también la energía: si las cámaras con pilas sufren arrastres lentos al sustituir <strong>AA alcalinas de 1,5 V</strong> por recargables <strong>NiMH de 1,2 V</strong>, la Sprocket Select necesita su batería interna de litio por encima del 15 % y un cargador estable de <strong>5 V / 1 A</strong> por micro-USB para sostener la curva térmica sin bandas horizontales.</p> <h2 id=\"como-limpiar-el-cabezal-termico-y-los-rodillos-paso-a-paso\">Cómo limpiar el cabezal térmico y los rodillos paso a paso</h2> <p>Aplica este mantenimiento cada 30 o 40 copias o en cuanto aparezca una raya fija:</p> <ul> <li><strong>Apaga y abre la bandeja:</strong> Desconecta el cable USB, apaga la impresora y desliza la tapa magnética superior.</li> <li><strong>Retira el papel:</strong> Saca las hojas sujetándolas solo por los cantos laterales.</li> <li><strong>Limpia la barra térmica:</strong> Humedece ligeramente un bastoncillo sin pelusas o paño de microfibra en <strong>alcohol isopropílico (90 % o más)</strong> —jamás agua ni objetos metálicos— y pásalo suavemente por la tira vítreo-cerámica frente a la ranura de salida.</li> <li><strong>Desengrasa los rodillos:</strong> Frota el eje de goma girándolo con el dedo para retirar el polvillo blanco del papel.</li> <li><strong>Seca antes de usar:</strong> Espera <strong>2 minutos</strong> con la tapa abierta hasta la evaporación total del alcohol.</li>\n</ul> <h3>El papel clave de la tarjeta azul Smart Sheet</h3> <p>Cada caja de papel de 58 × 87 mm trae una tarjeta azul con código de barras llamada <strong>Smart Sheet</strong>. Colócala siempre debajo de las hojas (máximo 10 hojas + 1 tarjeta), con el código de barras boca abajo y los logotipos HP hacia el fondo. Al iniciar la primera impresión, la impresora la expulsa para limpiar microresiduos y calibrar el perfil térmico del lote.</p> <h2 id=\"como-desatascar-el-papel-y-reiniciar-la-impresora-sin-danarla\">Cómo desatascar el papel y reiniciar la impresora sin dañarla</h2> <ul> <li><strong>Ciclo de encendido:</strong> Apaga y enciende el equipo; muchas veces el motor expulsa la hoja atascada por sí solo.</li> <li><strong>Extracción paralela:</strong> Si persiste, quita la tapa, saca las hojas libres y tira de la hoja trabada despacio y en línea recta. Tirar con brusquedad parte los piñones plásticos internos.</li> <li><strong>Descarta hojas dañadas:</strong> No reutilices copias arrugadas, húmedas o marcadas por el rodillo.</li> <li><strong>Reinicio de hardware:</strong> Si el LED rojo no se borra, presiona con un clip el botón hundido <strong>Reset</strong> dentro del compartimento durante <strong>3 segundos</strong> hasta que se apague.</li> <li><strong>Restablecimiento de fábrica:</strong> Desenchufa el USB, mantén el botón de encendido <strong>7 segundos</strong> hasta que parpadeen los LED, suelta y pulsa una vez rápido. Después olvida el equipo en Bluetooth y reempareja desde la app.</li>\n</ul> <blockquote>Error común a evitar: nunca reutilices una Smart Sheet de un paquete anterior ni mezcles hojas de distintos lotes; cada emulsión térmica cambia ligeramente y genera dominantes o bandas de color.</blockquote> <h2 id=\"errores-comunes-y-cuando-cambiar-de-sistema-de-impresion\">Errores comunes y cuándo cambiar de sistema de impresión</h2> <p>Antes de culpar al cabezal por una imagen poco nítida, comprueba si el archivo original ya estaba movido repasando estos <a href=\"/trucos/trucos-para-que-tus-fotos-instantaneas-no-salgan-borrosas/\">10 Trucos Infalibles para que tus Fotos Instantáneas No Salgan Borrosas</a>. Una avería térmica siempre dibuja una línea recta idéntica en la misma coordenada milimétrica en copias consecutivas.</p> <p>Si tras dos limpiezas con alcohol isopropílico, batería superior al 50 % a 22 °C y una Smart Sheet nueva la línea blanca persiste, hay resistencias quemadas en el cabezal y conviene valorar tecnologías más estables como la sublimación térmica o la película química. Consulta nuestras guías <a href=\"/impresoras-portatiles/instax-link-wide-vs-polaroid-hi-print-gen-2/\">Instax Link Wide vs Polaroid Hi-Print Gen 2: Comparativa de Calidad de Color y Costo por Copia</a> y <a href=\"/impresoras-portatiles/instax-link-wide-vs-kodak-step-instant/\">Instax Link Wide vs Kodak Step Instant: Comparativa de Calidad de Color y Costo por Copia</a> para elegir reemplazo.</p>",
+  "words": 1521,
+  "image": null
+}

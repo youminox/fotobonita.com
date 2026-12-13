@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/doble-exposicion-y-temporizador-lomo-instant-automat/",
+  "slug": "doble-exposicion-y-temporizador-lomo-instant-automat",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-28",
+  "datePublished": "2027-06-28",
+  "dateModified": "2027-06-28",
+  "title": "Cómo Hacer Doble Exposición y Usar el Temporizador en la Lomo'Instant Automat",
+  "seoTitle": "Doble Exposición y Temporizador Lomo'Instant Automat",
+  "metaDescription": "Aprende a dominar la doble exposición (modo MX), el disparo remoto por infrarrojos y los ajustes de exposición de tu Lomo'Instant Automat paso a paso.",
+  "primaryKeyword": "doble exposicion lomo'instant automat",
+  "requiresImage": false,
+  "quickAnswer": "Para hacer doble exposición en la Lomo'Instant Automat, pulsa el botón MX (su LED se encenderá), realiza dos o más tomas sobre película Instax Mini (ISO 800) y pulsa MX de nuevo para expulsar la foto. Como no incluye temporizador con cuenta regresiva integrado, utiliza su tapa frontal como disparador remoto infrarrojo mediante los botones Instant y Time hasta 5 metros.",
+  "keyPoints": [
+    "Modo MX sin límite fijo de capas: retiene la película Instax Mini (ISO 800, 62 × 46 mm) hasta que desactivas el botón MX para expulsarla.",
+    "Sin temporizador con cuenta atrás integrado: la tapa del objetivo de 60 mm actúa como mando IR (botones INSTANT y TIME) con pila CR1632 de 3 V.",
+    "Alcance remoto de hasta 5 m en interiores y de 1 a 2 m a pleno sol debido a la interferencia infrarroja solar sobre los sensores rC5 y rC6.",
+    "Alimentación estable de 6 V mediante 2 pilas CR2 (3 V), evitando las caídas de tensión típicas de pilas AA (1,5 V) o NiMH (1,2 V) en otras cámaras.",
+    "Compensación recomendada de -1 EV en dobles exposiciones diurnas y revelado de ~90 segundos dentro de un rango térmico de 5 °C a 40 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Función / Modo",
+      "Control físico",
+      "Parámetros técnicos",
+      "Límite o alcance",
+      "Aplicación recomendada"
+    ],
+    "rows": [
+      [
+        "Modo Auto (A)",
+        "Selector de modo en A",
+        "f/8 o f/22; obturador 8 s a 1/250 s; flash automático",
+        "Enfoque 0,6 m / 1–2 m / ∞",
+        "Uso general diario con medición automática"
+      ],
+      [
+        "Doble Exposición (MX)",
+        "Botón trasero MX (LED fijo)",
+        "Mantiene la película fija sin expulsar entre disparos",
+        "Capas ilimitadas; usar -1 EV de día",
+        "Siluetas, retratos con textura y dípticos con Splitzer"
+      ],
+      [
+        "Disparo remoto INSTANT",
+        "Botón rC2 en tapa del objetivo",
+        "Disparo inmediato por IR en modo Auto (pila CR1632)",
+        "Hasta 5 m interior / 1–2 m al sol",
+        "Autorretratos y grupos sin trepidación"
+      ],
+      [
+        "Disparo remoto TIME (Bulb)",
+        "Botón rC3 en tapa (modo Bulb B)",
+        "1ª pulsación abre obturador; 2ª pulsación lo cierra",
+        "Máximo 30 s por toma continua",
+        "Fotografía nocturna, estelas de luz y light painting"
+      ],
+      [
+        "Lente Close-Up (43 mm)",
+        "Rosca frontal de 43 mm",
+        "Reduce la distancia mínima de enfoque de 0,6 m a 10 cm",
+        "Distancia medida = diagonal Instax",
+        "Macro extremo, detalles y flores en doble exposición"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película recomendada (pack 40 fotos)"
+    },
+    {
+      "id": "instax-mini-99",
+      "role": "Alternativa creativa con doble exposición"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Archivo para copias 86 × 54 mm"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Lomo'Instant Automat tiene temporizador de 2 o 10 segundos en el cuerpo?",
+      "a": "No. La Lomo'Instant Automat carece de autodisparador interno con cuenta atrás. En su lugar, la tapa frontal del objetivo funciona como control remoto por infrarrojos con botones Instant (disparo inmediato) y Time (apertura y cierre manual en modo Bulb hasta 30 segundos), operando hasta a 5 metros en interiores y 1 a 2 metros a pleno sol."
+    },
+    {
+      "q": "¿Cuántas exposiciones puedo superponer en modo MX sin velar o quemar la foto?",
+      "a": "El sistema MX no impone un límite electrónico fijo, pero como la película Instax Mini es de ISO 800 y tiene poco margen dinámico, lo ideal en exteriores es combinar 2 o 3 exposiciones como máximo con la compensación en -1 EV y buscando fondos oscuros o siluetas en la primera toma."
+    },
+    {
+      "q": "¿Por qué la cámara no expulsa la fotografía después de apretar el disparador?",
+      "a": "La causa más habitual es haber dejado activado el modo MX (su LED indicador permanece encendido esperando otra toma); vuelve a pulsar MX para expulsar la copia. Si no está en MX y la barra de 10 LEDs parpadea rápido, el cartucho terminó o las dos pilas CR2 de 3 V están agotadas."
+    },
+    {
+      "q": "¿Puedo usar pilas AA recargables o baterías NiMH de 1,2 V en la Lomo'Instant Automat?",
+      "a": "No. A diferencia de cámaras como la Instax Mini 12 que usan dos pilas AA de 1,5 V (o NiMH de 1,2 V), la Lomo'Instant Automat funciona exclusivamente con 2 pilas de litio CR2 de 3 V en el cuerpo (6 V nominales) y 1 pila de botón CR1632 de 3 V en la tapa disparadora."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-hacer-doble-exposicion-paso-a-paso-en-la-lomo-instant-autom",
+      "text": "Cómo hacer doble exposición paso a paso en la Lomo'Instant Automat (Modo MX)"
+    },
+    {
+      "id": "temporizador-en-la-lomo-instant-automat-como-funciona-su-control",
+      "text": "Temporizador en la Lomo'Instant Automat: cómo funciona su control remoto infrarrojo"
+    },
+    {
+      "id": "alimentacion-voltajes-y-significado-de-los-codigos-led",
+      "text": "Alimentación, voltajes y significado de los códigos LED"
+    },
+    {
+      "id": "pelicula-instax-mini-tiempos-de-revelado-y-temperatura",
+      "text": "Película Instax Mini, tiempos de revelado y temperatura"
+    },
+    {
+      "id": "errores-comunes-al-usar-doble-exposicion-y-disparo-remoto",
+      "text": "Errores comunes al usar doble exposición y disparo remoto"
+    }
+  ],
+  "html": "<p>Dominar la <strong>doble exposición en la Lomo'Instant Automat</strong> y su disparador a distancia convierte un cartucho convencional de película Instax Mini en composiciones superpuestas, escenas nocturnas limpias y autorretratos sin trepidación. Este modelo de Lomography combina obturador electrónico automático con control manual de capas (modo MX), compensación de ±1 EV y una tapa frontal que funciona como mando infrarrojo. Si todavía comparas este cuerpo con alternativas híbridas digitales, revisa nuestra comparativa <a href=\"/camaras-polaroid/kodak-mini-shot-2-retro-vs-lomo-instant-automat/\">Kodak Mini Shot 2 Retro vs Lomo'Instant Automat: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"como-hacer-doble-exposicion-paso-a-paso-en-la-lomo-instant-autom\">Cómo hacer doble exposición paso a paso en la Lomo'Instant Automat (Modo MX)</h2>\n<p>El modo de exposición múltiple (<strong>MX</strong>) desacopla el disparo del obturador del motor de expulsión. Mientras en disparo normal los rodillos expulsan la copia al instante, al activar MX el fotograma permanece inmóvil frente al objetivo de <strong>60 mm</strong> (equivalente aprox. a 27-28 mm en 35 mm; 38 mm f/4,5 en la versión Automat Glass) para acumular tantas capas de luz como necesites.</p>\n<ul> <li><strong>Paso 1: Enciende y ajusta la distancia.</strong> Gira el barril del objetivo y selecciona el enfoque por zonas: <strong>0,6 m</strong> para primer plano, <strong>1–2 m</strong> para retrato o <strong>10+ m (infinito)</strong> para paisaje. Con la lente Close-Up roscada en su filtro de <strong>43 mm</strong>, la distancia mínima baja a <strong>10 cm</strong> (la diagonal exacta de una copia Instax Mini sirve como referencia en campo).</li> <li><strong>Paso 2: Pulsa el botón MX.</strong> Situado en la parte trasera, encenderá su LED indicador para retener la lámina dentro de la cámara.</li> <li><strong>Paso 3: Realiza la primera capa subexpuesta.</strong> Dispara sobre una silueta oscura o sombra densa. Como la película Instax Mini es <strong>ISO 800</strong> con latitud ajustada, conviene situar el selector en <strong>-1 EV</strong> y apagar el flash en exteriores.</li> <li><strong>Paso 4: Superpón la segunda toma y expulsa.</strong> Reencuadra texturas, luces o un retrato con flash entre 1 y 2 metros, dispara de nuevo y vuelve a pulsar <strong>MX</strong> para apagar el LED y expulsar la foto combinada.</li>\n</ul>\n<blockquote><strong>Truco con Splitzer:</strong> Enrosca el accesorio Splitzer en la montura de 43 mm para bloquear físicamente la mitad o un cuarto del encuadre en cada disparo y crear dípticos nítidos sin solapamiento indeseado.</blockquote> <h2 id=\"temporizador-en-la-lomo-instant-automat-como-funciona-su-control\">Temporizador en la Lomo'Instant Automat: cómo funciona su control remoto infrarrojo</h2>\n<p>Conviene aclarar un punto clave del diseño: la Lomo'Instant Automat <strong>no incluye temporizador con cuenta regresiva</strong> (ni de 2 ni de 10 segundos) integrado en el cuerpo. En su lugar, Lomography incorporó un transmisor infrarrojo (<strong>rC1</strong>) dentro de la propia tapa del objetivo, alimentado por una pila <strong>CR1632 de 3 V</strong>.</p> <h3>Botón Instant vs. botón Time y alcance real</h3>\n<p>La tapa integra dos pulsadores que apuntan hacia los receptores infrarrojos frontal (<strong>rC5</strong>) y trasero (<strong>rC6</strong>) de la cámara:</p>\n<ul> <li><strong>Botón INSTANT (rC2):</strong> opera en modo automático (<strong>A</strong>), con aberturas de <strong>f/8 o f/22</strong> y velocidades de <strong>8 s a 1/250 s</strong>. Ejecuta un disparo inmediato a distancia sin vibraciones.</li> <li><strong>Botón TIME (rC3):</strong> no genera cuenta atrás, sino que controla el <strong>modo Bulb (B)</strong> a distancia. Una primera pulsación abre el obturador y una segunda lo cierra, con un límite máximo continuo de <strong>30 segundos</strong> por toma. Si necesitas exposiciones más largas para <em>light painting</em>, combina Bulb con MX para acumular ciclos.</li>\n</ul>\n<p>El alcance efectivo alcanza <strong>5 metros</strong> en interiores, pero baja a <strong>1 o 2 metros</strong> bajo sol directo debido a la interferencia infrarroja solar. Para evitar fotos movidas en Bulb o autorretratos, monta siempre la cámara en un trípode mediante su rosca inferior de <strong>1/4\"-20</strong> y consulta nuestra guía <a href=\"/trucos/como-tomar-instax-mini-de-noche/\">Cómo Tomar Fotos con Instax Mini de Noche: Guía Completa para Capturar Momentos Mágicos</a>.</p> <h2 id=\"alimentacion-voltajes-y-significado-de-los-codigos-led\">Alimentación, voltajes y significado de los códigos LED</h2>\n<p>Mientras otras cámaras instantáneas utilizan <strong>2 pilas AA alcalinas de 1,5 V</strong> (3,0 V) o recargables <strong>NiMH de 1,2 V</strong> (2,4 V totales, propensas a ralentizar la carga del flash), la Lomo'Instant Automat trabaja con <strong>2 pilas de litio CR2 de 3 V</strong> (<strong>6 V nominales</strong>). Este voltaje superior mantiene estable el motor de expulsión y la electrónica durante ráfagas largas en MX.</p>\n<ul> <li><strong>Barra de 10 LEDs del contador:</strong> indica las fotos restantes. Un <strong>parpadeo rápido de los 10 LEDs</strong> señala cartucho vacío, puerta mal cerrada o caída de voltaje en las CR2.</li> <li><strong>LED de modo / batería:</strong> luz fija equivale a carga correcta; <strong>parpadeo intermitente</strong> indica que debes cambiar las pilas CR2.</li> <li><strong>LED del botón MX:</strong> encendido fijo confirma que el fotograma sigue retenido esperando otra exposición.</li> <li><strong>LED del flash:</strong> rojo durante la recarga del condensador; verde cuando está listo para disparar.</li>\n</ul> <h2 id=\"pelicula-instax-mini-tiempos-de-revelado-y-temperatura\">Película Instax Mini, tiempos de revelado y temperatura</h2>\n<p>Los cartuchos Fujifilm Instax Mini miden <strong>86 × 54 mm</strong> con un área visible de <strong>62 × 46 mm</strong> e <strong>ISO 800</strong>. Tras expulsarse por los rodillos, la imagen tarda unos <strong>90 segundos</strong> en revelarse por completo dentro de un rango operativo de <strong>5 °C a 40 °C</strong>.</p>\n<p>Por debajo de 10 °C el revelado se vuelve lento y aparecen tonos azulados o verdosos fríos; guarda la foto recién salida en un bolsillo interior para templarla. Por encima de 35 °C evita la luz solar directa durante los dos primeros minutos. Para practicar dobles exposiciones sin disparar el presupuesto, conviene revisar nuestra comparativa <a href=\"/peliculas-y-papel/mejores-ofertas-instax-mini-clasica-20-40-60/\">Instax Mini Clásica en Packs de 20, 40 y 60 Fotos: Comparativa de Ahorro Real</a>.</p> <h2 id=\"errores-comunes-al-usar-doble-exposicion-y-disparo-remoto\">Errores comunes al usar doble exposición y disparo remoto</h2>\n<ul> <li><strong>Pensar que la cámara está atascada:</strong> si no expulsa tras disparar, revisa el LED MX antes de abrir la compuerta trasera y velar el paquete.</li> <li><strong>Sobreexponer al sumar tomas diurnas:</strong> dos disparos a pleno sol en 0 o +1 EV queman el ISO 800; usa <strong>-1 EV</strong> y reserva la primera capa para sombras.</li> <li><strong>Olvidar el anillo de enfoque en autorretratos:</strong> si colocas la cámara a menos de un metro, cambia de 1–2 m a <strong>0,6 m</strong> antes de pulsar el mando.</li> <li><strong>Bloquear la línea de visión IR:</strong> orienta el emisor rC1 directamente hacia los receptores rC5 o rC6 sin obstáculos intermedios.</li>\n</ul>",
+  "words": 1499,
+  "image": null
+}

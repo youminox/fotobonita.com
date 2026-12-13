@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/error-paralaje-retratos-descentrados-en-instax-square-sq1-y-sq40/",
+  "slug": "error-paralaje-retratos-descentrados-en-instax-square-sq1-y-sq40",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-08",
+  "datePublished": "2027-07-08",
+  "dateModified": "2027-07-08",
+  "title": "Cómo Corregir el Error de Paralaje en Retratos Cercanos en Instax Square SQ1 y SQ40: Solución Paso a Paso",
+  "seoTitle": "Corregir Error de Paralaje en Instax Square SQ1 y SQ40",
+  "metaDescription": "Aprende a corregir el error de paralaje en retratos con Instax Square SQ1 y SQ40. Ajusta el encuadre en modo Selfie (0,3-0,5 m) sin cortar cabezas.",
+  "primaryKeyword": "error paralaje retratos descentrados instax square sq1 sq40",
+  "requiresImage": false,
+  "quickAnswer": "Para corregir el error de paralaje en retratos cercanos con Instax Square SQ1 y SQ40 (0,3 m a 0,5 m), activa el modo Selfie girando el objetivo y apunta el círculo del visor ligeramente arriba y a la derecha del rostro. Al carecer de corrección automática, esta compensación alinea el retrato con el eje del objetivo de 65,75 mm y evita cortes.",
+  "keyPoints": [
+    "El visor galileano (0,4×) de SQ1 y SQ40 es fijo y está arriba y a la derecha del objetivo de 65,75 mm, sin corrección automática de paralaje.",
+    "En modo Selfie (0,3 a 0,5 m), apunta el círculo del visor ligeramente arriba y a la derecha del rostro para centrar la copia de 62 × 62 mm.",
+    "Espera a que el LED ámbar deje de parpadear lento (carga de flash ≤ 7,5 s) antes de disparar para evitar mover el encuadre compensado.",
+    "Utiliza siempre 2 pilas de litio CR2 de 3 V frescas; un parpadeo rápido del LED indica baja tensión o atasco en el transporte del cartucho.",
+    "Respeta el rango térmico de +5 °C a +40 °C y deja revelar la emulsión ISO 800 unos 90 segundos sin doblar ni presionar la lámina."
+  ],
+  "comparison": {
+    "columns": [
+      "Distancia de disparo",
+      "Modo del objetivo (65,75 mm)",
+      "Desviación por paralaje",
+      "Ajuste recomendado en visor / espejo",
+      "Flash y exposición (ISO 800)"
+    ],
+    "rows": [
+      [
+        "< 0,3 m (< 300 mm)",
+        "Fuera de rango mínimo",
+        "Extrema y sujeto desenfocado",
+        "Aléjate al menos a 30 cm antes de encuadrar",
+        "Riesgo de sobreexposición por flash cercano"
+      ],
+      [
+        "0,3 m – 0,5 m",
+        "Modo Selfie (2.º clic)",
+        "Alta (desplaza rostro arriba y derecha)",
+        "Apunta el círculo arriba y a la derecha del rostro o usa espejo frontal",
+        "Flash óptimo (0,3–2,2 m); Lv 5,0–15,5"
+      ],
+      [
+        "0,5 m – 1,5 m",
+        "Modo estándar (1.er clic)",
+        "Moderada en planos cortos",
+        "Compensa levemente arriba y a la derecha sobre la frente",
+        "Flash automático (reciclado ≤ 7,5 s)"
+      ],
+      [
+        "> 1,5 m – ∞",
+        "Modo estándar (1.er clic)",
+        "Mínima o despreciable",
+        "Centra el punto objetivo del visor galileano (0,4×)",
+        "Flash efectivo hasta 2,2 m; obturador 1/2–1/400 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq1",
+      "role": "Cámara Square con modo Selfie"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Cámara Square diseño clásico"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Película Instax Square ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué las Instax Square SQ1 y SQ40 cortan la parte superior de la cabeza en retratos cercanos?",
+      "a": "Porque el visor galileano inverso (0,4×) de la SQ1 y SQ40 es fijo y está desplazado por encima y a la derecha del objetivo de 65,75 mm. A menos de 0,5 m, si centras el círculo del visor en la nariz, el objetivo capta el rostro más abajo y a la izquierda, empujando la cabeza hacia el borde superior derecho de la copia de 62 × 62 mm."
+    },
+    {
+      "q": "¿El espejo frontal de la SQ1 y SQ40 también sufre error de paralaje?",
+      "a": "No de la misma forma. El espejo convexo integrado junto al barril del objetivo está diseñado específicamente para autorretratos dentro del rango de 0,3 m a 0,5 m en modo Selfie. Para centrar bien la foto, mantén la cámara paralela a tu rostro y evita inclinar la muñeca hacia abajo o hacia los lados."
+    },
+    {
+      "q": "¿Qué pilas necesito para que el flash no bloquee el disparo tras corregir el encuadre?",
+      "a": "No uses equivalentes de voltaje distinto ni pilas AA: tanto la SQ1 como la SQ40 funcionan exclusivamente con dos pilas de litio CR2 de 3 V. A diferencia de cámaras con pilas AA de 1,5 V (donde las recargables NiMH de 1,2 V causan cargas lentas), mantener CR2 de 3 V frescas garantiza un reciclado de flash de hasta 7,5 segundos y evita bloqueos del disparador."
+    },
+    {
+      "q": "¿Cuánto tarda en revelar una foto Instax Square y cómo afecta la temperatura?",
+      "a": "En condiciones normales (+20 °C a +25 °C) la película Instax Square ISO 800 tarda unos 90 segundos en revelar la imagen completa. El rango operativo de la cámara va de +5 °C a +40 °C; si hace menos de 5 °C, guarda la foto recién expulsada en un bolsillo interior templado sin doblarla para evitar pérdida de contraste."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-salen-descentrados-los-retratos-cercanos-en-instax-squar",
+      "text": "Por qué salen descentrados los retratos cercanos en Instax Square SQ1 y SQ40"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-compensar-el-paralaje-en-modo-selfie-0",
+      "text": "Solución paso a paso para compensar el paralaje en modo Selfie (0,3 a 0,5 m)"
+    },
+    {
+      "id": "alimentacion-codigos-led-y-tiempos-de-flash-claves-para-no-perde",
+      "text": "Alimentación, códigos LED y tiempos de flash: claves para no perder el encuadre"
+    },
+    {
+      "id": "temperatura-tiempo-de-revelado-y-cuidados-tras-el-disparo",
+      "text": "Temperatura, tiempo de revelado y cuidados tras el disparo"
+    },
+    {
+      "id": "errores-comunes-al-corregir-el-paralaje-y-como-evitarlos",
+      "text": "Errores comunes al corregir el paralaje y cómo evitarlos"
+    }
+  ],
+  "html": "<h2 id=\"por-que-salen-descentrados-los-retratos-cercanos-en-instax-squar\">Por qué salen descentrados los retratos cercanos en Instax Square SQ1 y SQ40</h2>\n<p>Si tus retratos a corta distancia con la Fujifilm Instax Square SQ1 o la SQ40 aparecen desplazados hacia la esquina superior derecha del marco cuadrado o con la frente recortada, no se trata de un fallo de calibración de tu unidad. Es una consecuencia física directa del <strong>error de paralaje</strong> propio de las cámaras analógicas con visor óptico independiente.</p>\n<p>Tanto la SQ1 (130,7 × 118,6 × 57,5 mm) como la SQ40 (134,2 × 120,2 × 60,5 mm y 453 g sin pilas ni cartucho) comparten exactamente el mismo bloque óptico: un objetivo Fujinon de <strong>65,75 mm</strong> (2 elementos en 2 grupos, apertura f/12,6) y un visor galileano inverso de <strong>0,4×</strong> con punto objetivo central. A diferencia de modelos como la Instax Mini 12 —cuyo visor de 0,37× incorpora un mecanismo corrector de paralaje al activar el modo Close-Up—, las Square SQ1 y SQ40 mantienen el eje del visor fijo por encima y a la derecha del objetivo.</p>\n<p>A partir de 1,5 metros la separación entre ambos ejes apenas se percibe en la copia cuadrada de <strong>62 × 62 mm</strong> (sobre lámina total de 86 × 72 mm, sensibilidad ISO 800). Sin embargo, al trabajar entre <strong>0,3 m y 0,5 m</strong> (300 a 500 mm), el ángulo de convergencia se vuelve crítico: si centras el círculo del visor en la nariz del modelo, el objetivo —ubicado más abajo y a la izquierda desde la perspectiva del fotógrafo— captura una porción más baja y desplazada hacia la izquierda del sujeto, empujando su cabeza contra el borde superior derecho de la fotografía.</p> <h2 id=\"solucion-paso-a-paso-para-compensar-el-paralaje-en-modo-selfie-0\">Solución paso a paso para compensar el paralaje en modo Selfie (0,3 a 0,5 m)</h2>\n<p>Para clavar el centrado en retratos cercanos sin desperdiciar película cuadrada ISO 800, aplica esta secuencia antes de pulsar el disparador.</p>\n<h3>1. Selecciona el tramo óptico exacto mediante el anillo del objetivo</h3>\n<ul>\n<li><strong>Modo estándar (0,5 m a infinito):</strong> gira el barril hasta el primer clic de encendido. Úsalo para retratos de medio cuerpo o planos abiertos situados a más de 500 mm.</li>\n<li><strong>Modo Selfie y primer plano (0,3 m a 0,5 m):</strong> gira el anillo un segundo paso hasta alinear la marca Selfie. Este ajuste extiende ligeramente el grupo óptico de 65,75 mm para enfocar entre 30 y 50 cm.</li>\n</ul>\n<h3>2. Aplica el desplazamiento compensatorio en el visor galileano</h3>\n<p>Una vez activado el modo Selfie a 35–45 cm del rostro, no coloques el punto objetivo del visor sobre el entrecejo o la nariz. Desplaza el encuadre de modo que el círculo central del visor apunte <strong>ligeramente por encima y a la derecha</strong> del centro real que quieres conservar (aproximadamente hacia la parte superior derecha de la frente o la sien derecha del sujeto). Al situar la referencia del visor en ese punto, trasladas el centro geométrico de la cara justo frente al eje óptico real del objetivo.</p>\n<h3>3. Usa el espejo frontal solo para autorretratos y controla la horizontalidad</h3>\n<p>El pequeño espejo integrado junto al objetivo en la SQ1 y la SQ40 está calibrado exclusivamente para el rango de <strong>0,3 m a 0,5 m</strong>. Comprueba que la cámara quede paralela al rostro (sin inclinar el cuerpo hacia atrás) y sostén el aparato con ambas manos, evitando apoyarte únicamente en el agarre derecho para no provocar rotaciones involuntarias del horizonte cuadrado.</p> <h2 id=\"alimentacion-codigos-led-y-tiempos-de-flash-claves-para-no-perde\">Alimentación, códigos LED y tiempos de flash: claves para no perder el encuadre</h2>\n<p>Un porcentaje alto de retratos descentrados ocurre porque el usuario corrige bien la puntería, pulsa el botón y, al no dispararse al instante, mueve la cámara pensando que el obturador falló. El obturador electrónico programado (de <strong>1/2 s a 1/400 s</strong>, controlado por exposición automática entre <strong>Lv 5,0 y Lv 15,5 a ISO 800</strong>) permanece bloqueado mientras el condensador del flash automático se recarga.</p>\n<p>Comprueba siempre el indicador LED ámbar junto al visor antes de encuadrar definitivamente:</p>\n<ul>\n<li><strong>Parpadeo lento:</strong> el flash de ajuste constante (alcance efectivo de 0,3 m a 2,2 m) está cargando; tarda hasta <strong>7,5 segundos</strong> (entre 3 y 10 s según el estado de las pilas) y bloquea el disparo.</li>\n<li><strong>Luz fija encendida:</strong> condensador cargado y cámara lista para disparar sin retraso.</li>\n<li><strong>Parpadeo rápido:</strong> alerta de fallo de tensión o atasco de película. No fuerces el cartucho; revisa si la batería cayó por debajo del umbral operativo.</li>\n</ul>\n<p>En cuanto a energía, tanto la SQ1 como la SQ40 utilizan <strong>2 pilas de litio CR2 de 3 V</strong> (autonomía cercana a 30 paquetes de 10 fotos). A diferencia de modelos instantáneos con pilas <strong>AA alcalinas de 1,5 V</strong> —donde montar recargables <strong>NiMH de 1,2 V</strong> reduce la tensión nominal y provoca cargas de flash lentas o bloqueos—, en las Square debes emplear siempre CR2 de litio de 3 V frescas y en parejas nuevas. Si el LED parpadea rápido tras cambiarlas o el motor se detiene, consulta nuestra guía de <a href=\"/problemas-y-soluciones/mi-camara-instax-no-responde-guia-de-soluciones/\">Soluciones Efectivas: Qué Hacer Cuando tu Cámara Instax No Responde</a>.</p> <h2 id=\"temperatura-tiempo-de-revelado-y-cuidados-tras-el-disparo\">Temperatura, tiempo de revelado y cuidados tras el disparo</h2>\n<p>Incluso con un encuadre impecable, la estabilidad térmica condiciona la nitidez aparente y el equilibrio cromático del retrato cercano. El rango operativo certificado para la SQ1 y la SQ40 es de <strong>+5 °C a +40 °C</strong>, con un tiempo de revelado completo cercano a los <strong>90 segundos</strong> a temperatura ambiente (20–25 °C).</p>\n<blockquote>Si disparas por debajo de +5 °C, guarda la fotografía recién expulsada en un bolsillo interior templado inmediatamente después de salir por la ranura superior. El frío ralentiza la difusión química de los tintes, alarga el revelado varios minutos y reduce el contraste del rostro.</blockquote>\n<p>Por el contrario, por encima de 35–40 °C la emulsión reacciona más rápido y tiende a tonos cálidos en pieles muy iluminadas por el flash a 0,3–0,4 m. Nunca presiones, dobles ni sacudas la lámina mientras los reactivos húmedos migran por el área de 62 × 62 mm. Si notas artefactos químicos en copias o buscas diferenciar errores de cámara analógica frente a problemas de impresión híbrida, revisa <a href=\"/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-impresoras-instax-link-y-zink/\">Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Impresoras Instax Link y ZINK: Solución Paso a Paso</a>. Cuando la copia haya secado por completo, puedes integrarla en álbumes cuadrados o recortar soportes decorativos con herramientas de precisión como las analizadas en <a href=\"/guias-y-soluciones/mejores-cortadoras-y-troqueladoras-scrapbook-instantaneo/\">Mejores Cortadoras y Troqueladoras para Álbumes de Fotos Instantáneas</a>.</p> <h2 id=\"errores-comunes-al-corregir-el-paralaje-y-como-evitarlos\">Errores comunes al corregir el paralaje y cómo evitarlos</h2>\n<ul>\n<li><strong>Acercarse a menos de 0,3 m (300 mm):</strong> aunque compensaras el paralaje al milímetro, el objetivo de 65,75 mm no enfoca por debajo de 30 cm y el retrato saldrá borroso y sobreexpuesto por el flash.</li>\n<li><strong>Confundir la compensación con inclinar la cámara:</strong> girar la muñeca hacia abajo o hacia la izquierda cambia la perspectiva del rostro; debes desplazar el punto de mira ligeramente arriba y a la derecha manteniendo la cámara nivelada.</li>\n<li><strong>Obstruir los sensores AE o la ventana del flash:</strong> al sujetar la SQ1 o SQ40 en modo Selfie con la mano izquierda, los dedos suelen invadir los dos sensores frontales de exposición junto al objetivo, engañando al fotómetro y quemando o subexponiendo la piel.</li>\n</ul>",
+  "words": 1670,
+  "image": null
+}

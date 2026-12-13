@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-liene-4x6-photo-printer/",
+  "slug": "como-conectar-movil-liene-4x6-photo-printer",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-04",
+  "datePublished": "2027-07-04",
+  "dateModified": "2027-07-04",
+  "title": "Cómo Conectar la Liene 4x6 Photo Printer a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Liene 4x6 Photo Printer a iPhone y Android",
+  "metaDescription": "Conecta tu Liene 4x6 Photo Printer a iPhone y Android paso a paso por WiFi 2,4 GHz. Aprende por qué no usa Bluetooth, códigos LED y solución de errores.",
+  "primaryKeyword": "conectar liene 4x6 photo printer iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Liene 4x6 Photo Printer no usa Bluetooth para imprimir: crea su propio hotspot WiFi de 2,4 GHz. Enciéndela con su adaptador de 24 V, conéctate desde iPhone o Android a la red «Liene Photo Printer» con la contraseña predeterminada 12345678, acepta mantener la red sin internet y lanza la copia desde la app Liene Photo.",
+  "keyPoints": [
+    "La Liene 4x6 (M100 y M200) no imprime por Bluetooth: crea su propio hotspot Wi-Fi de 2,4 GHz para enviar copias a 300 × 300 dpi sin compresión ni cortes.",
+    "La contraseña de red predeterminada es 12345678 (SSID «Liene Photo Printer [xxxx]») y admite hasta 5 dispositivos en simultáneo.",
+    "En iPhone es obligatorio autorizar el permiso de Red local; en Android debes activar Ubicación (GPS) y desactivar el cambio automático a datos móviles.",
+    "Exige alimentación de 24 V CC (el puerto USB-C trasero es solo para PC/Mac) y operar entre 10 °C y 35 °C con al menos 15 cm libres en la parte posterior.",
+    "El botón de encendido permite restablecer la clave Wi-Fi (3 pulsaciones rápidas) o ejecutar un reinicio de fábrica (6 pulsaciones rápidas)."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Estado",
+      "Especificación Liene 4x6 (M100 / M200)",
+      "Configuración en iPhone (iOS)",
+      "Configuración en Android"
+    ],
+    "rows": [
+      [
+        "Protocolo inalámbrico principal",
+        "Hotspot Wi-Fi directo 2,4 GHz (sin Bluetooth de datos)",
+        "Conectar a Liene Photo Printer [xxxx] con clave 12345678",
+        "Conectar al SSID local y activar Ubicación (GPS)"
+      ],
+      [
+        "Aviso «Sin conexión a internet»",
+        "Normal en modo Hotspot directo (máx. 5 dispositivos)",
+        "Pulsar «Usar sin internet» y conceder permiso Red local",
+        "Pulsar «Mantener conexión» y desactivar Asistente Wi-Fi"
+      ],
+      [
+        "Router doméstico compatible",
+        "Solo redes Wi-Fi 2,4 GHz (no detecta 5 GHz ni portales)",
+        "Configurar desde ajustes de la app Liene Photo",
+        "Configurar desde la app manteniendo GPS activo"
+      ],
+      [
+        "Puerto USB-C trasero",
+        "Transferencia de datos Windows / macOS (no carga)",
+        "No compatible para impresión directa por cable",
+        "No compatible con impresión OTG desde smartphone"
+      ],
+      [
+        "Alimentación y temperatura óptima",
+        "Adaptador 24 V CC / 1,6 A; rango 10–35 °C (óptimo 20–25 °C)",
+        "Impresión 47–60 s en formato 101,6 × 152,4 mm (300 dpi)",
+        "Dejar 15 cm libres detrás para las 4 pasadas de papel"
+      ],
+      [
+        "Códigos LED Wi-Fi y reinicio",
+        "Naranja fijo: espera | Azul fijo: conectado | 3x botón: clave; 6x: fábrica",
+        "Si el LED fallo parpadea naranja, leer aviso en app Liene Photo",
+        "Si cae la conexión, olvidar red y reingresar 12345678"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Referencia 4x6 Wi-Fi Direct"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Alternativa 4x6 por Bluetooth"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Sublimación portátil Wi-Fi"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué no aparece la Liene 4x6 Photo Printer en el Bluetooth de mi iPhone o Android?",
+      "a": "Porque los modelos Liene 4x6 (M100 DHP513 y M200 DHP512) no utilizan Bluetooth para transferir imágenes. Generan un hotspot Wi-Fi propio en 2,4 GHz capaz de enviar archivos a 300 × 300 dpi con 256 niveles por canal sin compresión agresiva ni microcortes. Debes buscarla en los ajustes Wi-Fi, no en Bluetooth."
+    },
+    {
+      "q": "¿Cuál es la contraseña Wi-Fi predeterminada de la Liene 4x6 y cómo se restablece?",
+      "a": "La clave Wi-Fi de fábrica es 12345678 para la red «Liene Photo Printer [xxxx]». Si la cambiaste y no la recuerdas, con la impresora encendida en estado de espera o error, pulsa el botón de encendido 3 veces rápido para restaurarla. Para un restablecimiento completo de fábrica, púlsalo 6 veces seguidas hasta que todos los LED parpadeen 2 segundos."
+    },
+    {
+      "q": "¿Puedo imprimir sin internet o usar el Wi-Fi de casa al mismo tiempo?",
+      "a": "Sí. En modo hotspot directo imprimes sin internet aceptando «Usar sin internet» (iOS) o «Mantener conexión» (Android). Si prefieres conservar tu conexión a internet mientras imprimes, abre los ajustes dentro de la app Liene Photo y vincula la impresora a tu router Wi-Fi doméstico de 2,4 GHz."
+    },
+    {
+      "q": "¿Puedo alimentar la Liene 4x6 con un cargador USB-C de móvil o power bank?",
+      "a": "No. Aunque incluye un puerto USB-C en la parte trasera, sirve únicamente para conectar la impresora a un ordenador Windows o macOS por cable. El cabezal térmico exige exactamente 24 V CC (1,6 A) mediante su adaptador de corriente incluido; un cargador USB-C de teléfono de 5 V o 9 V no logra encenderla."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-liene-4x6-usa-wi-fi-direct-y-no-bluetooth",
+      "text": "¿Por qué la Liene 4x6 usa Wi-Fi Direct y no Bluetooth?"
+    },
+    {
+      "id": "preparacion-electrica-termica-y-carga-de-consumibles",
+      "text": "Preparación eléctrica, térmica y carga de consumibles"
+    },
+    {
+      "id": "como-conectar-la-liene-4x6-photo-printer-a-iphone-ios",
+      "text": "Cómo conectar la Liene 4x6 Photo Printer a iPhone (iOS)"
+    },
+    {
+      "id": "como-conectar-la-liene-4x6-photo-printer-a-android",
+      "text": "Cómo conectar la Liene 4x6 Photo Printer a Android"
+    },
+    {
+      "id": "codigos-led-reinicios-fisicos-y-errores-frecuentes",
+      "text": "Códigos LED, reinicios físicos y errores frecuentes"
+    }
+  ],
+  "html": "<p>Si intentas <strong>conectar la Liene 4x6 Photo Printer a iPhone y Android</strong> y no aparece en la lista Bluetooth de tu teléfono, no hay ninguna avería. Los modelos <strong>Liene Amber M100 (DHP513)</strong> y <strong>M200 Battery Edition (DHP512)</strong> prescinden del emparejamiento Bluetooth para transferir fotografías y trabajan mediante <strong>Wi-Fi de 2,4 GHz</strong>.</p> <p>Comprender cómo negocian iOS y Android con el punto de acceso interno de la impresora evita los bloqueos de red, los cortes a mitad de copia y los fallos de detección en la app.</p> <h2 id=\"por-que-la-liene-4x6-usa-wi-fi-direct-y-no-bluetooth\">¿Por qué la Liene 4x6 usa Wi-Fi Direct y no Bluetooth?</h2> <p>Las impresoras de bolsillo con papel térmico ZINK o película instantánea transfieren archivos ligeros por Bluetooth clásico o BLE. En cambio, la Liene 4x6 emplea <strong>sublimación térmica (D2T2)</strong> a <strong>300 × 300 dpi</strong> con 256 niveles por canal de color sobre hojas de <strong>101,6 × 152,4 mm (4 × 6 pulgadas)</strong>. Enviar mapas de bits sin compresión agresiva por Bluetooth ralentizaría cada trabajo y multiplicaría los microcortes.</p> <p>Por ello, el equipo genera su propio <strong>Hotspot Wi-Fi en 2,4 GHz</strong> —con soporte para hasta <strong>5 dispositivos simultáneos</strong>— y también permite enlazarse a un router doméstico. Si comparas equipos de bolsillo por Bluetooth frente al formato postal por Wi-Fi, consulta <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-liene-4x6-photo-printer/\">Instax Mini Link 2 vs Liene 4x6 Photo Printer: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <blockquote><strong>Dato clave:</strong> El puerto USB-C trasero de la Liene 4x6 es exclusivo para conexión de datos en Windows o macOS; no alimenta la impresora ni admite impresión OTG desde móviles.</blockquote> <h2 id=\"preparacion-electrica-termica-y-carga-de-consumibles\">Preparación eléctrica, térmica y carga de consumibles</h2> <p>Antes de emparejar el teléfono, verifica tres condiciones físicas que suelen provocar errores durante la primera sincronización:</p> <ul>\n<li><strong>Alimentación de 24 V CC:</strong> La M100 funciona exclusivamente con su adaptador de <strong>24 V / 1,6 A</strong>. La M200 añade batería interna para unas 40 copias, pero también carga a 24 V. A diferencia de cámaras analógicas donde mezclar pilas AA alcalinas de 1,5 V con NiMH de 1,2 V produce caídas de par en el motor, un cargador USB-C móvil de 5 V o 9 V aquí ni siquiera encenderá la unidad.</li>\n<li><strong>Rango térmico y humedad:</strong> Opera entre <strong>10 °C y 35 °C</strong>, con óptimo entre <strong>20 °C y 25 °C</strong> y 40 %–60 % de humedad relativa. Por debajo de 10 °C aparecen bandas de color y fallos de arrastre.</li>\n<li><strong>Bandeja y cartucho:</strong> Carga hasta <strong>20 hojas de 100 × 148 mm</strong> (área útil entre las pestañas precortadas) con la cara brillante <strong>hacia arriba</strong> sin tocar la superficie, acopla la bandeja magnética frontal e inserta el cartucho de cinta hasta oír el clic.</li>\n</ul> <h2 id=\"como-conectar-la-liene-4x6-photo-printer-a-iphone-ios\">Cómo conectar la Liene 4x6 Photo Printer a iPhone (iOS)</h2> <p>En iOS dispones de dos métodos fiables: la app oficial para editar e interpretar avisos, o la impresión directa desde el carrete nativo.</p> <h3>Conexión paso a paso con la app Liene Photo</h3> <ul>\n<li><strong>Paso 1:</strong> Enciende la impresora manteniendo el botón superior hasta ver el LED de encendido en <strong>blanco fijo</strong> y el de Wi-Fi en <strong>naranja fijo</strong>.</li>\n<li><strong>Paso 2:</strong> Descarga <strong>Liene Photo</strong> en la App Store y acepta los permisos de <strong>Red local</strong> y <strong>Fotos</strong>. Si deniegas Red local, iOS bloqueará la impresora aunque estés unido a su Wi-Fi.</li>\n<li><strong>Paso 3:</strong> Abre Ajustes y entra en Wi-Fi, elige <strong>Liene Photo Printer [xxxx]</strong> e introduce la contraseña predeterminada <strong>12345678</strong>.</li>\n<li><strong>Paso 4:</strong> Cuando iOS avise de que la red no tiene internet, pulsa <strong>Usar sin internet</strong>. El LED Wi-Fi cambiará a <strong>azul fijo</strong>.</li>\n<li><strong>Paso 5:</strong> Vuelve a Liene Photo, selecciona una foto (idealmente en sRGB desde 1200 × 1800 px), ajusta el encuadre y pulsa Imprimir. Cada copia completa las cuatro pasadas (amarillo, magenta, cian y laminado protector) en <strong>47 a 60 segundos</strong>.</li>\n</ul> <h3>Impresión directa desde Fotos de Apple</h3> <p>Una vez enlazado al hotspot de la impresora, abre la app Fotos de iOS, pulsa <strong>Compartir y luego Imprimir</strong> y selecciona la Liene. Ahorra pasos en tiradas rápidas, aunque prescindes de plantillas de carné y diagnóstico detallado.</p> <h2 id=\"como-conectar-la-liene-4x6-photo-printer-a-android\">Cómo conectar la Liene 4x6 Photo Printer a Android</h2> <p>Android integra asistentes de conectividad que desconectan las redes sin salida a internet si no ajustas dos opciones concretas.</p> <ul>\n<li><strong>Paso 1:</strong> Activa <strong>Wi-Fi</strong> y <strong>Ubicación (GPS)</strong> antes de abrir Liene Photo; Android exige permisos de ubicación para leer el SSID local.</li>\n<li><strong>Paso 2:</strong> En Ajustes de Wi-Fi, conéctate a <strong>Liene Photo Printer [xxxx]</strong> con la clave <strong>12345678</strong>.</li>\n<li><strong>Paso 3:</strong> Toca la notificación de red sin acceso a internet y selecciona <strong>Mantener conexión</strong>.</li>\n<li><strong>Paso 4:</strong> Desactiva temporalmente <strong>Cambiar a datos móviles automáticamente</strong> o <strong>Asistente Wi-Fi</strong> (presente en Samsung One UI, Xiaomi HyperOS y Pixel) para que el móvil no corte el envío a mitad de impresión.</li>\n</ul> <h3>Alternativa: vincularla a tu router Wi-Fi de 2,4 GHz</h3> <p>Desde los ajustes de dispositivo dentro de Liene Photo puedes asociar la impresora a tu router doméstico. Comprueba que la red seleccionada opere en <strong>2,4 GHz</strong>, ya que el chip interno no detecta bandas de 5 GHz ni portales cautivos.</p> <h2 id=\"codigos-led-reinicios-fisicos-y-errores-frecuentes\">Códigos LED, reinicios físicos y errores frecuentes</h2> <p>El chasis de 205 × 125 × 67 mm comunica su estado mediante tres indicadores luminosos y dos atajos en el botón de encendido:</p> <ul>\n<li><strong>LED Wi-Fi naranja parpadeante:</strong> Punto de acceso iniciándose (espera 10–15 segundos).</li>\n<li><strong>LED Wi-Fi naranja fijo:</strong> Hotspot operativo sin clientes conectados.</li>\n<li><strong>LED Wi-Fi azul fijo:</strong> Al menos un móvil u ordenador conectado (máximo 5 a la vez).</li>\n<li><strong>LED de fallo naranja parpadeante:</strong> Bandeja vacía, atasco, puerta lateral abierta o cartucho agotado; abre Liene Photo para leer el mensaje exacto.</li>\n<li><strong>Atajos del botón de encendido:</strong> Pulsa <strong>3 veces rápido</strong> (en espera o error) para restablecer la clave Wi-Fi a <strong>12345678</strong>; pulsa <strong>6 veces rápido</strong> para restaurar valores de fábrica (todos los LED parpadean 2 segundos).</li>\n</ul> <p>Deja al menos <strong>15 cm libres detrás de la impresora</strong>: la hoja entra y sale cuatro veces del chasis durante el ciclo térmico y cualquier roce con la pared provoca atascos o desalineación de color. Para comparar este sistema de cartucho cerrado con otras impresoras portátiles Wi-Fi, revisa <a href=\"/impresoras-portatiles/papel-y-cartucho-compatible-canon-selphy-qx20/\">Qué Papel y Cartucho Exacto Usa la Canon SELPHY QX20 (y Costo por Copia)</a>. Además, frente a emulsiones químicas que siguen revelando tras salir —como detallamos en <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-polaroid-i-type-color-frames/\">Fidelidad de Color, Contraste y Acabado de Polaroid i-Type Color Frames en Exteriores e Interiores</a>—, la copia laminada de Liene sale seca, impermeable y protegida contra huellas al instante.</p>",
+  "words": 1582,
+  "image": null
+}

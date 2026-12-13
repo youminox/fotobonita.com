@@ -1,0 +1,135 @@
+{
+  "path": "/peliculas-y-papel/medidas-y-compatibilidad-papel-zink-xiaomi/",
+  "slug": "medidas-y-compatibilidad-papel-zink-xiaomi",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-20",
+  "datePublished": "2027-07-20",
+  "dateModified": "2027-07-20",
+  "title": "Medidas Exactas en mm y Cámaras Compatibles con Papel ZINK Xiaomi",
+  "seoTitle": "Papel ZINK Xiaomi: Medidas en mm y Cámaras Compatibles",
+  "metaDescription": "Medidas exactas (50 × 76 mm) del papel ZINK Xiaomi, cámaras e impresoras compatibles, hoja naranja de calibración, códigos LED y comparativa técnica.",
+  "primaryKeyword": "medidas compatibilidad papel zink xiaomi",
+  "requiresImage": false,
+  "quickAnswer": "El papel ZINK oficial de Xiaomi mide exactamente 50 × 76 mm (2 × 3 pulgadas) con dorso adhesivo y trabaja a 313 ppp mediante cristales térmicos sin tinta. Es compatible con las impresoras Xiaomi Mi Portable y 1S, y comparte medida física con cámaras como Kodak Printomatic o impresoras Canon Zoemini 2, aunque exige respetar la tarjeta de calibración naranja.",
+  "keyPoints": [
+    "Dimensiones reales de 50 × 76 mm (2 × 3 pulgadas), dorso autoadhesivo y resolución térmica de 313 ppp en 45 segundos por copia.",
+    "Compatible con Xiaomi Mi Portable Photo Printer y 1S; incompatible con Xiaomi Portable Photo Printer Pro (sublimación de tinta).",
+    "Comparte medida exacta con Kodak Printomatic, Polaroid Snap, Canon Zoemini 2 y HP Sprocket, pero Xiaomi exige Smart Sheet naranja con código boca abajo.",
+    "Rango térmico óptimo de 15 °C a 35 °C y batería Li-Po de 7,4 V / 500 mAh: imprime siempre por encima del 20 % para evitar bandas horizontales."
+  ],
+  "comparison": {
+    "columns": [
+      "Dispositivo / Formato",
+      "Tecnología",
+      "Medidas en mm",
+      "Tarjeta de calibración",
+      "Compatibilidad con papel ZINK Xiaomi"
+    ],
+    "rows": [
+      [
+        "Xiaomi Mi Portable / Pocket 1S",
+        "ZINK térmica (313 ppp)",
+        "50 × 76 mm (2 × 3\")",
+        "Smart Sheet naranja (código abajo)",
+        "Compatible nativa (máx. 10 hojas)"
+      ],
+      [
+        "Xiaomi Portable Photo Printer Pro",
+        "Sublimación térmica con cinta",
+        "50 × 76 mm (2 × 3\")",
+        "Cartucho propietario con cinta CMY",
+        "Incompatible (requiere papel de sublimación Pro)"
+      ],
+      [
+        "Kodak Printomatic / Smile / Polaroid Snap",
+        "ZINK térmica (cámara instantánea)",
+        "50 × 76 mm (2 × 3\")",
+        "Smart Sheet azul de Kodak/Polaroid",
+        "Compatible físicamente usando tarjeta azul de la cámara"
+      ],
+      [
+        "Canon Zoemini 2 / HP Sprocket 2×3",
+        "ZINK térmica (impresora portátil)",
+        "50 × 76 mm (2 × 3\")",
+        "Smart Sheet azul de Canon/HP",
+        "Compatible físicamente emparejando con tarjeta azul nativa"
+      ],
+      [
+        "Fujifilm Instax Mini (película química)",
+        "Haluros de plata ISO 800",
+        "54 × 86 mm (imagen 46 × 62 mm)",
+        "No usa tarjeta (cartucho rígido de 10 fotos)",
+        "Incompatible por grosor, química y dimensiones"
+      ],
+      [
+        "Canon SELPHY QX20 / Polaroid Hi-Print",
+        "Sublimación térmica con laminado",
+        "54 × 85 mm / 54 × 86 mm",
+        "Cartucho integrado con lámina ink-ribbon",
+        "Incompatible física y químicamente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Impresora ZINK oficial"
+    },
+    {
+      "id": "kodak-printomatic",
+      "role": "Cámara ZINK 50 × 76 mm"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK 2×3\""
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuáles son las medidas exactas en milímetros del papel ZINK Xiaomi?",
+      "a": "Mide exactamente 50 × 76 mm (estándar nominal de 2 × 3 pulgadas) con proporción 2:3, impresión sin bordes predeterminados y reverso pelable autoadhesivo. A diferencia de Instax Mini (54 × 86 mm), aprovecha prácticamente toda la superficie como imagen útil."
+    },
+    {
+      "q": "¿Sirve el papel ZINK Xiaomi en cámaras Kodak Printomatic o impresoras HP y Canon?",
+      "a": "Físicamente sí entra en las bandejas de HP Sprocket 2×3, Canon Zoemini 2, Kodak Printomatic o Polaroid Snap porque todos comparten la medida de 50 × 76 mm. Sin embargo, para que el lector óptico no dé error LED, cada impresora exige la tarjeta de calibración (naranja en Xiaomi, azul en HP/Canon/Kodak) correspondiente a su firmware."
+    },
+    {
+      "q": "¿El papel ZINK Xiaomi es compatible con la Xiaomi Portable Photo Printer Pro?",
+      "a": "No. Aunque imprime fotografías del mismo tamaño (50 × 76 mm), la Xiaomi Portable Photo Printer Pro utiliza tecnología de sublimación térmica con cartucho de tinta y lámina protectora, por lo que no acepta hojas ZINK sin tinta."
+    },
+    {
+      "q": "¿Qué significa el LED naranja parpadeante y cómo solucionarlo?",
+      "a": "Un parpadeo naranja continuo indica error de alimentación o calibración: revisa que no haya más de 10 hojas, coloca la tarjeta naranja oficial al fondo con el código de barras hacia abajo, cierra la tapa hasta oír el clic y, si persiste, pulsa 6 veces seguidas el botón de encendido para restablecer el equipo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "medidas-exactas-del-papel-zink-xiaomi-y-arquitectura-de-capas",
+      "text": "Medidas exactas del papel ZINK Xiaomi y arquitectura de capas"
+    },
+    {
+      "id": "camaras-instantaneas-e-impresoras-compatibles-con-papel-zink-50-",
+      "text": "Cámaras instantáneas e impresoras compatibles con papel ZINK 50 × 76 mm"
+    },
+    {
+      "id": "la-tarjeta-de-calibracion-naranja-smart-sheet-y-la-compatibilida",
+      "text": "La tarjeta de calibración naranja (Smart Sheet) y la compatibilidad cruzada"
+    },
+    {
+      "id": "codigos-led-alimentacion-electrica-y-diagnostico-tecnico-de-fall",
+      "text": "Códigos LED, alimentación eléctrica y diagnóstico técnico de fallos"
+    },
+    {
+      "id": "conservacion-del-papel-viajes-y-optimizacion-previa-del-archivo",
+      "text": "Conservación del papel, viajes y optimización previa del archivo"
+    }
+  ],
+  "html": "<h2 id=\"medidas-exactas-del-papel-zink-xiaomi-y-arquitectura-de-capas\">Medidas exactas del papel ZINK Xiaomi y arquitectura de capas</h2>\n<p>El papel oficial para la impresora portátil de Xiaomi responde al formato <strong>2 × 3 pulgadas</strong>, con unas dimensiones métricas exactas de <strong>50 × 76 mm</strong> y proporción 2:3. A diferencia de la película química con marco, cada lámina imprime a sangre sin bordes blancos predeterminados e incorpora reverso autoadhesivo pelable.</p>\n<p>Su sistema <strong>ZINK (Zero Ink)</strong> prescinde de cartuchos y cintas. Bajo un recubrimiento polimérico brillante resistente al agua y al rasgado, el sustrato alberga tres capas de cristales de tinte leuco incoloros (cian, magenta y amarillo). El cabezal térmico aplica pulsos calibrados a <strong>313 × 400 ppp</strong> (313 × 512 ppp en la versión 1S) para fijar el color en una sola pasada de unos <strong>45 segundos</strong>, sin tiempo de revelado posterior.</p>\n<p>Frente a formatos químicos, resulta más compacto que Fujifilm Instax Mini de <strong>54 × 86 mm</strong> (imagen útil de 46 × 62 mm, ISO 800 y 90 segundos de revelado a 22 °C). Si evalúas ambos sistemas por coste y tamaño, consulta la <a href=\"/peliculas-y-papel/guia-compra-pelicula-instax-mini/\">Guía de Compra de Papel Fotográfico para Instax Mini: Todo lo que Necesitas Saber</a>.</p> <h2 id=\"camaras-instantaneas-e-impresoras-compatibles-con-papel-zink-50-\">Cámaras instantáneas e impresoras compatibles con papel ZINK 50 × 76 mm</h2>\n<p>La medida de 50 × 76 mm sigue la especificación estándar de Zink Holdings, creando compatibilidad física entre marcas, aunque existen trampas importantes dentro del propio catálogo de Xiaomi.</p> <h3>Modelos Xiaomi compatibles y confusiones frecuentes</h3>\n<ul>\n<li><strong>Xiaomi Mi Portable Photo Printer (TEJ4018GL):</strong> compatible con papel ZINK 50 × 76 mm y tarjeta naranja.</li>\n<li><strong>Xiaomi Pocket Photo Printer 1S:</strong> admite los mismos paquetes ZINK de 50 × 76 mm en cargas de hasta 10 hojas.</li>\n<li><strong>Xiaomi Portable Photo Printer Pro (incompatible):</strong> pese a imprimir en 50 × 76 mm, usa <strong>sublimación térmica con cartucho de tinta</strong>, no papel ZINK.</li>\n<li><strong>Xiaomi Instant Photo Printer 1S (incompatible):</strong> impresora de sobremesa por sublimación para copias de 6 pulgadas (100 × 148 mm).</li>\n</ul> <h3>Cámaras e impresoras de otras marcas compatibles</h3>\n<p>Las cámaras instantáneas digitales ZINK de 2 × 3 pulgadas aceptan físicamente hojas de 50 × 76 mm: destacan <strong>Kodak Printomatic</strong>, <strong>Kodak Smile</strong> y la familia <strong>Polaroid Snap, Snap Touch y Mint</strong>. En impresoras de bolsillo comparten idéntica bandeja <strong>Canon Zoemini y Zoemini 2</strong>, <strong>HP Sprocket 2×3</strong>, <strong>Kodak Step</strong> y <strong>Polaroid Zip</strong>.</p>\n<p>Quedan excluidas impresoras de sublimación como Polaroid Hi-Print (54 × 86 mm) o Canon SELPHY QX20, ligadas a cartuchos propietarios.</p> <h2 id=\"la-tarjeta-de-calibracion-naranja-smart-sheet-y-la-compatibilida\">La tarjeta de calibración naranja (Smart Sheet) y la compatibilidad cruzada</h2>\n<p>Aunque una hoja de HP, Canon o Kodak mide exactamente 50 × 76 mm, el filtro clave está en la <strong>tarjeta inteligente de calibración</strong> incluida en cada bolsa de 10 unidades.</p>\n<p>Xiaomi utiliza una <strong>Smart Sheet naranja</strong>, mientras HP Sprocket, Canon Zoemini 2 y Polaroid emplean una tarjeta azul. En Xiaomi, la tarjeta naranja debe ir siempre en el <strong>fondo de la pila con el código de barras boca abajo</strong>, y las 10 hojas encima con la cara brillante hacia arriba. Al iniciar el paquete, la impresora expulsa esa tarjeta para limpiar el cabezal y ajustar la curva térmica.</p>\n<blockquote>Si cargas papel HP o Canon con su tarjeta azul en una impresora Xiaomi, el sensor óptico rechazará el código de barras y bloqueará la impresión con error LED naranja.</blockquote>\n<p>Usa recambios originales Xiaomi con su tarjeta naranja emparejada para mantener tonos de piel neutros. En caso de usar papel genérico 50 × 76 mm, reutilizar una tarjeta naranja oficial permite pasar el lector, aunque pueden surgir ligeras desviaciones hacia el magenta por diferencias del recubrimiento térmico.</p> <h2 id=\"codigos-led-alimentacion-electrica-y-diagnostico-tecnico-de-fall\">Códigos LED, alimentación eléctrica y diagnóstico técnico de fallos</h2>\n<p>Sin pantalla integrada, los dos testigos LED frontales permiten diagnosticar cualquier incidencia en segundos.</p> <h3>Lectura exacta de los indicadores luminosos Xiaomi</h3>\n<ul>\n<li><strong>LED de estado blanco fijo:</strong> encendida y lista para imprimir.</li>\n<li><strong>LED de estado blanco parpadeante:</strong> imprimiendo o actualizando firmware.</li>\n<li><strong>LED de estado naranja parpadeante:</strong> fallo de alimentación, más de 10 hojas cargadas, tapa mal cerrada, atasco o Smart Sheet incompatible.</li>\n<li><strong>LED Bluetooth:</strong> naranja fijo (esperando enlace), azul parpadeante (emparejando) y azul fijo (conectada a Xiaomi Home).</li>\n</ul> <h3>Voltajes, temperaturas de trabajo y reinicio de hardware</h3>\n<p>La impresora monta una batería Li-Po de <strong>7,4 V y 500 mAh</strong> (~20 copias por carga). A diferencia de cámaras analógicas con pilas AA —donde elegir alcalinas de <strong>1,5 V</strong> frente a NiMH de <strong>1,2 V</strong> cambia la velocidad de carga del flash según su resistencia interna—, en equipos ZINK como Kodak Printomatic o la impresora Xiaomi bajar del <strong>20 % de batería</strong> (por debajo de ~6,6 V) reduce el par del motor de arrastre y provoca bandas horizontales.</p>\n<p>El rango operativo recomendado es de <strong>15 °C a 35 °C</strong>. Por debajo de 15 °C los tintes cian y amarillo pierden respuesta térmica y salen apagados; sobre 35 °C aparece riesgo de sobrecalentamiento y velado en altas luces.</p>\n<p>Si el testigo naranja no desaparece tras revisar el límite de 10 hojas, pulsa <strong>6 veces seguidas el botón de encendido</strong> para restaurar ajustes de fábrica o presiona con un alfiler el microbotón de <strong>reset</strong> junto a la ranura bajo la tapa.</p> <h2 id=\"conservacion-del-papel-viajes-y-optimizacion-previa-del-archivo\">Conservación del papel, viajes y optimización previa del archivo</h2>\n<p>Almacena los sobres sellados entre <strong>0 °C y 25 °C</strong> con humedad moderada (30–60 %). Evita dejar el paquete abierto en ambientes húmedos o dentro del coche en verano para prevenir curvaturas y atascos en los rodillos.</p>\n<p>En vuelos comerciales, el papel ZINK carece de haluros de plata sensibles a radiación ionizante, aunque conviene evitar cambios térmicos extremos; amplía precauciones en <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-papel-zink-2x3-hp-sprocket/\">Cómo Proteger Papel ZINK 2x3 HP Sprocket de los Escáneres de Rayos X y CT en Aeropuertos</a>.</p>\n<p>Antes de imprimir desde Xiaomi Home, recorta en proporción <strong>2:3</strong> (mínimo 1200 × 1800 px para aprovechar los 313 ppp) y sube un 10 % el contraste. Para mejorar capturas nocturnas o alternar con fotografía química en interiores, aplica las pautas de <a href=\"/trucos/como-tomar-polaroid-con-poca-luz/\">Cómo Tomar Polaroid con Poca Luz: Guía Definitiva para Capturar Fotos Perfectas</a>.</p> <h3>Errores comunes al usar papel ZINK Xiaomi</h3>\n<ul>\n<li>Cargar 11 o 12 hojas superando el máximo de 10 láminas más 1 tarjeta naranja.</li>\n<li>Tirar manualmente de la tarjeta o la foto antes de completar los 45 segundos del ciclo.</li>\n<li>Cerrar la tapa sin escuchar el clic del sensor magnético.</li>\n<li>Enviar fotos 16:9 sin recorte previo 2:3, perdiendo encuadre lateral.</li>\n</ul>",
+  "words": 1525,
+  "image": null
+}

@@ -1,0 +1,121 @@
+{
+  "path": "/guias-y-soluciones/fotos-sin-revelar-en-las-esquinas-en-instax-mini-evo-y-liplay/",
+  "slug": "fotos-sin-revelar-en-las-esquinas-en-instax-mini-evo-y-liplay",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-03",
+  "datePublished": "2027-08-03",
+  "dateModified": "2027-08-03",
+  "title": "Por Qué las Esquinas Salen Sin Revelar (Químico Seco o Caducado) en Instax Mini Evo y LiPlay: Solución Paso a Paso",
+  "seoTitle": "Esquinas sin revelar en Instax Mini Evo y LiPlay: solución",
+  "metaDescription": "¿Tus fotos salen con esquinas sin revelar en Instax Mini Evo o LiPlay? Aprende a detectar químico caducado, limpiar rodillos y evitar fallos.",
+  "primaryKeyword": "fotos sin revelar en las esquinas instax mini evo liplay",
+  "requiresImage": false,
+  "quickAnswer": "Las esquinas sin revelar en Instax Mini Evo y LiPlay aparecen cuando la pasta química del cartucho ISO 800 está seca o caducada, los rodillos acumulan restos endurecidos o la batería de 3,7 V pierde fuerza al expulsar. Usa película fresca entre 5 °C y 40 °C, limpia los rodillos con agua destilada y carga al 100 % a 5 V.",
+  "keyPoints": [
+    "La pasta química viaja desde el borde inferior de 16 mm hasta cubrir el área de 46 × 62 mm (ISO 800); si se seca o caduca, las esquinas superiores fallan primero.",
+    "El par de eyección depende de la batería de litio de 3,7 V: carga a 5 V / 1 A (con la Mini LiPlay apagada) para evitar parpadeos de error y caída de par motor.",
+    "En cámaras analógicas AA, usar pilas NiMH de 1,2 V frente a alcalinas de 1,5 V frena el arrastre; en Evo y LiPlay el equivalente es una celda degradada bajo carga.",
+    "Limpia los dos rodillos paralelos solo con agua destilada tras llegar el contador a 0, girando el engranaje lateral para eliminar restos endurecidos.",
+    "Respeta el rango térmico de +5 °C a +40 °C durante el revelado de 90 segundos y no agites ni dobles la copia durante los 5–10 minutos de estabilización."
+  ],
+  "comparison": {
+    "columns": [
+      "Causa raíz",
+      "Síntoma en la copia (46 × 62 mm)",
+      "Dato técnico / LED",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Químico seco o caducado",
+        "Arcos marrones en ambas esquinas superiores",
+        "Película ISO 800 fuera de fecha o expuesta >35 °C",
+        "Sustituir por cartucho fresco conservado entre 10 °C y 20 °C"
+      ],
+      [
+        "Rodillos con residuos o sucios",
+        "Fallo repetitivo en una sola esquina o banda vertical",
+        "Separación desigual en el ancho de 54 mm",
+        "Limpiar ambos rodillos con agua destilada al llegar a 0"
+      ],
+      [
+        "Batería baja o carga inestable",
+        "Expulsión lenta (12–16 s) y corte prematuro del gel",
+        "Li-ion 3,7 V baja; LED parpadeando al cargar a 5 V",
+        "Cargar 3–6 h con adaptador 5 V / 1 A; Reset 5–10 s en LiPlay"
+      ],
+      [
+        "Frío extremo al imprimir",
+        "Pasta densa, tono lavado y bordes sin cubrir",
+        "Temperatura ambiente <5 °C; revelado >3 min",
+        "Templar cámara y película a 20–25 °C antes de imprimir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida principal"
+    },
+    {
+      "id": "instax-mini-liplay",
+      "role": "Cámara híbrida compacta"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película fresca ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo rescatar una foto Instax Mini que ya salió con las esquinas marrones o sin revelar?",
+      "a": "No. Una vez que la lámina sale de los rodillos y pasan los primeros 90 segundos, la bolsa inferior de 16 mm ya está vacía y el reactivo que alcanzó la zona central ha comenzado a oxidarse. Reabrir o volver a pasar la foto por la cámara no libera más químico y puede atascar el mecanismo."
+    },
+    {
+      "q": "¿Por qué parpadea el LED frontal cuando cargo mi Instax Mini LiPlay o Mini Evo?",
+      "a": "En la Mini LiPlay suele indicar que intentas cargarla encendida o conectada a un puerto USB con corriente inestable; apágala y usa un cargador de pared de 5 V / 1 A. En la Mini Evo, el parpadeo rápido señala fallo de voltaje o temperatura de batería fuera del rango de +5 °C a +40 °C."
+    },
+    {
+      "q": "¿Se pueden limpiar los rodillos de la Instax Mini Evo o LiPlay con alcohol isopropílico?",
+      "a": "No es recomendable si el rodillo incorpora recubrimiento polimérico o goma de tracción, ya que el alcohol reseca el material y reduce el agarre sobre la lámina de 54 × 86 mm. Usa únicamente un bastoncillo sin pelusa humedecido ligeramente en agua destilada."
+    },
+    {
+      "q": "¿Afecta el tipo de pila al revelado en las cámaras híbridas como en las analógicas?",
+      "a": "Las Instax Mini Evo y LiPlay no usan pilas AA, sino una batería interna de iones de litio de 3,7 V, por lo que no sufren el clásico bajón de pilas AA NiMH de 1,2 V frente a alcalinas de 1,5 V. Sin embargo, una batería de litio muy descargada o envejecida sí reduce la velocidad del motor al expulsar."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-esquinas-sin-revelar-en-instax-mini-evo-y-lipla",
+      "text": "Por qué aparecen esquinas sin revelar en Instax Mini Evo y LiPlay"
+    },
+    {
+      "id": "quimico-seco-o-caducado-senales-en-el-cartucho-y-en-la-copia",
+      "text": "Químico seco o caducado: señales en el cartucho y en la copia"
+    },
+    {
+      "id": "voltajes-bateria-y-codigos-led-en-evo-y-liplay",
+      "text": "Voltajes, batería y códigos LED en Evo y LiPlay"
+    },
+    {
+      "id": "solucion-paso-a-paso-limpieza-de-rodillos-y-ajuste",
+      "text": "Solución paso a paso: limpieza de rodillos y ajuste"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-y-errores-comunes",
+      "text": "Tiempos de revelado, temperatura y errores comunes"
+    },
+    {
+      "id": "cuando-ir-al-servicio-tecnico-y-checklist-preventivo",
+      "text": "Cuándo ir al servicio técnico y checklist preventivo"
+    }
+  ],
+  "html": "<h2 id=\"por-que-aparecen-esquinas-sin-revelar-en-instax-mini-evo-y-lipla\">Por qué aparecen esquinas sin revelar en Instax Mini Evo y LiPlay</h2>\n<p>Cuando una copia de Fujifilm Instax Mini Evo o Mini LiPlay muestra triángulos marrones u oscuros en la parte superior, estás ante un fallo en el reparto del reactivo revelador. Estas cámaras híbridas exponen primero la imagen sobre película <strong>ISO 800</strong> mediante un cabezal interno y luego pasan la lámina de <strong>54 × 86 mm</strong> entre dos rodillos calibrados.</p>\n<p>La geometría del formato explica el problema: el área activa mide <strong>46 × 62 mm</strong>, con márgenes laterales de <strong>4 mm</strong>, un borde superior de <strong>8 mm</strong> y una banda inferior de <strong>16 mm</strong> donde viaja sellada la bolsa de pasta alcalina. Durante los <strong>12 a 16 segundos</strong> de impresión y salida, los rodillos rompen esa bolsa y empujan el gel hacia arriba. Si el compuesto perdió fluidez o falta presión mecánica, el centro queda cubierto, pero las esquinas superiores permanecen secas. Aunque la arquitectura química difiere de los formatos clásicos descritos en <a href=\"/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-polaroid-600-vintage/\">Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Polaroid 600 Vintage: Solución Paso a Paso</a>, la causa física es idéntica: un reactivo incapaz de cubrir toda la emulsión.</p> <h2 id=\"quimico-seco-o-caducado-senales-en-el-cartucho-y-en-la-copia\">Químico seco o caducado: señales en el cartucho y en la copia</h2>\n<p>En la mayoría de los casos, el origen de las fotos sin revelar en las esquinas en Instax Mini Evo y LiPlay está en el cartucho y no en la cámara. Un paquete Instax Mini conserva sus propiedades entre 18 y 24 meses si se respeta su cadena térmica.</p> <h3>Temperatura de conservación y shock térmico</h3>\n<p>Superar los <strong>35 °C a 40 °C</strong> en escaparates, mochilas al sol o guanteras espesa el disolvente de la pasta de forma irreversible; bajar de <strong>0 °C</strong> cristaliza la emulsión. Conserva las cajas cerradas entre <strong>10 °C y 20 °C</strong>. Si refrigeras película (nunca la congeles), atempérala 2 horas antes de abrir el aluminio para evitar condensación.</p> <h3>Diagnóstico visual según la forma del defecto</h3>\n<ul>\n<li><strong>Arcos marrones en ambas esquinas superiores:</strong> pasta seca o caducada que se frena entre 4 mm y 12 mm antes de alcanzar el margen superior de 8 mm.</li>\n<li><strong>Fallo repetitivo en una sola esquina:</strong> residuo endurecido en un extremo del rodillo o fatiga en un resorte lateral.</li>\n<li><strong>Tonos verdosos y textura grumosa:</strong> oxidación avanzada de los tintes de la emulsión ISO 800.</li>\n</ul>\n<p>Todas las variantes comparten idénticas medidas de 54 × 86 mm, como detallamos en <a href=\"/peliculas-y-papel/instax-mini-clasica-vs-instax-mini-contact-sheet/\">Instax Mini Clásica vs Instax Mini Contact Sheet: Diferencias en Color, Medidas y Costo por Foto</a>. Para evitar aplastamientos y calor en ruta, transporta los paquetes en fundas rígidas como las de <a href=\"/guias-y-soluciones/mejores-mochilas-pequenas-para-camara-instantanea-y-cartuchos/\">Mejores Bolsos Bandolera para Cámara Instantánea y 4 Cartuchos Extra</a>.</p> <h2 id=\"voltajes-bateria-y-codigos-led-en-evo-y-liplay\">Voltajes, batería y códigos LED en Evo y LiPlay</h2>\n<p>Los rodillos exigen un par motor constante para reventar la bolsa de 16 mm y mantener una velocidad uniforme de salida. En cámaras Instax analógicas con pilas AA, usar recargables <strong>NiMH de 1,2 V</strong> en lugar de <strong>alcalinas de 1,5 V</strong> reduce la tensión del bloque de 3,0 V a 2,4 V (o de 6,0 V a 4,8 V en modelos de cuatro pilas), ralentizando el arrastre y dejando esquinas sin cubrir.</p>\n<p>Las híbridas Mini Evo y Mini LiPlay integran batería interna de <strong>iones de litio de 3,7 V</strong> (carga USB a <strong>5 V / 1 A</strong>), pero sufren el mismo efecto si la celda cae por debajo de ~3,4 V bajo carga o recibe alimentación inestable:</p>\n<ul>\n<li><strong>Instax Mini Evo:</strong> el LED frontal queda fijo al cargar y parpadea lento con el temporizador de 3 s. Un <strong>parpadeo rápido conectado a corriente</strong> indica fallo de voltaje o carga fuera del rango de <strong>+5 °C a +40 °C</strong>; en pantalla aparece un icono rojo de batería si la carga no basta para expulsar con fuerza.</li>\n<li><strong>Instax Mini LiPlay:</strong> debe estar <strong>apagada para cargar</strong>. Si el LED frontal parpadea durante la carga, el puerto USB entrega corriente insuficiente (evita puertos de PC y usa cargador de pared de <strong>5 V / 1 A</strong>). Ante bloqueos o parpadeos erráticos, presiona el botón lateral de <strong>Reset</strong> durante <strong>5 a 10 segundos</strong> con un alfiler.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-limpieza-de-rodillos-y-ajuste\">Solución paso a paso: limpieza de rodillos y ajuste</h2>\n<p>Si el fallo se repite con un cartucho en fecha, ejecuta esta secuencia técnica:</p>\n<ul>\n<li><strong>Paso 1 — Agota el cartucho o trabaja a oscuras:</strong> espera a que el contador llegue a <strong>0</strong> antes de abrir la tapa. Si hay un atasco activo, abre la puerta trasera solo en un cuarto totalmente a oscuras para no velar la emulsión ISO 800.</li>\n<li><strong>Paso 2 — Revisa los dos rodillos paralelos:</strong> ilumina la ranura de salida y busca costras blancas o marrones de pasta seca procedentes de fugas anteriores.</li>\n<li><strong>Paso 3 — Limpia con agua destilada:</strong> humedece apenas un bastoncillo sin pelusa con <strong>agua destilada</strong> (nunca alcohol ni acetona sobre rodillos con recubrimiento plástico o goma) y gira suavemente el engranaje lateral para limpiar los 360° a lo largo de los 54 mm.</li>\n<li><strong>Paso 4 — Carga completa y reinicio:</strong> carga la cámara apagada a <strong>5 V / 1 A</strong> durante 3 o 4 horas (hasta 6 horas si la LiPlay estuvo descargada meses) y aplica el reinicio de 5–10 segundos si hubo errores de cola.</li>\n<li><strong>Paso 5 — Prueba con película fresca:</strong> carga un paquete nuevo atemperado a 20–25 °C alineando las marcas amarillas sin presionar la ventana trasera.</li>\n</ul> <h2 id=\"tiempos-de-revelado-temperatura-y-errores-comunes\">Tiempos de revelado, temperatura y errores comunes</h2>\n<p>El químico Instax funciona únicamente entre <strong>+5 °C y +40 °C</strong>. Entre 20 °C y 25 °C la imagen asoma a los <strong>15–30 segundos</strong>, alcanza el revelado estándar en <strong>90 segundos</strong> y estabiliza sus densidades entre los <strong>5 y 10 minutos</strong>. Por debajo de 10 °C el gel se espesa, el revelado supera los 3 minutos y las esquinas fallan si no mantienes la cámara templada bajo el abrigo.</p>\n<ul>\n<li><strong>Agitar o doblar la foto recién salida:</strong> fractura las capas internas y aparta el reactivo de las esquinas.</li>\n<li><strong>Apretar el cartucho al insertarlo:</strong> revienta parcialmente la bolsa inferior de 16 mm y ensucia los rodillos.</li>\n<li><strong>Tirar de una copia atascada con el motor activo:</strong> desajusta los engranajes y agrava la holgura lateral.</li>\n</ul> <h2 id=\"cuando-ir-al-servicio-tecnico-y-checklist-preventivo\">Cuándo ir al servicio técnico y checklist preventivo</h2>\n<p>Si tras limpiar rodillos, completar la carga a 5 V y probar dos lotes frescos distintos a 22 °C sigue fallando exactamente la misma esquina derecha o izquierda, existe fatiga en el resorte o desviación del eje. En ese caso, el conjunto mecánico requiere ajuste en servicio técnico autorizado.</p>\n<blockquote><strong>Checklist preventivo:</strong> verifica la caducidad antes de cargar, almacena la película entre 10 °C y 20 °C, carga siempre a 5 V / 1 A con la LiPlay apagada e inspecciona los rodillos cada cinco cartuchos.</blockquote>",
+  "words": 1589,
+  "image": null
+}

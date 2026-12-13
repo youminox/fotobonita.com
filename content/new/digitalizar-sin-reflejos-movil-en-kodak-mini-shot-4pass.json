@@ -1,0 +1,121 @@
+{
+  "path": "/guias-y-soluciones/digitalizar-sin-reflejos-movil-en-kodak-mini-shot-4pass/",
+  "slug": "digitalizar-sin-reflejos-movil-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-09",
+  "datePublished": "2027-08-09",
+  "dateModified": "2027-08-09",
+  "title": "Cómo Digitalizar Fotos Instantáneas sin Reflejos con el Celular en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Digitalizar Fotos Kodak Mini Shot 4PASS sin Reflejos",
+  "metaDescription": "Aprende a digitalizar sin reflejos con el móvil tus fotos Kodak Mini Shot 4PASS: ajustes ISO, luz a 45° y trucos exactos para evitar brillos.",
+  "primaryKeyword": "digitalizar sin reflejos movil kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Para digitalizar sin reflejos con el móvil tus fotos de Kodak Mini Shot 4PASS, apaga el flash, apoya la copia sobre cartulina negra mate y usa dos luces difusas de 5500K a 45°. Dispara con el teleobjetivo 2× a 300 mm en modo Pro (ISO 50-100, obturación 1/125 s y EV -0,3) usando temporizador de 2 segundos.",
+  "keyPoints": [
+    "La cuarta pasada de laminado transparente 4PASS protege contra huellas, pero actúa como un espejo frente a luces a 0° o el flash del celular.",
+    "Ilumina con dos paneles LED de 5000K-5600K a 45° (o ventana lateral a 90°) sobre cartulina negra mate para anular brillos especulares y facilitar el recorte.",
+    "Usa pilas NiMH de 1,2 V en focos AA auxiliares para evitar caídas de voltaje y parpadeo PWM, y espera 15 segundos tras los 50-60 s de impresión térmica.",
+    "Configura el móvil en modo Pro con teleobjetivo 2× a 250-350 mm, ISO 50-100, 1/125 s, -0,3 EV, balance de blancos fijo y pantalla negra antirreflejo."
+  ],
+  "comparison": {
+    "columns": [
+      "Método de digitalización",
+      "Geometría e iluminación",
+      "Ajustes móviles (ISO / EV / Lente)",
+      "Control de reflejos 4PASS",
+      "Fidelidad y resolución final"
+    ],
+    "rows": [
+      [
+        "Doble LED 5500K a 45° + cartulina negra",
+        "Dos focos difusos a 400 mm y 45° (CRI ≥ 90)",
+        "Tele 2× (300 mm), ISO 50-100, 1/125 s, -0,3 EV, RAW",
+        "Eliminación total de brillo especular y sombras",
+        "Máxima (12-48 MP), blanco neutro exacto"
+      ],
+      [
+        "Luz natural lateral de ventana (90°)",
+        "Ventana con cortina translúcida, luces de techo apagadas",
+        "Tele 2× (300 mm), ISO 50-100, 1/60 s, -0,5 EV, 5500K",
+        "Muy alto si la copia queda paralela al cristal",
+        "Alta en RAW; requiere fijar balance de blancos"
+      ],
+      [
+        "Pantalla antirreflejo + filtro CPL de pinza",
+        "Cartón negro mate 200 × 200 mm en la lente + CPL girado",
+        "Tele 2×, ISO 100, compensación -0,3 EV, temporizador 2 s",
+        "Anula reflejos residuales incluso en luz mixta",
+        "Muy alta; ligera pérdida de 1 paso de luz por CPL"
+      ],
+      [
+        "App multifoto (Google PhotoScan)",
+        "Luz ambiente difusa sin flash del teléfono",
+        "Lente 1× automática guiada por 4 esquinas y centro",
+        "Fusión automática por muestreo multiángulo",
+        "Media (~2000 px lado largo), ideal para redes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara e impresora 4PASS"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho original 60 copias"
+    },
+    {
+      "id": "marco-digital-wifi-frameo",
+      "role": "Marco Wi-Fi para copias digitales"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué app elimina reflejos en fotos Kodak 4PASS sin equipo?",
+      "a": "Google PhotoScan fusiona cuatro tomas en distintos ángulos para borrar brillos automáticamente. Para máxima resolución, usa modo Pro en RAW con luz difusa a 45°."
+    },
+    {
+      "q": "¿Sirve el flash del móvil con difusor para digitalizar?",
+      "a": "No. Al situarse casi a 0° junto a la lente, rebota recto contra el laminado 4PASS y crea una mancha blanca central incluso cubierto."
+    },
+    {
+      "q": "¿Cuánto esperar tras imprimir en Kodak Mini Shot antes de escanear?",
+      "a": "Las copias 4PASS salen secas en 50-60 segundos (sin esperas de 90 s en Instax ni 15 min en Polaroid). Basta aguardar 15 segundos a que enfríen."
+    },
+    {
+      "q": "¿Qué lente evita sombras y bordes curvados al digitalizar?",
+      "a": "El teleobjetivo óptico 2× (~50 mm) a 250-350 mm de distancia. El gran angular 1× proyecta sombra y curva el marco de 76 × 76 mm."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-laminado-4pass-genera-reflejos-dificiles-en-el-movil",
+      "text": "Por qué el laminado 4PASS genera reflejos difíciles en el móvil"
+    },
+    {
+      "id": "preparacion-fisica-y-geometria-de-iluminacion-sin-brillos",
+      "text": "Preparación física y geometría de iluminación sin brillos"
+    },
+    {
+      "id": "como-configurar-la-camara-del-celular-paso-a-paso-modo-pro",
+      "text": "Cómo configurar la cámara del celular paso a paso (Modo Pro)"
+    },
+    {
+      "id": "apps-multifoto-y-edicion-rapida-sin-equipo-de-estudio",
+      "text": "Apps multifoto y edición rápida sin equipo de estudio"
+    },
+    {
+      "id": "errores-frecuentes-al-digitalizar-copias-4pass-y-como-evitarlos",
+      "text": "Errores frecuentes al digitalizar copias 4PASS y cómo evitarlos"
+    }
+  ],
+  "html": "<p>Lograr una reproducción nítida al <strong>digitalizar sin reflejos con el móvil en Kodak Mini Shot 4PASS</strong> exige controlar la superficie brillante de su papel térmico. A diferencia de las emulsiones químicas clásicas, los cartuchos 4PASS aplican una cuarta pasada de laminado plástico transparente contra huellas y humedad. Ese recubrimiento se comporta como un espejo plano: si disparas de frente con el flash activo o bajo una lámpara de techo, el brillo especular lava el contraste y borra detalle en sombras. Aplicando iluminación a 45° y ajustes manuales en el celular obtendrás archivos fieles en menos de tres minutos.</p> <h2 id=\"por-que-el-laminado-4pass-genera-reflejos-dificiles-en-el-movil\">Por qué el laminado 4PASS genera reflejos difíciles en el móvil</h2>\n<p>La sublimación térmica D2T2 de <strong>Kodak Mini Shot 2 Retro</strong> (copias de 53 × 86 mm) y <strong>Kodak Mini Shot 3 Retro</strong> (formato cuadrado de 76 × 76 mm, cuerpo de 134 × 104 × 30 mm) transfiere capas consecutivas de amarillo, magenta y cian antes de sellar el polímero transparente. Todo el ciclo tarda entre <strong>50 y 60 segundos</strong> sin esperas de revelado químico de 90 segundos ni 15 minutos en oscuridad. Aun así, deja enfriar la hoja entre 10 y 15 segundos por debajo de 35 °C antes de apoyarla boca abajo o limpiarla.</p>\n<p>En física óptica, el ángulo de incidencia iguala al de reflexión: cualquier foco situado a 0° respecto a la lente rebota directo hacia el sensor. Verifica también el estado del equipo antes de imprimir lotes: la batería de polímero de litio (1250 mAh en la Mini Shot 3 Retro, con autonomía de 15 a 22 copias) carga por USB-C en <strong>1,5 horas</strong>; el LED muestra luz roja fija durante la carga, verde fija al 100 % y parpadeo en rojo con batería baja. Trabajar entre <strong>0 °C y 40 °C</strong> evita bandas térmicas visibles al escanear, un fenómeno distinto al desvío químico descrito en <a href=\"/guias-y-soluciones/fotos-calidas-tono-rojizo-calor-en-polaroid-go-gen-2/\">Cómo Afecta el Calor Extremo (&gt; 30 °C) al Color de tus Fotos en Polaroid Go Gen 2: Solución Paso a Paso</a>.</p> <h2 id=\"preparacion-fisica-y-geometria-de-iluminacion-sin-brillos\">Preparación física y geometría de iluminación sin brillos</h2>\n<p>Retira el polvo superficial con una gamuza de microfibra seca antes de encuadrar; nunca uses alcohol ni limpiacristales sobre el recubrimiento protector. Apoya la copia completamente plana sobre una <strong>cartulina negra mate</strong> o gris neutro oscuro: absorbe la luz residual alrededor del marco blanco de 3,5 a 4 mm, estabiliza la medición del exposímetro y facilita el recorte posterior.</p>\n<ul>\n<li><strong>Doble luz LED a 45°:</strong> sitúa dos paneles portátiles con difusor a ambos lados de la copia, a unos 400 mm de distancia y formando un ángulo de 45° respecto a la mesa, calibrados entre <strong>5000K y 5600K</strong> (CRI mínimo 90). Así los reflejos salen despedidos hacia los laterales.</li>\n<li><strong>Pilas AA de 1,5 V frente a NiMH de 1,2 V:</strong> si tus focos portátiles o disparadores inalámbricos usan pilas AA, elige recargables <strong>NiMH de 1,2 V</strong> (1900-2500 mAh) frente a alcalinas de <strong>1,5 V</strong>. Aunque las alcalinas parten con mayor voltaje nominal, caen rápido bajo consumo continuo, provocando pérdida de brillo y parpadeo PWM visible como franjas oscuras a obturaciones rápidas.</li>\n<li><strong>Luz natural lateral sin equipo:</strong> coloca la mesa junto a una ventana amplia con cortina blanca translúcida (iluminación lateral a 90°) y apaga las bombillas cálidas de 2700K para evitar dominantes mezcladas, igual que al compensar temperaturas frías en <a href=\"/guias-y-soluciones/fotos-demasiado-frias-tono-azulado-en-impresoras-instax-link-y-zink/\">Por Qué Salen Fotos con Tono Frío Azulado en Invierno en Impresoras Instax Link y ZINK: Solución Paso a Paso</a>.</li>\n</ul> <h2 id=\"como-configurar-la-camara-del-celular-paso-a-paso-modo-pro\">Cómo configurar la cámara del celular paso a paso (Modo Pro)</h2>\n<p>El modo automático del teléfono eleva el ISO, activa HDR agresivo y selecciona el gran angular principal. Configura la cámara manualmente en dos fases:</p> <h3>1. Teleobjetivo 2× y pantalla antirreflejo casera</h3>\n<p>Descarta la lente 1× (24-26 mm equivalentes): obliga a acercarse a menos de 150 mm, genera distorsión de barril que curva los bordes de 76 × 76 mm y proyecta sombras. Selecciona el <strong>teleobjetivo óptico 2×</strong> (~50 mm) paralelo a la mesa entre <strong>250 y 350 mm</strong> de altura. Recorta una cartulina negra mate de 200 × 200 mm con un orificio solo para la lente y apóyala sobre el módulo trasero para bloquear reflejos de la carcasa o pantalla. Si quieres anular cualquier brillo residual en papel satinado, acopla además un filtro polarizador circular (CPL) de pinza girándolo hasta oscurecer el reflejo.</p> <h3>2. Exposición, balance de blancos y disparo</h3>\n<ul>\n<li><strong>Sensibilidad ISO 50 a 100:</strong> conserva degradados limpios sin ruido digital ni pérdida de rango dinámico.</li>\n<li><strong>Obturación entre 1/60 s y 1/125 s:</strong> estabiliza la toma sobre trípode o pila de libros y reduce el banding de luminarias LED domésticas.</li>\n<li><strong>Compensación -0,3 a -0,7 EV:</strong> impide quemar los bordes blancos Kodak Retro y protege las altas luces.</li>\n<li><strong>Balance fijo (5200K-5500K) y RAW/DNG:</strong> dispara con temporizador de 2 segundos para evitar trepidación al pulsar la pantalla.</li>\n</ul> <blockquote><p><strong>Consejo de archivo:</strong> al capturar retratos espontáneos en reuniones familiares —como las propuestas de <a href=\"/trucos/como-tomar-polaroid-con-ninos/\">Cómo Tomar Polaroid con Niños: Consejos Divertidos y Sencillos</a>—, digitaliza tus copias 4PASS el mismo día antes de guardarlas en álbumes o exponerlas al sol.</p></blockquote> <h2 id=\"apps-multifoto-y-edicion-rapida-sin-equipo-de-estudio\">Apps multifoto y edición rápida sin equipo de estudio</h2>\n<p>De viaje sin focos ni trípode, <strong>Google PhotoScan</strong> captura cuatro esquinas angulares más el centro y fusiona las zonas libres de brillo especular, aunque limita el archivo cerca de 2000 píxeles de lado largo. En modo RAW con Lightroom Mobile o Snapseed, corrige la perspectiva de las cuatro esquinas, iguala el blanco usando el cuentagotas sobre el marco de 3,5 mm y aplica un toque de <strong>Claridad (+5)</strong> con punto negro (-3) sin sobresaturar los rojos característicos del cartucho 4PASS.</p> <h2 id=\"errores-frecuentes-al-digitalizar-copias-4pass-y-como-evitarlos\">Errores frecuentes al digitalizar copias 4PASS y cómo evitarlos</h2>\n<ul>\n<li><strong>Dejar el brillo de pantalla al 100 %:</strong> a 300 mm de altura, la propia pantalla del móvil actúa como un foco rectangular reflejado en el laminado; bájalo al mínimo antes de encuadrar.</li>\n<li><strong>Escanear dentro de fundas plásticas:</strong> el PVC o polipropileno añade una segunda superficie reflectante imposible de anular sin extraer la foto.</li>\n<li><strong>Usar modos de escáner \"Documento\":</strong> aplican contraste extremo para papel de oficina y destruyen los tonos piel de la sublimación térmica.</li>\n<li><strong>Limpiar con alcohol o toallitas húmedas:</strong> cualquier solvente ataca el polímero de la cuarta pasada térmica y deja velos blanquecinos irreversibles.</li>\n</ul>",
+  "words": 1397,
+  "image": null
+}

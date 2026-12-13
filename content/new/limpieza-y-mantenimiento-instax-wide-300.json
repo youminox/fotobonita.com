@@ -1,0 +1,121 @@
+{
+  "path": "/camaras-instax/limpieza-y-mantenimiento-instax-wide-300/",
+  "slug": "limpieza-y-mantenimiento-instax-wide-300",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-07",
+  "datePublished": "2027-07-07",
+  "dateModified": "2027-07-07",
+  "title": "Cómo Limpiar Lente, Visor y Rodillos de la Instax Wide 300 sin Dañarla",
+  "seoTitle": "Limpiar rodillos, lente y visor de la Instax Wide 300",
+  "metaDescription": "Guía técnica para limpiar rodillos, lente 95 mm y visor de la Instax Wide 300 sin dañarla: pasos, voltajes AA 1,5V vs NiMH 1,2V y códigos de error LED.",
+  "primaryKeyword": "limpiar rodillos lente instax wide 300",
+  "requiresImage": false,
+  "quickAnswer": "Para limpiar los rodillos y la lente de la Instax Wide 300 sin dañarla, espera a agotar el cartucho para abrir la tapa trasera, retira restos de químico seco de los dos rodillos con un hisopo apenas humedecido en agua destilada y déjalos secar diez minutos. En la lente de 95 mm y el visor 0,37x, usa pera de aire y microfibra seca.",
+  "keyPoints": [
+    "Abre el compartimento trasero solo cuando el contador LCD marque 0 para no velar película ISO 800 (62 × 99 mm).",
+    "Limpia ambos rodillos con hisopo apenas humedecido en agua destilada o alcohol 70 %–99 % y seca 10 minutos.",
+    "Despliega el barril de 95 mm f/14 para retirar polvo del aro de enfoque y limpia por separado la lente close-up de 40 cm.",
+    "Usa pera de aire y microfibra en el visor de 0,37x y en las ventanas del fotómetro y del flash (0,9–3 m).",
+    "Emplea 4 pilas AA alcalinas de 1,5 V LR6 (6,0 V) frente a NiMH de 1,2 V (4,8 V) para evitar LED parpadeante y error «E»."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma observado",
+      "Zona afectada",
+      "Causa técnica probable",
+      "Solución o parámetro exacto"
+    ],
+    "rows": [
+      [
+        "Manchas blancas repetidas cada 30-35 mm",
+        "Rodillos de arrastre",
+        "Pasta alcalina seca adherida al cilindro",
+        "Limpiar con hisopo, agua destilada o alcohol 70-99 % y secar 10 min"
+      ],
+      [
+        "LED del visor parpadea o código «E» en LCD",
+        "Alimentación / Barril 95 mm",
+        "Caída de tensión con NiMH 1,2 V (4,8 V) o atasco del aro",
+        "Retirar pilas 60 s e instalar 4× AA alcalinas 1,5 V LR6 (6,0 V)"
+      ],
+      [
+        "Fotos desenfocadas a menos de 0,9 m",
+        "Lente retráctil 95 mm f/14",
+        "Aro en modo 0,9-3 m o suciedad en lente close-up",
+        "Acoplar adaptador macro (40-50 cm) y limpiar ambas caras con microfibra"
+      ],
+      [
+        "Subexposición o sobreexposición errática",
+        "Ventanas de fotómetro y flash",
+        "Grasa o condensación fuera de 5 °C-40 °C sobre el sensor",
+        "Limpiar ventanas con microfibra seca y usar película ISO 800 en rango térmico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película ISO 800 para pruebas tras limpieza"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Sucesora actual en formato 62 × 99 mm"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil compatible Wide"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo limpiar los rodillos de la Instax Wide 300 si aún quedan fotos en el cartucho?",
+      "a": "No. Abrir la puerta trasera con exposiciones activas en el contador LCD (1 a 10) deja entrar luz directa y vela al instante la emulsión ISO 800. Dispara hasta que el marcador llegue a 0 y expulse la última lámina antes de limpiar los rodillos."
+    },
+    {
+      "q": "¿Es mejor usar agua destilada o alcohol isopropílico en los rodillos y la lente?",
+      "a": "El agua destilada basta para restos recientes de pasta reveladora. Si el químico está cristalizado, usa alcohol isopropílico al 70 %–99 % aplicado mínimamente en un hisopo bien escurrido, evitando acetona o limpiacristales con amoníaco."
+    },
+    {
+      "q": "¿Por qué parpadea el LED del visor tras limpiar la cámara si uso pilas recargables?",
+      "a": "Sí. Las pilas NiMH entregan 1,2 V por celda (4,8 V totales) frente a los 1,5 V de las alcalinas LR6 (6,0 V). Durante el pico simultáneo del motor del barril y la carga del flash (0,2–6 s), esa caída provoca parpadeo continuo del LED o el error «E»."
+    },
+    {
+      "q": "Qué hago si el barril de 95 mm se quedó atascado a mitad de recorrido?",
+      "a": "Quita las cuatro pilas AA durante 60 segundos para reiniciar la electrónica, sopla la junta del barril con pera de aire y coloca alcalinas nuevas de 1,5 V. Nunca gires ni empujes el cilindro con fuerza a mano para no romper los engranajes plásticos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-los-rodillos-la-lente-y-el-visor-definen-la-nitidez-de-l",
+      "text": "Por qué los rodillos, la lente y el visor definen la nitidez de la Instax Wide 300"
+    },
+    {
+      "id": "herramientas-seguras-y-productos-prohibidos-antes-de-empezar",
+      "text": "Herramientas seguras y productos prohibidos antes de empezar"
+    },
+    {
+      "id": "como-limpiar-los-rodillos-de-presion-paso-a-paso",
+      "text": "Cómo limpiar los rodillos de presión paso a paso"
+    },
+    {
+      "id": "limpieza-de-la-lente-retractil-de-95-mm-y-el-adaptador-close-up",
+      "text": "Limpieza de la lente retráctil de 95 mm y el adaptador close-up"
+    },
+    {
+      "id": "cuidado-del-visor-optico-de-0-37x-y-los-sensores-de-luz",
+      "text": "Cuidado del visor óptico de 0,37x y los sensores de luz"
+    },
+    {
+      "id": "alimentacion-aa-1-5-v-vs-nimh-1-2-v-y-codigos-led-lcd",
+      "text": "Alimentación AA 1,5 V vs NiMH 1,2 V y códigos LED/LCD"
+    }
+  ],
+  "html": "<h2 id=\"por-que-los-rodillos-la-lente-y-el-visor-definen-la-nitidez-de-l\">Por qué los rodillos, la lente y el visor definen la nitidez de la Instax Wide 300</h2>\n<p>Saber <strong>limpiar rodillos y lente de la Instax Wide 300</strong> evita rayas blancas repetitivas, velos por suciedad y atascos del barril motorizado. Este cuerpo de 168 × 96 × 121 mm y 612 g integra un objetivo retráctil de 95 mm f/14 (2 elementos en 2 grupos) con enfoque motorizado en dos zonas (0,9 m a 3 m y 3 m a infinito) y un visor óptico de imagen real de 0,37x con punto central.</p>\n<p>Cada disparo sobre película Instax Wide ISO 800 (cartucho de 86 × 108 mm con imagen de 62 × 99 mm) pasa por dos rodillos paralelos que rompen la bolsa inferior de reactivo alcalino y lo reparten en unos 90 segundos entre 5 °C y 40 °C. Si queda pasta seca o polvo en las guías del barril, aparecen manchas periódicas y los engranajes internos sufren sobrecarga.</p> <h2 id=\"herramientas-seguras-y-productos-prohibidos-antes-de-empezar\">Herramientas seguras y productos prohibidos antes de empezar</h2>\n<p>Antes de tocar el compartimento o las ópticas, reúne material específico para no rayar recubrimientos plásticos ni dañar la electrónica:</p>\n<ul>\n<li><strong>Pera de aire manual:</strong> expulsa arena y pelusas del barril retráctil y de las esquinas del visor sin introducir propelentes.</li>\n<li><strong>Microfibra óptica sin pelusa:</strong> retira huellas grasas de la lente de 95 mm y del difusor del flash sin dejar marcas.</li>\n<li><strong>Hisopos de algodón compacto:</strong> alcanzan los dos rodillos paralelos y las ranuras del ocular sin soltar fibras.</li>\n<li><strong>Agua destilada y alcohol isopropílico (70 % a 99 %):</strong> se aplican en gotas mínimas sobre el hisopo, jamás directo en la cámara.</li>\n</ul>\n<p>Descarta el aire comprimido en lata: su presión empuja polvo hacia el obturador electrónico (1/64 s a 1/200 s) y el gas licuado genera condensación fría. Tampoco uses papel de cocina, limpiacristales con amoníaco ni acetona, ya que opacan el policarbonato del visor y degradan el plástico del barril.</p>\n<blockquote><strong>Regla crítica:</strong> nunca abras la compuerta trasera mientras el contador LCD marque entre 1 y 10 exposiciones restantes; la luz velará al instante las hojas ISO 800 del cartucho.</blockquote> <h2 id=\"como-limpiar-los-rodillos-de-presion-paso-a-paso\">Cómo limpiar los rodillos de presión paso a paso</h2>\n<p>El síntoma típico de suciedad en el arrastre es una mancha blanca o banda sin revelar repetida cada 30 o 35 mm sobre la copia de 62 × 99 mm. Ese patrón indica que parte del químico revelador se filtró por un borde y se cristalizó sobre uno de los cilindros.</p>\n<h3>Acceso seguro al compartimento trasero</h3>\n<p>Dispara hasta que la pantalla LCD muestre <code>0</code> y expulse la última foto. Abre la tapa trasera con el pestillo lateral, retira la carcasa vacía y usa la pera de aire para sacar restos sueltos de papel o polvo negro.</p>\n<h3>Limpieza perimetral y rotación manual</h3>\n<p>Humedece un hisopo con agua destilada —o alcohol isopropílico si la pasta está endurecida— y escúrrelo contra un paño hasta dejarlo apenas húmedo. Frota de extremo a extremo ambos rodillos paralelos junto a la ranura de salida. Gira cada cilindro con suavidad desde su borde lateral para limpiar toda la circunferencia sin forzar el motor, repasa con un hisopo seco y ventila 10 minutos antes de cargar película nueva.</p>\n<p>Como referencia, la anchura útil de 99 mm supera ampliamente el formato de 46 × 62 mm analizado en <a href=\"/peliculas-y-papel/instax-mini-monochrome-b-n-vs-instax-mini-rainbow/\">Instax Mini Monochrome B&N vs Instax Mini Rainbow: Diferencias en Color, Medidas y Costo por Foto</a>, de modo que cualquier resto de químico en un extremo afecta más al revelado uniforme.</p> <h2 id=\"limpieza-de-la-lente-retractil-de-95-mm-y-el-adaptador-close-up\">Limpieza de la lente retráctil de 95 mm y el adaptador close-up</h2>\n<p>Al encender la Instax Wide 300, el motor despliega el barril de 95 mm. Limpiar el cilindro exterior importa tanto como el cristal frontal, porque la arenilla acumulada en el anillo de enfoque acaba rozando los dientes internos de plástico.</p>\n<h3>Barril motorizado y elemento frontal</h3>\n<p>Enciende la cámara para extender la óptica por completo y sopla con la pera la junta entre el cuerpo y el aro de enfoque (0,9–3 m y 3 m–∞). Luego limpia la lente frontal con microfibra seca en círculos suaves del centro hacia fuera; ante huellas grasas, humedece una esquina del paño con limpiador óptico y seca de inmediato.</p>\n<h3>Lente macro de 40 cm y espejo selfie</h3>\n<p>Desmonta la lente close-up acoplable (enfoca entre 40 y 50 cm), limpia sus dos caras y repasa aparte el pequeño espejo frontal para evitar encuadres turbios. Si vienes de cámaras sin aro manual de distancia, consulta <a href=\"/camaras-instax/guia-modos-y-ajustes-instax-mini-12/\">Modos, Diales y Ajustes de Exposición de la Instax Mini 12</a> para comparar ambos sistemas ópticos.</p> <h2 id=\"cuidado-del-visor-optico-de-0-37x-y-los-sensores-de-luz\">Cuidado del visor óptico de 0,37x y los sensores de luz</h2>\n<p>Un visor sucio no arruina el negativo, pero impide alinear el punto de mira en sujetos cercanos. Retira el polvo de las esquinas del ocular y de la ventana delantera de 0,37x con un hisopo seco antes de pasar la microfibra.</p>\n<p>Repasa también las ventanas del fotómetro y el difusor del flash (alcance efectivo de 0,9 m a 3 m): la grasa sobre el sensor altera la exposición automática. En viajes húmedos o fuera del rango de 5 °C a 40 °C, guarda la cámara con gel de sílice siguiendo los consejos de <a href=\"/trucos/como-tomar-polaroid-para-viajes/\">Cómo Tomar Polaroid para Viajes: Consejos y Trucos Esenciales</a>.</p> <h2 id=\"alimentacion-aa-1-5-v-vs-nimh-1-2-v-y-codigos-led-lcd\">Alimentación AA 1,5 V vs NiMH 1,2 V y códigos LED/LCD</h2>\n<p>Muchos bloqueos atribuidos a suciedad tienen origen eléctrico. La Instax Wide 300 exige <strong>cuatro pilas alcalinas AA de 1,5 V (LR6)</strong>, que suman 6,0 V y rinden unos 10 cartuchos (100 fotos).</p>\n<p>Con pilas recargables <strong>NiMH de 1,2 V</strong> (4,8 V totales), el pico de consumo al extender el barril, cargar el flash (0,2 s a 6 s) y expulsar la copia provoca caídas de tensión: el <strong>LED junto al visor parpadea</strong> sin parar, destella el icono del rayo o la pantalla LCD marca <strong>«E»</strong> con la lente atascada.</p>\n<ul>\n<li><strong>Nunca fuerces el barril a mano:</strong> si el interruptor se accionó dentro de la mochila, retira las 4 pilas AA 60 segundos, pon alcalinas nuevas de 1,5 V y enciende para reindexar el motor.</li>\n<li><strong>No mezcles pilas usadas con nuevas:</strong> provocan cortes intermitentes al expulsar la película.</li>\n<li><strong>Vacía el compartimento en reposo largo:</strong> evita sulfatación alcalina en los muelles metálicos.</li>\n</ul>",
+  "words": 1458,
+  "image": null
+}

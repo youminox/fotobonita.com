@@ -1,0 +1,128 @@
+{
+  "path": "/camaras-instax/distancia-enfoque-y-flash-instax-wide-evo/",
+  "slug": "distancia-enfoque-y-flash-instax-wide-evo",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-13",
+  "datePublished": "2027-07-13",
+  "dateModified": "2027-07-13",
+  "title": "Distancia Mínima de Enfoque y Alcance del Flash en la Instax Wide Evo",
+  "seoTitle": "Distancia de enfoque y flash en Instax Wide Evo (10 cm)",
+  "metaDescription": "Domina la distancia mínima de enfoque (10 cm) y el alcance del flash (0,3–1,5 m) de la Instax Wide Evo: ajustes ISO, códigos LED, revelado y errores.",
+  "primaryKeyword": "distancia enfoque flash instax wide evo",
+  "requiresImage": false,
+  "quickAnswer": "La Fujifilm Instax Wide Evo enfoca desde 10 cm hasta infinito gracias a su sistema Single AF y objetivo equivalente a 16 mm F2.4, pero su flash integrado solo trabaja de forma óptima entre 30 cm y 1,5 m. Entre 10 y 29 cm conviene suprimir el flash y aprovechar el sensor automático ISO 100-1600 antes de imprimir en película ISO 800.",
+  "keyPoints": [
+    "Distancia mínima de enfoque real de 10 cm a infinito con Single AF, detección facial y objetivo equivalente a 16 mm F2.4.",
+    "Alcance efectivo del flash de 30 cm a 1,5 m: entre 10 y 29 cm debe usarse Flash Suprimido para evitar copias quemadas.",
+    "Alimentación interna Li-ion por USB-C (2–3 h, ~100 copias), evitando las caídas de tensión típicas de pilas NiMH de 1,2 V frente a AA de 1,5 V.",
+    "Película Instax Wide ISO 800 (62 × 99 mm) con revelado en ~90 segundos dentro del margen operativo de 5 °C a 40 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Instax Wide Evo (híbrida)",
+      "Instax Wide 400 (analógica)",
+      "Instax Mini Evo (híbrida)"
+    ],
+    "rows": [
+      [
+        "Distancia mínima de enfoque",
+        "10 cm hasta infinito (Single AF y detección facial)",
+        "90 cm normal (40–50 cm con lente macro acoplable)",
+        "10 cm hasta infinito (Single AF)"
+      ],
+      [
+        "Alcance efectivo del flash",
+        "30 cm a 1,5 m",
+        "90 cm a 3 m",
+        "50 cm a 1,5 m"
+      ],
+      [
+        "Modos de control del flash",
+        "Automático, Forzado y Suprimido (apagado)",
+        "Automático fijo en baja luz (no se puede desactivar)",
+        "Automático, Forzado y Suprimido (apagado)"
+      ],
+      [
+        "Objetivo y apertura",
+        "16 mm equiv. 35 mm · F2.4 (interruptor Wide Angle)",
+        "95 mm · F14 (enfoque manual en 2 zonas + macro)",
+        "28 mm equiv. 35 mm · F2.0"
+      ],
+      [
+        "Sensibilidad y obturación",
+        "Sensor ISO 100–1600 · 1/4 s a 1/8000 s (película ISO 800)",
+        "Película ISO 800 directa · 1/64 s a 1/200 s",
+        "Sensor ISO 100–1600 · 1/4 s a 1/8000 s (película ISO 800)"
+      ],
+      [
+        "Alimentación y reciclado",
+        "Batería interna Li-ion USB-C (2–3 h carga · ~100 copias)",
+        "4 pilas AA 1,5 V LR6 (NiMH 1,2 V alargan reciclado >7 s)",
+        "Batería interna Li-ion (~100 copias por carga)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película Instax Wide ISO 800"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Alternativa analógica en formato Wide"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Alternativa híbrida compacta en formato Mini"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué salen quemadas las fotos con flash entre 10 y 29 cm si la cámara sí enfoca a 10 cm?",
+      "a": "Porque la distancia mínima de enfoque (10 cm) depende del sistema Single AF de su objetivo equivalente a 16 mm F2.4, mientras que la descarga mínima del flash integrado está calibrada para trabajar a partir de 30 cm. A menos de 30 cm el destello rebota con excesiva intensidad, satura el sensor digital y traspasa ese blanco irreversible a la película ISO 800. En ese rango debes activar siempre el modo Flash Suprimido."
+    },
+    {
+      "q": "¿Qué significa que el LED frontal parpadee rápido al cargar la Instax Wide Evo por USB-C?",
+      "a": "Un parpadeo rápido o intermitente durante la carga por USB-C indica un error de carga. Suele deberse a un cable mal insertado, a la conexión a través de un concentrador USB sin alimentación suficiente, a un ordenador que entró en reposo o a una temperatura ambiental fuera del margen operativo oficial de 5 °C a 40 °C. Cuando carga bien, el LED permanece fijo y se apaga al llegar al 100 %."
+    },
+    {
+      "q": "¿Se puede usar la Instax Wide Evo por debajo de 5 °C o con poca luz sin flash?",
+      "a": "Sí, puedes disparar sin flash gracias a su apertura F2.4 y al ajuste automático entre ISO 100 e ISO 1600 con obturación de hasta 1/4 s, sujetando firme la cámara. Sin embargo, el cartucho Instax Wide ISO 800 necesita entre 5 °C y 40 °C para revelar en unos 90 segundos: por debajo de 10 °C la química espesa, tarda más de dos minutos y aparecen tonos fríos, por lo que conviene guardar la copia recién expulsada en un bolsillo interior tibio."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el enfoque y el flash de la Instax Wide Evo frente a la Instax Wide 400?",
+      "a": "La Instax Wide Evo enfoca desde 10 cm de forma continua mediante Single AF, permite suprimir el flash y usa batería interna de litio USB-C. La Instax Wide 400 alcanza mayor distancia de flash (0,9 a 3 m), pero solo enfoca entre 90 cm e infinito (o 40–50 cm con adaptador macro) y depende de 4 pilas AA alcalinas de 1,5 V cuyo rendimiento cae si usas pilas NiMH de 1,2 V."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funcionan-el-enfoque-y-el-objetivo-de-16-mm-en-la-instax-wi",
+      "text": "Cómo funcionan el enfoque y el objetivo de 16 mm en la Instax Wide Evo"
+    },
+    {
+      "id": "alcance-efectivo-del-flash-y-la-zona-critica-entre-10-y-30-cm",
+      "text": "Alcance efectivo del flash y la zona crítica entre 10 y 30 cm"
+    },
+    {
+      "id": "gestion-energetica-bateria-li-ion-frente-a-pilas-aa-1-5-v-y-nimh",
+      "text": "Gestión energética: batería Li-ion frente a pilas AA 1,5 V y NiMH 1,2 V"
+    },
+    {
+      "id": "codigos-led-luz-auxiliar-af-y-diagnostico-de-carga",
+      "text": "Códigos LED, luz auxiliar AF y diagnóstico de carga"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-operativa-y-errores-comunes",
+      "text": "Tiempos de revelado, temperatura operativa y errores comunes"
+    }
+  ],
+  "html": "<h2 id=\"como-funcionan-el-enfoque-y-el-objetivo-de-16-mm-en-la-instax-wi\">Cómo funcionan el enfoque y el objetivo de 16 mm en la Instax Wide Evo</h2>\n<p>A diferencia de las cámaras instantáneas puramente ópticas, la Fujifilm Instax Wide Evo combina un bloque óptico angular con captura digital previa a la impresión sobre cartuchos anchos (área de imagen de <strong>62 × 99 mm</strong> en lámina de <strong>86 × 108 mm</strong>). Su lente fija ofrece una focal equivalente a <strong>16 mm en paso universal de 35 mm</strong> con apertura <strong>F2.4</strong> e incorpora un interruptor físico frontal <strong>Wide Angle</strong> para alternar entre encuadre estándar y cobertura gran angular completa.</p>\n<p>Para enfocar de cerca sin errores de paralaje ni lentes acoplables externas, la cámara emplea un sistema de <strong>enfoque automático (Single AF)</strong> con detección facial y luz auxiliar. Así alcanza una <strong>distancia mínima de enfoque de 10 cm hasta infinito</strong>, mejorando con creces los 40 cm con adaptador macro de la Instax Wide 400.</p>\n<h3>Diferencia entre enfoque mínimo (10 cm) y modo Wide Angle</h3>\n<p>Activar el interruptor Wide Angle no reduce ni amplía el límite físico de 10 cm, pero sí cambia la perspectiva y el aprovechamiento completo del sensor de hasta 16 megapíxeles al guardar en microSD. A 10 o 15 cm en gran angular de 16 mm se exagera la sensación de profundidad del primer plano frente al fondo, mientras que en el modo estándar el encuadre resulta más contenido para retratos cercanos sin deformación acusada.</p> <h2 id=\"alcance-efectivo-del-flash-y-la-zona-critica-entre-10-y-30-cm\">Alcance efectivo del flash y la zona crítica entre 10 y 30 cm</h2>\n<p>Aunque el enfoque automático resuelve sujetos a solo 10 cm del cristal frontal, el <strong>alcance efectivo del flash integrado abarca de 30 cm a 1,5 m</strong>. Puedes alternar entre tres modos: <strong>Flash Automático</strong>, <strong>Flash Forzado</strong> y <strong>Flash Suprimido</strong>. Respetar la barrera de los 30 cm es fundamental porque el destello no puede regularse por debajo de su descarga mínima.</p>\n<p>Si disparas con flash activo a 15 o 20 cm, la luz rebota con demasiada intensidad sobre el sujeto y satura el sensor antes de que el obturador automático (entre <strong>1/4 s y 1/8000 s</strong>) logre compensar el pico luminoso. Esa sobreexposición se transfiere sin remedio al imprimir sobre la película química <strong>ISO 800</strong>. Para dominar este equilibrio en escenas difíciles, conviene consultar nuestra guía sobre <a href=\"/camaras-instax/trucos-exposicion-sol-y-sombra-instax-mini-99/\">Cómo Evitar Fotos Quemadas o Subexpuestas con la Instax Mini 99</a> y la <a href=\"/problemas-y-soluciones/polaroid-saca-fotos-quemadas-guia-rapida/\">Guía Rápida: ¿Por Qué Tu Polaroid Saca Fotos Quemadas y Cómo Solucionarlo?</a>.</p>\n<h3>Pasos prácticos para enfocar de 10 cm a 1,5 m sin quemar la copia</h3>\n<ul>\n<li><strong>Entre 10 y 29 cm:</strong> activa <strong>Flash Suprimido</strong>, aprovecha el diafragma F2.4 y deja que el sensor suba automáticamente entre <strong>ISO 100 e ISO 1600</strong> con luz ambiente lateral.</li>\n<li><strong>Entre 30 cm y 1,5 m:</strong> selecciona <strong>Flash Automático o Forzado</strong> en interiores o contraluces; pulsa el disparador a mitad de recorrido para fijar el Single AF antes de reencuadrar.</li>\n<li><strong>Más allá de 1,5 m:</strong> desactiva el flash en exteriores nocturnos o paisajes; a más de dos metros el destello no alcanza el fondo y solo quema los objetos cercanos.</li>\n<li><strong>Comprobación en pantalla:</strong> revisa las altas luces en el visor LCD antes de accionar la manivela lateral de impresión.</li>\n</ul> <h2 id=\"gestion-energetica-bateria-li-ion-frente-a-pilas-aa-1-5-v-y-nimh\">Gestión energética: batería Li-ion frente a pilas AA 1,5 V y NiMH 1,2 V</h2>\n<p>El suministro eléctrico condiciona directamente la estabilidad del flash. La Instax Wide Evo prescinde de pilas extraíbles e integra una <strong>batería interna de iones de litio</strong> recargable por puerto <strong>USB-C en 2 a 3 horas</strong>, con autonomía cercana a <strong>100 copias impresas</strong> por carga.</p>\n<p>En cambio, modelos analógicos del mismo formato como la Instax Wide 400 dependen de <strong>cuatro pilas AA alcalinas LR6 de 1,5 V</strong> (6,0 V nominales en serie). Al sustituirlas en esas cámaras analógicas por acumuladores recargables <strong>NiMH de 1,2 V</strong> (4,8 V totales), la menor tensión ralentiza el reciclado del condensador por encima de los <strong>7 segundos</strong> habituales y puede interrumpir la expulsión del cartucho. En la Wide Evo, la alimentación regulada de litio separa la captura digital de la exposición LED posterior, manteniendo tiempos estables sin caídas de voltaje.</p> <h2 id=\"codigos-led-luz-auxiliar-af-y-diagnostico-de-carga\">Códigos LED, luz auxiliar AF y diagnóstico de carga</h2>\n<p>Interpretar las señales luminosas del cuerpo frontal evita fotos desenfocadas y contratiempos durante la recarga USB-C:</p>\n<ul>\n<li><strong>LED frontal fijo al conectar el cable:</strong> carga de batería en curso dentro del rango térmico seguro.</li>\n<li><strong>LED frontal apagado estando conectada:</strong> batería al 100 %; ya puedes desconectar el cable USB-C.</li>\n<li><strong>Parpadeo rápido o errático en carga:</strong> señala un <strong>error de carga</strong> causado por cable flojo, conexión mediante concentrador USB sin potencia, ordenador en suspensión o temperatura fuera de margen.</li>\n<li><strong>Parpadeo rítmico tras activar el temporizador:</strong> cuenta atrás en marcha, con aceleración previa al disparo.</li>\n<li><strong>Luz auxiliar AF encendida al pulsar medio botón:</strong> asiste al módulo Single AF en penumbra entre 10 cm y 1,5 m; evita cubrir la zona frontal superior con los dedos.</li>\n</ul> <h2 id=\"tiempos-de-revelado-temperatura-operativa-y-errores-comunes\">Tiempos de revelado, temperatura operativa y errores comunes</h2>\n<p>Tras girar la palanca de impresión, la película Instax Wide (<strong>ISO 800</strong>) completa su <strong>revelado en aproximadamente 90 segundos</strong> a temperatura ambiente (20 a 25 °C). El fabricante establece un rango operativo de <strong>5 °C a 40 °C</strong> con humedad del <strong>20 % al 80 %</strong> sin condensación.</p>\n<p>Por debajo de <strong>10 °C</strong>, la química del cartucho espesa y el revelado supera con facilidad los dos minutos, produciendo tonos azulados fríos; guarda la foto en un bolsillo interior tibio sin doblarla ni agitarla. Por encima de <strong>35 a 40 °C</strong>, la emulsión tiende a virar hacia dominantes cálidas y el circuito térmico puede detener la carga USB-C.</p>\n<h3>Cuatro errores frecuentes con el enfoque y el flash</h3>\n<ul>\n<li><strong>Usar flash forzado por debajo de 30 cm:</strong> quema primeros planos aunque la lente enfoque con nitidez a 10 cm.</li>\n<li><strong>Tapar el flash o el emisor AF:</strong> la ergonomía apaisada facilita apoyar los dedos sobre la esquina superior frontal.</li>\n<li><strong>Confiar en el flash más allá de 1,5 m:</strong> en estancias amplias el sujeto queda oscuro y el sensor sube a ISO 1600 generando ruido visible al imprimir.</li>\n<li><strong>Imprimir sin verificar los ajustes previos:</strong> adoptar una secuencia de comprobación como la explicada en <a href=\"/camaras-instax/como-usar-instax-mini-99/\">Cómo Usar la Instax Mini 99 Paso a Paso desde el Primer Cartucho</a> evita desperdiciar copias de formato ancho.</li>\n</ul>\n<blockquote>Regla de campo para la Instax Wide Evo: suprime el flash de 10 a 29 cm, úsalo entre 30 cm y 1,5 m, y desactívalo por encima de 1,5 m manteniendo cámara y cartucho entre 5 °C y 40 °C.</blockquote>",
+  "words": 1684,
+  "image": null
+}

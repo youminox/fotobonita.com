@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-instax/cargar-pelicula-y-contador-instax-wide-300/",
+  "slug": "cargar-pelicula-y-contador-instax-wide-300",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-09",
+  "datePublished": "2027-07-09",
+  "dateModified": "2027-07-09",
+  "title": "Cómo Cargar el Cartucho y Leer el Contador de la Instax Wide 300",
+  "seoTitle": "Cómo Cargar Cartucho y Contador en Instax Wide 300",
+  "metaDescription": "Guía técnica para cargar el cartucho 86x108 mm y leer el contador LCD (S, 10-0 y E) en la Instax Wide 300 sin velar fotos ni bloquear el motor.",
+  "primaryKeyword": "cargar cartucho contador instax wide 300",
+  "requiresImage": false,
+  "quickAnswer": "Para cargar el cartucho de la Instax Wide 300, coloca cuatro pilas alcalinas AA 1,5 V, abre el respaldo y alinea las marcas amarillas del chasis y la cámara sin presionar la película. Al cerrar la tapa, el LCD mostrará «S». Enciende el equipo y pulsa el disparador una vez para expulsar la lámina protectora negra y situar el contador en «10».",
+  "keyPoints": [
+    "Usa únicamente cuatro pilas alcalinas AA de 1,5 V (LR6); las NiMH de 1,2 V caen bajo carga y bloquean el motor o el flash.",
+    "Sujeta el cartucho de 86 × 108 mm solo por los bordes rígidos y alinea su marca amarilla con la guía del compartimento trasero.",
+    "Tras cerrar la tapa verás «S» en el LCD; dispara una vez para expulsar la lámina protectora negra y situar el contador en «10».",
+    "No abras el respaldo entre «10» y «1» o velarás la hoja superior y el contador se reiniciará a «S».",
+    "El código «E» indica atasco de lente o bajo voltaje: retira las pilas en encendido, espera 60-120 s e instala alcalinas nuevas."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador LCD / LED",
+      "Significado en la Instax Wide 300",
+      "Causa habitual",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "-- (guiones o vacío)",
+        "Cámara sin película o compuerta abierta",
+        "No hay chasis insertado o el respaldo no cerró bien",
+        "Introduce un cartucho Instax Wide o presiona la tapa hasta oír clic"
+      ],
+      [
+        "S (fija)",
+        "Cartucho cargado con lámina negra dentro",
+        "Chasis recién colocado y aún sin primer disparo",
+        "Enciende la cámara y dispara una vez para expulsar la lámina protectora"
+      ],
+      [
+        "10 a 1 (descendente)",
+        "Exposiciones vírgenes disponibles",
+        "Funcionamiento normal durante el paquete de 10 fotos",
+        "Dispara con normalidad y no abras el respaldo bajo ningún concepto"
+      ],
+      [
+        "0 (fijo)",
+        "Cartucho completamente agotado",
+        "Se han expuesto las 10 hojas útiles del chasis",
+        "Abre la puerta trasera, retira el chasis vacío y recicla el plástico"
+      ],
+      [
+        "E (parpadeante)",
+        "Error de barrilete o fallo de alimentación",
+        "Objetivo bloqueado al encender en funda o voltaje bajo 6,0 V",
+        "Retira las 4 pilas AA en marcha, espera 60-120 s e instala LR6 de 1,5 V nuevas"
+      ],
+      [
+        "LED del visor parpadeando continuo",
+        "Condensador del flash sin carga completa",
+        "Pilas NiMH de 1,2 V o alcalinas casi agotadas",
+        "Sustituye las cuatro pilas a la vez por alcalinas AA de 1,5 V nuevas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película oficial compatible (pack 20)"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Sucesora actual en formato Wide"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil para formato Wide"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar pilas recargables NiMH de 1,2 V en la Instax Wide 300?",
+      "a": "No es recomendable. Cuatro pilas NiMH recargables suman 4,8 V nominales frente a los 6,0 V de cuatro alcalinas AA de 1,5 V (LR6). Bajo carga, esa diferencia de tensión suele provocar que el objetivo de 95 mm se trabe, el flash tarde más en recargar o salte el error «E» en el LCD."
+    },
+    {
+      "q": "¿Qué pasa si abro la tapa trasera por error antes de llegar a 0?",
+      "a": "La luz habrá velado al menos la hoja superior y el muelle mecánico devolverá el contador a «S». Cierra la tapa al instante sin sacar el chasis, dispara una vez para expulsar la foto dañada y lleva la cuenta manual restante, porque la pantalla marcará «10» de forma ficticia."
+    },
+    {
+      "q": "¿Cómo quito la letra «E» parpadeante de la pantalla LCD?",
+      "a": "Enciende la cámara o déjala en ON, saca las cuatro pilas AA, espera entre 60 y 120 segundos para descargar los condensadores y coloca cuatro alcalinas LR6 nuevas. Verifica también que ninguna correa ni funda impida que el objetivo motorizado salga hacia delante."
+    },
+    {
+      "q": "¿Debo agitar la foto de la Instax Wide 300 durante los 90 segundos de revelado?",
+      "a": "No. A diferencia de películas antiguas de otros sistemas, la química Instax ISO 800 se revela en unos 90 segundos dentro de una bolsa sellada. Agitar la copia puede crear estrías desiguales en los reactivos o dañar las capas internas; déjala plana y protegida del frío extremo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "requisitos-previos-formato-del-cartucho-y-voltaje-de-las-pilas-a",
+      "text": "Requisitos previos: formato del cartucho y voltaje de las pilas AA"
+    },
+    {
+      "id": "como-cargar-el-cartucho-en-la-instax-wide-300-paso-a-paso",
+      "text": "Cómo cargar el cartucho en la Instax Wide 300 paso a paso"
+    },
+    {
+      "id": "como-leer-el-contador-lcd-y-las-luces-led-de-la-camara",
+      "text": "Cómo leer el contador LCD y las luces LED de la cámara"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-ambiente-y-conservacion-del-cart",
+      "text": "Tiempos de revelado, temperatura ambiente y conservación del cartucho"
+    },
+    {
+      "id": "errores-comunes-al-cargar-pelicula-y-protocolo-para-despejar-el-",
+      "text": "Errores comunes al cargar película y protocolo para despejar el código «E»"
+    }
+  ],
+  "html": "<p>Dominar cómo <strong>cargar el cartucho y leer el contador de la Instax Wide 300</strong> evita los dos fallos más costosos de la fotografía instantánea panorámica: velar diez exposiciones o bloquear el motor de eyección por caída de voltaje. Aunque su chasis sigue la lógica de carga trasera de Fujifilm, las láminas de 86 × 108 mm y el objetivo motorizado de 95 mm f/14 exigen alimentación estable y una lectura precisa de la pantalla LCD.</p> <h2 id=\"requisitos-previos-formato-del-cartucho-y-voltaje-de-las-pilas-a\">Requisitos previos: formato del cartucho y voltaje de las pilas AA</h2>\n<p>La Instax Wide 300 utiliza exclusivamente película <strong>Fujifilm Instax Wide de ISO 800</strong>. Cada hoja mide 86 × 108 mm, con una imagen útil de 62 × 99 mm, el doble de ancho que el formato Mini. Al ser una cámara analógica sin memoria interna, cada disparo consume una lámina física expulsada por rodillos de acero que rompen la cápsula de reactivos.</p>\n<p>Antes de cargar el chasis, revisa las baterías. El equipo requiere <strong>cuatro pilas alcalinas AA de 1,5 V (LR6)</strong>, sumando 6,0 V nominales. Instalar recargables NiMH de 1,2 V (4,8 V totales) o mezclar celdas viejas con nuevas provoca caídas de tensión cuando el barrilete se extiende y el flash recarga su condensador (0,2 a 6 segundos), deteniendo la lámina protectora a mitad de salida.</p>\n<blockquote><p><strong>Dato técnico:</strong> Un juego de cuatro alcalinas LR6 nuevas rinde para unos 10 cartuchos (100 fotos). Evita pilas de manganeso o zinc-carbón: su alta resistencia interna impide entregar la corriente pico del motor.</p></blockquote>\n<p>Comprueba también la fecha de caducidad impresa en la caja antes de romper el precinto y sigue la guía de polaridad grabada dentro del compartimento para deslizar las cuatro celdas contra sus resortes.</p> <h2 id=\"como-cargar-el-cartucho-en-la-instax-wide-300-paso-a-paso\">Cómo cargar el cartucho en la Instax Wide 300 paso a paso</h2>\n<p>Una carga limpia lleva menos de veinte segundos si sujetas el chasis por sus bordes rígidos y respetas el orden de encendido.</p> <h3>1. Manipulación segura sin presionar el centro</h3>\n<p>Retira el envoltorio metalizado justo antes de fotografiar y sujeta el cartucho únicamente por los laterales plásticos. Nunca presiones las ventanas flexibles posteriores ni la abertura frontal de la cubierta negra: podrías marcar las hojas vírgenes o reventar el depósito de líquido revelador inferior.</p> <h3>2. Alineación de marcas amarillas y cierre del respaldo</h3>\n<p>Desliza el pestillo trasero para abrir la cámara y comprueba que los rodillos estén limpios. Inserta el chasis alineando la <strong>marca amarilla del cartucho con la guía amarilla</strong> de la esquina superior derecha del compartimento. Asienta el bloque plano sin forzar y cierra la puerta hasta oír un clic firme.</p> <h3>3. Expulsión de la lámina protectora negra</h3>\n<p>Con la tapa cerrada, el LCD mostrará <strong>«S»</strong> (Start). Gira el anillo de encendido para extender el objetivo de 95 mm (enfoque motorizado normal de 0,9–3 m o paisaje de 3 m–∞) y pulsa el disparador una vez. Saldrá la lámina negra protectora y el contador marcará <strong>«10»</strong>. Si quieres comparar esta carga mecánica con una cámara híbrida con pantalla previa, revisa <a href=\"/camaras-instax/como-usar-instax-mini-liplay/\">Cómo Usar la Instax Mini LiPlay Paso a Paso desde el Primer Cartucho</a>.</p> <h2 id=\"como-leer-el-contador-lcd-y-las-luces-led-de-la-camara\">Cómo leer el contador LCD y las luces LED de la cámara</h2>\n<p>El panel LCD trasero y el LED junto al visor óptico (0,37x con punto de encuadre) informan en tiempo real del estado eléctrico y mecánico:</p>\n<ul>\n<li><strong>Guion o pantalla vacía («--»):</strong> No hay cartucho instalado o la puerta trasera no presiona el interruptor interno.</li>\n<li><strong>Letra «S» fija:</strong> Cartucho detectado con la cubierta negra aún dentro. Dispara una vez para inicializarlo.</li>\n<li><strong>Números del «10» al «1»:</strong> Indican las fotos vírgenes restantes en orden descendente tras cada expulsión completa.</li>\n<li><strong>Número «0»:</strong> Paquete agotado; solo ahora debes abrir el respaldo para extraer el chasis vacío.</li>\n<li><strong>Código «E» parpadeante:</strong> Bloqueo del barrilete del objetivo o caída grave de voltaje en la placa.</li>\n<li><strong>LED del visor parpadeando:</strong> Entre 0,2 y 6 segundos señala la carga del flash automático (alcance de 0,9 a 3 m) bloqueando el obturador electrónico (1/64 a 1/200 s). Si no deja de parpadear, las pilas están agotadas.</li>\n</ul>\n<p>En el LCD también visualizarás el ajuste de exposición Lighten/Darken (±2/3 EV) y el icono de flash de relleno forzado.</p> <h2 id=\"tiempos-de-revelado-temperatura-ambiente-y-conservacion-del-cart\">Tiempos de revelado, temperatura ambiente y conservación del cartucho</h2>\n<p>Tras expulsarse la copia, la química ISO 800 completa el revelado visible en unos <strong>90 segundos</strong>. La cámara trabaja de forma fiable entre <strong>5 °C y 40 °C</strong>. Por debajo de 5 °C, la pasta reveladora se espesa, el proceso supera los tres minutos y las sombras viran hacia tonos azulados o subexpuestos; en invierno conviene guardar la foto en un bolsillo interior sin agitarla ni doblarla.</p>\n<p>Evita agitar la copia durante el revelado: sacudir el papel húmedo puede provocar grietas internas en la capa de imagen o manchas irregulares junto al borde inferior. Para cartuchos de reserva, guárdalos en horizontal por debajo de 25 °C.</p>\n<p>Por encima de 35–40 °C aparecen dominantes cálidas o magenta y se acelera la caducidad del chasis si permanece al sol. Si buscas combinar el formato ancho con control creativo digital sobre cada toma, consulta nuestra <a href=\"/camaras-instax/instax-mini-99-vs-instax-wide-evo-comparativa/\">Instax Mini 99 vs Instax Wide Evo: Comparativa Técnica, Formato y Cuál Comprar</a>.</p> <h2 id=\"errores-comunes-al-cargar-pelicula-y-protocolo-para-despejar-el-\">Errores comunes al cargar película y protocolo para despejar el código «E»</h2>\n<p>El error más costoso es <strong>abrir la compuerta trasera con el contador entre «10» y «1»</strong>. La luz velará la hoja superior y el sensor mecánico reiniciará la pantalla a «S». Si sucede por descuido, cierra al instante sin sacar el cartucho y dispara una vez para expulsar la lámina dañada; recuerda descontar mentalmente las fotos previas porque el LCD volverá a indicar «10».</p>\n<p>Otro fallo frecuente es el encendido accidental dentro de una funda estrecha: si la lente choca al desplegarse, salta el código <strong>«E»</strong>. Aplica este reinicio eléctrico paso a paso:</p>\n<ul>\n<li>Deja el interruptor encendido y extrae las cuatro pilas AA.</li>\n<li>Espera de 60 a 120 segundos para vaciar los condensadores internos.</li>\n<li>Coloca cuatro alcalinas LR6 nuevas respetando la polaridad y verifica que el objetivo salga libremente.</li>\n</ul>\n<p>Si tras cambiar baterías el chasis sigue sin expulsar hojas, repasa las causas mecánicas en <a href=\"/curiosidades/por-que-no-salen-las-fotos-de-mi-instax/\">Top 10 Razones: ¿Por qué no salen las fotos de mi Instax?</a> antes de acudir al servicio técnico.</p>",
+  "words": 1519,
+  "image": null
+}

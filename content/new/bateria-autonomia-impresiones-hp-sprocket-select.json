@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/bateria-autonomia-impresiones-hp-sprocket-select/",
+  "slug": "bateria-autonomia-impresiones-hp-sprocket-select",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-28",
+  "datePublished": "2027-06-28",
+  "dateModified": "2027-06-28",
+  "title": "Cuántas Fotos Imprime por Carga la HP Sprocket Select y Cómo Cuidar la Batería",
+  "seoTitle": "Cuántas fotos imprime por carga la HP Sprocket Select",
+  "metaDescription": "Descubre cuántas fotos imprime por carga la HP Sprocket Select (batería 7,4 V 700 mAh), qué significan sus LED y cómo cuidar su celda Li-Po paso a paso.",
+  "primaryKeyword": "bateria cuantas fotos imprime hp sprocket select",
+  "requiresImage": false,
+  "quickAnswer": "La HP Sprocket Select imprime entre 25 y 30 fotografías ZINK de 58 × 87 mm por cada carga completa gracias a su batería interna de polímero de litio de 7,4 V y 700 mAh. Recargarla al alcanzar el 15 % mediante un adaptador de 5 V / 1 A, activar el autoapagado y evitar temperaturas extremas protege su vida útil.",
+  "keyPoints": [
+    "Autonomía real de 25 a 30 impresiones ZINK (58 × 87 mm) por carga completa mediante batería Li-Po de 7,4 V y 700 mAh.",
+    "Tiempo de recarga completo aproximado de 120 minutos por Micro-USB usando adaptadores regulados de 5 V y 1 A.",
+    "Rendimiento óptimo entre 15 °C y 32 °C; por debajo de 10 °C la autonomía desciende a unas 18-20 fotos.",
+    "Diagnóstico rápido mediante dos luces independientes: LED trasero de carga (verde, ámbar, rojo) y LED frontal de estado.",
+    "Almacenamiento recomendado al 40 %-60 % (LED ámbar) y recarga preventiva al alcanzar el 15 %-25 % para evitar degradación."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro o indicador LED",
+      "Valor o señal exacta",
+      "Significado técnico",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Capacidad y voltaje interno",
+        "7,4 V / 700 mAh (Li-Po 2 celdas)",
+        "Autonomía nominal de 25 a 30 copias ZINK de 58 × 87 mm",
+        "Recargar al 15 %-25 % sin agotar al 0 %"
+      ],
+      [
+        "Entrada de carga Micro-USB",
+        "5 V / 0,5 A a 1 A (~120 min)",
+        "Tiempo estándar de carga completa con adaptador de 1 A",
+        "Usar cargador regulado; evitar imprimir enchufada a puertos de 0,5 A"
+      ],
+      [
+        "LED de carga (sin cable)",
+        "Verde fijo / Ámbar fijo / Rojo parpadeante",
+        "Verde: 90 %-100 %; Ámbar: 16 %-89 %; Rojo: 4 %-15 %",
+        "Conectar al cargador en cuanto parpadee en rojo"
+      ],
+      [
+        "LED de carga (con cable)",
+        "Rojo fijo / Ámbar fijo / Verde fijo",
+        "Rojo: carga baja en curso; Ámbar: media; Verde: 100 %",
+        "Desconectar al alcanzar verde fijo para evitar calor residual"
+      ],
+      [
+        "LED frontal de estado",
+        "Blanco fijo / Blanco parpadeante / Rojo",
+        "Listo / Imprimiendo o enfriando / Error de papel, tapa o batería",
+        "Revisar bandeja ZINK (máx. 10 hojas), tapa y nivel de carga"
+      ],
+      [
+        "Temperatura operativa y óptima",
+        "5 °C–40 °C (óptima 15 °C–32 °C)",
+        "Bajo 10 °C cae la autonomía a ~18-20 copias por resistencia interna",
+        "Mantener en bolsillo interior en climas fríos; nunca dejar al sol"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK con carga USB-C rápida"
+    },
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Impresora térmica ZINK de bolsillo"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa instantánea de alta autonomía"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas fotos imprime la HP Sprocket Select con una sola carga?",
+      "a": "Una carga completa de su batería de 7,4 V y 700 mAh rinde entre 25 y 30 fotografías ZINK de 58 × 87 mm en condiciones normales (15 °C a 32 °C). Si imprimes escenas muy oscuras o trabajas por debajo de 10 °C, el rendimiento baja a unas 18 o 20 copias."
+    },
+    {
+      "q": "¿Cuánto tarda en cargarse por completo y qué cargador debo usar?",
+      "a": "Necesita unos 120 minutos con un adaptador de pared regulado de 5 V / 1 A mediante su puerto Micro-USB. Si la conectas al puerto USB de un portátil limitado a 0,5 A, la recarga completa suele alargarse hasta unas dos horas y media."
+    },
+    {
+      "q": "¿Qué significa el parpadeo rojo en los LED de la HP Sprocket Select?",
+      "a": "El LED trasero rojo parpadeante (sin cable) indica carga crítica entre el 4 % y el 15 %. Si la luz roja aparece en el LED frontal durante la impresión, señala falta de papel ZINK, atasco, tapa superior abierta o batería insuficiente para calentar el cabezal."
+    },
+    {
+      "q": "¿Puedo imprimir fotos mientras la HP Sprocket Select está cargando?",
+      "a": "Sí funciona conectada, pero no es recomendable hacerlo desde un puerto USB de 0,5 A porque el cabezal térmico exige picos de potencia superiores a la entrada y somete la celda Li-Po a microdescargas continuas. Es mejor recargarla 15 minutos en pausa antes de seguir imprimiendo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "autonomia-real-de-la-hp-sprocket-select-y-arquitectura-electrica",
+      "text": "Autonomía real de la HP Sprocket Select y arquitectura eléctrica"
+    },
+    {
+      "id": "codigos-led-de-carga-y-estado-diagnostico-rapido",
+      "text": "Códigos LED de carga y estado: diagnóstico rápido"
+    },
+    {
+      "id": "protocolo-de-carga-optimo-amperaje-y-tiempos-reales",
+      "text": "Protocolo de carga óptimo: amperaje y tiempos reales"
+    },
+    {
+      "id": "como-cuidar-la-bateria-li-po-y-alargar-su-vida-util",
+      "text": "Cómo cuidar la batería Li-Po y alargar su vida útil"
+    },
+    {
+      "id": "errores-comunes-que-danan-la-autonomia",
+      "text": "Errores comunes que dañan la autonomía"
+    }
+  ],
+  "html": "<p>Para responder con precisión a cuántas fotos imprime la batería de la <strong>HP Sprocket Select</strong>, la cifra real oscila entre <strong>25 y 30 copias por carga completa</strong> en condiciones normales de uso. Ese margen equivale a dos o tres paquetes completos de papel fotográfico adhesivo ZINK de 58 × 87 mm (2,3 × 3,4 pulgadas), siempre que la impresora trabaje dentro de su rango térmico óptimo.</p> <p>Frente a las cámaras instantáneas de película ISO 800, que emplean pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V y exigen entre 90 segundos y 15 minutos de revelado químico, esta impresora portátil integra una celda de polímero de litio (Li-Po) diseñada para entregar picos intensos de calor en segundos sin espera posterior.</p> <h2 id=\"autonomia-real-de-la-hp-sprocket-select-y-arquitectura-electrica\">Autonomía real de la HP Sprocket Select y arquitectura eléctrica</h2> <p>En un chasis ultracompacto de <strong>87 × 125 × 17 mm</strong> y apenas <strong>172 gramos</strong>, HP integra una batería recargable de <strong>7,4 V (dos celdas en serie) y 700 mAh</strong> (unos 5,18 Wh). Esa configuración de doble celda marca una ventaja técnica clara frente a baterías monocelda de 3,7 V: sostiene la tensión sin caídas bruscas cuando el cabezal térmico activa los cristales cian, magenta y amarillo incrustados en el papel ZINK.</p> <p>Cada fotografía impresa a <strong>321 × 600 ppp</strong> demora unos <strong>68 segundos</strong> desde que comienza el envío por Bluetooth 5.0 BLE hasta la expulsión final.</p> <h3>Factores térmicos y gráficos que reducen las copias por carga</h3> <ul>\n<li><strong>Temperatura ambiente:</strong> el rango operativo oficial va de 5 °C a 40 °C, con una zona óptima entre <strong>15 °C y 32 °C</strong>. Por debajo de 10 °C aumenta la resistencia interna del litio y el cabezal consume más energía, bajando la autonomía a unas 18 o 20 copias.</li>\n<li><strong>Densidad de color:</strong> escenas nocturnas, negros profundos y fondos muy saturados exigen pulsos térmicos más largos que retratos luminosos o marcos blancos.</li>\n<li><strong>Calibración Smartsheet y ritmo de trabajo:</strong> al cargar cada paquete de 10 hojas debes pasar la lámina azul calibradora. Imprimir en tandas seguidas de 5 a 10 fotos aprovecha la inercia térmica mejor que imprimir copias aisladas.</li>\n<li><strong>Espera Bluetooth:</strong> mantener el equipo encendido sin uso drena batería mediante el módulo BLE y el LED frontal.</li>\n</ul> <h2 id=\"codigos-led-de-carga-y-estado-diagnostico-rapido\">Códigos LED de carga y estado: diagnóstico rápido</h2> <p>La HP Sprocket Select separa el estado eléctrico de las alertas mecánicas con dos indicadores independientes: el <strong>LED de carga</strong> junto al puerto Micro-USB y el <strong>LED frontal</strong>, personalizable desde la aplicación oficial.</p> <h3>Lectura del LED de carga (con y sin cable)</h3> <ul>\n<li><strong>Verde fijo:</strong> batería cargada (90 %–100 % desenchufada, o 100 % con el cable conectado).</li>\n<li><strong>Ámbar fijo:</strong> reserva intermedia (16 %–89 % sin cable, o fase media durante la recarga).</li>\n<li><strong>Rojo fijo (con cable) o rojo parpadeante (sin cable):</strong> nivel bajo o crítico (4 %–15 %). Conviene recargar antes de lanzar otra tanda de 10 hojas.</li>\n</ul> <h3>Señales del LED frontal de estado</h3> <ul>\n<li><strong>Blanco fijo (o color personalizado):</strong> impresora encendida, enlazada por Bluetooth 5.0 y lista para recibir archivos.</li>\n<li><strong>Blanco parpadeante:</strong> transferencia de datos, impresión en curso o pausa de enfriamiento tras varias copias consecutivas.</li>\n<li><strong>Rojo fijo o parpadeante:</strong> error por batería agotada, falta de papel ZINK, atasco o cubierta mal encajada. Si quieres revisar protocolos inalámbricos en otros modelos de la marca, consulta <a href=\"/impresoras-portatiles/como-conectar-movil-hp-sprocket-panorama/\">Cómo Conectar la HP Sprocket Panorama a iPhone y Android por Bluetooth o WiFi</a>.</li>\n</ul> <h2 id=\"protocolo-de-carga-optimo-amperaje-y-tiempos-reales\">Protocolo de carga óptimo: amperaje y tiempos reales</h2> <p>La recarga completa de los 700 mAh toma unos <strong>120 minutos</strong> mediante su conector Micro-USB. Respetar la entrada nominal de <strong>5 V entre 0,5 A y 1 A</strong> conserva la salud de la celda:</p> <ul>\n<li><strong>Usa un cargador regulado de 5 V / 1 A:</strong> evita fuentes rápidas sin negociación estable. En puertos USB de ordenador (0,5 A) el ciclo supera las dos horas y media.</li>\n<li><strong>No imprimas conectada a puertos débiles:</strong> los picos del cabezal térmico superan la corriente de un USB básico y someten la batería de 7,4 V a microdescargas continuas.</li>\n<li><strong>Activa HP Auto-Off:</strong> configura el apagado automático en la app tras pocos minutos de inactividad.</li>\n</ul> <h2 id=\"como-cuidar-la-bateria-li-po-y-alargar-su-vida-util\">Cómo cuidar la batería Li-Po y alargar su vida útil</h2> <p>El polímero de litio pierde capacidad por descargas profundas repetidas y calor excesivo. Aplica estas pautas para mantener más del 80 % de su capacidad original:</p> <ul>\n<li><strong>Recarga al llegar al 15 %-25 %:</strong> enchúfala cuando el LED trasero parpadee en rojo, sin apurar hasta el apagado forzoso.</li>\n<li><strong>Almacenamiento al 40 %-60 %:</strong> si no la usarás durante semanas, guárdala con el LED en ámbar en un lugar seco entre 15 °C y 25 °C (aunque soporte -40 °C a 60 °C en reposo).</li>\n<li><strong>Actualiza el firmware:</strong> las revisiones desde la app ajustan las curvas térmicas y reducen el consumo por copia.</li>\n</ul> <p>Para contrastar la eficiencia energética del sistema ZINK frente a la sublimación térmica, revisa <a href=\"/impresoras-portatiles/canon-selphy-qx10-vs-xiaomi-mi-portable-photo-printer/\">Canon SELPHY QX10 vs Xiaomi Mi Portable Photo Printer: Comparativa de Calidad de Color y Costo por Copia</a>. Y si deseas entender por qué ciertos cartuchos químicos integran su propia batería en el paquete —como Polaroid 600 frente a i-Type—, lee <a href=\"/curiosidades/que-tipo-de-papel-son-las-fotos-polaroid/\">Descubre el Tipo de Papel Utilizado en las Fotos Polaroid: Una Guía Completa</a>.</p> <h2 id=\"errores-comunes-que-danan-la-autonomia\">Errores comunes que dañan la autonomía</h2> <ul>\n<li><strong>Dejar el equipo al sol en el coche o al frío extremo:</strong> superar 35 °C degrada el electrolito; bajar de 5 °C dispara caídas bruscas de voltaje.</li>\n<li><strong>Omitir la tarjeta azul Smartsheet:</strong> sin calibración previa aparecen desvíos de color que obligan a reimprimir y duplican el gasto energético.</li>\n<li><strong>Mantenerla enchufada días enteros o usar cables Micro-USB holgados:</strong> los falsos contactos reinician el ciclo de carga y desajustan la lectura del porcentaje.</li>\n</ul> <blockquote><strong>Consejo de campo:</strong> Si vas a imprimir más de 30 fotografías en invierno al aire libre, lleva la HP Sprocket Select en un bolsillo interior junto a una batería externa fiable de 5 V / 1 A para darle recargas breves de 15 minutos entre tandas.</blockquote>",
+  "words": 1476,
+  "image": null
+}

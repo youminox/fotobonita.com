@@ -1,0 +1,129 @@
+{
+  "path": "/peliculas-y-papel/tiempo-revelado-y-temperatura-cartucho-kodak-4pass-2-1x3-4/",
+  "slug": "tiempo-revelado-y-temperatura-cartucho-kodak-4pass-2-1x3-4",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-28",
+  "datePublished": "2027-07-28",
+  "dateModified": "2027-07-28",
+  "title": "Cómo Afecta el Frío o Calor al Revelado de Cartucho Kodak 4PASS 2.1x3.4",
+  "seoTitle": "Temperatura de Revelado en Cartucho Kodak 4PASS 2.1x3.4",
+  "metaDescription": "Descubre cómo el frío y calor afectan la temperatura de revelado del cartucho Kodak 4PASS 2.1x3.4, sus tiempos, códigos LED y rango ideal de 0 a 40 °C.",
+  "primaryKeyword": "temperatura revelado cartucho kodak 4pass 2.1x3.4",
+  "requiresImage": false,
+  "quickAnswer": "El cartucho Kodak 4PASS 2.1x3.4 funciona por sublimación térmica (D2T2) y no por química fotográfica, por lo que opera entre 0 °C y 40 °C (óptimo de 15 °C a 30 °C) sin tiempo de revelado tras salir. El frío ralentiza el ciclo de 50-60 segundos y reduce contraste; el calor extremo provoca pausas del cabezal, atascos y arrugas en la cinta.",
+  "keyPoints": [
+    "Tecnología de sublimación térmica D2T2 en 4 pasadas YMCO (50-60 s) sobre papel de 53,3 x 86,4 mm (54 x 86 mm), sin ISO químico ni espera de revelado tras salir.",
+    "Rango operativo oficial de 0 °C a 40 °C y franja cromática óptima entre 15 °C y 30 °C; almacenar cartuchos sellados entre 10 °C y 25 °C (< 60 % HR).",
+    "Bajo 10 °C el cabezal pierde densidad en amarillo, el ciclo sube a 70-80 s y la batería Li-ion (3,7 V / carga 5 V) sufre caídas de voltaje si está bajo el 35 %.",
+    "Por encima de 32 °C el firmware activa pausas térmicas de enfriamiento (LED blanco lento) y la humedad > 65 % favorece arrugas o atascos en la cinta.",
+    "Códigos LED clave para diagnóstico inmediato: blanco fijo/parpadeante (activo), blanco en pausa (enfriamiento) y rojo parpadeante (error o atasco)."
+  ],
+  "comparison": {
+    "columns": [
+      "Rango térmico",
+      "Estado en Kodak 4PASS 2.1x3.4",
+      "Tiempo por foto",
+      "Efecto en color y cinta YMCO",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Por debajo de 0 °C",
+        "Fuera de rango operativo",
+        "75-90 s o corte eléctrico",
+        "Subexposición térmica, negros lavados y rigidez del PET",
+        "Calentar equipo en bolsillo y usar powerbank USB-C 5 V"
+      ],
+      [
+        "0 °C a 14 °C",
+        "Operativo con menor eficiencia",
+        "60-75 s",
+        "Ligera pérdida de densidad en amarillo y caída de voltaje Li-ion",
+        "Aclimatar cartucho 20 min y mantener carga sobre el 40 %"
+      ],
+      [
+        "15 °C a 30 °C",
+        "Rango óptimo de laboratorio",
+        "50-60 s",
+        "Sublimación uniforme en Y-M-C y laminado O sin brillos irregulares",
+        "Imprimir en tandas continuas sin restricciones adicionales"
+      ],
+      [
+        "31 °C a 40 °C",
+        "Límite térmico superior",
+        "65-85 s (con pausas LED)",
+        "Saturación excesiva en rojos/magentas y pausa de enfriamiento",
+        "Limitar a 3-4 copias y esperar 60 s a la sombra entre fotos"
+      ],
+      [
+        "Por encima de 40 °C",
+        "Fuera de rango (riesgo de atasco)",
+        "Bloqueo o LED rojo parpadeante",
+        "Arrugas en cinta YMCO, adhesión al papel y fallo de tracción",
+        "Detener impresión y enfriar dispositivo antes de reiniciar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Consumible oficial Kodak 4PASS"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida Kodak 4PASS"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4PASS de sobremesa"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El cartucho Kodak 4PASS 2.1x3.4 sigue revelándose después de salir de la impresora si hace frío?",
+      "a": "No. A diferencia de las emulsiones químicas como Instax o Polaroid, el cartucho Kodak 4PASS 2.1x3.4 (54 x 86 mm) utiliza sublimación térmica de cuatro pasadas (YMCO). La fotografía sale completamente seca, laminada y fijada en unos 50 a 60 segundos; el frío o el calor solo alteran el ciclo dentro de la impresora, nunca después de expulsar la copia."
+    },
+    {
+      "q": "¿Afecta el frío a la batería de las impresoras Kodak 4PASS igual que a las pilas AA de una cámara instantánea?",
+      "a": "Sí, aunque de forma distinta. Mientras las pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V de las cámaras instantáneas clásicas mueven un motor mecánico, las impresoras Kodak 4PASS dependen de una celda interna de ion-litio (3,7 V) para alimentar resistencias térmicas de hasta 350 °C. Por debajo de 5 °C, la resistencia interna de la batería sube y conviene apoyarla con un powerbank USB-C de 5 V / 1-2 A."
+    },
+    {
+      "q": "¿Puedo guardar los cartuchos Kodak 4PASS 2.1x3.4 en la nevera o el congelador para conservarlos mejor?",
+      "a": "Nunca debes congelarlo ni guardarlo en la nevera. Aunque algunos fotógrafos refrigeran película química analógica, un cartucho 4PASS contiene cinta de poliéster YMCO y papel receptor que generan condensación al volver a temperatura ambiente, provocando atascos y manchas. Guárdalo sellado entre 10 °C y 25 °C con una humedad relativa inferior al 60 %."
+    },
+    {
+      "q": "¿Qué significa que el LED parpadee en blanco lento o en rojo cuando imprimo con mucho calor?",
+      "a": "Un LED blanco en pausa o parpadeo lento tras varias fotos indica que el cabezal térmico está enfriándose automáticamente por exceso de temperatura. En cambio, un LED rojo parpadeante señala un error operativo: cartucho agotado, compuerta mal cerrada o atasco de la hoja por dilatación térmica o rigidez de la cinta. Apaga y enciende el equipo sin tirar del papel a la fuerza."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-cartucho-kodak-4pass-2-1x3-4-y-por-que-no-tiene",
+      "text": "Cómo funciona el cartucho Kodak 4PASS 2.1x3.4 y por qué no tiene revelado químico"
+    },
+    {
+      "id": "que-ocurre-por-debajo-de-10-c-el-impacto-del-frio-en-el-cabezal-",
+      "text": "Qué ocurre por debajo de 10 °C: el impacto del frío en el cabezal y la batería"
+    },
+    {
+      "id": "calor-extremo-y-humedad-riesgos-entre-32-c-y-mas-de-40-c",
+      "text": "Calor extremo y humedad: riesgos entre 32 °C y más de 40 °C"
+    },
+    {
+      "id": "codigos-led-de-diagnostico-y-protocolo-termico-paso-a-paso",
+      "text": "Códigos LED de diagnóstico y protocolo térmico paso a paso"
+    },
+    {
+      "id": "errores-comunes-con-el-cartucho-y-almacenamiento-correcto",
+      "text": "Errores comunes con el cartucho y almacenamiento correcto"
+    }
+  ],
+  "html": "<h2 id=\"como-funciona-el-cartucho-kodak-4pass-2-1x3-4-y-por-que-no-tiene\">Cómo funciona el cartucho Kodak 4PASS 2.1x3.4 y por qué no tiene revelado químico</h2>\n<p>Cuando se analiza la <strong>temperatura revelado cartucho kodak 4pass 2.1x3.4</strong>, conviene partir de una distinción técnica clave: este sistema no usa química instantánea ni haluros de plata fotosensibles, sino <strong>sublimación térmica por difusión de tinte (D2T2)</strong>. Cada cartucho todo-en-uno reúne hojas de 2.1 x 3.4 pulgadas (<strong>53,3 x 86,4 mm</strong>, comercialmente <strong>54 x 86 mm</strong>) y una cinta continua con cuatro paneles por copia: amarillo (Y), magenta (M), cian (C) y laminado protector (O).</p>\n<p>Durante la impresión, el papel entra y sale cuatro veces en un ciclo total de <strong>50 a 60 segundos</strong>. Al completar la cuarta pasada, la foto sale seca y protegida frente a salpicaduras y huellas. No hay tiempo de revelado posterior como los 90 segundos de Instax o los 10 a 15 minutos de los formatos químicos. Tampoco existe un ISO del papel: a diferencia de las emulsiones químicas fijas detalladas en <a href=\"/peliculas-y-papel/polaroid-i-type-color-frames-vs-polaroid-sx-70-color/\">Polaroid i-Type Color Frames vs Polaroid SX-70 Color: Diferencias en Color, Medidas y Costo por Foto</a> (ISO 640 frente a ISO 160), en cámaras híbridas Kodak 4PASS el ISO (100 a 1600) corresponde solo al sensor digital CMOS.</p>\n<p>Por tamaño físico, sus 54 x 86 mm igualan el formato tarjeta de Instax Mini (46 x 62 mm de imagen útil) y superan en largo a los formatos compactos analizados en <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-polaroid-go-color/\">Medidas Exactas en mm y Cámaras Compatibles con Polaroid Go Color</a>. Así, el clima no altera ninguna reacción química tras expulsar la foto, pero sí condiciona la transferencia térmica y la mecánica de la cinta YMCO.</p> <h2 id=\"que-ocurre-por-debajo-de-10-c-el-impacto-del-frio-en-el-cabezal-\">Qué ocurre por debajo de 10 °C: el impacto del frío en el cabezal y la batería</h2>\n<p>Las impresoras Kodak 4PASS 2.1x3.4 (como Mini 2 Retro o Mini Shot 2 Retro) fijan un rango operativo oficial de <strong>0 °C a 40 °C</strong>, con rendimiento cromático óptimo entre <strong>15 °C y 30 °C</strong>. Al trabajar entre 0 °C y 10 °C —o bajo cero en montaña—, surgen tres efectos físicos medibles:</p>\n<ul>\n<li><strong>Mayor inercia térmica del cabezal:</strong> Las micro-resistencias del cabezal (~300 dpi) deben alcanzar entre 200 °C y 350 °C en milisegundos para sublimar el tinte. Si el chasis y el papel parten de 2 °C a 5 °C, la disipación aumenta y el pase amarillo pierde densidad, produciendo copias de contraste bajo, negros grisáceos y tonos fríos.</li>\n<li><strong>Ciclos más lentos y rigidez del soporte:</strong> La película portadora de poliéster (PET) de la cinta YMCO se vuelve más rígida. Los rodillos trabajan con mayor fricción, el ciclo de 55 segundos se alarga hasta <strong>70-80 segundos</strong> y pueden aparecer micro-bandas horizontales por deslizamiento del papel entre pasadas.</li>\n<li><strong>Caída de voltaje por resistencia interna:</strong> En cámaras instantáneas analógicas, las pilas alcalinas AA de <strong>1,5 V</strong> (3,0 V en serie) aguantan mejor el arranque que las recargables NiMH de <strong>1,2 V</strong> (2,4 V), que con frío disparan alertas tempranas de batería baja. Los equipos Kodak 4PASS 2.1x3.4 prescinden de pilas AA y montan una celda interna de ion-litio (por ejemplo, <strong>620 mAh</strong> a <strong>3,7 V</strong> con carga USB-C de <strong>5 V / 1,0 A</strong>). Bajo 5 °C, su resistencia interna sube y, si la carga baja del 35 %, el pico de consumo del cabezal puede cortar la impresión a mitad de pasada.</li>\n</ul> <h2 id=\"calor-extremo-y-humedad-riesgos-entre-32-c-y-mas-de-40-c\">Calor extremo y humedad: riesgos entre 32 °C y más de 40 °C</h2>\n<p>El calor excesivo resulta igual de crítico para el cartucho 4PASS. A partir de <strong>32 °C a 35 °C</strong> ambientales —y al rozar el límite de <strong>40 °C</strong> al sol—, el cabezal acumula calor residual que no logra disipar entre copias consecutivas.</p>\n<p>En ese escenario, el firmware intercala pausas térmicas entre pasadas que alargan la espera. Si la temperatura interna sigue subiendo, la cinta YMCO transfiere tinte de más en medios tonos (sobresaturando rojos y magentas) y el laminado final (O) muestra brillos irregulares. Si además la humedad relativa supera el <strong>65 %</strong>, el papel receptor absorbe humedad, se arquea levemente y puede pegarse a la cinta generando arrugas o atascos en la salida.</p> <h2 id=\"codigos-led-de-diagnostico-y-protocolo-termico-paso-a-paso\">Códigos LED de diagnóstico y protocolo térmico paso a paso</h2>\n<p>Interpretar los códigos luminosos del equipo permite distinguir un bloqueo térmico de un fallo del consumible:</p>\n<h3>Lectura rápida de los indicadores LED</h3>\n<ul>\n<li><strong>Blanco fijo:</strong> Equipo encendido y en espera dentro del rango operativo.</li>\n<li><strong>Blanco parpadeante rápido:</strong> Impresión en curso en cualquiera de las cuatro pasadas YMCO.</li>\n<li><strong>Blanco en pausa o parpadeo lento:</strong> Cabezal térmico enfriándose entre pasadas tras varias copias seguidas.</li>\n<li><strong>Rojo fijo:</strong> Carga USB-C en progreso o batería baja en modo portátil.</li>\n<li><strong>Verde fijo:</strong> Carga completa o conexión Bluetooth establecida, según modelo.</li>\n<li><strong>Rojo parpadeante:</strong> Error de cartucho, falta de papel, tapa abierta o atasco por frío/calor.</li>\n<li><strong>Rosa parpadeante:</strong> Actualización de firmware activa; no apagues la impresora.</li>\n</ul>\n<h3>Protocolo práctico en climas extremos</h3>\n<p>En invierno por debajo de 5 °C, lleva la impresora en un bolsillo interior para mantenerla entre 15 °C y 25 °C y conéctala a un powerbank USB-C de <strong>5 V / 1-2 A</strong> para evitar caídas de tensión. En verano por encima de 32 °C, limita las tandas a tres o cuatro fotos seguidas, deja 60 segundos de reposo a la sombra entre copias y no tapes la ranura de salida.</p> <h2 id=\"errores-comunes-con-el-cartucho-y-almacenamiento-correcto\">Errores comunes con el cartucho y almacenamiento correcto</h2>\n<p>Muchos fallos atribuidos al clima se deben en realidad a errores de manipulación:</p>\n<ul>\n<li><strong>Tirar de la hoja antes de la cuarta pasada:</strong> Aunque el papel sobresalga entre las capas Y, M y C, sujetarlo o tirar de él desalinea el registro de color y rompe la cinta.</li>\n<li><strong>Abrir la compuerta a mitad de cartucho:</strong> La luz solar no vela el papel 4PASS como ocurre con la película química —un daño irreversible explicado en <a href=\"/curiosidades/que-pasa-si-abro-el-rollo-de-mi-instax/\">Guía Completa: ¿Qué Pasa Si Abro el Rollo de Mi Instax? Consecuencias y Soluciones</a>—, pero abrir la tapa en exteriores deposita polvo en los rodillos y destensa la cinta YMCO.</li>\n<li><strong>Guardar cartuchos en el coche o el congelador:</strong> En verano un vehículo supera los 55 °C y adhiere la cinta antes de usarla; congelar cartuchos provoca condensación al abrirlos. Almacénalos sellados entre <strong>10 °C y 25 °C</strong> (humedad inferior al 60 %) y aclimátalos 20 minutos tras un cambio térmico brusco.</li>\n</ul>\n<blockquote><strong>Regla de taller:</strong> el cartucho Kodak 4PASS 2.1x3.4 no exige esperar minutos de revelado tras salir, pero sí necesita batería y cinta templadas entre 15 °C y 30 °C antes de imprimir.</blockquote>",
+  "words": 1617,
+  "image": null
+}

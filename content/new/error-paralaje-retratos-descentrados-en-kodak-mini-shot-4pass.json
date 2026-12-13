@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/error-paralaje-retratos-descentrados-en-kodak-mini-shot-4pass/",
+  "slug": "error-paralaje-retratos-descentrados-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-14",
+  "datePublished": "2027-07-14",
+  "dateModified": "2027-07-14",
+  "title": "Cómo Corregir el Error de Paralaje en Retratos Cercanos en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Error de Paralaje en Kodak Mini Shot 4PASS: Solución",
+  "metaDescription": "Corrige el error de paralaje y retratos descentrados en Kodak Mini Shot 4PASS. Ajusta distancia, espejo selfie, pantalla LCD y recorte de impresión.",
+  "primaryKeyword": "error paralaje retratos descentrados kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Para corregir el error de paralaje y los retratos descentrados en la Kodak Mini Shot 4PASS, evita componer únicamente con el espejo frontal a menos de 60 cm. Dispara entre 45 y 70 cm para respetar el enfoque mínimo de 300 mm, encuadra en la pantalla LCD de 1,7 pulgadas dejando un 10 % de margen y revisa el recorte antes de imprimir.",
+  "keyPoints": [
+    "El espejo frontal para selfies está desplazado del eje óptico de 25,4 mm, generando un desvío de hasta el 20 % a menos de 60 cm.",
+    "Mantener una distancia de 45 a 65 cm respeta el enfoque mínimo de 300 mm y reduce la distorsión facial.",
+    "Dejar un 10 % de margen interior en la pantalla LCD de 1,7\" o activar el borde blanco compensa el sangrado de 2–3 mm del papel 4PASS.",
+    "La app Kodak Photo Printer vía Bluetooth permite reencuadrar digitalmente antes de iniciar el ciclo de 50–60 segundos.",
+    "Operar entre 0 °C y 40 °C con batería sobre el 15 % evita pausas del cabezal y desalineaciones durante las 4 pasadas térmicas."
+  ],
+  "comparison": {
+    "columns": [
+      "Método de encuadre / Modo",
+      "Distancia recomendada",
+      "Error de paralaje / Desvío",
+      "Recorte térmico 4PASS",
+      "Precisión en retrato cercano"
+    ],
+    "rows": [
+      [
+        "Espejo frontal para selfies",
+        "45 a 65 cm",
+        "Alto (10–20 % lateral) si no compensas hacia la lente",
+        "2–3 mm por lado en modo sin borde",
+        "Media-baja (solo referencia rápida)"
+      ],
+      [
+        "Pantalla LCD 1,7\" (sin borde)",
+        "45 cm a ∞ (mín. 300 mm)",
+        "Nulo (lectura directa del sensor de 13 MP)",
+        "2–3 mm de sangrado por borde en 53×86 mm o 76×76 mm",
+        "Alta dejando 10 % de margen interior"
+      ],
+      [
+        "Pantalla LCD 1,7\" (con borde blanco)",
+        "45 cm a ∞ (mín. 300 mm)",
+        "Nulo (lectura directa del sensor de 13 MP)",
+        "Eliminado en el área útil gracias al marco interior",
+        "Muy alta en retratos y primeros planos"
+      ],
+      [
+        "App Kodak Photo Printer (Bluetooth)",
+        "Cualquier distancia válida",
+        "Nulo (permite reencuadre y recorte digital previo)",
+        "Previsualizable exacto antes de los 50–60 s de copia",
+        "Máxima (cero desperdicio de papel)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4PASS 3×3"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 60 fotos 4PASS"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Alternativa híbrida con visor LCD"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Kodak Mini Shot 4PASS tiene error de paralaje si encuadro con la pantalla LCD?",
+      "a": "No en el mismo sentido que una cámara analógica. La serie Kodak Mini Shot 4PASS (C210R y C300R) utiliza su pantalla LCD trasera de 1,7 pulgadas conectada al sensor de 13 MP para mostrar el encuadre real, pero el espejo frontal para selfies sí está desplazado lateralmente respecto al objetivo de 25,4 mm y produce paralaje en primeros planos."
+    },
+    {
+      "q": "¿Cuál es la distancia mínima para hacer un retrato nítido en Kodak Mini Shot 4PASS?",
+      "a": "La distancia mínima de enfoque es de 300 mm (30 cm), aunque para retratos cercanos sin distorsión ni cabezas recortadas conviene situarse entre 45 cm y 65 cm. A esa distancia conservas nitidez facial y margen suficiente para absorber el sangrado de 2–3 mm del papel 4PASS."
+    },
+    {
+      "q": "¿Por qué la copia impresa recorta los bordes respecto a lo que vi en la pantalla?",
+      "a": "En el modo sin bordes (borderless), el sistema 4PASS aplica un pequeño margen de sangrado perimetral de 2 a 3 mm durante las cuatro pasadas térmicas para cubrir toda la tarjeta de 53 × 86 mm o 76 × 76 mm. Activar el modo con borde blanco en el menú o dejar un 10 % de aire en la pantalla LCD evita perder parte de la frente o las orejas."
+    },
+    {
+      "q": "¿Qué significa el LED rojo o blanco parpadeante al intentar imprimir un retrato?",
+      "a": "Un LED rojo parpadeante indica un fallo mecánico o de consumible: tapa del cartucho mal cerrada, cartucho agotado o atasco de papel durante el ciclo de 50–60 segundos. Un LED blanco parpadeante significa que está transfiriendo color o esperando a que el cabezal térmico baje de los 40 °C operativos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-salen-descentrados-los-retratos-en-la-kodak-mini-shot-4p",
+      "text": "Por qué salen descentrados los retratos en la Kodak Mini Shot 4PASS"
+    },
+    {
+      "id": "como-corregir-el-encuadre-paso-a-paso-antes-de-imprimir",
+      "text": "Cómo corregir el encuadre paso a paso antes de imprimir"
+    },
+    {
+      "id": "factores-de-exposicion-alimentacion-y-temperatura-en-primer-plan",
+      "text": "Factores de exposición, alimentación y temperatura en primer plano"
+    },
+    {
+      "id": "codigos-led-y-tiempos-del-ciclo-de-impresion-4pass",
+      "text": "Códigos LED y tiempos del ciclo de impresión 4PASS"
+    },
+    {
+      "id": "errores-comunes-que-debes-evitar-en-retratos-cercanos",
+      "text": "Errores comunes que debes evitar en retratos cercanos"
+    }
+  ],
+  "html": "<p>Sacar un retrato cercano con una <strong>Kodak Mini Shot 4PASS</strong> (como la Mini Shot 2 Retro C210R o la Mini Shot 3 Retro C300R) y comprobar que el rostro queda desplazado hacia un borde es un problema habitual con una causa óptica y mecánica precisa. Aunque estos modelos híbridos permiten revisar la imagen antes de gastar cartucho, la suma de un espejo frontal desplazado del eje de la lente, una distancia mínima de enfoque de <strong>300 mm</strong> y el recorte del sistema de sublimación térmica desajusta los primeros planos.</p> <h2 id=\"por-que-salen-descentrados-los-retratos-en-la-kodak-mini-shot-4p\">Por qué salen descentrados los retratos en la Kodak Mini Shot 4PASS</h2>\n<p>El <strong>error de paralaje</strong> aparece cuando el punto desde el que encuadras no coincide con el eje óptico real del objetivo. A más de 2 metros, esa separación física de unos milímetros pasa desapercibida; en cambio, entre <strong>30 cm y 70 cm</strong>, el ángulo entre ambos ejes desvía al sujeto entre un 10 % y un 20 % dentro del encuadre final.</p> <h3>El espejo frontal para selfies frente al eje óptico de 25,4 mm</h3>\n<p>Tanto la Mini Shot 2 Retro (132,4 × 78,2 × 25,8 mm y 255 g) como la Mini Shot 3 Retro (134,0 × 104,0 × 30 mm y 370 g) montan un objetivo fijo de aproximadamente <strong>25,4 mm</strong> y sensor de <strong>13 MP</strong>. Al lado del barril frontal se sitúa un espejo convexo para autorretratos. Cuando extiendes el brazo a 45 o 50 cm y centras tu cara en ese espejo, alineas el cuerpo de la cámara con el reflector lateral y no con la lente, desplazando la toma hacia el lado contrario.</p> <h3>Pantalla LCD de 1,7 pulgadas y recorte del papel 4PASS</h3>\n<p>A diferencia de las cámaras instantáneas puramente ópticas, la serie Kodak Mini Shot 4PASS incorpora una <strong>pantalla LCD trasera de 1,7 pulgadas</strong> (43,2 mm) alimentada directamente por el sensor. Esa pantalla elimina el paralaje óptico clásico, pero mantiene un segundo factor de descentrado: el ajuste de formato y sangrado térmico.</p>\n<p>La Mini Shot 2 imprime copias de <strong>53 × 86 mm</strong> (2,1 × 3,4 pulgadas), mientras que la Mini Shot 3 entrega copias cuadradas de <strong>76 × 76 mm</strong> (3 × 3 pulgadas). En el modo sin bordes (<em>borderless</em>), el arrastre 4PASS aplica un sangrado de <strong>2 mm a 3 mm por lado</strong> para cubrir toda la tarjeta. Si colocas la cabeza pegada al marco de la LCD, la copia final recortará parte de la frente o la barbilla.</p> <blockquote><strong>Regla práctica:</strong> el espejo frontal sirve únicamente para verificar que entras en plano; para lograr retratos centrados sin paralaje, utiliza la pantalla LCD trasera o el encuadre previo mediante Bluetooth.</blockquote> <h2 id=\"como-corregir-el-encuadre-paso-a-paso-antes-de-imprimir\">Cómo corregir el encuadre paso a paso antes de imprimir</h2>\n<p>Sigue estos cinco pasos en cada retrato cercano o selfie a menos de un metro para evitar cabezas cortadas y copias asimétricas:</p>\n<ul> <li><strong>Paso 1. Dispara entre 45 cm y 65 cm:</strong> aunque el enfoque automático parte de <strong>300 mm (30 cm)</strong>, acercarte al límite mínimo exagera el desvío lateral del espejo y la perspectiva angular de los 25,4 mm. Retroceder 15 cm mejora la nitidez y centra el rostro.</li> <li><strong>Paso 2. Compensa el desvío si usas el espejo selfie:</strong> cuando no veas la pantalla trasera, desplaza tus ojos hacia el lado donde se ubica la lente principal dejando un <strong>15 % de aire extra</strong> en el borde opuesto del espejo, y mira después hacia el centro del objetivo.</li> <li><strong>Paso 3. Reserva un margen del 10 % en la LCD de 1,7\":</strong> al retratar a otra persona, evita pegar la coronilla o las orejas al borde de la pantalla. Ese margen absorbe los 2–3 mm de recorte del proceso térmico.</li> <li><strong>Paso 4. Activa el borde blanco en el menú:</strong> seleccionar la plantilla con marco clásico delimita el área útil dentro del papel 4PASS y elimina el recorte por sangrado total.</li> <li><strong>Paso 5. Reencuadra por Bluetooth en tomas críticas:</strong> si al revisar la captura notas el retrato descentrado, cancela la impresión en cámara, conecta el móvil a la app Kodak Photo Printer, recorta digitalmente y envía la copia definitiva.</li>\n</ul> <h2 id=\"factores-de-exposicion-alimentacion-y-temperatura-en-primer-plan\">Factores de exposición, alimentación y temperatura en primer plano</h2>\n<p>Algunos retratos salen ladeados no por paralaje puro, sino por un micro-giro de muñeca al presionar un disparador firme en escenas oscuras. La serie Mini Shot trabaja en un rango automático de <strong>ISO 100 a ISO 1600</strong>: sin flash en interiores, la velocidad baja y cualquier vibración desplaza el encuadre en el instante del disparo.</p>\n<p>También influye la estabilidad energética. Mientras las cámaras analógicas con pilas <strong>AA alcalinas de 1,5 V frente a NiMH de 1,2 V</strong> sufren caídas de tensión que ralentizan la recarga del condensador —como detallamos en <a href=\"/guias-y-soluciones/flash-no-dispara-en-interiores-en-instax-mini-9-y-8/\">El Flash No Salta en Interiores: Revisión de Condensador y Pilas en Instax Mini 9 y 8: Solución Paso a Paso</a>—, las Kodak Mini Shot usan batería interna de litio (<strong>7,4 V / 620 mAh</strong> en C210R y <strong>5 V / 1.250 mAh</strong> USB-C en C300R). Con menos del 15 % de carga, el cabezal térmico puede detener la copia tras la captura.</p>\n<p>Además, al ser un objetivo fijo sellado, no presenta bloqueos retráctiles como los descritos en <a href=\"/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-instax-wide-300-y-400/\">Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Instax Wide 300 y 400: Solución Paso a Paso</a>, pero exige respetar una temperatura ambiente de <strong>0 °C a 40 °C</strong>. Si buscas contrastar su flujo híbrido frente a otros sistemas digitales con papel instantáneo, consulta <a href=\"/peliculas-y-papel/que-pelicula-usa-instax-mini-evo/\">Descubre el Tipo de Película Compatible con la Cámara Instax Mini Evo</a>.</p> <h2 id=\"codigos-led-y-tiempos-del-ciclo-de-impresion-4pass\">Códigos LED y tiempos del ciclo de impresión 4PASS</h2>\n<p>Cada copia 4PASS ejecuta cuatro pasadas secuenciales (amarillo, magenta, cian y laminado protector) en unos <strong>50 a 60 segundos</strong>, frente a los ~90 segundos del revelado químico convencional. Conviene reconocer sus avisos LED:</p>\n<ul> <li><strong>Rojo fijo:</strong> batería cargándose por puerto USB-C.</li> <li><strong>Verde fijo:</strong> carga completa al 100 %, voltaje listo para flash e impresión continua.</li> <li><strong>Rojo parpadeante:</strong> tapa abierta, falta de cartucho o atasco de papel durante el arrastre.</li> <li><strong>Blanco parpadeante:</strong> impresión en curso o enfriamiento temporal del cabezal térmico.</li> <li><strong>Azul parpadeante o fijo:</strong> emparejamiento Bluetooth activo o conectado con el smartphone.</li>\n</ul> <h2 id=\"errores-comunes-que-debes-evitar-en-retratos-cercanos\">Errores comunes que debes evitar en retratos cercanos</h2>\n<ul> <li><strong>Acercarse por debajo de 300 mm:</strong> provoca desenfoque inmediato y un desvío extremo respecto al espejo frontal.</li> <li><strong>Sujetar el papel durante las pasadas:</strong> tocar la hoja en la fase amarilla o cian desalinea el registro de color y provoca atascos.</li> <li><strong>Encuadrar justo con sujetos inquietos:</strong> con niños pequeños conviene alejarse a 70–80 cm y aplicar las pautas de <a href=\"/trucos/como-tomar-instax-mini-con-ninos/\">10 Consejos Infalibles sobre Cómo Tomar Instax Mini con Niños para Capturar Momentos Mágicos</a>.</li> <li><strong>Imprimir sin revisar la LCD:</strong> desaprovecha el control previo del cartucho 4PASS ante cualquier recorte indeseado.</li>\n</ul>",
+  "words": 1602,
+  "image": null
+}

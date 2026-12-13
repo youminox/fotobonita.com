@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/error-paralaje-retratos-descentrados-en-impresoras-instax-link-y-zink/",
+  "slug": "error-paralaje-retratos-descentrados-en-impresoras-instax-link-y-zink",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-15",
+  "datePublished": "2027-07-15",
+  "dateModified": "2027-07-15",
+  "title": "Cómo Corregir el Error de Paralaje en Retratos Cercanos en Impresoras Instax Link y ZINK: Solución Paso a Paso",
+  "seoTitle": "Error de Paralaje en Retratos Instax Link y ZINK: Guía",
+  "metaDescription": "Corrige el error de paralaje y los retratos descentrados en impresoras Instax Link y ZINK con ajustes de encuadre, distancia en mm y calibración real.",
+  "primaryKeyword": "error paralaje retratos descentrados impresora instax link zink",
+  "requiresImage": false,
+  "quickAnswer": "Para corregir el error de paralaje y retratos descentrados en Instax Link y ZINK, sitúa al sujeto a más de 350 mm, bloquea la cámara principal del móvil y centra el rostro manualmente en formato 3:4 o 2:3 dentro de la app. En cámaras híbridas con visor óptico, compensa desplazando ligeramente el encuadre hacia el eje del objetivo.",
+  "keyPoints": [
+    "Mantén entre 350 mm y 450 mm de distancia y bloquea la lente principal del móvil para evitar el salto automático al sensor macro ultra gran angular.",
+    "Compensa el sangrado térmico de 1,5–2 mm en ZINK reduciendo el zoom en la app al 92–95 % y dejando un 15 % de aire sobre la cabeza.",
+    "Inserta la hoja azul SmartSheet boca abajo en cada paquete de 10 hojas ZINK para mantener el arrastre dentro de ±0,5 mm.",
+    "Usa alcalinas AA de 1,5 V en cámaras con visor óptico en lugar de NiMH de 1,2 V y no imprimas en Instax Link o ZINK con menos del 15 % de batería.",
+    "Trabaja entre 20 °C y 25 °C (revelado Instax ISO 800 de 90 s) o entre 15 °C y 32 °C en ZINK, vigilando los códigos LED naranja/rojo ante atascos o calor excesivo."
+  ],
+  "comparison": {
+    "columns": [
+      "Sistema / Dispositivo",
+      "Área Impresa y Proporción",
+      "Causa de Descentrado Cercano",
+      "Compensación Recomendada",
+      "Temperatura y Tiempo"
+    ],
+    "rows": [
+      [
+        "Instax Mini Link 3",
+        "46 × 62 mm (3:4 / 800 × 600 px a 318 ppp)",
+        "Salto a lente macro móvil (<300 mm) y recorte desde 16:9",
+        "Disparar a 350–450 mm en 3:4 o usar zoom 2x desde 500 mm",
+        "20–25 °C; eyección 10–12 s; revelado ISO 800 en 90 s"
+      ],
+      [
+        "Instax Wide Link",
+        "99 × 62 mm (1,6:1 / 1260 × 800 px)",
+        "Recorte agresivo en retratos verticales y encuadre ceñido",
+        "Dejar 15 % de aire superior y previsualizar en formato apaisado o collage",
+        "20–25 °C (rango 5–40 °C); revelado químico completo en 90 s"
+      ],
+      [
+        "Impresoras ZINK 2×3 (Canon Zoemini 2 / Xiaomi)",
+        "50 × 76 mm (2:3 sin marco, sangrado 1,5–2 mm)",
+        "Overscan perimetral térmico y rodillos sin calibrar",
+        "Zoom manual al 92–95 % en app, marco blanco de 2 mm y SmartSheet cada 10 hojas",
+        "15–32 °C; pasada térmica 45–50 s; revelado 0 s"
+      ],
+      [
+        "Cámaras con visor óptico (Printomatic / Instax)",
+        "50 × 76 mm (ZINK) o 46 × 62 mm (Instax)",
+        "Paralaje físico de 28–42 mm entre visor y eje del objetivo",
+        "Desplazar encuadre hacia la lente y usar pilas alcalinas AA 1,5 V (evitar NiMH 1,2 V)",
+        "15–35 °C; revisar par de arrastre y lente close-up a 300–500 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora portátil Instax Mini"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora térmica ZINK 2×3"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil Instax Wide"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué las fotos ZINK cortan la frente frente a la pantalla del móvil?",
+      "a": "El papel ZINK de 50 × 76 mm usa proporción 2:3 con sangrado de 1,5–2 mm por lado. Si disparas en 16:9 o 4:3, la app recorta bordes salvo que bajes el zoom al 92–95 %."
+    },
+    {
+      "q": "¿A qué distancia mínima evitar el paralaje en retratos para Instax Link?",
+      "a": "Sitúa al sujeto entre 350 mm y 450 mm y desactiva el macro automático del teléfono para impedir el salto entre la lente principal y el ultra gran angular."
+    },
+    {
+      "q": "¿Afectan las pilas NiMH de 1,2 V frente a las alcalinas de 1,5 V?",
+      "a": "Sí, en cámaras con visor óptico y motor AA, las NiMH de 1,2 V reducen el voltaje nominal y el par de los rodillos, causando arrastres irregulares."
+    },
+    {
+      "q": "¿Qué indica el LED rojo en ZINK o naranja rápido en Instax Link?",
+      "a": "En ZINK señala atasco, SmartSheet invertida, falta de papel o calor sobre 35 °C. En Instax Link avisa de cartucho vacío, puerta abierta, atasco o batería crítica bajo 10 %."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-ocurre-el-error-de-paralaje-y-el-descentrado-en-retratos",
+      "text": "Por qué ocurre el error de paralaje y el descentrado en retratos cercanos"
+    },
+    {
+      "id": "diagnostico-rapido-paralaje-optico-recorte-de-app-y-fallo-de-arr",
+      "text": "Diagnóstico rápido: paralaje óptico, recorte de app y fallo de arrastre"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-centrar-retratos-en-instax-link-y-zink",
+      "text": "Solución paso a paso para centrar retratos en Instax Link y ZINK"
+    },
+    {
+      "id": "voltajes-aa-1-5-v-vs-nimh-1-2-v-temperatura-y-tiempos-de-revelad",
+      "text": "Voltajes (AA 1,5 V vs. NiMH 1,2 V), temperatura y tiempos de revelado"
+    },
+    {
+      "id": "codigos-led-y-errores-frecuentes-que-debes-evitar",
+      "text": "Códigos LED y errores frecuentes que debes evitar"
+    }
+  ],
+  "html": "<h2 id=\"por-que-ocurre-el-error-de-paralaje-y-el-descentrado-en-retratos\">Por qué ocurre el error de paralaje y el descentrado en retratos cercanos</h2>\n<p>Cuando un retrato cercano sale con la frente cortada o desplazado hacia un borde en una <strong>Instax Link</strong> o una impresora térmica <strong>ZINK</strong>, el origen rara vez está en la barra OLED o el cabezal térmico. Confluyen dos factores ópticos y mecánicos: el <strong>paralaje por eje desplazado</strong> y el <strong>recorte por cambio de relación de aspecto</strong>.</p>\n<p>En cámaras instantáneas o híbridas con visor óptico independiente (como Kodak Printomatic o modelos Instax cuyas copias luego digitalizas), la mirilla está separada entre <strong>28 mm y 42 mm</strong> del eje del objetivo (60 mm o 95 mm). A menos de <strong>300–500 mm</strong>, ese desvío desplaza el rostro entre 20 mm y 35 mm respecto al centro.</p>\n<p>Con un smartphone ocurre un equivalente digital. Por debajo de <strong>250–300 mm</strong>, el móvil cambia de la lente principal (24–26 mm) al ultra gran angular macro (13–14 mm), separados entre 12 mm y 18 mm. Además, los móviles disparan en 4:3 o 16:9, mientras el papel ZINK 2×3 mide <strong>50 × 76 mm</strong> (proporción 2:3 con sangrado de 1,5–2 mm por lado), la película Instax Mini ofrece <strong>46 × 62 mm</strong> útiles (800 × 600 px a 318 ppp) y el formato Wide alcanza <strong>99 × 62 mm</strong> (1260 × 800 px).</p> <h2 id=\"diagnostico-rapido-paralaje-optico-recorte-de-app-y-fallo-de-arr\">Diagnóstico rápido: paralaje óptico, recorte de app y fallo de arrastre</h2>\n<p>Antes de gastar cartuchos <strong>ISO 800</strong> o papel térmico, identifica el patrón exacto en la copia defectuosa:</p>\n<ul>\n<li><strong>Rostro desplazado hacia una esquina fija:</strong> paralaje real por visor desplazado o cambio automático a lente macro en el móvil.</li>\n<li><strong>Corte simétrico arriba y abajo:</strong> recorte automático al convertir fotos 16:9 o 20:9 al lienzo 3:4 de Instax Mini, 1:1 de Square (800 × 800 px) o 2:3 de ZINK.</li>\n<li><strong>Bordes girados o desvío irregular:</strong> rodillos sucios, papel ZINK curvado por humedad superior al 70 % o caída de tensión eléctrica.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-para-centrar-retratos-en-instax-link-y-zink\">Solución paso a paso para centrar retratos en Instax Link y ZINK</h2>\n<h3>1. Mantén 350–450 mm de distancia y bloquea la lente</h3>\n<p>Al fotografiar con el móvil para imprimir en <strong>Instax Mini Link 3</strong>, <strong>Instax Wide Link</strong> o <strong>Canon Zoemini 2</strong>, sitúate a <strong>350–450 mm</strong> y desactiva el macro automático. Para un primer plano cerrado sin deformación facial ni paralaje entre sensores, usa el zoom 2x (50 mm equivalentes) desde 500 mm.</p> <h3>2. Compensa el sangrado y el encuadre en la aplicación</h3>\n<p>Las impresoras ZINK aplican un sangrado perimetral de <strong>1,5 mm a 2 mm</strong> para cubrir todo el papel sin bordes. En Instax Mini Link o Canon Mini Print, ajusta el zoom al <strong>92–95 %</strong>, deja un 15 % de aire sobre el cabello y coloca los ojos en el tercio superior. Si el rostro roza el borde, añade un marco blanco de 2 mm.</p> <h3>3. Visor desplazado y calibración con hoja SmartSheet</h3>\n<p>En cámaras de visor desplazado, mueve el encuadre ligeramente hacia la lente y hacia arriba. En escenas oscuras donde el flash condiciona la distancia, repasa los ajustes de <a href=\"/trucos/como-tomar-polaroid-en-interiores/\">Cómo Tomar Polaroid en Interiores: Consejos y Trucos para Fotos Perfectas</a>. Si buscas precisión repetible en primeros planos, revisa <a href=\"/guias-y-soluciones/camaras-instantaneas-con-control-manual-apertura/\">Mejores Cámaras Instantáneas con Control Manual de Apertura y Velocidad</a>.</p>\n<p>En impresoras ZINK, carga la hoja azul <strong>SmartSheet</strong> boca abajo al fondo de cada paquete de 10 unidades para limpiar los rodillos de goma y mantener una tolerancia mecánica de <strong>±0,5 mm</strong>.</p> <h2 id=\"voltajes-aa-1-5-v-vs-nimh-1-2-v-temperatura-y-tiempos-de-revelad\">Voltajes (AA 1,5 V vs. NiMH 1,2 V), temperatura y tiempos de revelado</h2>\n<p>La estabilidad eléctrica y térmica afecta al centrado mecánico. En cámaras instantáneas con pilas, las recargables <strong>NiMH de 1,2 V</strong> frente a alcalinas de <strong>1,5 V</strong> reducen la tensión de 3,0 V a 2,4 V (o de 6,0 V a 4,8 V con cuatro pilas), restando par motor a los rodillos y al selector close-up.</p>\n<p>En impresoras Instax Link y ZINK con batería de litio de <strong>3,7 V</strong> (USB-C 5 V / 1 A), evita imprimir por debajo del <strong>15 % de carga</strong> para no ralentizar el motor durante los 45–50 segundos de pasada ZINK o los 10–12 segundos de eyección Instax.</p>\n<ul>\n<li><strong>Película Instax ISO 800:</strong> revelado de <strong>90 segundos</strong> entre <strong>20 °C y 25 °C</strong> (rango operativo 5 °C–40 °C). Bajo 15 °C tarda 3–5 minutos y endurece el arrastre.</li>\n<li><strong>Papel ZINK 2×3:</strong> revelado instantáneo (0 segundos tras salir), óptimo entre <strong>15 °C y 32 °C</strong>; sobre 35 °C el cabezal pausa y el papel se dilata.</li>\n</ul>\n<p>Si viajas con película de repuesto, protege la emulsión frente a escáneres siguiendo <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-wide-monochrome/\">Cómo Proteger Instax Wide Monochrome de los Escáneres de Rayos X y CT en Aeropuertos</a>.</p> <h2 id=\"codigos-led-y-errores-frecuentes-que-debes-evitar\">Códigos LED y errores frecuentes que debes evitar</h2>\n<h3>Lectura de códigos LED de estado</h3>\n<ul>\n<li><strong>Instax Link (Mini 3 / Wide):</strong> blanco fijo indica lista; blanco parpadeante señala transferencia o exposición OLED; parpadeo rápido naranja o rojo alerta de tapa abierta, sin película, atasco o batería bajo 10 %.</li>\n<li><strong>Impresoras ZINK (Canon Zoemini 2 / Xiaomi):</strong> blanco o azul intermitente indica enfriamiento térmico; rojo fijo o parpadeante avisa de atasco, SmartSheet invertida, bandeja vacía o exceso térmico sobre 35 °C.</li>\n</ul> <blockquote>Regla práctica: nunca tires de una copia mientras el motor avanza ni reimprimas tras un LED rojo sin retirar antes la hoja desalineada, limpiar la ranura con aire seco y pasar la cartulina calibradora.</blockquote> <h3>Cuatro errores comunes en retratos cercanos</h3>\n<ul>\n<li><strong>Encuadrar al límite:</strong> omitir el 15 % de margen superior provoca cortes por sangrado ZINK o marco Instax.</li>\n<li><strong>Saltarse la SmartSheet:</strong> altera la fricción de arrastre y desplaza el margen hasta 2 mm.</li>\n<li><strong>Disparar en 16:9:</strong> recorta hasta un 30 % lateral al pasar a 3:4 o 2:3.</li>\n<li><strong>Imprimir bajo 10 °C o con fundas apretadas:</strong> frena la eyección y tuerce el borde blanco.</li>\n</ul>",
+  "words": 1392,
+  "image": null
+}

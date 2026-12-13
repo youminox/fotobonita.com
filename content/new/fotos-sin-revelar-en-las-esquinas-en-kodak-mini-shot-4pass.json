@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/fotos-sin-revelar-en-las-esquinas-en-kodak-mini-shot-4pass/",
+  "slug": "fotos-sin-revelar-en-las-esquinas-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-05",
+  "datePublished": "2027-08-05",
+  "dateModified": "2027-08-05",
+  "title": "Por Qué las Esquinas Salen Sin Revelar (Químico Seco o Caducado) en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Esquinas sin revelar en Kodak Mini Shot 4PASS: solución",
+  "metaDescription": "¿Tus fotos salen sin revelar en las esquinas en Kodak Mini Shot 4PASS? Descubre las causas térmicas o de cartucho y cómo solucionarlo paso a paso.",
+  "primaryKeyword": "fotos sin revelar en las esquinas kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "En la Kodak Mini Shot 4PASS las esquinas sin revelar no se deben a químico líquido seco, sino a papel abarquillado por humedad, cinta térmica destensada o presión irregular del cabezal en sus cuatro pasadas. Para solucionarlo, carga la batería sobre el 80%, tensa manualmente la bobina del cartucho, limpia los rodillos sin alcohol e imprime entre 15 y 30 grados.",
+  "keyPoints": [
+    "Los cartuchos Kodak 4PASS imprimen por sublimación térmica en seco (D2T2) y no contienen reactivo químico líquido que pueda secarse en las esquinas.",
+    "El papel curvado por humedad (>65 % HR), la cinta YMC destensada o una batería Li-ion por debajo del 20 % (<3,4 V) impiden la transferencia uniforme en los bordes.",
+    "Imprimir entre 15 °C y 30 °C, tensar el engranaje del cartucho uno o dos clics y limpiar la ranura de 53 mm o 76 mm en seco recupera la mayoría de las copias.",
+    "Dejar reposar el cabezal de 45 a 60 segundos cada cuatro impresiones evita sobrecalentamientos (>45 °C) y arrugas en el laminado final."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma en la esquina",
+      "Causa técnica real",
+      "Parámetro afectado",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Esquina totalmente blanca sin tinta",
+        "Papel abarquillado o guía obstruida",
+        "Contacto papel-cabezal (53×86 / 76×76 mm)",
+        "Aclimatar a 18–25 °C y limpiar ranura en seco"
+      ],
+      [
+        "Falta un color (ej. solo amarillo o magenta)",
+        "Cinta YMC arrugada o destensada en una pasada",
+        "Sincronización de 4 pasadas (~50 s en total)",
+        "Extraer cartucho y girar engranaje 1 o 2 clics"
+      ],
+      [
+        "Bordes deslavados y acabado mate sin brillo",
+        "Fallo en la 4.ª pasada de laminado protector",
+        "Tensión batería Li-ion 3,7 V (<20% / <3,4 V)",
+        "Cargar al 100 % (LED verde) antes de imprimir"
+      ],
+      [
+        "Pérdida de densidad y cortes en los vértices",
+        "Cartucho degradado por calor o humedad excesiva",
+        "Almacenamiento óptimo (15–25 °C, 30–65 % HR)",
+        "Sustituir por un cartucho 4PASS sellado reciente"
+      ],
+      [
+        "Esquinas marrones o vírgenes en película química",
+        "Reactivo alcalino seco o rodillos sucios",
+        "Película integral (ISO 640–800, 90 s–15 min)",
+        "Limpiar rodillos metálicos y usar película fresca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara e impresora 4PASS"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho de repuesto 4PASS"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora de sobremesa 4PASS"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Los cartuchos Kodak 4PASS tienen químico líquido que se pueda secar en las esquinas?",
+      "a": "No. A diferencia de las películas instantáneas Polaroid o Fujifilm Instax, los cartuchos Kodak 4PASS utilizan transferencia térmica por difusión de tinte (D2T2) en seco. Las esquinas en blanco o deslavadas se producen porque el papel se ha curvado por humedad, la cinta YMC está destensada o el cabezal térmico no recibe suficiente voltaje para sublimar el tinte en los extremos."
+    },
+    {
+      "q": "¿Caducan los cartuchos Kodak 4PASS aunque no lleven reactivo líquido?",
+      "a": "Sí. Aunque carecen de gel revelador líquido, el polímero receptor del papel y el recubrimiento de la cinta térmica se degradan tras 18 a 24 meses desde su fabricación o por exposición prolongada a más de 30 °C. Cuando caducan, pierden adherencia térmica y muestran bordes apagados o falta de laminado brillante."
+    },
+    {
+      "q": "¿Por qué una esquina sale amarilla o roja mientras el resto de la foto está bien?",
+      "a": "El sistema 4PASS aplica amarillo, magenta, cian y laminado en cuatro pasadas independientes de unos 12 segundos cada una. Si la cinta sufre una microarruga o el papel pierde contacto con el cabezal durante la tercera o cuarta pasada, los colores previos quedan impresos pero falta el cian o el sellado final en ese vértice."
+    },
+    {
+      "q": "¿Puedo recuperar un cartucho 4PASS que ya empezó a imprimir mal las esquinas?",
+      "a": "En muchos casos sí. Carga la cámara al 100 % hasta ver el LED verde, extrae el cartucho, gira suavemente su engranaje lateral uno o dos clics para tensar la cinta sin forzarla, limpia en seco la ranura de salida y deja reposar el cartucho 20 minutos entre 18 °C y 25 °C antes de hacer una copia de prueba."
+    }
+  ],
+  "toc": [
+    {
+      "id": "quimico-seco-frente-a-sublimacion-termica-4pass-que-ocurre-realm",
+      "text": "Químico seco frente a sublimación térmica 4PASS: qué ocurre realmente"
+    },
+    {
+      "id": "por-que-salen-las-esquinas-sin-revelar-en-la-kodak-mini-shot-4pa",
+      "text": "Por qué salen las esquinas sin revelar en la Kodak Mini Shot 4PASS"
+    },
+    {
+      "id": "voltaje-temperatura-y-codigos-led-que-delatan-el-fallo",
+      "text": "Voltaje, temperatura y códigos LED que delatan el fallo"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-recuperar-tus-impresiones-4pass",
+      "text": "Solución paso a paso para recuperar tus impresiones 4PASS"
+    },
+    {
+      "id": "errores-frecuentes-que-danan-las-esquinas-y-como-prevenirlos",
+      "text": "Errores frecuentes que dañan las esquinas y cómo prevenirlos"
+    }
+  ],
+  "html": "<p>Ver aparecer <strong>fotos sin revelar en las esquinas en Kodak Mini Shot 4PASS</strong> desconcierta a quienes asocian este defecto con la fotografía instantánea tradicional. Cuando una copia sale con los bordes en blanco, con una dominante amarillenta incompleta o sin brillo protector en los ángulos, suele pensarse en químico seco o caducado. Sin embargo, el sistema 4PASS trabaja mediante calor y sublimación en seco, por lo que identificar la causa exacta evita desperdiciar cartuchos nuevos y devuelve la nitidez de borde a borde.</p><h2 id=\"quimico-seco-frente-a-sublimacion-termica-4pass-que-ocurre-realm\">Químico seco frente a sublimación térmica 4PASS: qué ocurre realmente</h2><p>En cámaras analógicas que emplean <a href=\"/peliculas-y-papel/pack-ahorro-polaroid-i-type-b-n/\">película química tradicional como la Polaroid i-Type</a> (ISO 640 y revelado de 10 a 15 minutos) o cargas Fujifilm Instax (ISO 800, reveladas en unos 90 segundos a 20 °C), dos rodillos rompen una bolsa de reactivo alcalino en la base del fotograma. Si ese gel se espesa o caduca, no llega a las esquinas superiores.</p><p>En cambio, las Kodak Mini Shot 2 Retro y Mini Shot 3 Retro usan tecnología <strong>4PASS (D2T2, transferencia térmica por difusión de tinte)</strong>. Capturan con un sensor digital equivalente a ISO 100-1600 e imprimen en seco sobre papel de 53 × 86 mm o 76 × 76 mm (grosor aproximado de 0,25 mm). No hay líquido revelador: el equipo ejecuta cuatro pasadas de unos 12 segundos cada una (unos 50 segundos totales) para fijar amarillo, magenta, cian y una lámina protectora transparente.</p><h2 id=\"por-que-salen-las-esquinas-sin-revelar-en-la-kodak-mini-shot-4pa\">Por qué salen las esquinas sin revelar en la Kodak Mini Shot 4PASS</h2><p>Aunque no intervenga ningún reactivo líquido, un cartucho 4PASS presenta bordes sin color o sin laminado por tres causas físicas muy concretas.</p><h3>Papel abarquillado por humedad y falta de contacto térmico</h3><p>El cabezal térmico alcanza entre 250 °C y 350 °C y requiere presión uniforme contra el rodillo en toda la anchura de 53 mm o 76 mm. Cuando la humedad relativa supera el 65 % o cae por debajo del 30 %, las esquinas del papel se curvan entre 0,5 y 1,5 mm. Esa mínima separación impide que el tinte se difunda en los ángulos, dejando zonas blancas o monocromas.</p><h3>Cartucho caducado o degradado por exceso de calor</h3><p>Los cartuchos 4PASS también envejecen tras 18 a 24 meses desde su fabricación o al exponerse a más de 30 °C. El polímero receptor del papel pierde adherencia y la cinta se vuelve rígida en los bordes, reproduciendo un efecto visual idéntico al del químico caducado: esquinas deslavadas, negros apagados y falta de sellado brillante.</p><h3>Cinta YMC destensada o arrugada durante el arrastre</h3><p>Al entrar y salir cuatro veces por la misma ranura, cualquier holgura en la cinta de poliéster genera microarrugas laterales. Esto provoca cortes diagonales en las esquinas, ligeros desfases de registro de 1 a 2 mm o pérdida de la capa laminada final.</p><h2 id=\"voltaje-temperatura-y-codigos-led-que-delatan-el-fallo\">Voltaje, temperatura y códigos LED que delatan el fallo</h2><p>La alimentación eléctrica condiciona la densidad del color en cualquier cámara instantánea. En modelos analógicos de rodillos motorizados, usar pilas NiMH recargables de 1,2 V frente a alcalinas AA de 1,5 V reduce el voltaje conjunto de 6,0 V a 4,8 V y resta fuerza al arrastre. En la Kodak Mini Shot 4PASS, que integra batería Li-ion de 3,7 V (620 mAh), bajar del 20 % de carga (&lt;3,4 V bajo demanda) impide calentar de forma homogénea los extremos del cabezal térmico durante las cuatro pasadas.</p><p>Observa los códigos LED de la cámara y los avisos en la app Kodak Photo Printer antes de repetir la impresión:</p><ul><li><strong>LED de carga en rojo fijo:</strong> batería cargando; imprimir conectado a un puerto USB inferior a 5 V y 1 A provoca caídas de densidad en las esquinas.</li><li><strong>LED en verde fijo:</strong> carga al 100 % y tensión estable para completar las cuatro pasadas sin pérdida térmica.</li><li><strong>Parpadeo rojo rápido o alerta en pantalla:</strong> batería crítica (&lt;15 %), cartucho mal encajado, cinta atascada o sobrecalentamiento del cabezal tras encadenar cinco copias seguidas (&gt;45 °C internos).</li></ul><blockquote>Consejo de taller: entre 15 °C y 30 °C obtendrás el mejor equilibrio térmico. Si imprimes varias copias seguidas, deja reposar el equipo de 45 a 60 segundos cada cuatro fotografías para evitar que el cabezal reblandezca la cinta en los bordes.</blockquote><h2 id=\"solucion-paso-a-paso-para-recuperar-tus-impresiones-4pass\">Solución paso a paso para recuperar tus impresiones 4PASS</h2><p>Una vez descartado que el bloqueo responda a mecánicas de eyección como ocurre con <a href=\"/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-impresoras-instax-link-y-zink/\">cartuchos atascados en impresoras portátiles Instax Link y ZINK</a>, sigue este protocolo en orden:</p><ul><li><strong>Paso 1. Carga completa y aclimatación:</strong> conecta la cámara a un cargador estable de 5 V / 2 A hasta encender el LED verde. Si vienes de un entorno frío (&lt;10 °C) o húmedo, deja reposar cámara y cartucho 20 minutos entre 18 °C y 25 °C para aplanar el papel.</li><li><strong>Paso 2. Tensado manual de la cinta:</strong> apaga el dispositivo, extrae el cartucho por los laterales y gira el engranaje dentado en el sentido de la flecha uno o dos clics hasta dejar la lámina lisa y sin holguras.</li><li><strong>Paso 3. Limpieza en seco de ranura y rodillos:</strong> revisa la salida de 53 mm o 76 mm y retira polvo de papel con aire comprimido o microfibra seca. Nunca apliques alcohol líquido cerca de la cinta ni toques el cabezal con metal.</li><li><strong>Paso 4. Prueba de impresión nivelada:</strong> reinserta el cartucho hasta oír el clic de cierre, apoya la cámara sobre una superficie plana e imprime una foto de prueba sin sujetar la copia durante el ciclo.</li></ul><h2 id=\"errores-frecuentes-que-danan-las-esquinas-y-como-prevenirlos\">Errores frecuentes que dañan las esquinas y cómo prevenirlos</h2><p>Muchos fallos atribuidos a un cartucho defectuoso nacen de hábitos cotidianos fáciles de corregir:</p><ul><li><strong>Tirar de la foto antes de la cuarta pasada:</strong> cuando sale tras el primer pase amarillo o el segundo magenta, parece terminada; tocarla o frenarla desalinea la capa cian y deja esquinas sin laminar.</li><li><strong>Guardar cartuchos abiertos en mochilas húmedas o al sol:</strong> superar los 30 °C o el 65 % de humedad curva las puntas de las hojas restantes; guarda la cámara con su cartucho en funda rígida y ambiente seco.</li><li><strong>Confundir errores de avance químico con atascos térmicos:</strong> en sistemas analógicos, un fallo de lectura suele corresponder a <a href=\"/guias-y-soluciones/contador-marcado-en-s-no-baja-en-polaroid-go-gen-2/\">problemas en el contador de avance de la Polaroid Go Gen 2</a>, mientras que en 4PASS un reinicio eléctrico tras carga completa resuelve casi todos los bloqueos de cinta.</li></ul>",
+  "words": 1536,
+  "image": null
+}

@@ -1,0 +1,117 @@
+{
+  "path": "/guias-y-soluciones/fotos-sin-revelar-en-las-esquinas-en-polaroid-go-gen-2/",
+  "slug": "fotos-sin-revelar-en-las-esquinas-en-polaroid-go-gen-2",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-05",
+  "datePublished": "2027-08-05",
+  "dateModified": "2027-08-05",
+  "title": "Por Qué las Esquinas Salen Sin Revelar (Químico Seco o Caducado) en Polaroid Go Gen 2: Solución Paso a Paso",
+  "seoTitle": "Fotos Sin Revelar en Esquinas Polaroid Go Gen 2: Solución",
+  "metaDescription": "¿Tus fotos Polaroid Go Gen 2 salen con esquinas sin revelar? Descubre si es químico seco, caducado o rodillos sucios y corrígelo paso a paso hoy.",
+  "primaryKeyword": "fotos sin revelar en las esquinas polaroid go",
+  "requiresImage": false,
+  "quickAnswer": "Cuando salen fotos sin revelar en las esquinas en la Polaroid Go Gen 2, suele deberse a químico seco o caducado (más de 12 meses) que no cubre los 47×46 mm del encuadre. Limpia los rodillos con agua, dispara con la batería cargada y utiliza película fresca conservada entre 4 y 18 °C, revelando a 13–28 °C durante 10–15 minutos.",
+  "keyPoints": [
+    "La pasta reveladora de Polaroid Go (66,6 × 53,9 mm, ISO 640) parte desde el borde blanco inferior y pierde alcance en las esquinas superiores si el lote supera los 12 meses desde fabricación.",
+    "Cualquier resto seco de ≥ 0,2 mm en los rodillos metálicos impide la compresión simétrica de la cápsula y provoca fallos repetidos en la misma esquina.",
+    "Limpia los rodillos solo con agua templada sin alcohol y recarga la batería Li-ion de 3,7 V por USB-C hasta ver el LED verde fijo.",
+    "Conserva los cartuchos sellados en nevera entre 4 y 18 °C (nunca en congelador) y revela cada copia a 13–28 °C durante 10–15 minutos.",
+    "Si las esquinas fallan incluso con película fresca y rodillos limpios, revisa la tensión de los muelles internos o valora formatos más estables como Instax Mini o i-Type."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma en la foto",
+      "Causa técnica probable",
+      "Dato o límite clave",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Esquinas superiores ocre, marrón o beige con borde seco",
+        "Químico espesado o caducado en la cápsula base",
+        "Vida óptima ≤ 12 meses desde fecha de fabricación",
+        "Usar lote reciente guardado a 4–18 °C"
+      ],
+      [
+        "Misma esquina sin revelar en varias fotos seguidas",
+        "Residuo seco o suciedad en uno de los rodillos",
+        "Desajuste de presión ≥ 0,2 mm en compuerta frontal",
+        "Limpiar rodillos con agua templada (sin alcohol)"
+      ],
+      [
+        "Esquinas oscuras o azuladas con revelado irregular",
+        "Baja temperatura ambiental durante disparo o revelado",
+        "Rango óptimo 13–28 °C; revelado 10–15 minutos",
+        "Guardar foto en bolsillo interior tras eyección"
+      ],
+      [
+        "Corte desigual de pasta o fallo de arrastre del cartucho",
+        "Batería baja o caída de voltaje en motor de eyección",
+        "Li-ion 3,7 V / 750 mAh (Go) vs AA 1,5 V / NiMH 1,2 V",
+        "Cargar vía USB-C hasta LED trasero verde fijo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara protagonista (formato Go 66,6 × 53,9 mm)"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa Polaroid de formato completo i-Type"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa con emulsión más resistente al frío y caducidad"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo sé si mi cartucho de Polaroid Go está caducado antes de abrirlo?",
+      "a": "Polaroid no imprime fecha de caducidad sino fecha de fabricación en la base del envase. Si han pasado más de 12 meses desde ese día —o si la caja estuvo expuesta a más de 28 °C—, la pasta alcalina empieza a espesarse y aumenta el riesgo de esquinas sin revelar."
+    },
+    {
+      "q": "¿Se puede recuperar una foto Polaroid Go que ya salió con las esquinas sin revelar?",
+      "a": "No. Una vez que los rodillos completan la eyección y pasan los 10–15 minutos de revelado, la zona donde no llegó el reactivo alcalino queda inerte y el papel ya no puede volver a desarrollarse químicamente."
+    },
+    {
+      "q": "¿Conviene guardar la película Polaroid Go en la nevera o el congelador?",
+      "a": "En nevera (entre 4 y 18 °C, dentro de su envoltorio sellado y en horizontal) sí es recomendable para conservar la humedad de la cápsula. En congelador (<0 °C) nunca, porque los cristales de hielo rompen los sellos internos y arruinan el reactivo. Sácala 60 minutos antes de disparar."
+    },
+    {
+      "q": "¿Qué significan la letra C y los códigos LED de la Polaroid Go Gen 2 al disparar?",
+      "a": "La letra C en el visor numérico indica espera térmica o recarga pendiente del sistema, mientras que un LED trasero rojo señala carga activa USB-C (pasa a verde al 100 %). Si el indicador parpadea por batería baja (<15 %), el motor pierde fuerza y puede extender mal el químico hacia las esquinas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-reparto-quimico-en-el-formato-polaroid-go",
+      "text": "Cómo funciona el reparto químico en el formato Polaroid Go"
+    },
+    {
+      "id": "diagnostico-exacto-quimico-caducado-rodillos-sucios-o-frio",
+      "text": "Diagnóstico exacto: químico caducado, rodillos sucios o frío"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-recuperar-esquinas-limpias",
+      "text": "Solución paso a paso para recuperar esquinas limpias"
+    },
+    {
+      "id": "errores-habituales-que-arruinan-las-esquinas-y-conservacion-del-",
+      "text": "Errores habituales que arruinan las esquinas y conservación del film"
+    },
+    {
+      "id": "cuando-cambiar-de-camara-o-valorar-otro-formato-instantaneo",
+      "text": "Cuándo cambiar de cámara o valorar otro formato instantáneo"
+    }
+  ],
+  "html": "<p>Encontrar <strong>fotos sin revelar en las esquinas en Polaroid Go Gen 2</strong> es un fallo habitual cuando se dispara con película mal conservada. En lugar de cubrir todo el cuadrado de 47 × 46 mm, la imagen se detiene antes de los ángulos superiores y deja parches marrones, anaranjados, beige o negros de aspecto reseco. Aunque muchos usuarios culpan al flash o la lente, el origen casi siempre es químico o mecánico: reactivo espesado por edad o calor, rodillos sucios o disparo bajo 13 °C.</p><h2 id=\"como-funciona-el-reparto-quimico-en-el-formato-polaroid-go\">Cómo funciona el reparto químico en el formato Polaroid Go</h2><p>La película integral Polaroid Go tiene sensibilidad <strong>ISO 640</strong> y mide apenas 66,6 × 53,9 mm en total, casi la mitad que un fotograma clásico, como detallamos en nuestra <a href=\"/curiosidades/cual-es-el-tamano-de-las-fotos-polaroid/\">Guía Completa: Descubre el Tamaño de las Fotos Polaroid</a>. Pese a su tamaño miniatura, su estructura repite la del formato clásico: bajo el marco blanco inferior se esconde una cápsula sellada con tres cámaras de pasta reveladora alcalina.</p><p>Cuando la Polaroid Go Gen 2 expulsa la foto, dos rodillos calibrados de acero aplastan esa cápsula, rompen el sello y extienden una película microscópica de reactivo hacia arriba. Las esquinas superiores son los puntos más alejados del depósito central. Si el líquido pierde apenas un 10 % de humedad por evaporación o gana demasiada densidad, la onda química se corta formando arcos irregulares y dejando triángulos sin revelar arriba.</p><h2 id=\"diagnostico-exacto-quimico-caducado-rodillos-sucios-o-frio\">Diagnóstico exacto: químico caducado, rodillos sucios o frío</h2><p>Observa la forma y el color de las esquinas defectuosas para identificar la causa exacta antes de gastar otro cartucho:</p><h3>1. Químico seco o película pasada de fecha</h3><p>Polaroid imprime en cada caja la <strong>fecha de fabricación</strong>, no la de caducidad. Su química rinde bien hasta 12 meses desde ese día si se conserva entre 4 y 18 °C. Pasado ese plazo, o tras sufrir temperaturas superiores a 28 °C, el gel pierde agua y cristaliza. El síntoma típico son esquinas ocre, naranja quemado o beige agrietado. Si en cambio toda la copia sale negra por fallo de obturación, consulta <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-600-vintage/\">Por Qué las Fotos Salen Completamente Negras en Polaroid 600 Vintage: Solución Paso a Paso</a>.</p><h3>2. Rodillos contaminados o con presión desigual</h3><p>Si el fallo se repite exactamente en la misma esquina durante varias tomas seguidas, revisa los rodillos de la compuerta frontal. Una costra seca de apenas 0,2 mm en un extremo del eje altera la separación entre cilindros y frena el paso del reactivo en ese lado.</p><h3>3. Temperatura ambiental baja y voltaje de arrastre</h3><p>Por debajo de 13 °C, la pasta alcalina espesa y no alcanza los bordes. Este efecto resulta mucho más crítico en Polaroid que en Fujifilm, como explicamos en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-monochrome-b-n/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Monochrome B&N</a>. Además, el arrastre exige par constante: la Polaroid Go Gen 2 monta una batería interna de litio de 3,7 V y 750 mAh recargable por USB-C. Igual que en cámaras con pilas AA las recargables NiMH de 1,2 V rinden peor que las alcalinas de 1,5 V al mover el motor, disparar con la Go Gen 2 por debajo del 15 % de carga o helada frena los rodillos durante la eyección.</p><h2 id=\"solucion-paso-a-paso-para-recuperar-esquinas-limpias\">Solución paso a paso para recuperar esquinas limpias</h2><p>Sigue esta secuencia antes de cargar un nuevo paquete para eliminar cualquier fallo reversible:</p><ul><li><strong>Paso 1. Comprueba el lote de fabricación:</strong> Localiza la fecha impresa en el cartón o en la base del cartucho. Evita paquetes con más de 10–12 meses de antigüedad, sobre todo si han estado expuestos en escaparates cálidos.</li><li><strong>Paso 2. Carga la batería al 100 % y lee los códigos LED:</strong> Conecta el cable USB-C hasta que el LED trasero pase de rojo a verde fijo. En la pantalla delantera, una <code>C</code> indica espera térmica o recarga del flash, el <code>0</code> parpadeante avisa de cartucho vacío y el LED frontal naranja solo parpadea durante los 9 segundos del autodisparador.</li><li><strong>Paso 3. Limpia los rodillos sin alcohol:</strong> Abre la puerta frontal al terminar el cartucho. Humedece un paño sin pelusa solo con agua templada —nunca alcohol ni disolventes— y gira ambos rodillos con el dedo hasta retirar todo resto seco.</li><li><strong>Paso 4. Aclimata la cámara y el revelado (13–28 °C):</strong> Mantén la foto 5 segundos bajo la lengüeta negra protectora tras la eyección, retírala sin doblar el marco y guárdala boca abajo en un bolsillo interior templado durante los 10–15 minutos de revelado.</li></ul><h2 id=\"errores-habituales-que-arruinan-las-esquinas-y-conservacion-del-\">Errores habituales que arruinan las esquinas y conservación del film</h2><p>Muchos problemas atribuidos a defectos de fábrica proceden de errores cotidianos de almacenamiento o manejo:</p><ul><li><strong>Congelar los cartuchos por debajo de 0 °C:</strong> El hielo rompe las cámaras internas de la cápsula y separa el agua de las sales reveladoras. Consérvalos en nevera entre 4 y 18 °C, en horizontal, y sácalos 60 minutos antes de disparar para evitar condensación.</li><li><strong>Agitar la foto recién expulsada:</strong> Sacudir la copia mientras la pasta sigue líquida crea grietas internas, burbujas y cortes de revelado en los ángulos superiores.</li><li><strong>Apretar el borde blanco inferior al sujetarla:</strong> Presionar la barbilla gruesa antes o después del disparo desvía el reactivo hacia los laterales internos en lugar de subirlo de forma pareja.</li><li><strong>Dejar la cámara cargada al sol o en el coche:</strong> Superar los 30 °C evapora la humedad del cartucho ya instalado en pocos días y arruina el resto de disparos.</li></ul><h2 id=\"cuando-cambiar-de-camara-o-valorar-otro-formato-instantaneo\">Cuándo cambiar de cámara o valorar otro formato instantáneo</h2><p>Si tras limpiar los rodillos, cargar la batería por completo y estrenar un cartucho reciente —con menos de seis meses desde fabricación— las esquinas siguen sin revelarse en el mismo ángulo, es posible que los muelles internos de los rodillos hayan cedido y necesites tramitar garantía o servicio técnico.</p><blockquote>Regla práctica para Polaroid Go Gen 2: lote menor de 12 meses, rodillos sin residuos y revelado protegido entre 13 y 28 °C previenen casi por completo las esquinas secas.</blockquote><p>Si fotografías a menudo en invierno o priorizas cartuchos con más de dos años de estabilidad química, una cámara como la Fujifilm Instax Mini 12 completa el revelado en unos 90 segundos con bordes muy consistentes. En cambio, si prefieres el carácter analógico de Polaroid con cápsulas más generosas y mejor latitud de exposición, pasar a la Polaroid Now Gen 2 en formato i-Type facilita copias más uniformes.</p>",
+  "words": 1491,
+  "image": null
+}

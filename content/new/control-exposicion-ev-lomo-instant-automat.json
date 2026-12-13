@@ -1,0 +1,122 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-lomo-instant-automat/",
+  "slug": "control-exposicion-ev-lomo-instant-automat",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-30",
+  "datePublished": "2027-06-30",
+  "dateModified": "2027-06-30",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Lomo'Instant Automat",
+  "seoTitle": "Compensación Exposición Lomo'Instant Automat (+/- EV)",
+  "metaDescription": "Aprende a regular el +/- EV en tu Lomo'Instant Automat con códigos LED, apertura f/8-f/22, flash y temperatura para lograr fotos Instax Mini perfectas.",
+  "primaryKeyword": "compensacion exposicion lomo'instant automat",
+  "requiresImage": false,
+  "quickAnswer": "Para regular la compensación de exposición en la Lomo'Instant Automat, coloca el selector en modo automático (A) y pulsa el botón +/- del panel trasero: una pulsación enciende el LED +1 (+1 EV, aclara escenas a contraluz), dos pulsaciones activan el LED -1 (-1 EV, oscurece fondos quemados) y la tercera lo apaga para volver a medición neutra.",
+  "keyPoints": [
+    "Solo funciona en modo automático (A) con aperturas f/8–f/22 y velocidades de 8 s a 1/250 s; en Bulb (B) queda bloqueado.",
+    "El botón trasero cicla entre LED +1 (+1 EV), LED -1 (-1 EV) y LED apagado (0 EV), manteniendo el ajuste entre tomas.",
+    "Usa +1 EV en contraluces, nieve o con geles de flash, y -1 EV con fondos negros, sol cenital o retratos a 0,6 m con flash.",
+    "Requiere 2 pilas CR2 de litio de 3 V (6 V totales) para evitar retardos de flash y errores de medición por caída de voltaje.",
+    "La película Instax Mini ISO 800 tarda 90 s en revelar entre 20 y 25 °C; el frío intenso oscurece la copia sin que sea fallo del EV."
+  ],
+  "comparison": {
+    "columns": [
+      "Ajuste EV",
+      "Indicador LED trasero",
+      "Respuesta f/ y obturador",
+      "Uso con flash (NG 9 m)",
+      "Escenas recomendadas"
+    ],
+    "rows": [
+      [
+        "0 EV (Neutro)",
+        "LED apagado",
+        "Automático f/8–f/22 (8 s a 1/250 s)",
+        "Flash automático estándar",
+        "Luz uniforme diurna e interiores equilibrados"
+      ],
+      [
+        "+1 EV (Sobreexponer)",
+        "LED +1 encendido",
+        "Abre hacia f/8 o alarga exposición (+1 paso)",
+        "Compensa geles de color; evitar a 0,6 m",
+        "Contraluces, nieve, arena clara y días nublados"
+      ],
+      [
+        "-1 EV (Subexponer)",
+        "LED -1 encendido",
+        "Cierra hacia f/22 o acelera hasta 1/250 s (-1 paso)",
+        "Suaviza destello en primeros planos (0,6 m)",
+        "Fondos negros con foco, sol cenital y verano (>33 °C)"
+      ],
+      [
+        "Modo Bulb (B)",
+        "Botón +/- inactivo",
+        "f/8 fijo hasta 30 s manuales",
+        "Flash opcional al inicio o cortinilla creativa",
+        "Nocturnas en trípode, light painting y largas exposiciones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película recomendada ISO 800"
+    },
+    {
+      "id": "instax-mini-99",
+      "role": "Alternativa con dial manual de brillo"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Archivo para copias reveladas"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La compensación de exposición de la Lomo'Instant Automat se reinicia después de cada foto?",
+      "a": "No. Una vez pulsas +1 EV o -1 EV, el LED permanece encendido para todos los disparos siguientes hasta que vuelves a pulsar el botón para apagarlo, cierras el barril del objetivo o la cámara entra en apagado automático tras 5 minutos de inactividad."
+    },
+    {
+      "q": "¿Puedo usar +1 EV o -1 EV en modo Bulb (B) para fotografía nocturna?",
+      "a": "No, el control +/- EV solo funciona en el modo automático (A). En modo Bulb (B), tú controlas manualmente la exposición manteniendo presionado el disparador (o el botón del mando remoto) hasta un máximo de 30 segundos."
+    },
+    {
+      "q": "¿Qué pilas necesita para mantener estable la exposición y qué ocurre si baja el voltaje?",
+      "a": "Para la Lomo'Instant Automat debes usar siempre 2 pilas de litio CR2 de 3 V (6 V totales), nunca pilas AA ni celdas recargables RCR2 de 3,7 V. Cuando caen por debajo de 2,7 V por celda, el flash tarda más en reciclar y el obturador pierde precisión en velocidades lentas."
+    },
+    {
+      "q": "¿Conviene activar +1 EV con el flash encendido o apagado en interiores?",
+      "a": "Lo habitual en interiores a 0,6 m o 1–2 m es usar el flash automático con 0 EV o -1 EV para no quemar el rostro. Si necesitas conservar la luz ambiental cálida sin destello, apaga el flash y activa +1 EV usando trípode, ya que el obturador puede bajar hasta 8 segundos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-fotometro-y-el-control-ev",
+      "text": "Cómo funciona el fotómetro y el control +/- EV"
+    },
+    {
+      "id": "paso-a-paso-para-regular-el-ev-y-leer-los-led",
+      "text": "Paso a paso para regular el +/- EV y leer los LED"
+    },
+    {
+      "id": "cuando-elegir-1-ev-1-ev-o-0-ev-segun-escena-y-flash",
+      "text": "Cuándo elegir +1 EV, -1 EV o 0 EV según escena y flash"
+    },
+    {
+      "id": "voltajes-de-bateria-y-estabilidad-del-obturador-electronico",
+      "text": "Voltajes de batería y estabilidad del obturador electrónico"
+    },
+    {
+      "id": "temperatura-ambiente-revelado-quimico-y-errores-frecuentes",
+      "text": "Temperatura ambiente, revelado químico y errores frecuentes"
+    }
+  ],
+  "html": "<p>Dominar la <strong>compensación de exposición en la Lomo'Instant Automat</strong> marca la diferencia entre una copia Instax Mini lavada y una fotografía con detalle real en luces y sombras. Aunque esta cámara de Lomography integra un obturador electrónico programado que calcula la escena de forma autónoma, su fotómetro promedia el encuadre hacia un gris medio y suele equivocarse cuando el contraste es extremo.</p> <h2 id=\"como-funciona-el-fotometro-y-el-control-ev\">Cómo funciona el fotómetro y el control +/- EV</h2>\n<p>La Lomo'Instant Automat incorpora un objetivo de <strong>60 mm</strong> (equivalente aproximado a 35 mm en formato completo) pensado para película <strong>Fujifilm Instax Mini de ISO 800</strong>, cuyo fotograma útil mide 62 × 46 mm sobre una lámina de 86 × 54 mm. En modo automático (<strong>A</strong>), la electrónica selecciona de manera continua la apertura entre <strong>f/8 y f/22</strong> y ajusta la velocidad de obturación desde <strong>8 segundos hasta 1/250 s</strong>.</p>\n<p>Ese rango automático resulta muy capaz, pero el sensor frontal mide la reflectancia global sin distinguir si tu sujeto está a contraluz o frente a un muro negro. Al activar la compensación, aplicas un desplazamiento fijo de <strong>+1 EV</strong> (duplica la luz que recibe la emulsión) o <strong>-1 EV</strong> (la reduce a la mitad) respecto al cálculo base del exposímetro.</p> <blockquote>La película instantánea posee una latitud dinámica más estrecha que un archivo digital: un ajuste de un paso completo (+1 o -1 EV) recupera textura en la piel o evita que las altas luces queden quemadas sin detalle.</blockquote> <h2 id=\"paso-a-paso-para-regular-el-ev-y-leer-los-led\">Paso a paso para regular el +/- EV y leer los LED</h2>\n<p>El selector de compensación está en el panel trasero, junto al botón de modo de disparo y la regleta de diez LED del contador de fotos. Sigue esta secuencia antes de disparar:</p>\n<ul>\n<li><strong>Paso 1 — Confirma el modo automático (A):</strong> verifica que la cámara no esté en modo Bulb (<strong>B</strong>), donde el obturador permanece abierto hasta 30 segundos y el botón +/- queda deshabilitado.</li>\n<li><strong>Paso 2 — Primera pulsación para +1 EV:</strong> al presionar el botón de compensación, se enciende el <strong>LED +1</strong>. La cámara priorizará f/8 o un tiempo de exposición más largo para aclarar la copia.</li>\n<li><strong>Paso 3 — Segunda pulsación para -1 EV:</strong> se ilumina el <strong>LED -1</strong> y el sistema cierra hacia f/22 o acelera hasta 1/250 s para proteger zonas brillantes.</li>\n<li><strong>Paso 4 — Tercera pulsación para modo neutro (0 EV):</strong> ambos LED se apagan y vuelve la medición estándar.</li>\n</ul>\n<p>El ajuste seleccionado permanece activo entre disparos hasta que lo cambias manualmente, giras el barril del objetivo para apagar la cámara o se activa el apagado automático tras 5 minutos de inactividad. No confundas estos testigos con el LED naranja o rojo del modo de exposición múltiple (<strong>MX</strong>) ni con el indicador del flash.</p> <h2 id=\"cuando-elegir-1-ev-1-ev-o-0-ev-segun-escena-y-flash\">Cuándo elegir +1 EV, -1 EV o 0 EV según escena y flash</h2>\n<p>El flash integrado ofrece un <strong>Número Guía de 9 metros</strong> a ISO 800, potencia suficiente para interiores cercanos pero agresiva si no coordinas el enfoque por zonas (<strong>0,6 m</strong>, <strong>1–2 m</strong> e infinito <strong>∞</strong>).</p> <h3>Escenarios ideales para +1 EV</h3>\n<ul>\n<li><strong>Contraluces marcados:</strong> retratos ante ventanales, playas o atardeceres donde el fondo brillante engaña al fotómetro y oscurece el rostro.</li>\n<li><strong>Nieve, arena clara o paredes blancas:</strong> las superficies reflectantes provocan que la cámara subexponga la toma.</li>\n<li><strong>Filtros de gel sobre el flash:</strong> las láminas de color absorben entre 0,5 y 1 paso de luz; sumar +1 EV equilibra la exposición.</li>\n</ul> <h3>Escenarios ideales para -1 EV</h3>\n<ul>\n<li><strong>Sujetos iluminados sobre fondo negro:</strong> conciertos, bares o retratos bajo un foco nocturno donde el exposímetro intenta aclarar la oscuridad y sobreexpone la cara.</li>\n<li><strong>Sol cenital intenso:</strong> en exteriores muy luminosos, bajar a -1 EV frena el recorte en pieles claras a ISO 800.</li>\n<li><strong>Primeros planos a 0,6 m con flash activo:</strong> si mantienes el flash encendido a corta distancia, -1 EV suaviza el destello frontal.</li>\n</ul>\n<p>Si alternas distintos sistemas analógicos y quieres comparar cómo gestionan la distancia mínima y el encuadre en retratos, consulta nuestra guía de <a href=\"/camaras-polaroid/enfoque-y-retratos-polaroid-now-gen-2/\">Distancia de Enfoque, Lentes y Retratos Nítidos con la Polaroid Now Gen 2</a>.</p> <h2 id=\"voltajes-de-bateria-y-estabilidad-del-obturador-electronico\">Voltajes de batería y estabilidad del obturador electrónico</h2>\n<p>Mientras otras cámaras instantáneas utilizan dos pilas AA —donde una alcalina de <strong>1,5 V</strong> supera los <strong>1,2 V</strong> de una recargable NiMH, bajando de 3,0 V a 2,4 V totales y ralentizando el condensador del flash—, la Lomo'Instant Automat funciona con <strong>2 pilas de litio CR2 de 3 V</strong> (6 V en serie) más una pila botón <strong>CR1632 de 3 V</strong> en la tapa disparadora remota.</p>\n<p>Ese suministro estable sostiene la precisión del fotómetro y del obturador programado. Cuando las pilas CR2 caen por debajo de <strong>2,7 V por celda</strong>, el reciclado del flash supera los 8 segundos y las velocidades lentas pierden regularidad. Evita también baterías recargables RCR2 de ion-litio de <strong>3,7 V</strong> (7,4 V combinados), ya que esa sobretensión puede dañar la electrónica interna. Si experimentas problemas eléctricos en otros cuerpos instantáneos de tu mochila, revisa nuestra guía sobre <a href=\"/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/\">Polaroid No Carga: Causas Comunes y Soluciones Efectivas para tu Cámara</a>.</p> <h2 id=\"temperatura-ambiente-revelado-quimico-y-errores-frecuentes\">Temperatura ambiente, revelado químico y errores frecuentes</h2>\n<p>La película Fujifilm Instax Mini ISO 800 requiere unos <strong>90 segundos</strong> de revelado completo entre <strong>20 °C y 25 °C</strong>, dentro de un margen operativo de <strong>5 °C a 40 °C</strong>. Por debajo de 10 °C, la química se espesa y produce copias oscuras con dominante azulada; en lugar de compensar mal, guarda la foto recién expulsada en un bolsillo interior tibio. Por encima de 33 °C, el revelado se acelera y aumenta el contraste cálido, por lo que conviene aplicar -1 EV bajo sol fuerte. Puedes profundizar en este comportamiento en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-square-sunset/\">Cómo Afecta el Frío o Calor al Revelado de Instax Square Sunset</a>.</p> <h3>Errores comunes al ajustar el +/- EV</h3>\n<ul>\n<li><strong>Obstruir el sensor frontal con los dedos:</strong> tapar la ventana del fotómetro junto al barril de 60 mm provoca sobreexposiciones extremas incluso con -1 EV activo.</li>\n<li><strong>Olvidar el LED encendido al cambiar de lugar:</strong> recuerda volver a 0 EV al pasar de exteriores soleados a interiores.</li>\n<li><strong>Activar +1 EV con flash a 0,6 m:</strong> a esa distancia el Número Guía 9 satura fácilmente los rasgos faciales.</li>\n<li><strong>Intentar compensar en modo Bulb:</strong> para nocturnas en trípode de hasta 30 s, usa el modo B y controla el tiempo manualmente.</li>\n</ul>",
+  "words": 1459,
+  "image": null
+}

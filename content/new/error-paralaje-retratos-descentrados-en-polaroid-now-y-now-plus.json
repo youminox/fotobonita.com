@@ -1,0 +1,126 @@
+{
+  "path": "/guias-y-soluciones/error-paralaje-retratos-descentrados-en-polaroid-now-y-now-plus/",
+  "slug": "error-paralaje-retratos-descentrados-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-10",
+  "datePublished": "2027-07-10",
+  "dateModified": "2027-07-10",
+  "title": "Cómo Corregir el Error de Paralaje en Retratos Cercanos en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Cómo Corregir Error de Paralaje en Polaroid Now y Now+",
+  "metaDescription": "¿Tus retratos cercanos salen descentrados en Polaroid Now o Now+? Corrige el error de paralaje paso a paso según la distancia en mm y el enfoque dual.",
+  "primaryKeyword": "error paralaje retratos descentrados polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "En las Polaroid Now y Now+, el visor óptico está arriba y a la izquierda del objetivo, desplazando los retratos cercanos hacia arriba e izquierda en la copia final. Para corregirlo entre 550 y 900 mm, deja aire superior, sitúa el rostro abajo y a la derecha en el visor y comprueba que el LED no marque el código c.",
+  "keyPoints": [
+    "El visor óptico de Polaroid Now y Now+ está situado arriba y a la izquierda del objetivo, desviando los retratos cercanos hacia la esquina superior izquierda de la copia de 79 × 79 mm.",
+    "El enfoque dual cambia automáticamente entre la lente de retrato (94,96 mm, de 550 a 1.300 mm en Gen 1-2 y 400 mm en Gen 3) y la estándar (102,35 mm).",
+    "Compensa colocando el rostro ligeramente abajo y a la derecha dentro del visor (dejando un 15 % de aire superior) a una distancia ideal de 650 a 850 mm.",
+    "Vigila los códigos LED (\"c\", \"F\", \"L\", \"b\") y mantén la batería Li-ion de 750 mAh / 3,7 V por encima del nivel naranja para evitar fallos de conmutación o flash.",
+    "Revela la película i-Type ISO 640 boca abajo durante 10 a 15 minutos entre 13 °C y 28 °C sin agitar la copia."
+  ],
+  "comparison": {
+    "columns": [
+      "Rango de distancia (mm)",
+      "Lente activa (Now / Now+)",
+      "Desviación por paralaje",
+      "Ajuste en el visor óptico",
+      "Estado LED habitual"
+    ],
+    "rows": [
+      [
+        "< 400 mm (Gen 3) / < 550 mm (Gen 1-2)",
+        "Bloqueo de seguridad IR",
+        "Extrema (recorte severo arriba/izquierda)",
+        "Retroceder hasta entrar en rango mínimo",
+        "Código \"c\" parpadeante"
+      ],
+      [
+        "550 – 850 mm (zona retrato cercano)",
+        "94,96 mm (eq. ~35 mm)",
+        "Alta: el sujeto sube hacia el borde superior izquierdo",
+        "Dejar 15 % aire arriba; situar rostro abajo y derecha",
+        "Contador numérico normal (sin alertas)"
+      ],
+      [
+        "850 – 1.300 mm (medio plano)",
+        "94,96 mm (eq. ~35 mm)",
+        "Moderada: desplazamiento leve arriba e izquierda",
+        "Dejar 8–10 % aire arriba; descentrar apenas a la derecha",
+        "Contador numérico normal (sin alertas)"
+      ],
+      [
+        "> 1.300 mm – infinito (plano general)",
+        "102,35 mm (eq. ~40 mm)",
+        "Despreciable en copias de 79 × 79 mm",
+        "Encuadre centrado directo sin compensación",
+        "Contador numérico normal (sin alertas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara instantánea dual i-Type"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Edición Bluetooth con control manual"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type ISO 640 (16 fotos)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué se corta la parte superior de la cabeza si centro el retrato en el visor de la Polaroid Now?",
+      "a": "Si centras la cara en el visor óptico a menos de 900 mm, el objetivo —ubicado más abajo y a la derecha— apunta por debajo del centro real. En la copia de 79 × 79 mm la cabeza sube hacia la esquina superior izquierda y se corta la coronilla. Para evitarlo, coloca el rostro ligeramente abajo y a la derecha dentro del visor."
+    },
+    {
+      "q": "¿Qué significa el código \"c\" en el contador LED trasero al acercarme para un retrato?",
+      "a": "El código \"c\" parpadeante significa que el sensor infrarrojo detecta un objeto por debajo de la distancia mínima de enfoque (550 mm en Gen 1 y Gen 2, o 400 mm en Gen 3). Retrocede unos 150 mm, limpia el polvo de la ventana del sensor frontal y asegúrate de no taparla con los dedos al pulsar el disparador."
+    },
+    {
+      "q": "¿La app Bluetooth de la Polaroid Now+ corrige el error de paralaje en tiempo real?",
+      "a": "No directamente, pero permite corregir mejor la exposición en primeros planos. A través de la app Bluetooth puedes cerrar la apertura hasta f/64, controlar el obturador entre 1/200 s y 1 s o desactivar el flash automático, evitando rostros quemados a 600 mm mientras aplicas la compensación manual en el visor óptico."
+    },
+    {
+      "q": "¿Cuánto tarda en revelarse un retrato con película i-Type y qué temperatura requiere?",
+      "a": "La película Polaroid i-Type trabaja a ISO 640 y tarda entre 10 y 15 minutos en revelarse por completo a temperaturas de 13 °C a 28 °C. Mantén la copia bajo la lengüeta protectora de 5 a 10 segundos tras la expulsión, no la agites y déjala boca abajo lejos del sol directo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-los-retratos-cercanos-salen-descentrados-en-polaroid-now",
+      "text": "Por qué los retratos cercanos salen descentrados en Polaroid Now y Now+"
+    },
+    {
+      "id": "metodo-paso-a-paso-para-corregir-el-error-de-paralaje-en-retrato",
+      "text": "Método paso a paso para corregir el error de paralaje en retratos"
+    },
+    {
+      "id": "codigos-led-alimentacion-electrica-y-estabilidad-del-enfoque",
+      "text": "Códigos LED, alimentación eléctrica y estabilidad del enfoque"
+    },
+    {
+      "id": "control-quimico-tras-el-disparo-revelado-y-temperatura",
+      "text": "Control químico tras el disparo: revelado y temperatura"
+    },
+    {
+      "id": "errores-comunes-al-encuadrar-retratos-cercanos",
+      "text": "Errores comunes al encuadrar retratos cercanos"
+    },
+    {
+      "id": "cuando-pasar-de-visor-optico-a-reflex-o-enfoque-lidar",
+      "text": "Cuándo pasar de visor óptico a réflex o enfoque LiDAR"
+    }
+  ],
+  "html": "<h2 id=\"por-que-los-retratos-cercanos-salen-descentrados-en-polaroid-now\">Por qué los retratos cercanos salen descentrados en Polaroid Now y Now+</h2>\n<p>A diferencia de las cámaras réflex instantáneas donde miras a través del espejo principal, las <strong>Polaroid Now</strong> y <strong>Polaroid Now+</strong> montan un visor óptico independiente con un campo de visión de 40° en horizontal y 41° en vertical. Al sostener el cuerpo en posición de disparo, el ocular queda varios centímetros por encima y a la izquierda del objetivo.</p>\n<p>Por encima de los 1.500 mm, esa separación física apenas altera la composición. Sin embargo, al acercarte entre 550 y 900 mm, los ejes paralelos del visor y la lente divergen sobre el sujeto: el objetivo capta una escena más baja y ligeramente más a la derecha de lo que ves. Como resultado, sobre el área útil de <strong>79 × 79 mm</strong> (dentro del formato total de 107 × 88 mm), la cabeza sube hacia la esquina superior izquierda, recortando la frente o el cabello mientras sobra espacio vacío abajo y a la derecha.</p> <h3>El sistema de enfoque dual y sus umbrales en milímetros</h3>\n<p>Este desplazamiento aumenta si ignoras el cambio automático entre las dos lentes fijas de policarbonato y acrílico recubierto:</p>\n<ul> <li><strong>Lente de retrato (94,96 mm, equivalente aprox. a 35 mm):</strong> actúa en primer plano entre <strong>550 mm y 1.300 mm</strong> en Now y Now+ Gen 1 y Gen 2, y desde <strong>400 mm hasta 1.300 mm</strong> en la Gen 3.</li> <li><strong>Lente estándar (102,35 mm, equivalente aprox. a 40 mm):</strong> trabaja desde los <strong>1.000 o 1.300 mm hasta infinito</strong>, con aperturas de f/11 a f/64 y obturación de 1/200 s a 1 s.</li>\n</ul> <h2 id=\"metodo-paso-a-paso-para-corregir-el-error-de-paralaje-en-retrato\">Método paso a paso para corregir el error de paralaje en retratos</h2>\n<p>Para lograr retratos centrados sin desperdiciar película i-Type, aplica esta secuencia antes de disparar:</p> <h3>1. Fija una distancia de trabajo entre 650 y 850 mm</h3>\n<p>Aunque el límite mínimo en Gen 1 y Gen 2 es de 550 mm (400 mm en Gen 3), la zona óptima para retratos de hombros y rostro está entre <strong>650 y 850 mm</strong>. Un brazo extendido mide unos 700 mm y sirve como referencia rápida.</p> <h3>2. Haz medio disparo y verifica el visor LED</h3>\n<p>Pulsa el botón rojo hasta la mitad para que el sensor infrarrojo active la lente de 94,96 mm, cuidando que tus dedos no tapen la ventana frontal junto al temporizador. Confirma que el contador trasero no muestre letras de error.</p> <h3>3. Aplica la compensación geométrica dentro del visor</h3>\n<p>Apoya el ojo firmemente contra el ocular para no recortar las esquinas si llevas gafas. Tras encuadrar, <strong>coloca el rostro ligeramente más abajo y a la derecha dentro del visor</strong> —levantando y desplazando suavemente la cámara hacia arriba y a la izquierda— para dejar un 15 % de aire extra sobre el cabello. Así, la lente alineará la cabeza justo en el centro de los 79 × 79 mm.</p> <h3>4. Ajusta flash y exposición manual en Now+</h3>\n<p>La película i-Type tiene sensibilidad <strong>ISO 640</strong>. A 600 mm, el flash directo puede sobreexponer la piel frente a fondos oscuros; desactívalo en exteriores luminosos. Con la Polaroid Now+, la app Bluetooth permite cerrar apertura hasta f/64 o controlar velocidad. Amplía estas opciones en <a href=\"/guias-y-soluciones/camaras-instantaneas-con-control-manual-apertura/\">Mejores Cámaras Instantáneas con Control Manual de Apertura y Velocidad</a>.</p> <h2 id=\"codigos-led-alimentacion-electrica-y-estabilidad-del-enfoque\">Códigos LED, alimentación eléctrica y estabilidad del enfoque</h2>\n<p>Muchos retratos descentrados o borrosos coinciden con avisos en la pantalla LED trasera que conviene interpretar:</p>\n<ul> <li><strong>Código \"c\" parpadeante:</strong> sujeto por debajo de 550 mm (400 mm en Gen 3). Retrocede 150 mm o limpia el sensor infrarrojo.</li> <li><strong>Código \"F\" o \"L\":</strong> distancia fuera de rango o fallo mecánico al conmutar entre 94,96 mm y 102,35 mm; reinicia manteniendo encendido 8 segundos con la puerta abierta.</li> <li><strong>Código \"b\" (5 parpadeos) y LED de carga:</strong> verde equivale a ~15 cartuchos, naranja indica un paquete restante y rojo parpadeante bloquea el flash y el enfoque.</li> <li><strong>Códigos \"door\", \"0\" y \"1\"/\"2\":</strong> puerta abierta, cartucho vacío o doble exposición en curso.</li>\n</ul>\n<p>En alimentación, las Now y Now+ equipan una batería interna de <strong>iones de litio de 750 mAh (3,7 V)</strong> recargable por USB-C a 5 V / 1 A, frente a la pila de 6 V integrada en los cartuchos 600. En cámaras instantáneas de otras marcas que usan pilas AA, las alcalinas ofrecen <strong>1,5 V</strong> por celda (3,0 V o 6,0 V totales) mientras las recargables <strong>NiMH caen a 1,2 V</strong> (2,4 V o 4,8 V), ralentizando el flash y los motores. La celda Li-ion regulada de Polaroid evita esa caída salvo en reserva roja. Si también usas modelos antiguos, revisa <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-600-vintage/\">Por Qué las Fotos Salen Completamente Negras en Polaroid 600 Vintage: Solución Paso a Paso</a>.</p> <h2 id=\"control-quimico-tras-el-disparo-revelado-y-temperatura\">Control químico tras el disparo: revelado y temperatura</h2>\n<p>Incluso con un encuadre perfecto, la emulsión <strong>ISO 640</strong> exige cuidar la expulsión. Mantén la copia bajo la lengüeta negra entre 5 y 10 segundos y déjala boca abajo durante <strong>10 a 15 minutos</strong> de revelado.</p>\n<p>El rango térmico ideal va de <strong>13 °C a 28 °C</strong>. Por debajo de 13 °C la química se frena, provocando tonos azulados o verdosos y bajo contraste (caliéntala en un bolsillo interior). Por encima de 28 °C aparecen dominantes rojizas o amarillas. Consulta diferencias de tono y formato en <a href=\"/peliculas-y-papel/polaroid-i-type-b-n-vs-polaroid-i-type-color-frames/\">Polaroid i-Type B&N vs Polaroid i-Type Color Frames: Diferencias en Color, Medidas y Costo por Foto</a>.</p> <h2 id=\"errores-comunes-al-encuadrar-retratos-cercanos\">Errores comunes al encuadrar retratos cercanos</h2>\n<blockquote><p><strong>Regla práctica:</strong> cuanto más te acerques al límite de 550 mm, mayor margen libre debes dejar sobre la cabeza en el visor óptico.</p></blockquote>\n<ul> <li><strong>Corregir al revés:</strong> bajar la cámara cuando ves la cabeza centrada empuja el objetivo más abajo y corta la coronilla.</li> <li><strong>Alejar el ojo del visor:</strong> perder el contacto con el ocular reduce el ángulo útil y falsea los bordes reales de 40° × 41°.</li> <li><strong>Bloquear el sensor IR:</strong> apoyar un dedo sobre el frontal de 150 × 111,2 × 94 mm dispara el código \"c\" o fija erróneamente la lente cercana.</li> <li><strong>Agitar la copia de 107 × 88 mm:</strong> sacudir el cartucho recién expulsado separa el reactivo y genera manchas en los bordes.</li>\n</ul> <h2 id=\"cuando-pasar-de-visor-optico-a-reflex-o-enfoque-lidar\">Cuándo pasar de visor óptico a réflex o enfoque LiDAR</h2>\n<p>Si realizas macrofotografía por debajo de 400 mm o retratos editoriales donde necesitas precisión milimétrica sin compensar manualmente, un visor óptico paralelo siempre tendrá margen de error. En esos escenarios resulta más fiable trabajar con una Polaroid réflex (SLR) clásica sin paralaje o con sistemas equipados con líneas de encuadre compensadas y medición LiDAR continua.</p>",
+  "words": 1548,
+  "image": null
+}

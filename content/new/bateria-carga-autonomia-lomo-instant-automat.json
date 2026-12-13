@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-lomo-instant-automat/",
+  "slug": "bateria-carga-autonomia-lomo-instant-automat",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-03",
+  "datePublished": "2027-07-03",
+  "dateModified": "2027-07-03",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Lomo'Instant Automat",
+  "seoTitle": "Batería y Autonomía Lomo'Instant Automat: ¿Tiene USB-C?",
+  "metaDescription": "Descubre la autonomía real de la Lomo'Instant Automat, por qué no incluye carga USB-C, voltajes CR2 frente a AA/NiMH, códigos LED y cuidado de batería.",
+  "primaryKeyword": "bateria autonomia lomo'instant automat",
+  "requiresImage": false,
+  "quickAnswer": "La Lomo'Instant Automat no tiene batería interna ni puerto USB-C: utiliza dos pilas CR2 de 3,0 V en serie (6,0 V) y una CR1632 de 3,0 V en el mando. Un juego CR2 rinde unas 100 fotos (10 cargas Instax Mini). Para recargar vía USB-C, usa solo pilas RCR2 reguladas a 3,0 V en cargador externo, nunca de 3,7 V.",
+  "keyPoints": [
+    "Sin USB-C integrado: la Lomo'Instant Automat funciona con 2 pilas CR2 de 3,0 V (6,0 V en serie) y 1 CR1632 en el mando remoto.",
+    "Autonomía real de unas 100 fotos (10 cargas Instax Mini) con CR2 primarias de 800–850 mAh, bajando a 60–80 con flash constante.",
+    "Recarga USB-C segura solo con baterías RCR2 reguladas a 3,0 V; las RCR2 de 3,7 V alcanzan 8,4 V en serie y pueden dañar la placa.",
+    "Diagnóstico por LED: el flash en rojo persistente (>10 s) o un fallo de eyección indican caída de voltaje bajo carga.",
+    "Rango térmico óptimo de la película ISO 800 entre 5 °C y 40 °C (revelado en ~90 s); retirar las pilas si se guarda más de 30 días."
+  ],
+  "comparison": {
+    "columns": [
+      "Sistema de alimentación",
+      "Voltaje nominal / en serie",
+      "Capacidad y autonomía estimada",
+      "Compatibilidad USB-C y seguridad",
+      "Rendimiento en frío"
+    ],
+    "rows": [
+      [
+        "2 × CR2 litio primaria (Recomendada)",
+        "3,0 V por celda / 6,0 V total",
+        "800–850 mAh (~100 fotos / 10 cargas Instax Mini)",
+        "Sin USB-C; voltaje exacto de fábrica sin riesgo eléctrico",
+        "Óptimo (-20 °C a 60 °C)"
+      ],
+      [
+        "2 × RCR2 reguladas (LiFePO₄)",
+        "3,0 V regulado / 6,0 V total",
+        "450–650 mAh (~50–70 fotos por ciclo)",
+        "Recargables mediante cargador USB-C externo o puerto USB-C en celda",
+        "Moderado (no cargar bajo 0 °C)"
+      ],
+      [
+        "2 × RCR2 ion-litio sin regular (Evitar)",
+        "3,7 V nominal (4,2 V máx.) / hasta 8,4 V",
+        "500–650 mAh (riesgo de fallo prematuro)",
+        "Peligroso: sobretensión del 40 % puede dañar flash y placa lógica",
+        "Caída rápida de tensión bajo 0 °C"
+      ],
+      [
+        "4 × AAA / 2 × AA (Otras cámaras)",
+        "1,5 V alcalina vs 1,2 V NiMH recargable",
+        "Variable; NiMH reduce 20 % la tensión inicial",
+        "No compatible físicamente con la Lomo'Instant Automat",
+        "Alcalinas caen bajo 5 °C; NiMH resiste mejor"
+      ],
+      [
+        "Batería interna integrada (Modelos USB-C)",
+        "3,7 V Li-ion sellada de fábrica",
+        "800–1.100 mAh (~80–120 fotos según flash)",
+        "Carga directa USB-C en cámaras modernas (no en la Automat)",
+        "Sensible bajo 0 °C; requiere abrigo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película Instax Mini compatible (40 hojas)"
+    },
+    {
+      "id": "instax-mini-99",
+      "role": "Alternativa analógica con batería USB-C"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Alternativa híbrida con carga USB-C"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede cargar la Lomo'Instant Automat directamente con un cable USB-C?",
+      "a": "No. La Lomo'Instant Automat es una cámara totalmente analógica que carece de puerto USB-C y de batería interna fija. Funciona con dos pilas CR2 de litio de 3,0 V para el cuerpo y una pila botón CR1632 de 3,0 V en la tapa del objetivo con disparador remoto."
+    },
+    {
+      "q": "¿Puedo usar baterías recargables RCR2 por USB-C en lugar de pilas CR2 desechables?",
+      "a": "Sí, pero exclusivamente si son baterías RCR2 reguladas a 3,0 V (habitualmente de química LiFePO₄ con cargador USB-C externo). Nunca uses RCR2 de ion-litio de 3,7 V sin regulador, ya que dos en serie alcanzan hasta 8,4 V y pueden dañar el circuito del flash."
+    },
+    {
+      "q": "¿Cuántos cartuchos de película duran unas pilas CR2 en la Lomo'Instant Automat?",
+      "a": "Con dos pilas CR2 primarias de 800–850 mAh ofrece alrededor de 100 disparos (10 cartuchos Instax Mini de 10 fotos). Si disparas con el flash desactivado de día puedes llegar a 12–14 cargas, mientras que con uso continuo de flash o modo Bulb bajarás a 6–8 cartuchos."
+    },
+    {
+      "q": "¿Qué indica el LED del flash cuando la batería está por agotarse?",
+      "a": "Cuando el LED del flash tarda más de 8–10 segundos en pasar de rojo a verde, parpadea de forma irregular o el motor no expulsa la foto tras el clic, las CR2 han perdido tensión bajo carga. Cambia ambas pilas por un par nuevo sin forzar manualmente la película."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-electrica-de-la-lomo-instant-automat-y-realidad-sob",
+      "text": "Arquitectura eléctrica de la Lomo'Instant Automat y realidad sobre el USB-C"
+    },
+    {
+      "id": "autonomia-real-por-cartucho-y-consumo-del-flash-integrado",
+      "text": "Autonomía real por cartucho y consumo del flash integrado"
+    },
+    {
+      "id": "voltajes-seguros-rcr2-por-usb-c-frente-a-cr2-de-3-0-v-y-sistemas",
+      "text": "Voltajes seguros: RCR2 por USB-C frente a CR2 de 3,0 V y sistemas AA/NiMH"
+    },
+    {
+      "id": "codigos-led-y-diagnostico-electrico-paso-a-paso",
+      "text": "Códigos LED y diagnóstico eléctrico paso a paso"
+    },
+    {
+      "id": "cuidado-termico-tiempos-de-revelado-y-errores-comunes-a-evitar",
+      "text": "Cuidado térmico, tiempos de revelado y errores comunes a evitar"
+    }
+  ],
+  "html": "<h2 id=\"arquitectura-electrica-de-la-lomo-instant-automat-y-realidad-sob\">Arquitectura eléctrica de la Lomo'Instant Automat y realidad sobre el USB-C</h2>\n<p>Quien busca información sobre la carga de la <strong>Lomo'Instant Automat</strong> suele preguntarse si incluye puerto <strong>USB-C</strong> o batería interna recargable. La respuesta técnica es no: esta cámara analógica carece de puertos USB y utiliza exclusivamente <strong>dos pilas CR2 de litio de 3,0 V</strong> conectadas en serie —para sumar un raíl de <strong>6,0 V</strong>— junto con <strong>una pila botón CR1632 de 3,0 V</strong> dentro de la tapa del objetivo, que funciona como disparador remoto por infrarrojos.</p>\n<p>Ese bloque de 6,0 V alimenta el fotómetro con compensación de ±1 EV, la apertura automática entre <strong>f/8 y f/22</strong>, el obturador electrónico (<strong>1/250 s a 8 segundos</strong> en modo automático y hasta <strong>30 segundos</strong> en Bulb), el condensador del flash (Número Guía 9) y el motor que expulsa la película <strong>Fujifilm Instax Mini</strong> (ISO 800, medidas totales de <strong>86 × 54 mm</strong> e imagen útil de <strong>62 × 46 mm</strong>).</p>\n<p>A diferencia de los cartuchos clásicos que integran su propia batería plana —como detallamos en <a href=\"/peliculas-y-papel/polaroid-i-type-color-frames-vs-polaroid-600-color/\">Polaroid i-Type Color Frames vs Polaroid 600 Color: Diferencias en Color, Medidas y Costo por Foto</a>—, los paquetes Instax Mini son pasivos y dependen al 100 % de las CR2 del cuerpo. Si prefieres carga directa por cable, existen opciones selladas con USB-C como las comparadas en <a href=\"/camaras-polaroid/polaroid-go-gen-2-vs-kodak-mini-shot-3-retro/\">Polaroid Go Gen 2 vs Kodak Mini Shot 3 Retro: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"autonomia-real-por-cartucho-y-consumo-del-flash-integrado\">Autonomía real por cartucho y consumo del flash integrado</h2>\n<p>Un par de pilas CR2 primarias de litio y dióxido de manganeso (Li/MnO₂) con capacidad de <strong>800 a 850 mAh</strong> ofrece una autonomía media de unas <strong>100 fotografías</strong>, es decir, alrededor de <strong>10 cartuchos de 10 exposiciones</strong> Instax Mini. No obstante, el rendimiento cambia drásticamente según el uso del destello.</p>\n<p>Recargar el condensador del flash integrado consume la mayor parte de la energía disponible. En sesiones nocturnas o interiores donde el flash dispara en cada toma, la autonomía suele situarse entre <strong>6 y 8 cartuchos (60 a 80 fotos)</strong>. En cambio, al fotografiar de día activando el modo \"Flash-Off\" desde el botón trasero, el consumo cae a la medición y el arrastre motorizado, alcanzando <strong>12 a 14 cargas</strong> por juego.</p>\n<p>Las exposiciones largas en modo <strong>Bulb (B)</strong> —hasta 30 segundos manteniendo abierto el obturador electromagnético mediante la tapa infrarroja en botón \"TIME\"— y el modo de exposición múltiple (<strong>MX</strong>) también elevan el gasto eléctrico por fotograma frente a disparos rápidos de 1/125 s.</p> <h2 id=\"voltajes-seguros-rcr2-por-usb-c-frente-a-cr2-de-3-0-v-y-sistemas\">Voltajes seguros: RCR2 por USB-C frente a CR2 de 3,0 V y sistemas AA/NiMH</h2>\n<h3>Cómo usar pilas RCR2 recargables por USB-C sin dañar la electrónica</h3>\n<p>Aunque el cuerpo de la Automat no tenga puerto USB-C, es posible emplear baterías recargables <strong>RCR2</strong> mediante un cargador externo USB-C o celdas con puerto USB-C integrado en el cilindro. Aquí conviene extremar la precaución con el voltaje nominal, ya que no todas las RCR2 son compatibles.</p>\n<p>Las CR2 desechables mantienen <strong>3,0 V nominales</strong> (6,0 V en serie). Muchas RCR2 económicas de ion-litio entregan <strong>3,7 V nominales</strong> y hasta <strong>4,2 V recién cargadas</strong>: dos celdas en serie aplican entre <strong>7,4 V y 8,4 V</strong>, una sobretensión de hasta el <strong>40 %</strong> capaz de dañar el circuito del flash o la placa lógica. Si optas por recargables USB-C, elige únicamente <strong>RCR2 reguladas a 3,0 V</strong> (habitualmente química LiFePO₄ con reductor interno). Al ofrecer entre <strong>450 y 650 mAh</strong>, su autonomía por ciclo ronda los <strong>50 a 70 disparos</strong>.</p> <h3>Por qué no usa pilas AA de 1,5 V ni NiMH de 1,2 V</h3>\n<p>A diferencia de la Lomo'Instant original (4 pilas AAA) o modelos básicos con 2 pilas AA, la Automat emplea CR2 por estabilidad eléctrica y compacidad junto a su lente de <strong>60 mm</strong> y enfoque por zonas (<strong>0,6 m</strong>, <strong>1–2 m</strong> e infinito):</p>\n<ul>\n<li><strong>Alcalinas AA/AAA (1,5 V):</strong> Pierden tensión rápidamente tras picos sucesivos de flash, alargando el tiempo de reciclaje.</li>\n<li><strong>NiMH AA/AAA (1,2 V):</strong> Su menor voltaje nominal reduce un 20 % la tensión inicial (4,8 V con cuatro celdas o 2,4 V con dos), ralentizando el condensador y restando fuerza al motor en frío.</li>\n<li><strong>Litio CR2 (3,0 V):</strong> Mantienen 6,0 V estables casi hasta el final de su vida útil y conservan carga almacenadas hasta 10 años.</li>\n</ul> <h2 id=\"codigos-led-y-diagnostico-electrico-paso-a-paso\">Códigos LED y diagnóstico eléctrico paso a paso</h2>\n<p>La cámara carece de pantalla con porcentaje de carga, pero sus indicadores luminosos permiten detectar fallos de alimentación y verificar el estado del cartucho:</p>\n<ul>\n<li><strong>Tira de 10 LEDs (contador superior):</strong> Cada disparo apaga un diodo; al agotarse las 10 fotos, <strong>los 10 LEDs parpadean a la vez</strong> para pedir cambio de paquete.</li>\n<li><strong>LED de flash (trasero):</strong> Luz <strong>roja fija o parpadeante</strong> mientras carga el condensador; pasa a <strong>verde fijo</strong> cuando está listo para disparar.</li>\n<li><strong>LEDs de funciones:</strong> Confirman el modo <strong>A</strong> (automático) o <strong>B</strong> (Bulb), la compensación <strong>+1 / -1 EV</strong> y la exposición múltiple (<strong>MX</strong>).</li>\n</ul>\n<blockquote>Si el LED del flash permanece en rojo más de 8–10 segundos, parpadea de forma errática o el obturador suena sin expulsar la copia de 86 × 54 mm, detén la sesión: la tensión cayó bajo carga. No tires de la foto con los dedos; instala dos CR2 nuevas idénticas para que el motor complete la eyección.</blockquote>\n<p>Si el disparador inalámbrico de la tapa falla a menos de 1,5 metros pese a apuntar sin obstáculos a los sensores IR frontal o trasero, reemplaza su pila <strong>CR1632 (3,0 V)</strong>.</p> <h2 id=\"cuidado-termico-tiempos-de-revelado-y-errores-comunes-a-evitar\">Cuidado térmico, tiempos de revelado y errores comunes a evitar</h2>\n<p>La película Instax Mini ISO 800 opera de forma fiable entre <strong>5 °C y 40 °C</strong>, completando su revelado en unos <strong>90 segundos</strong> a 20 °C. Por debajo de 10 °C el revelado se ralentiza y los colores pierden contraste. En cuanto a la alimentación, las CR2 primarias soportan de <strong>-20 °C a 60 °C</strong>, mientras que las RCR2 de ion-litio sufren caídas bruscas de voltaje bajo cero y <strong>nunca deben cargarse por debajo de 0 °C</strong>. En invierno, lleva la cámara bajo el abrigo y aplica los consejos de <a href=\"/trucos/como-tomar-polaroid-para-viajes/\">Cómo Tomar Polaroid para Viajes: Consejos y Trucos Esenciales</a>.</p>\n<p>Para alargar la vida eléctrica de la Lomo'Instant Automat, evita estos cinco errores habituales:</p>\n<ul>\n<li><strong>Mezclar pilas usadas con nuevas o distintas químicas:</strong> Genera desequilibrio de carga y riesgo de fuga.</li>\n<li><strong>Guardar la cámara con pilas puestas más de 30 días:</strong> Retíralas en reposo prolongado para evitar consumo residual y sulfatación.</li>\n<li><strong>Insertar RCR2 de 3,7 V sin regulador:</strong> El pico de 4,2 V por celda compromete condensadores y sensores.</li>\n<li><strong>Omitir la limpieza de contactos:</strong> Limpia los bornes cada seis meses con alcohol isopropílico para evitar caídas de resistencia.</li>\n<li><strong>Facturar repuestos en maleta de bodega:</strong> Transporta las CR2 y CR1632 siempre en equipaje de mano dentro de su envase aislante.</li>\n</ul>",
+  "words": 1617,
+  "image": null
+}

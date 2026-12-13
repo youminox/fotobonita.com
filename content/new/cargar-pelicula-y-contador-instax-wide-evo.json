@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-instax/cargar-pelicula-y-contador-instax-wide-evo/",
+  "slug": "cargar-pelicula-y-contador-instax-wide-evo",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-19",
+  "datePublished": "2027-07-19",
+  "dateModified": "2027-07-19",
+  "title": "Cómo Cargar el Cartucho y Leer el Contador de la Instax Wide Evo",
+  "seoTitle": "Cómo cargar el cartucho y contador de la Instax Wide Evo",
+  "metaDescription": "Aprende a cargar el cartucho instax WIDE, leer el contador digital de la Instax Wide Evo, interpretar sus códigos LED y evitar el reseteo accidental.",
+  "primaryKeyword": "cargar cartucho contador instax wide evo",
+  "requiresImage": false,
+  "quickAnswer": "Para cargar el cartucho de la Instax Wide Evo, apaga la cámara, abre la compuerta trasera y alinea la marca amarilla del chasis instax WIDE (86 × 108 mm) con la pestaña amarilla interior. Cierra hasta escuchar el clic y enciéndela: expulsará la lámina negra automáticamente y el contador digital de la pantalla LCD marcará 10 exposiciones.",
+  "keyPoints": [
+    "Compatible solo con película instax WIDE ISO 800 (86 × 108 mm, área de imagen 62 × 99 mm) alineando las marcas amarillas sin presionar las aberturas traseras.",
+    "El contador digital de 10 a 0 se muestra en la pantalla LCD TFT de 3,5 pulgadas y solo descuenta al imprimir con la manivela o desde la app.",
+    "Abrir la compuerta trasera antes de llegar a 0 vela la película y reinicia automáticamente el contador digital a 10 sin opción de ajuste manual.",
+    "Integra batería Li-ion recargable por USB-C a 5 V (2–3 horas, ~100 impresiones), evitando las caídas de tensión de pilas AA NiMH de 1,2 V frente a alcalinas de 1,5 V.",
+    "El revelado tarda ~90 segundos a 20–25 °C y el LED frontal parpadea si hay error de carga o temperatura fuera del rango de 5 °C a 40 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Instax Wide Evo (Híbrida)",
+      "Instax Wide 400 (Analógica)",
+      "Detalle operativo clave"
+    ],
+    "rows": [
+      [
+        "Formato y tamaño de lámina",
+        "instax WIDE (86 × 108 mm)",
+        "instax WIDE (86 × 108 mm)",
+        "Área de imagen 62 × 99 mm; 10 hojas por pack"
+      ],
+      [
+        "Sensibilidad y revelado",
+        "ISO 800 / ~90 s (20–25 °C)",
+        "ISO 800 / ~90 s (20–25 °C)",
+        "Rango operativo seguro de 5 °C a 40 °C"
+      ],
+      [
+        "Lectura del contador",
+        "Digital en pantalla LCD TFT de 3,5 pulgadas",
+        "Ventanilla mecánica trasera",
+        "Se reinicia a 10 al abrir la compuerta en ambos modelos"
+      ],
+      [
+        "Expulsión del dark slide",
+        "Automática al encender la cámara",
+        "Manual al pulsar el disparador",
+        "No tirar de la lámina negra durante la salida"
+      ],
+      [
+        "Alimentación y voltaje",
+        "Batería Li-ion (USB-C 5 V / 1,3–2,5 W)",
+        "4 pilas AA (1,5 V alcalinas vs 1,2 V NiMH)",
+        "NiMH de 1,2 V cae a 4,8 V totales en analógicas"
+      ],
+      [
+        "Diagnóstico por LED",
+        "Fijo: carga / Parpadeo: error térmico o de fuente",
+        "Indicador simple de estado y flash",
+        "Carga completa de Li-ion en 2 a 3 horas (~100 copias)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película compatible (20 hojas)"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Alternativa Wide analógica"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil Wide"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué el contador de la Instax Wide Evo vuelve a marcar 10 si ya había impreso fotos?",
+      "a": "Porque la cámara utiliza un microinterruptor en la compuerta trasera que reinicia automáticamente el contador digital a 10 cada vez que se abre y cierra la tapa. Si la abres con el cartucho a medias, además de velar la hoja superior por exposición a la luz, el sistema pierde la cuenta real y no permite ajustarla manualmente."
+    },
+    {
+      "q": "¿Puedo usar cartuchos instax Mini o Square en la Instax Wide Evo?",
+      "a": "No. La Instax Wide Evo solo admite película instax WIDE de 86 mm × 108 mm (imagen de 62 × 99 mm). Los chasis Mini (54 × 86 mm) y Square (72 × 86 mm) tienen dimensiones, guías y puntos de arrastre distintos y no pueden usarse en este cuerpo."
+    },
+    {
+      "q": "¿Qué significa que el LED frontal parpadee al conectar la cámara por USB-C?",
+      "a": "Un parpadeo intermitente mientras está enchufada indica error de carga. Suele deberse a que la temperatura ambiente está fuera del margen de 5 °C a 40 °C o a un adaptador/cable USB-C incompatible que no entrega 5 V estables entre 1,3 W y 2,5 W."
+    },
+    {
+      "q": "¿Las fotos que guardo en la cámara sin imprimir restan del contador?",
+      "a": "No. Puedes disparar y almacenar alrededor de 45 fotografías en la memoria interna o usar una tarjeta microSD/microSDHC sin gastar película. El contador solo descuenta una unidad cuando giras la manivela lateral de impresión o envías una copia desde la aplicación móvil."
+    }
+  ],
+  "toc": [
+    {
+      "id": "especificaciones-del-cartucho-instax-wide-y-medidas-reales",
+      "text": "Especificaciones del cartucho instax WIDE y medidas reales"
+    },
+    {
+      "id": "como-cargar-el-cartucho-en-la-instax-wide-evo-paso-a-paso",
+      "text": "Cómo cargar el cartucho en la Instax Wide Evo paso a paso"
+    },
+    {
+      "id": "como-leer-el-contador-digital-y-evitar-el-reinicio-a-10",
+      "text": "Cómo leer el contador digital y evitar el reinicio a 10"
+    },
+    {
+      "id": "voltajes-alimentacion-usb-c-frente-a-pilas-aa-y-codigos-led",
+      "text": "Voltajes, alimentación USB-C (frente a pilas AA) y códigos LED"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-y-errores-comunes-a-evitar",
+      "text": "Tiempos de revelado, temperatura y errores comunes a evitar"
+    }
+  ],
+  "html": "<p>Dominar cómo <strong>cargar cartucho contador instax wide evo</strong> evita velar copias panorámicas costosas y previene atascos desde el primer disparo. Esta cámara híbrida de Fujifilm (138,7 × 125 × 62,8 mm y 490 gramos) combina un sensor CMOS de 1/3 de pulgada y una pantalla LCD TFT de 3,5 pulgadas con una manivela física de impresión sobre película instantánea de gran formato. Si estás estrenando equipo, te recomendamos repasar antes nuestra guía sobre <a href=\"/camaras-instax/como-usar-instax-wide-evo/\">Cómo Usar la Instax Wide Evo Paso a Paso desde el Primer Cartucho</a> para configurar correctamente el almacenamiento y los efectos de lente antes de imprimir.</p><h2 id=\"especificaciones-del-cartucho-instax-wide-y-medidas-reales\">Especificaciones del cartucho instax WIDE y medidas reales</h2><p>La Instax Wide Evo admite exclusivamente cartuchos de película <strong>instax WIDE</strong> de 10 exposiciones; los formatos Mini (54 × 86 mm) y Square (72 × 86 mm) resultan incompatibles tanto por anchura como por posición del mecanismo de arrastre. Cada hoja mide exactamente <strong>86 mm × 108 mm</strong>, con un área de imagen útil de <strong>62 mm × 99 mm</strong>, duplicando prácticamente la superficie visual del formato Mini (46 × 62 mm).</p><p>La emulsión tiene sensibilidad nominal <strong>ISO 800</strong> balanceada a luz día (~5.500 K) e incluye en el frente una lámina protectora negra (dark slide) que bloquea la luz hasta cerrar la cámara. En la parte posterior del chasis verás dos aberturas rectangulares destinadas al empujador interno del motor: nunca presiones esa zona con los dedos al manipular el pack, ya que podrías doblar el soporte o provocar alimentación doble. Si vienes de modelos clásicos, puedes comparar el procedimiento general en <a href=\"/curiosidades/como-se-carga-la-camara-instantanea/\">Cómo Cargar una Cámara Instantánea: Guía Paso a Paso</a>.</p><h2 id=\"como-cargar-el-cartucho-en-la-instax-wide-evo-paso-a-paso\">Cómo cargar el cartucho en la Instax Wide Evo paso a paso</h2><p>Antes de abrir el compartimento trasero, comprueba que la batería tenga carga suficiente para mover el motor de expulsión sin interrupciones y sigue esta secuencia exacta:</p><ul><li><strong>Apaga la cámara:</strong> gira el interruptor principal a la posición de apagado para evitar lecturas erróneas del sensor de compuerta.</li><li><strong>Desbloquea la tapa trasera:</strong> desliza el pestillo lateral de seguridad y abate la puerta del compartimento sin forzar la bisagra.</li><li><strong>Sujeta el cartucho por los bordes:</strong> extrae el chasis de su bolsa protectora metálica agarrándolo únicamente por los laterales rígidos de plástico.</li><li><strong>Alinea las marcas amarillas:</strong> haz coincidir la línea amarilla impresa en la esquina superior del cartucho con la pestaña amarilla situada en el interior del alojamiento e introdúcelo totalmente plano.</li><li><strong>Cierra hasta el clic:</strong> presiona la compuerta de forma uniforme hasta escuchar el encaje del pestillo hermético.</li><li><strong>Enciende para expulsar la lámina negra:</strong> al encender la Instax Wide Evo, los rodillos expulsarán automáticamente el protector negro superior en unos 3 a 4 segundos.</li></ul><blockquote>Consejo técnico: jamás tires de la lámina negra ni de una fotografía mientras sale por la ranura superior. La velocidad constante de los rodillos garantiza que la pasta reveladora de la bolsa inferior se distribuya de manera uniforme sobre los 62 × 99 mm de emulsión.</blockquote><h2 id=\"como-leer-el-contador-digital-y-evitar-el-reinicio-a-10\">Cómo leer el contador digital y evitar el reinicio a 10</h2><p>A diferencia de las cámaras instantáneas puramente mecánicas que muestran un disco numerado tras una mirilla plástica, la Instax Wide Evo prescinde de ventanilla trasera. El estado de carga del chasis aparece de forma digital en la esquina de la <strong>pantalla LCD TFT de 3,5 pulgadas</strong> (~460.000 puntos), mediante un icono de cartucho acompañado de la cifra descendente de <strong>10 a 0</strong>.</p><p>Gracias a su arquitectura híbrida, capturar fotografías y guardarlas en la memoria interna (capacidad aproximada de 45 archivos) o en una tarjeta microSD/microSDHC no descuenta exposiciones. El contador solo resta una unidad cuando accionas la manivela lateral de impresión o envías una imagen desde la aplicación móvil por Bluetooth.</p><h3>El error crítico de abrir la compuerta antes de llegar a cero</h3><p>La regla de oro al gestionar el conjunto de <strong>cargar cartucho contador instax wide evo</strong> es no abrir jamás la tapa trasera mientras quede al menos 1 película en el interior. En primer lugar, la entrada de luz directa sobre una película ISO 800 vela instantáneamente la hoja superior (y a menudo daña los bordes de la siguiente). En segundo lugar, el microinterruptor de la puerta ordena al firmware <strong>reiniciar automáticamente el contador a 10</strong> al volver a cerrarla.</p><p>Si te quedan 3 copias reales y abres la tapa por accidente, la pantalla volverá a marcar 10 aunque solo queden 2 o 3 hojas físicas utilizables, y no existe ningún ajuste en el menú para corregir manualmente la cifra hasta agotar el cartucho. Si prefieres un flujo sin pantalla ni almacenamiento digital, puedes contrastar esta experiencia con nuestro análisis <a href=\"/camaras-instax/opiniones-instax-mini-99-vale-la-pena/\">Instax Mini 99: Análisis Real, Pros, Contras y Si Vale la Pena Comprarla</a>.</p><h2 id=\"voltajes-alimentacion-usb-c-frente-a-pilas-aa-y-codigos-led\">Voltajes, alimentación USB-C (frente a pilas AA) y códigos LED</h2><p>Un fallo recurrente en cámaras Wide analógicas como la Instax Wide 400 o 300 ocurre al sustituir 4 pilas alcalinas AA de <strong>1,5 V</strong> (6,0 V nominales) por acumuladores recargables NiMH de <strong>1,2 V</strong> (4,8 V totales), caída de tensión que provoca expulsiones lentas del dark slide o bloqueos del motor de arrastre. La Instax Wide Evo resuelve ese problema integrando una <strong>batería interna de iones de litio</strong> que alimenta el motor de impresión de manera estable y se recarga mediante puerto <strong>USB Tipo-C a 5 V</strong> (potencia recomendada entre <strong>1,3 W y 2,5 W</strong>).</p><p>Una recarga completa tarda entre <strong>2 y 3 horas</strong> y ofrece una autonomía cercana a <strong>100 impresiones</strong>. Para diagnosticar el estado eléctrico sin encender la pantalla, observa el LED frontal multifunción junto al objetivo (indicador de carga y temporizador):</p><ul><li><strong>LED encendido fijo (cámara apagada y conectada):</strong> carga de batería en curso a 5 V.</li><li><strong>LED apagado tras conectar:</strong> batería cargada al 100 % o cable sin suministro.</li><li><strong>LED parpadeante rápido durante la carga:</strong> error de alimentación por adaptador incompatible o protección térmica activa.</li><li><strong>Parpadeo previo al disparo:</strong> cuenta atrás del autodisparador activa.</li></ul><h2 id=\"tiempos-de-revelado-temperatura-y-errores-comunes-a-evitar\">Tiempos de revelado, temperatura y errores comunes a evitar</h2><p>Tras girar la manivela de impresión, la copia tarda aproximadamente <strong>90 segundos</strong> en completar su revelado químico a temperatura estándar (20 °C a 25 °C). El rango operativo seguro de la Instax Wide Evo se sitúa entre <strong>5 °C y 40 °C</strong>. Por debajo de 10 °C, la reacción química se ralentiza hasta 2 o 4 minutos y tiende a generar dominantes azuladas si no guardas la copia en un bolsillo templado; por encima de 35 °C–40 °C aparecen tonos cálidos excesivos y el sistema bloquea la carga USB-C por seguridad.</p><p>Por último, evita tres descuidos habituales: usar cartuchos caducados (pierden densidad en los negros), presionar el centro del chasis al insertarlo y exponer el compartimento abierto bajo luz solar directa, lo que además de arruinar el pack puede recalentar el cuerpo de la cámara.</p>",
+  "words": 1591,
+  "image": null
+}

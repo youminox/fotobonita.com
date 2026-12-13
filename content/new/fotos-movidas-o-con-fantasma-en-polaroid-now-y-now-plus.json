@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/fotos-movidas-o-con-fantasma-en-polaroid-now-y-now-plus/",
+  "slug": "fotos-movidas-o-con-fantasma-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-23",
+  "datePublished": "2027-06-23",
+  "dateModified": "2027-06-23",
+  "title": "Cómo Evitar Fotos Trepidadas o con Efecto Fantasma por Poca Luz en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Fotos Movidas o con Fantasma Polaroid Now y Now+: Guía",
+  "metaDescription": "Evita fotos movidas o con fantasma en Polaroid Now y Now+ con poca luz: ajustes de obturación, flash, trípode, batería e ISO 640 paso a paso.",
+  "primaryKeyword": "fotos movidas o con fantasma polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "Para evitar fotos movidas o con fantasma en tu Polaroid Now o Now+, mantén el flash activado, sitúate entre 0,55 y 2,5 metros del sujeto y apoya la cámara en un trípode o superficie firme usando el temporizador. En escenas oscuras el obturador baja hasta 1 segundo; en la Now+, fija ƒ/11 y 1/60 s desde la app Polaroid.",
+  "keyPoints": [
+    "La apertura máxima ƒ/11 y la película ISO 640 obligan al obturador automático a bajar hasta 1 segundo con poca luz, causando trepidación.",
+    "El efecto fantasma (shutter drag) combina el destello rápido del flash (~1/1000 s) con luz ambiente captada durante el resto de la exposición lenta.",
+    "En la Polaroid Now sin app, el flash activo entre 0,55 y 2,5 m, la rosca de trípode 1/4\"-20 y el temporizador de 9 s eliminan el movimiento del disparo.",
+    "En la Polaroid Now+, fijar ƒ/11 y 1/60 s o 1/125 s en Modo Manual desde la app suprime el halo fantasma en retratos en interiores.",
+    "Comprobar el LED de batería de 3,7 V (evitando LED rojo o código b) y revelar entre 15 °C y 25 °C sin agitar la foto protege la nitidez."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de disparo",
+      "Síntoma en la copia (79 × 79 mm)",
+      "Causa técnica principal",
+      "Velocidad y apertura típicas",
+      "Solución paso a paso"
+    ],
+    "rows": [
+      [
+        "Interior con lámparas y flash activado",
+        "Sujeto nítido rodeado de halo translúcido (fantasma)",
+        "Arrastre de obturación: el flash congela en ~1/1000 s y el obturador sigue abierto hasta 1 s",
+        "ƒ/11 y 1/15 s – 1 s (Auto)",
+        "Fija 1/60 s – 1/125 s en Modo Manual (Now+) o apoya en trípode con temporizador de 9 s (Now)"
+      ],
+      [
+        "Interior sin flash o sujeto a más de 2,5 m",
+        "Toda la escena borrosa o con estelas diagonales",
+        "Trepidación por pulso con obturación lenta e ISO 640 insuficiente sin destello",
+        "ƒ/11 y 1/4 s – 1 s (Auto)",
+        "Activa el flash, acércate a 0,55–2,5 m y selecciona -1/2 EV si el fondo es muy oscuro"
+      ],
+      [
+        "Retrato a menos de 0,40–0,55 m",
+        "Contornos blandos y código c en el visor LED",
+        "Sujeto por debajo de la distancia mínima de la lente de primer plano (94,96 mm)",
+        "ƒ/11 – ƒ/22 y enfoque fuera de zona",
+        "Retrocede al menos hasta 0,55 m para asegurar nitidez dentro de la zona de 0,40–1,30 m"
+      ],
+      [
+        "Carga baja (LED rojo o código b)",
+        "Copias subexpuestas y movidas con flash débil",
+        "Caída de tensión en batería Li-ion 3,7 V (750 mAh) que impide cargar el condensador del flash",
+        "ƒ/11 y hasta 1 s (compensación)",
+        "Recarga por USB-C (5 V / 1 A) hasta ver LED verde o apagado tras completar carga"
+      ],
+      [
+        "Sesión nocturna con modo Doble Exposición accidental",
+        "Doble silueta desplazada aunque haya buena luz de flash",
+        "Dígitos 1 o 2 parpadeando con puntos en el visor tras pulsar dos veces el botón frontal",
+        "Dos disparos superpuestos en el mismo fotograma",
+        "Cancela la doble exposición antes de disparar y verifica el contador LED estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara Polaroid Now Gen 2 automática"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Cámara Polaroid Now+ Gen 2 con app manual"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack doble de película Polaroid i-Type ISO 640"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué salen personas duplicadas o con efecto fantasma aunque haya disparado con flash?",
+      "a": "Porque al disparar con flash en interiores poco iluminados, el destello congela al sujeto en ~1/1000 s pero el obturador automático de la cámara (ƒ/11, ISO 640) permanece abierto hasta 1 segundo para captar el fondo. Si tú o la persona os movéis durante esa fracción adicional, la luz ambiente genera una segunda silueta translúcida."
+    },
+    {
+      "q": "¿Qué velocidad de obturación mínima necesito para disparar a pulso sin trípode?",
+      "a": "En la Polaroid Now estándar el tiempo máximo automático es de 1 segundo, insuficiente para sostener a pulso por debajo de 1/30 s sin trepidar. En la Polaroid Now+ puedes fijar 1/60 s o 1/125 s en Modo Manual desde la app Polaroid para disparar a mano, o usar trípode hasta 30 segundos en modo Trípode/Bulb."
+    },
+    {
+      "q": "¿Qué significan los códigos c y b en el contador LED trasero de la Polaroid Now?",
+      "a": "La letra c avisa de que el sujeto está demasiado cerca para la lente de primer plano de 94,96 mm (retrocede a 0,55–1,30 m). La letra b indica batería baja en la pila interna de 3,7 V: recarga por USB-C antes de seguir disparando para evitar fallos del flash y exposiciones largas."
+    },
+    {
+      "q": "¿La película Polaroid 600 evita mejor el movimiento que la i-Type en Polaroid Now?",
+      "a": "No. Polaroid i-Type y 600 comparten la misma emulsión de ISO 640 y el mismo tiempo de revelado (10–15 min en color a 13–28 °C); la única diferencia es que el cartucho 600 incluye batería de 6 V integrada para cámaras vintage, mientras que Now y Now+ se alimentan de su propia batería USB-C de 3,7 V."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-salen-fotos-movidas-o-con-efecto-fantasma-en-polaroid-no",
+      "text": "Por qué salen fotos movidas o con efecto fantasma en Polaroid Now y Now+"
+    },
+    {
+      "id": "diagnostico-rapido-bateria-codigos-led-y-falsa-doble-exposicion",
+      "text": "Diagnóstico rápido: batería, códigos LED y falsa doble exposición"
+    },
+    {
+      "id": "solucion-paso-a-paso-en-la-polaroid-now-sin-app",
+      "text": "Solución paso a paso en la Polaroid Now (sin app)"
+    },
+    {
+      "id": "ajustes-avanzados-en-la-polaroid-now-con-la-app-polaroid",
+      "text": "Ajustes avanzados en la Polaroid Now+ con la app Polaroid"
+    },
+    {
+      "id": "cuidado-termico-del-cartucho-iso-640-y-errores-comunes",
+      "text": "Cuidado térmico del cartucho ISO 640 y errores comunes"
+    }
+  ],
+  "html": "<h2 id=\"por-que-salen-fotos-movidas-o-con-efecto-fantasma-en-polaroid-no\">Por qué salen fotos movidas o con efecto fantasma en Polaroid Now y Now+</h2>\n<p>La película Polaroid i-Type y 600 ofrece una sensibilidad de <strong>ISO 640</strong>, pero el sistema óptico de las Polaroid Now y Now+ parte de una apertura máxima de <strong>ƒ/11</strong> (con ocho pasos automáticos hasta ƒ/64). Cuando disparas en interiores o de noche, el fotómetro compensa esa entrada moderada de luz alargando la obturación desde <strong>1/200 s hasta 1 segundo</strong>.</p>\n<p>En ese rango lento aparecen dos fallos distintos. Además, sobre el formato cuadrado de <strong>107 × 88 mm</strong> con área útil de <strong>79 × 79 mm</strong> —cuyas medidas exactas puedes revisar en <a href=\"/peliculas-y-papel/medidas-fotos-instantaneas-instax-polaroid-kodak/\">Dimensiones Reveladas: ¿Qué Tamaño Tienen las Fotos de una Cámara Instantánea?</a>—, cualquier temblor del pulso resulta evidente.</p> <h3>Trepidación pura frente a efecto fantasma (arrastre de obturación)</h3>\n<ul> <li><strong>Foto trepidada:</strong> ocurre al disparar sin flash o con el sujeto más allá de 2,5 metros. Con el obturador abierto entre 1/15 s y 1 s, toda la escena queda borrosa o con estelas por el movimiento de la cámara.</li> <li><strong>Efecto fantasma (shutter drag):</strong> surge al usar flash en habitaciones con lámparas o neones de fondo. El destello congela el primer plano en ~1/1000 s, pero el obturador sigue abierto hasta completar hasta 1 s. Si tú o el sujeto os movéis en esa fracción extra, la luz ambiente dibuja un contorno translúcido desplazado alrededor de la figura nítida.</li> <li><strong>Desenfoque por zona óptica:</strong> la Polaroid Now conmuta entre una lente de primer plano de <strong>94,96 mm</strong> (0,40 a 1,30 m) y una estándar de <strong>102,35 mm</strong> (1,30 m a infinito). Acercarse a menos de 0,40–0,55 m produce bordes blandos que parecen trepidación.</li>\n</ul> <h2 id=\"diagnostico-rapido-bateria-codigos-led-y-falsa-doble-exposicion\">Diagnóstico rápido: batería, códigos LED y falsa doble exposición</h2>\n<p>A diferencia de modelos instantáneos con pilas AA —donde mezclar alcalinas de <strong>1,5 V</strong> con recargables NiMH de <strong>1,2 V</strong> reduce la tensión y ralentiza la recarga del flash—, las Polaroid Now y Now+ usan una batería interna de iones de litio de <strong>3,7 V y 750 mAh</strong> (USB-C en Gen 2). Aun así, disparar con carga baja debilita el condensador del flash.</p>\n<ul> <li><strong>LED lateral de carga:</strong> en <strong>verde</strong> indica batería llena; en <strong>naranja</strong>, nivel medio (y parpadea durante el temporizador); en <strong>rojo</strong>, carga baja con riesgo de destello débil y obturación lenta.</li> <li><strong>Código b en el visor trasero:</strong> avisa de batería crítica. Si el flash tarda en recargar, el fotómetro cae hacia 1 s y agrava el efecto fantasma.</li> <li><strong>Códigos c, F, L y door:</strong> <strong>c</strong> señala sujeto demasiado cerca (menos de 0,40–0,55 m); <strong>F</strong>, distancia excesiva; <strong>L</strong>, fallo al alternar entre las lentes de 94,96 mm y 102,35 mm; y <strong>door</strong>, compuerta abierta.</li> <li><strong>Dígitos 1 o 2 parpadeando con puntos:</strong> indican modo de doble exposición activado por error. Superponer dos tomas a pulso genera un fantasma idéntico al arrastre de obturación.</li>\n</ul>\n<p>Si además sufres bloqueos al iniciar el cartucho, consulta nuestra guía sobre <a href=\"/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-polaroid-go-gen-2/\">El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Polaroid Go Gen 2: Solución Paso a Paso</a> para revisar contactos y alimentación.</p> <h2 id=\"solucion-paso-a-paso-en-la-polaroid-now-sin-app\">Solución paso a paso en la Polaroid Now (sin app)</h2>\n<p>La Polaroid Now estándar no tiene Bluetooth, pero puedes controlar todas las variables físicas con esta secuencia:</p>\n<ul> <li><strong>Paso 1. Carga hasta apagar el parpadeo del LED USB-C:</strong> usa un cargador de 5 V / 1 A mínimo hasta ver luz verde fija o LED apagado al desconectar.</li> <li><strong>Paso 2. Mantén el flash encendido en interiores:</strong> nunca lo anules bajo luces domésticas (menos de 200 lux) y encuadra entre <strong>0,55 m y 2,5 m</strong> para que el destello domine sobre la luz ambiente.</li> <li><strong>Paso 3. Usa la rosca 1/4\"-20 y el temporizador de 9 segundos:</strong> fija la cámara en un trípode o mesa y pulsa una vez el botón frontal de autodisparador (LED naranja parpadeante) en la Polaroid Now para evitar vibraciones al presionar el obturador rojo.</li> <li><strong>Paso 4. Ajusta la compensación de exposición (EV):</strong> mantén pulsado el botón del flash 2 segundos hasta ver la línea en el contador LED y selecciona la posición central neutra o la línea inferior (<strong>-1/2 EV</strong>) si el fondo oscuro fuerza tiempos cercanos a 1 s.</li> <li><strong>Paso 5. Postura firme a pulso:</strong> pega los codos al torso y dispara tras exhalar, aplicando las bases de agarre explicadas en <a href=\"/curiosidades/como-se-usan-las-camaras-instantaneas/\">Guía Completa: ¿Cómo Se Usan las Cámaras Instantáneas? - Aprende a Capturar Momentos</a>.</li>\n</ul> <h2 id=\"ajustes-avanzados-en-la-polaroid-now-con-la-app-polaroid\">Ajustes avanzados en la Polaroid Now+ con la app Polaroid</h2>\n<p>La <strong>Polaroid Now+ (Gen 2)</strong> añade Bluetooth LE y control desde la aplicación oficial Polaroid, ampliando el obturador de <strong>1/200 s hasta 30 segundos</strong> y modo Bulb (además de permitir asignar atajos como el temporizador al botón frontal <strong>+</strong>).</p> <h3>Modo Manual para congelar retratos sin fantasma</h3>\n<p>Abre el modo <strong>Manual</strong> en la app, fija la apertura en <strong>ƒ/11</strong> y bloquea la velocidad en <strong>1/60 s o 1/125 s</strong> con el flash activado entre 1 y 2 metros. Al impedir que el obturador caiga por debajo de 1/60 s, cortas la entrada prolongada de luz ambiente de lámparas o televisores y eliminas el halo fantasma.</p> <h3>Modo Trípode y Prioridad de Apertura para fondos iluminados</h3>\n<p>Si buscas capturar un fondo nocturno con detalle sin quemar el primer plano, elige <strong>Trípode</strong> o <strong>Prioridad de Apertura</strong> (ƒ/16 o ƒ/22), enrosca la Now+ en un soporte estable y dispara desde el móvil. Entre 1 y 10 segundos obtendrás nitidez total mientras las personas permanezcan inmóviles.</p> <h2 id=\"cuidado-termico-del-cartucho-iso-640-y-errores-comunes\">Cuidado térmico del cartucho ISO 640 y errores comunes</h2>\n<p>La película Polaroid i-Type y 600 completa su revelado en <strong>10 a 15 minutos en color</strong> (<strong>5 a 10 minutos en blanco y negro</strong>) dentro de un rango de <strong>13 °C a 28 °C</strong>, con rendimiento óptimo entre <strong>15 °C y 25 °C</strong>. Por debajo de 13 °C la emulsión pierde sensibilidad y muchos usuarios compensan subiendo a <strong>+1/2 EV</strong>, alargando la obturación y provocando trepidación.</p>\n<blockquote><p><strong>Regla clave tras el disparo:</strong> protege la copia bajo la lengüeta negra frontal durante 5 a 10 segundos, guárdala boca abajo en un bolsillo templado y nunca la agites: sacudirla desplaza los reactivos líquidos y genera veladuras que imitan una foto movida.</p></blockquote>\n<p>Evita también estos cuatro errores: acercarte a menos de 0,55 m ignorando el aviso <strong>c</strong>, desactivar el flash en salas poco iluminadas, montar los filtros de color de la Now+ en interiores sin compensar la pérdida de luz y olvidar desactivar la doble exposición tras una sesión nocturna.</p>",
+  "words": 1680,
+  "image": null
+}

@@ -1,0 +1,122 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-liene-4x6-photo-printer/",
+  "slug": "calibracion-color-y-brillo-liene-4x6-photo-printer",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-06",
+  "datePublished": "2027-07-06",
+  "dateModified": "2027-07-06",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Liene 4x6 Photo Printer",
+  "seoTitle": "Cómo Ajustar Color, Brillo y Bordes en App Liene 4x6",
+  "metaDescription": "Aprende a ajustar color, brillo, contraste y bordes en la app de Liene 4x6 Photo Printer con medidas en mm, rango térmico y consejos de calibración.",
+  "primaryKeyword": "ajustar color app liene 4x6 photo printer",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color en la app de Liene 4x6 Photo Printer, desactiva el brillo automático y True Tone del móvil, eleva el brillo entre +8 y +12 y mantén el contraste entre -5 y +5 para evitar sombras empastadas. Selecciona el modo sin bordes respetando 4 mm de margen útil e imprime siempre entre 10 °C y 35 °C.",
+  "keyPoints": [
+    "Desactiva True Tone y brillo automático del móvil antes de calibrar en Liene Photo App.",
+    "Sube el brillo entre +8 y +12 para compensar el salto de pantalla OLED a papel reflectante de 100 x 148 mm.",
+    "Mantén el contraste entre -5 y +6 para no empastar sombras por debajo de RGB 20 a 300 x 300 ppp.",
+    "Respeta un margen de seguridad de 5 mm en modo sin bordes y no retires las pestañas de 14 mm antes de imprimir.",
+    "Opera entre 10 °C y 35 °C y envía archivos de al menos 1.200 x 1.800 píxeles sin doble filtro."
+  ],
+  "comparison": {
+    "columns": [
+      "Perfil en App Liene Photo",
+      "Brillo / Contraste",
+      "Saturación",
+      "Margen útil y recorte (mm)",
+      "Aplicación recomendada"
+    ],
+    "rows": [
+      [
+        "Retrato interior (ISO 800–1600)",
+        "+8 a +12 / 0 a -3",
+        "-4",
+        "Sin bordes: sangrado 2–3 mm; margen seguro 5 mm",
+        "Piel natural sin acentuar ruido cromático"
+      ],
+      [
+        "Luz diurna y paisaje (ISO 50–200)",
+        "+5 / +4 a +6",
+        "+6",
+        "Sin bordes: 100 x 148 mm efectivos",
+        "Cielos definidos sin empastar sombras RGB <20"
+      ],
+      [
+        "Escena nocturna o alto contraste",
+        "+12 a +15 / -6",
+        "0 a +2",
+        "Con borde blanco: marco de 4 a 6 mm",
+        "Recupera detalle en sombras sin quemar luces"
+      ],
+      [
+        "Foto carné / ID Photo",
+        "+6 / 0",
+        "-2",
+        "Plantillas métricas 35 x 45 mm o 50 x 50 mm",
+        "Documentos oficiales a 300 x 300 ppp exactos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa 4x6 de sublimación"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4x6 4Pass con base"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Opción portátil instantánea"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos impresas con la Liene 4x6 salen más oscuras que en la pantalla del móvil?",
+      "a": "Sí. La pantalla OLED o LCD retroiluminada del móvil suele mostrar entre 500 y 1.000 nits, haciendo que la imagen parezca más luminosa de lo que puede reproducir un papel térmico reflectante de 100 x 148 mm. Subir el brillo entre +8 y +12 en Liene Photo App y desactivar True Tone compensa esa diferencia sin quemar blancos."
+    },
+    {
+      "q": "¿Cuántos milímetros recorta el modo sin bordes y para qué sirven las pestañas del papel?",
+      "a": "La hoja mide unos 100 x 176 mm en total porque incluye dos pestañas microperforadas de aproximadamente 14 mm en cada extremo para que los rodillos arrastren el papel durante las cuatro pasadas de color y laminado. El área imprimible real es de 100 x 148 mm; nunca arranques las pestañas antes de imprimir."
+    },
+    {
+      "q": "¿A qué temperatura ambiente conviene imprimir para mantener colores consistentes?",
+      "a": "La impresora opera de forma óptima entre 10 °C y 35 °C. Por debajo de 10 °C aumenta la viscosidad del tinte en la cinta YMC y aparecen tonos apagados o verdosos; por encima de 35 °C el cabezal térmico activa pausas de enfriamiento entre copias para evitar bandas o sobrecalentamiento."
+    },
+    {
+      "q": "¿Qué resolución mínima en píxeles necesito para imprimir sin pixelación en 4x6?",
+      "a": "Para exprimir la resolución nativa de 300 x 300 ppp sobre formato 4 x 6 pulgadas (101,6 x 152,4 mm nominales), utiliza archivos originales de al menos 1.200 x 1.800 píxeles en espacio sRGB. Evita fotos descargadas de apps de mensajería que comprimen por debajo de 1.000 píxeles en el lado corto."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-arquitectura-termica-de-la-liene-4x6-y-estabilidad-de-color",
+      "text": "1. Arquitectura térmica de la Liene 4x6 y estabilidad de color"
+    },
+    {
+      "id": "2-como-calibrar-brillo-contraste-y-saturacion-en-la-app-liene-ph",
+      "text": "2. Cómo calibrar brillo, contraste y saturación en la app Liene Photo"
+    },
+    {
+      "id": "3-configuracion-de-bordes-sangrado-y-medidas-exactas-en-milimetr",
+      "text": "3. Configuración de bordes, sangrado y medidas exactas en milímetros"
+    },
+    {
+      "id": "4-temperatura-operativa-codigos-led-y-mantenimiento-preventivo",
+      "text": "4. Temperatura operativa, códigos LED y mantenimiento preventivo"
+    },
+    {
+      "id": "5-cinco-errores-comunes-al-calibrar-en-la-app-de-liene",
+      "text": "5. Cinco errores comunes al calibrar en la app de Liene"
+    }
+  ],
+  "html": "<p>Al <strong>ajustar color en la app de Liene 4x6 Photo Printer</strong> (modelos DHP512 Amber M200 con batería y DHP513 Amber M100 de sobremesa), el error más frecuente es confiar tal cual en la pantalla del teléfono. Un panel OLED móvil alcanza entre 500 y 1.000 nits en espacio Display P3, mientras que el papel térmico de 100 x 148 mm refleja la luz ambiental mediante pigmentos cian, magenta y amarillo depositados a 300 x 300 ppp. Sin una compensación previa en la aplicación Liene Photo, las copias salen alrededor de un 15 % más oscuras, con pieles ligeramente rojizas y pérdida de detalle en las sombras.</p> <h2 id=\"1-arquitectura-termica-de-la-liene-4x6-y-estabilidad-de-color\">1. Arquitectura térmica de la Liene 4x6 y estabilidad de color</h2>\n<p>La Liene 4x6 emplea sublimación térmica de cuatro pasadas (amarillo, magenta, cian y una capa final laminada resistente al agua y huellas), completando cada fotografía en unos 59 segundos. Al no depender de emulsiones químicas sensibles a la luz, ofrece una repetibilidad superior frente a las películas instantáneas tradicionales, que requieren unos 90 segundos de revelado en Instax o varios minutos en Polaroid.</p>\n<p>Esa constancia depende directamente de la estabilidad eléctrica del cabezal térmico. Mientras el modelo DHP513 trabaja alimentado por adaptador de corriente continua regulado y el DHP512 integra una batería de ion-litio de 10,8 V (24,84 Wh, suficiente para unas 40 copias por carga en 90 minutos de recarga), otros equipos fotográficos portátiles con pilas AA muestran caídas de tensión notables entre alcalinas de 1,5 V y baterías recargables NiMH de 1,2 V. En la Liene, la entrega uniforme de voltaje garantiza que la densidad térmica no decaiga entre la primera y la trigésima copia de una misma sesión.</p> <h2 id=\"2-como-calibrar-brillo-contraste-y-saturacion-en-la-app-liene-ph\">2. Cómo calibrar brillo, contraste y saturación en la app Liene Photo</h2>\n<p>Conecta el teléfono al punto de acceso Wi-Fi integrado de la impresora (admite hasta cinco dispositivos simultáneos sin router doméstico), abre el editor previo a la cola de impresión y aplica estos parámetros técnicos según el tipo de escena:</p> <h3>Ajustes manuales recomendados por escenario</h3>\n<ul> <li><strong>Retratos en interior (ISO 800–1600):</strong> sube el <strong>Brillo</strong> entre +8 y +12, reduce la <strong>Saturación</strong> a -4 para neutralizar la ligera calidez del cabezal en tonos piel y mantén el <strong>Contraste</strong> en 0 o -3 para no acentuar el grano cromático de sensores móviles a ISO alto.</li> <li><strong>Paisajes y luz diurna (ISO 50–200):</strong> aplica <strong>Brillo</strong> +5, <strong>Contraste</strong> +4 a +6 y <strong>Saturación</strong> +6. Evita superar +15 en contraste, ya que la curva térmica de la Liene comprime con rapidez los negros profundos por debajo del valor RGB 20.</li> <li><strong>Escenas nocturnas o alto contraste:</strong> sube <strong>Brillo</strong> hasta +15 y baja <strong>Contraste</strong> a -6. Si notas que tus tomas analógicas sufren problemas parecidos de subexposición antes de digitalizarlas, revisa esta guía sobre <a href=\"/problemas-y-soluciones/polaroid-saca-fotos-oscuras-reparacion-basica/\">Cómo Arreglar una Polaroid que Saca Fotos Oscuras: Guía de Reparación Básica</a>.</li>\n</ul> <h3>Filtros integrados y resolución mínima real</h3>\n<p>La aplicación incluye filtros artísticos preestablecidos, pero conviene evitarlos si ya editaste la imagen en la galería del teléfono. Aplicar un perfil vívido sobre otro recorta las altas luces en cielos y camisas blancas. Para aprovechar los 300 x 300 ppp nativos sobre una superficie de 4 x 6 pulgadas (101,6 x 152,4 mm nominales), envía archivos con un mínimo de 1.200 x 1.800 píxeles. Las imágenes reenviadas por mensajería suelen comprimirse por debajo de 1.000 píxeles en el lado menor, generando bordes dentados visibles al imprimir.</p> <h2 id=\"3-configuracion-de-bordes-sangrado-y-medidas-exactas-en-milimetr\">3. Configuración de bordes, sangrado y medidas exactas en milímetros</h2>\n<p>El papel oficial de Liene mide aproximadamente 100 x 176 mm en bruto porque incorpora dos pestañas laterales microperforadas de unos 14 mm cada una para que los rodillos arrastren la hoja sin ensuciar el área útil de 100 x 148 mm. Comprender esta geometría evita recortes inesperados en retratos grupales.</p>\n<ul> <li><strong>Impresión sin bordes (Borderless):</strong> la app escala la imagen ligeramente para aplicar un sangrado de 2 a 3 mm por cada lado. Mantén ojos, manos o tipografías a un mínimo de 5 mm respecto al perímetro visible en pantalla.</li> <li><strong>Impresión con borde blanco (Bordered):</strong> añade un marco limpio de 4 a 6 mm alrededor de la fotografía, ideal cuando quieres conservar encuadres nativos 4:3 de móvil o archivos cuadrados sin sacrificar encuadre lateral.</li> <li><strong>Modo documento (ID Photo) y formatos alternativos:</strong> incorpora plantillas métricas cerradas (como 35 x 45 mm o 50 x 50 mm) con líneas de corte. Si buscas comparar cómo gestionan el color y el margen físico otras impresoras portátiles de distinto tamaño, consulta nuestra comparativa <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-polaroid-hi-print-gen-2/\">Instax Mini Link 3 vs Polaroid Hi-Print Gen 2: Comparativa de Calidad de Color y Costo por Copia</a>.</li>\n</ul> <blockquote>Consejo de taller: nunca dobles ni arranques las pestañas troqueladas antes de imprimir. El mecanismo de tracción necesita esos 28 mm totales de margen longitudinal para alinear el segundo, tercer y cuarto paso de la cinta térmica sin desfasar las capas de cian y magenta.</blockquote> <h2 id=\"4-temperatura-operativa-codigos-led-y-mantenimiento-preventivo\">4. Temperatura operativa, códigos LED y mantenimiento preventivo</h2>\n<p>El rango térmico operativo especificado para la Liene 4x6 va de <strong>10 °C a 35 °C</strong>. Imprimir por debajo de 10 °C vuelve más viscosa la transferencia del tinte y produce tonos apagados con ligera dominante verdosa; por encima de 35 °C, la impresora intercala pausas de enfriamiento entre copias para proteger la barra térmica dentro de su chasis compacto de 205 x 124,6 x 85,4 mm.</p>\n<p>El panel superior comunica el estado mediante indicadores luminosos sencillos que conviene interpretar antes de repetir una copia fallida:</p>\n<ul> <li><strong>LED blanco fijo:</strong> unidad encendida, temperatura estable y lista para recibir archivos.</li> <li><strong>LED naranja fijo o parpadeante:</strong> estado del punto de acceso Wi-Fi local; parpadea durante el emparejamiento o la transmisión de datos.</li> <li><strong>Alerta roja / aviso en aplicación:</strong> cartucho de cinta agotado, compuerta lateral abierta, atasco o papel colocado con la cara mate hacia arriba.</li>\n</ul>\n<p>Si tras varias decenas de impresiones aparecen finas líneas verticales blancas o bandas de color desalineadas, la causa suele ser polvo adherido al rodillo o al cabezal térmico. Aunque el mantenimiento de cada fabricante varía, la lógica preventiva de limpieza es equivalente a la que detallamos en <a href=\"/impresoras-portatiles/solucion-rayas-y-atascos-instax-mini-link-3/\">Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Instax Mini Link 3</a>.</p> <h2 id=\"5-cinco-errores-comunes-al-calibrar-en-la-app-de-liene\">5. Cinco errores comunes al calibrar en la app de Liene</h2>\n<ul> <li><strong>Editar con True Tone o modo lectura nocturna activados:</strong> ambos sistemas tiñen la pantalla hacia 4.000 K–5.000 K, haciendo que enfríes erróneamente la foto en la app y obtengas copias azuladas.</li> <li><strong>Bajar el brillo por miedo a quemar luces:</strong> las impresiones reflectantes necesitan entre +5 y +12 de brillo extra respecto a una pantalla retroiluminada a 650 nits.</li> <li><strong>Tocar la superficie brillante del papel:</strong> la grasa dactilar bloquea la sublimación del tinte amarillo y deja puntos blanquecinos imposibles de corregir por software.</li> <li><strong>Mezclar papel brillante con carga invertida:</strong> la cara satinada debe mirar siempre hacia arriba en el casete; colocarla al revés arruina la cinta de tinta en la primera pasada.</li> <li><strong>Enviar archivos capturados en HDR extremo sin comprimir tonos:</strong> reduce ligeramente las altas luces en tu editor antes de pasar la foto a Liene Photo para conservar textura en nubes y vestidos blancos.</li>\n</ul>",
+  "words": 1610,
+  "image": null
+}

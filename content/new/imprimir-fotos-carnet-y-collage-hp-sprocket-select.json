@@ -1,0 +1,133 @@
+{
+  "path": "/impresoras-portatiles/imprimir-fotos-carnet-y-collage-hp-sprocket-select/",
+  "slug": "imprimir-fotos-carnet-y-collage-hp-sprocket-select",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-30",
+  "datePublished": "2027-06-30",
+  "dateModified": "2027-06-30",
+  "title": "Cómo Imprimir Collages, Marcos Polaroid y Fotos Carnet en HP Sprocket Select",
+  "seoTitle": "Collages, Marcos Polaroid y Carnet en HP Sprocket Select",
+  "metaDescription": "Aprende a imprimir collages, marcos estilo Polaroid y fotos carnet en HP Sprocket Select (58x87 mm ZINK) con medidas exactas, ajustes y trucos.",
+  "primaryKeyword": "imprimir collage marco polaroid hp sprocket select",
+  "requiresImage": false,
+  "quickAnswer": "Para imprimir collages, marcos Polaroid y fotos carnet en la HP Sprocket Select, actualiza la app HP Sprocket y carga papel ZINK de 58 x 87 mm con el SmartSheet azul debajo. Usa las plantillas de mosaico 2x2 o bordes desde el editor, o monta una composición 100 % escalada antes de enviar por Bluetooth 5.0 a 321 x 600 ppp.",
+  "keyPoints": [
+    "Usa solo papel ZINK de 58 x 87 mm con el SmartSheet azul debajo y dentro de 15 °C a 32 °C para evitar dominantes cromáticas.",
+    "Aplica márgenes de al menos 4 mm en marcos estilo Polaroid para absorber la tolerancia de arrastre de 1–1,5 mm.",
+    "Para fotos carnet de 35 x 45 mm, rota dos copias 90° dentro de un lienzo de 58 x 87 mm a 300 ppp antes de imprimir sin recortes.",
+    "Compensa el contraste del papel térmico subiendo entre +10 % y +15 % la exposición en el editor de la app HP Sprocket.",
+    "Interpreta el LED de estado frontal y el LED de carga lateral para distinguir atascos de papel, enfriamiento térmico o batería baja."
+  ],
+  "comparison": {
+    "columns": [
+      "Formato / Composición",
+      "Medidas efectivas (mm)",
+      "Resolución mínima (px)",
+      "Margen de seguridad",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Foto completa sin bordes",
+        "58 x 87 mm (2:3)",
+        "733 x 1100 px",
+        "1,5 mm de sangrado en bordes",
+        "Pegatinas a sangre y recuerdos rápidos"
+      ],
+      [
+        "Marco estilo Polaroid cuadrado",
+        "50 x 50 mm (pie de 33 mm)",
+        "630 x 630 px (lienzo 733 x 1100 px)",
+        "4 mm arriba y laterales",
+        "Álbumes con texto manuscrito debajo"
+      ],
+      [
+        "Collage 2x2 (4 fotos)",
+        "27 x 41 mm por celda",
+        "550 x 825 px por foto",
+        "2 mm entre celdas y exterior",
+        "Resúmenes de viaje o eventos en grupo"
+      ],
+      [
+        "DNI español (4 copias 2x2)",
+        "26 x 32 mm por foto",
+        "310 x 380 px por foto a 300 ppp",
+        "3 mm exterior y 4 mm entre filas",
+        "Copias múltiples a escala 100 % real"
+      ],
+      [
+        "Pasaporte UE (2 copias rotadas 90°)",
+        "45 x 35 mm por foto en lienzo",
+        "531 x 413 px por foto a 300 ppp",
+        "6,5 mm lateral y 17 mm entre copias",
+        "Fotos carnet 35 x 45 mm sin recorte ilegal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK portátil"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa película Instax Mini"
+    },
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Alternativa sublimación adhesiva"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar papel HP Sprocket de 50 x 76 mm en la HP Sprocket Select?",
+      "a": "No. La HP Sprocket Select utiliza exclusivamente papel ZINK HP Sprocket de 58 x 87 mm (2,3 x 3,4 pulgadas). Las hojas de 50 x 76 mm de la Sprocket estándar son más estrechas, no encajan bajo las pestañas de la bandeja y provocan atascos o errores de calibración con el SmartSheet."
+    },
+    {
+      "q": "¿Cómo imprimir dos fotos carnet de 35 x 45 mm en una sola hoja sin que se reduzcan?",
+      "a": "Crea un lienzo de 58 x 87 mm a 300 ppp (685 x 1028 px) en una app de diseño, coloca dos fotos de 35 x 45 mm rotadas 90° en horizontal (45 x 35 mm) una encima de otra con 17 mm de separación y envíalo a la app HP Sprocket sin activar bordes ni recortes automáticos."
+    },
+    {
+      "q": "¿Por qué parpadea el LED rojo o salen fotos pálidas en la HP Sprocket Select?",
+      "a": "El LED frontal rojo parpadeante indica falta de papel, atasco, tapa superior mal encajada o batería por debajo del 15 %. Los tonos pálidos o amarillentos suelen deberse a imprimir fuera del rango térmico óptimo (15 °C a 32 °C) o a omitir la tarjeta azul SmartSheet al cargar el paquete."
+    },
+    {
+      "q": "¿Sirven las fotos carnet impresas con tecnología ZINK para renovar el DNI o pasaporte?",
+      "a": "Depende del organismo emisor. El papel ZINK carece de capa laminada protectora y presenta un ligero tono cálido frente al papel químico de laboratorio o la sublimación térmica. Para DNI o pasaportes estrictos bajo norma ISO/IEC 19794-5, conviene confirmar antes si aceptan papel térmico adhesivo o usar sublimación."
+    }
+  ],
+  "toc": [
+    {
+      "id": "preparacion-tecnica-papel-zink-58-x-87-mm-smartsheet-y-bateria",
+      "text": "Preparación técnica: papel ZINK 58 x 87 mm, SmartSheet y batería"
+    },
+    {
+      "id": "como-imprimir-collages-y-mosaicos-en-la-app-hp-sprocket",
+      "text": "Cómo imprimir collages y mosaicos en la app HP Sprocket"
+    },
+    {
+      "id": "como-crear-marcos-estilo-polaroid-con-medidas-exactas",
+      "text": "Cómo crear marcos estilo Polaroid con medidas exactas"
+    },
+    {
+      "id": "como-imprimir-fotos-carnet-y-pasaporte-sin-errores-de-escala",
+      "text": "Cómo imprimir fotos carnet y pasaporte sin errores de escala"
+    },
+    {
+      "id": "diagnostico-de-codigos-led-y-solucion-de-atascos",
+      "text": "Diagnóstico de códigos LED y solución de atascos"
+    },
+    {
+      "id": "errores-comunes-en-hp-sprocket-select-y-como-evitarlos",
+      "text": "Errores comunes en HP Sprocket Select y cómo evitarlos"
+    }
+  ],
+  "html": "<p>A la hora de <strong>imprimir un collage o marco Polaroid en HP Sprocket Select</strong> con precisión, conviene dominar las características del formato ZINK de <strong>58 x 87 mm</strong> (2,3 x 3,4 pulgadas). Frente al modelo Sprocket estándar de 50 x 76 mm, la Select aporta un 30 % más de superficie útil, resolución de <strong>321 x 600 ppp</strong>, Bluetooth 5.0 BLE y 64 MB de memoria interna. Al usar papel térmico multicapa sin cartuchos, cada copia sale seca en unos <strong>68 segundos</strong>, evitando los 90 segundos a 15 minutos de revelado químico de la película instantánea tradicional.</p> <h2 id=\"preparacion-tecnica-papel-zink-58-x-87-mm-smartsheet-y-bateria\">Preparación técnica: papel ZINK 58 x 87 mm, SmartSheet y batería</h2>\n<p>Carga exclusivamente papel adhesivo <strong>HP Sprocket 58 x 87 mm</strong> (máximo 10 hojas). Desliza la tapa superior hacia delante, coloca abajo la tarjeta azul <strong>SmartSheet</strong> con el código de barras hacia abajo y sitúa encima el bloque con el logotipo HP mirando hacia abajo bajo las pestañas.</p>\n<p>El cabezal térmico activa mediante calor controlado los cristales cian, magenta y amarillo del papel. El rango operativo recomendado es de <strong>15 °C a 32 °C</strong> (límite total de 5 °C a 40 °C): bajo 15 °C los tonos piel pierden saturación y sobre 32 °C pueden producirse pausas térmicas o dominantes ámbar.</p>\n<p>Su batería interna Li-Po de <strong>2 celdas a 7,4 V y 700 mAh</strong> se recarga por USB de <strong>5 V / 1 A</strong> en unos 120 minutos. Esta tensión de 7,4 V ofrece corriente estable al cabezal térmico, a diferencia de las cámaras instantáneas que usan pilas alcalinas AA de <strong>1,5 V</strong> o recargables NiMH de <strong>1,2 V</strong>, más sensibles a caídas de voltaje en ráfagas. El autoapagado por defecto es de 5 minutos.</p> <h2 id=\"como-imprimir-collages-y-mosaicos-en-la-app-hp-sprocket\">Cómo imprimir collages y mosaicos en la app HP Sprocket</h2>\n<p>La app HP Sprocket (iOS 10.0.2+ y Android 5.1+, sin versión para macOS) facilita combinar varias fotos en una hoja adhesiva o dividir una imagen en mosaicos:</p>\n<ul>\n<li><strong>Paso 1. Elige la cuadrícula:</strong> Selecciona plantillas <strong>2x2</strong> (~27 x 41 mm por celda), <strong>3x3</strong> (~18 x 27 mm) o diseños asimétricos con separación blanca.</li>\n<li><strong>Paso 2. Verifica la resolución:</strong> A 321 x 600 ppp sobre 58 x 87 mm, el lienzo equivalente ronda los <strong>733 x 1100 px</strong>. En un collage 2x2 conviene que cada recorte supere los 550 x 825 px.</li>\n<li><strong>Paso 3. Ajusta exposición:</strong> Como la pantalla OLED muestra más contraste que el papel térmico, sube el brillo entre <strong>+10 % y +15 %</strong> y levanta sombras antes de enviar.</li>\n<li><strong>Paso 4. Cola compartida:</strong> Admite hasta <strong>3 móviles conectados por Bluetooth</strong> simultáneamente para eventos.</li>\n</ul>\n<p>Si trabajas también con película instantánea química, compara ambos flujos en <a href=\"/impresoras-portatiles/imprimir-fotos-carnet-y-collage-instax-mini-link-2/\">Cómo Imprimir Collages, Marcos Polaroid y Fotos Carnet en Instax Mini Link 2</a>.</p> <h2 id=\"como-crear-marcos-estilo-polaroid-con-medidas-exactas\">Cómo crear marcos estilo Polaroid con medidas exactas</h2>\n<p>Además de los bordes decorativos y <em>Magic Frames</em> con realidad aumentada (modo <em>Reveal</em>) de la app, puedes maquetar el clásico marco blanco con pie amplio para escribir.</p>\n<p>Sobre el formato <strong>58 x 87 mm</strong> (relación 2:3), ten en cuenta la tolerancia mecánica de arrastre del papel ZINK, de <strong>1 a 1,5 mm</strong> en los bordes. Márgenes inferiores a 2,5 mm delatarán cualquier mínimo descentrado.</p>\n<h3>Proporciones recomendadas para marco Polaroid</h3>\n<ul>\n<li><strong>Ventana cuadrada (1:1):</strong> Imagen de <strong>50 x 50 mm</strong> con <strong>4 mm</strong> de margen superior y lateral, y pie blanco inferior de <strong>33 mm</strong>.</li>\n<li><strong>Ventana rectangular clásica:</strong> Imagen de <strong>50 x 62 mm</strong> con <strong>4 mm</strong> arriba y a los lados, y <strong>21 mm</strong> en la base.</li>\n</ul>\n<p>Para analizar cómo cambian el encuadre cuadrado y los bordes de color frente a la película instantánea, consulta <a href=\"/peliculas-y-papel/instax-square-white-vs-instax-square-sunset/\">Instax Square White vs Instax Square Sunset: Diferencias en Color, Medidas y Costo por Foto</a>.</p> <h2 id=\"como-imprimir-fotos-carnet-y-pasaporte-sin-errores-de-escala\">Cómo imprimir fotos carnet y pasaporte sin errores de escala</h2>\n<p>La app HP Sprocket carece de plantilla biométrica certificada en milímetros: usar su rejilla 2x2 estándar reescala el retrato y altera las cotas oficiales.</p>\n<blockquote><strong>Método exacto a escala 100 %:</strong> Prepara en Canva o Photoshop un lienzo de <strong>58 x 87 mm a 300 ppp</strong> (685 x 1028 px) con fondo blanco (#FFFFFF), coloca las fotos a tamaño real y abre esa imagen en la app HP Sprocket sin recortes ni marcos.</blockquote>\n<ul>\n<li><strong>DNI español (26 x 32 mm):</strong> Entran <strong>4 copias en cuadrícula 2x2</strong> (52 x 64 mm totales), dejando 3 mm de margen exterior y 4 mm entre filas para cortar.</li>\n<li><strong>Pasaporte o carnet UE (35 x 45 mm):</strong> Dos copias verticales superarían los 58 x 87 mm (70 x 90 mm). El truco es <strong>rotar ambas fotos 90°</strong> (45 x 35 mm) y apilarlas: ocupan 45 mm de ancho y 70 mm de alto, dejando 17 mm libres para guillotinar.</li>\n</ul>\n<p>Recuerda que ZINK no incluye laminado protector y ofrece tonos algo más cálidos que la sublimación térmica. Para visados estrictos (ISO/IEC 19794-5), confirma si exigen sublimación o laboratorio; puedes revisar esas diferencias en <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-hprt-cp4100/\">Instax Mini Link 3 vs HPRT CP4100: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"diagnostico-de-codigos-led-y-solucion-de-atascos\">Diagnóstico de códigos LED y solución de atascos</h2>\n<p>La impresora informa su estado mediante dos indicadores clave:</p>\n<ul>\n<li><strong>LED de estado (frontal derecho):</strong> Blanco fijo (o color personalizado) indica lista; blanco parpadeante señala arranque, recepción o enfriamiento térmico; <strong>rojo parpadeante</strong> alerta de falta de papel, atasco, tapa mal cerrada o batería agotada.</li>\n<li><strong>LED de carga (lateral izquierdo):</strong> Desenchufada, verde marca <strong>90–100 %</strong>, ámbar <strong>16–89 %</strong> y rojo parpadeante <strong>4–15 %</strong>. Conectada al USB, rojo fijo indica carga crítica, ámbar carga en curso (16–99 %) y verde carga completa.</li>\n</ul>\n<p>Si surgen bandas longitudinales, vuelve a pasar la tarjeta azul SmartSheet para limpiar el cabezal y deja enfriar 30–60 segundos cada tres impresiones seguidas.</p> <h2 id=\"errores-comunes-en-hp-sprocket-select-y-como-evitarlos\">Errores comunes en HP Sprocket Select y cómo evitarlos</h2>\n<ul>\n<li><strong>Cargar papel de 50 x 76 mm:</strong> Provoca atascos y fallo de lectura del SmartSheet en la Select de 58 x 87 mm.</li>\n<li><strong>Omitir el SmartSheet o ponerlo boca arriba:</strong> Impide calibrar el lector óptico y distorsiona cian y magenta.</li>\n<li><strong>Imprimir sin subir brillo:</strong> Las fotos oscuras se empastan si no compensas +10–15 % respecto al móvil.</li>\n<li><strong>Usar bordes Polaroid menores de 2,5 mm:</strong> Amplifican visualmente el margen de arrastre de 1–1,5 mm.</li>\n<li><strong>Dejar el tamaño carnet al autoajuste:</strong> Maqueta siempre el lienzo completo de 58 x 87 mm a escala real.</li>\n</ul>",
+  "words": 1533,
+  "image": null
+}

@@ -1,0 +1,127 @@
+{
+  "path": "/peliculas-y-papel/viajar-avion-rayos-x-polaroid-go-black-frame/",
+  "slug": "viajar-avion-rayos-x-polaroid-go-black-frame",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-27",
+  "datePublished": "2027-06-27",
+  "dateModified": "2027-06-27",
+  "title": "Cómo Proteger Polaroid Go Black Frame de los Escáneres de Rayos X y CT en Aeropuertos",
+  "seoTitle": "Rayos X y Polaroid Go Black Frame: Guía en Aeropuertos",
+  "metaDescription": "Protege tu película Polaroid Go Black Frame de los rayos X y escáneres CT en aeropuertos: dosis, trucos de inspección manual y errores que debes evitar.",
+  "primaryKeyword": "rayos x aeropuerto polaroid go black frame",
+  "requiresImage": false,
+  "quickAnswer": "Para proteger la película Polaroid Go Black Frame de los rayos X y escáneres CT en aeropuertos, llévala siempre en equipaje de mano, nunca en bodega. Saca los cartuchos sin usar y la cámara cargada en una bolsa transparente antes del arco y solicita inspección manual. Una sola pasada por escáner CT 3D vela esta emulsión ISO 640.",
+  "keyPoints": [
+    "La emulsión ISO 640 de Polaroid Go Black Frame (66,6 × 53,9 mm) sufre velo rosado y pérdida de negros tras una sola pasada por escáneres CT 3D (0,1–0,5 mGy).",
+    "Lleva siempre los cartuchos vírgenes y la cámara cargada en equipaje de mano dentro de una bolsa transparente para pedir inspección manual (hand-check).",
+    "Evita las bolsas plomadas: los equipos CT y 2D modernos incrementan automáticamente el kilovoltaje para penetrar el plomo y aumentan el daño.",
+    "Los cartuchos Go carecen de batería; la cámara usa Li-Ion de 750 mAh (3,7 V) con LED verde, ámbar o rojo para evitar fallos de expulsión.",
+    "Las copias reveladas tras 10–15 minutos entre 13 °C y 25 °C son totalmente inmunes a los rayos X y escáneres CT del vuelo de regreso."
+  ],
+  "comparison": {
+    "columns": [
+      "Sistema / Estado",
+      "Energía y dosis aproximada",
+      "Efecto en Polaroid Go (ISO 640)",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Escáner CT 3D de cabina",
+        "140–160+ kVp / 0,1–0,5 mGy (haz 360°)",
+        "Riesgo extremo: velo magenta y pérdida de negros en 1 pasada",
+        "Solicitar inspección manual obligatoria"
+      ],
+      [
+        "Rayos X 2D convencional",
+        "100–140 kVp / 0,001–0,005 mGy",
+        "Riesgo bajo en 1 pasada; daño acumulativo en múltiples controles",
+        "Pedir hand-check; tolera 1 pasada excepcional"
+      ],
+      [
+        "Escáner de bodega (facturado)",
+        "Alta potencia industrial + frío bajo 0 °C",
+        "Destrucción inmediata por radiación y fallo térmico químico",
+        "Prohibido facturar cartuchos o cámara cargada"
+      ],
+      [
+        "Bolsas plomadas (lead bags)",
+        "El escáner eleva el kVp para atravesar el plomo",
+        "Aumenta la dosis efectiva y provoca apertura de maleta",
+        "Evitar por completo; usar bolsa transparente"
+      ],
+      [
+        "Copias reveladas (>15 min)",
+        "Emulsión fijada y reactivo neutralizado",
+        "Inmune: 0 % de velo o alteración cromática",
+        "Pasar por cinta en estuche rígido plano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara compatible con película Go Black Frame"
+    },
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Impresora portátil inmune a rayos X"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa formato clásico i-Type para viajes"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué pasa si mis cartuchos Polaroid Go Black Frame pasan una vez por un escáner CT 3D?",
+      "a": "Una sola pasada por un escáner CT 3D (0,1 a 0,5 mGy) suele velar de forma irreversible la emulsión ISO 640 de la Polaroid Go Black Frame. Al revelar las fotos aparecerá una neblina rosada o magenta uniforme, pérdida de contraste y negros apagados que destacan todavía más junto al marco negro mate."
+    },
+    {
+      "q": "¿Debo sacar también la cámara Polaroid Go si ya tiene un cartucho cargado dentro?",
+      "a": "Sí. Aunque el contador trasero marque solo 2 o 3 exposiciones pendientes de las 8 del cartucho, esos fotogramas siguen vírgenes a ISO 640. Mete la cámara Polaroid Go junto a las cajas sin abrir dentro de la bolsa transparente y pide inspección manual para todo el conjunto."
+    },
+    {
+      "q": "¿Sirven las bolsas anti rayos X de plomo para proteger película Polaroid Go?",
+      "a": "No es recomendable. En escáneres 2D modernos con ajuste automático de intensidad y en máquinas CT 3D, el sistema detecta la masa opaca del plomo y aumenta la potencia del haz o exige abrir el equipaje para volver a escanear, incrementando el riesgo de velo radiológico."
+    },
+    {
+      "q": "¿Puedo guardar en la maleta facturada las fotos Polaroid Go Black Frame ya disparadas?",
+      "a": "Sí, siempre que hayan pasado entre 10 y 15 minutos desde el disparo para completar el revelado químico; una vez fijadas, las copias son inmunes a los rayos X y escáneres CT. No obstante, conviene llevarlas en cabina dentro de un estuche rígido para evitar dobleces y temperaturas extremas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-los-escaneres-ct-y-rayos-x-danan-la-polaroid-go-black-fr",
+      "text": "Por qué los escáneres CT y rayos X dañan la Polaroid Go Black Frame"
+    },
+    {
+      "id": "arquitectura-del-sistema-polaroid-go-voltajes-y-codigos-led-al-v",
+      "text": "Arquitectura del sistema Polaroid Go, voltajes y códigos LED al viajar"
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-pedir-inspeccion-manual-en-el-control",
+      "text": "Protocolo paso a paso para pedir inspección manual en el control"
+    },
+    {
+      "id": "temperatura-en-bodega-y-tiempos-de-revelado-durante-el-vuelo",
+      "text": "Temperatura en bodega y tiempos de revelado durante el vuelo"
+    },
+    {
+      "id": "fotos-ya-reveladas-frente-a-cartuchos-sin-disparar",
+      "text": "Fotos ya reveladas frente a cartuchos sin disparar"
+    },
+    {
+      "id": "errores-comunes-al-viajar-con-polaroid-go-black-frame-y-como-ide",
+      "text": "Errores comunes al viajar con Polaroid Go Black Frame y cómo identificar daños"
+    }
+  ],
+  "html": "<p>Viajar con película instantánea exige planificar el paso por los filtros de seguridad para no arruinar tus disparos. Al proteger tu equipo frente a los <strong>rayos x aeropuerto polaroid go black frame</strong>, el mayor riesgo ya no son las cintas tradicionales, sino los escáneres de tomografía computarizada (CT) en 3D presentes en terminales modernas. Cada cartucho virgen contiene haluros de plata sensibles a la radiación ionizante y reactivos alcalinos que se degradan de forma irreversible ante dosis elevadas.</p> <h2 id=\"por-que-los-escaneres-ct-y-rayos-x-danan-la-polaroid-go-black-fr\">Por qué los escáneres CT y rayos X dañan la Polaroid Go Black Frame</h2>\n<p>La película <strong>Polaroid Go Color Black Frame Edition</strong> ofrece una sensibilidad de <strong>ISO 640</strong> en un formato de <strong>66,6 × 53,9 mm</strong> totales, con área de imagen de <strong>47 × 46 mm</strong>. Al ser una emulsión rápida, la radiación de alta energía atraviesa sin obstáculos tanto el cartón exterior como el aluminio del paquete.</p>\n<p>Las máquinas no emiten la misma dosis. Un escáner 2D convencional de cabina trabaja entre <strong>100 y 140 kVp</strong> con haz fijo y aplica de 0,001 a 0,005 mGy por pasada. En cambio, un escáner <strong>CT 3D</strong> opera entre <strong>140 y 160+ kVp</strong> mediante un cabezal giratorio de 360 grados y eleva la dosis a 0,1–0,5 mGy o más. Una sola pasada CT vela la emulsión: deja sombras lavadas, un velo rosado o magenta y negros apagados frente al marco negro mate.</p> <h2 id=\"arquitectura-del-sistema-polaroid-go-voltajes-y-codigos-led-al-v\">Arquitectura del sistema Polaroid Go, voltajes y códigos LED al viajar</h2>\n<p>Cada pack doble de Black Frame trae 16 exposiciones en dos cartuchos de 8 fotos <strong>sin batería integrada</strong>. La cámara Polaroid Go (Gen 1 o Gen 2) integra una batería Li-Ion de <strong>750 mAh y 3,7 V</strong> (2,7 Wh) recargable por USB-C que rinde unos 15 cartuchos por carga. Así evitas las caídas de tensión típicas de las pilas AA alcalinas de 1,5 V o NiMH de 1,2 V usadas en otros sistemas instantáneos cuando hace frío.</p>\n<p>Antes de pasar el filtro, comprueba el <strong>LED de estado</strong> junto al puerto USB-C y el contador trasero (0 a 8). Luz verde indica carga óptima; ámbar o naranja, nivel medio; y rojo fijo exige recarga antes de embarcar para evitar expulsiones incompletas. Si combinas varios formatos en tu maleta, recuerda que estos packs no sirven en cámaras clásicas: revisa nuestra guía de <a href=\"/peliculas-y-papel/pack-ahorro-polaroid-i-type-color-frames/\">Packs Ahorro de Polaroid i-Type Color Frames: Precio por Foto y Dónde Comprar Original</a> para comparar compatibilidades.</p> <h2 id=\"protocolo-paso-a-paso-para-pedir-inspeccion-manual-en-el-control\">Protocolo paso a paso para pedir inspección manual en el control</h2>\n<h3>1. Preparación en bolsa transparente</h3>\n<p>Lleva siempre la película Polaroid Go Black Frame en equipaje de mano, jamás en bodega. Retira los cartuchos de la mochila e introdúcelos en una bolsa transparente con los envoltorios intactos y el aviso <em>\"Do Not X-Ray / Do Not CT Scan\"</em> visible. Incluye también la cámara si ya tiene un cartucho dentro: aunque marque 2 o 3 fotos restantes en el contador, esos fotogramas siguen expuestos al mismo riesgo ISO 640.</p> <h3>2. Qué solicitar al agente de seguridad</h3>\n<ul>\n<li><strong>Entrega la bolsa en mano:</strong> antes de que tu bandeja entre en el túnel, muestra las cajas al agente responsable de la cinta.</li>\n<li><strong>Pide hand-check específico:</strong> solicita una <em>\"inspección manual para película fotográfica sensible\"</em>. El personal realizará un frotis de detección de trazas sobre el embalaje sin abrir el aluminio.</li>\n<li><strong>Evalúa el escáner:</strong> si ves un túnel CT 3D cilíndrico donde no se sacan portátiles, insiste con educación en el control manual o pide un supervisor; en escáneres 2D antiguos, una sola pasada excepcional suele ser asumible si niegan el hand-check.</li>\n</ul> <h2 id=\"temperatura-en-bodega-y-tiempos-de-revelado-durante-el-vuelo\">Temperatura en bodega y tiempos de revelado durante el vuelo</h2>\n<p>Las bodegas de carga soportan temperaturas bajo cero que congelan los reactivos químicos. La emulsión Polaroid Go rinde mejor entre <strong>13 °C y 25 °C</strong> (máximo 28 °C). Por debajo de 13 °C surgen dominantes azuladas y contraste débil; por encima de 28 °C aparecen tonos rojizos y sobreexposición química.</p>\n<p>Cuando dispares en cabina o en destinos fríos, respeta el tiempo de revelado de <strong>10 a 15 minutos</strong>. Mantén cada copia de 66,6 × 53,9 mm unos segundos bajo la lengüeta protectora frontal y guárdala boca abajo en un bolsillo interior templado. Consulta todos los ajustes en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-polaroid-go-color/\">Cómo Afecta el Frío o Calor al Revelado de Polaroid Go Color</a>.</p> <h2 id=\"fotos-ya-reveladas-frente-a-cartuchos-sin-disparar\">Fotos ya reveladas frente a cartuchos sin disparar</h2>\n<p>Muchos viajeros dudan al regresar sobre qué hacer con las fotos ya tomadas. Una vez completados los 10 a 15 minutos de revelado, la imagen queda fijada químicamente y las copias son <strong>totalmente inmunes</strong> a los rayos X y escáneres CT 3D, por lo que pueden pasar por la cinta sin riesgo.</p>\n<blockquote>Consejo práctico de retorno: si sabes que el aeropuerto de vuelta rechaza la inspección manual frente a un escáner CT, dispara las exposiciones pendientes del cartucho abierto antes de ir al control, espera 15 minutos y protege las copias planas en un estuche rígido.</blockquote> <h2 id=\"errores-comunes-al-viajar-con-polaroid-go-black-frame-y-como-ide\">Errores comunes al viajar con Polaroid Go Black Frame y cómo identificar daños</h2>\n<p>Evita estos fallos frecuentes que agravan el velo radiológico o confunden el diagnóstico de tus impresiones:</p>\n<ul>\n<li><strong>Usar bolsas plomadas:</strong> los sistemas automáticos 2D y CT 3D detectan la densidad del plomo y suben el kilovoltaje para atravesarla, aumentando la dosis sobre los cartuchos y provocando la apertura manual del equipaje.</li>\n<li><strong>Dejar la cámara encendida o con LED rojo:</strong> una batería Li-Ion descargada por debajo del umbral mínimo detiene los rodillos a mitad de expulsión y estropea el reparto del reactivo.</li>\n<li><strong>Confundir falta de luz con daño por rayos X:</strong> disparar sin flash en salas de embarque oscuras con ISO 640 provoca trepidación por obturación lenta, no velo rosado. Si ves fotos movidas con colores normales, revisa <a href=\"/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/\">¿Por Qué Tu Polaroid Saca Fotos Borrosas? Guía Rápida para Soluciones Efectivas</a>.</li>\n</ul>\n<p>Para confirmar si un cartucho sufrió radiación en el aeropuerto, observa dos síntomas juntos: neblina uniforme magenta o blanquecina sobre todo el cuadro de 47 × 46 mm y ausencia de negros profundos junto al borde negro mate, acompañados a menudo de bandas diagonales que cruzan varias fotos seguidas del mismo paquete.</p>",
+  "words": 1447,
+  "image": null
+}

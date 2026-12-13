@@ -1,0 +1,122 @@
+{
+  "path": "/camaras-instax/fotos-selfie-y-close-up-instax-wide-evo/",
+  "slug": "fotos-selfie-y-close-up-instax-wide-evo",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-15",
+  "datePublished": "2027-07-15",
+  "dateModified": "2027-07-15",
+  "title": "Cómo Lograr Selfies Nítidos sin Error de Paralaje en la Instax Wide Evo",
+  "seoTitle": "Selfie y close-up sin paralaje en la Instax Wide Evo",
+  "metaDescription": "Domina el selfie y close-up en la Instax Wide Evo sin error de paralaje: enfoque desde 10 cm, espejo frontal, control de flash, EV, LED y revelado.",
+  "primaryKeyword": "selfie close up instax wide evo",
+  "requiresImage": false,
+  "quickAnswer": "La Fujifilm Instax Wide Evo elimina el error de paralaje mediante su sensor CMOS de 1/3\" y pantalla LCD TTL de 3,5 pulgadas, enfocando desde 10 cm con óptica 16 mm f/2.4. Para selfies nítidos, sitúate entre 40 y 60 cm, usa el interruptor Wide Angle, bloquea el enfoque a medio botón y suprime el flash bajo 30 cm.",
+  "keyPoints": [
+    "Encuadre TTL sin paralaje óptico desde 10 cm gracias al sensor CMOS de 1/3\" y la pantalla LCD de 3,5 pulgadas.",
+    "Óptica fija de 16 mm f/2.4 con interruptor Wide Angle para alternar entre 4608×3456 px (microSD) y recorte de 2560×1920 px.",
+    "Flash integrado con alcance de 30 cm a 1,5 m: suprimir siempre entre 10 y 30 cm para evitar sobreexposición y sombra del barril.",
+    "Batería interna Li-ion (USB-C, ~100 impresiones) libre de caídas de voltaje frente a pilas AA 1,5 V / NiMH 1,2 V.",
+    "Revelado en ~90 s a 20–25 °C y ventana operativa segura de +5 °C a +40 °C indicada por el LED frontal."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de disparo",
+      "Distancia al sujeto",
+      "Modo Wide Angle y enfoque",
+      "Flash y compensación EV",
+      "Paralaje real"
+    ],
+    "rows": [
+      [
+        "Close-up / Macro extremo",
+        "10 a 25 cm",
+        "Wide Angle OFF (2560×1920 px) o ON, AF Simple a medio botón",
+        "Flash suprimido (obligatorio < 30 cm); EV 0 a -0,7",
+        "0 mm (encuadre TTL exacto en LCD de 3,5\")"
+      ],
+      [
+        "Selfie individual a pulso",
+        "40 a 55 cm",
+        "Wide Angle OFF para menos distorsión, AF Detección facial",
+        "Flash Auto o suprimido al sol; +0,3 a +0,7 EV a contraluz",
+        "~25 mm usando espejo frontal; 0 mm vía App Bluetooth 5.1"
+      ],
+      [
+        "Selfie grupal (2 a 4 personas)",
+        "60 a 100 cm",
+        "Wide Angle ON (16 mm eq., 4608×3456 px), temporizador 2 s / 10 s",
+        "Flash Auto o Forzado (rango útil 30 cm a 1,5 m)",
+        "0 mm con disparo remoto desde smartphone"
+      ],
+      [
+        "Referencia analógica (Instax Wide 400)",
+        "40 a 50 cm (lente) / ≥ 90 cm",
+        "Foco fijo por zonas sin AF digital",
+        "Flash automático continuo sin anulación manual",
+        "Desfase óptico de ~45 mm entre visor y lente (requiere punto guía)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película compatible (20 hojas)"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Alternativa analógica Wide"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Híbrida equivalente en formato Mini"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Necesito un adaptador close-up externo para enfocar de cerca con la Instax Wide Evo?",
+      "a": "No. Gracias a su sensor CMOS de 1/3\" y la pantalla LCD TTL de 3,5 pulgadas, la Instax Wide Evo enfoca de forma automática desde 10 cm hasta infinito sin lentes acoplables. Solo debes desactivar el flash cuando trabajes por debajo de los 30 cm para evitar sobreexposición y sombras del barril."
+    },
+    {
+      "q": "¿Por qué en algunos selfies parece que no miro a cámara al usar el espejo frontal?",
+      "a": "El encuadre en la pantalla LCD carece por completo de error de paralaje, pero el espejo delantero está desplazado unos 25 mm respecto al centro del objetivo de 16 mm. Para evitar que la mirada salga desviada, encuadra con el espejo y dirige la vista hacia el centro de la lente justo antes de disparar."
+    },
+    {
+      "q": "¿A qué distancia debo desactivar el flash en la Instax Wide Evo?",
+      "a": "Por debajo de 30 cm la potencia del destello excede el rango útil del flash (30 cm a 1,5 m) y quema las texturas en primeros planos o rostros. Además, a 15–20 cm el propio cuerpo de la lente bloquea parcialmente la luz del flash y proyecta una sombra en la parte inferior de la copia de 62 × 99 mm."
+    },
+    {
+      "q": "¿Qué significa que el LED frontal parpadee rápido al intentar cargar la cámara?",
+      "a": "El parpadeo rápido durante la carga por USB-C indica un error térmico de protección: la batería interna de iones de litio solo permite cargar entre +5 °C y +40 °C y con la cámara completamente apagada. Lleva el equipo a temperatura ambiente (20–25 °C) antes de volver a conectarlo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-instax-wide-evo-elimina-el-error-de-paralaje-optico",
+      "text": "Por qué la Instax Wide Evo elimina el error de paralaje óptico"
+    },
+    {
+      "id": "como-lograr-selfies-nitidos-y-sin-distorsion-paso-a-paso",
+      "text": "Cómo lograr selfies nítidos y sin distorsión paso a paso"
+    },
+    {
+      "id": "tecnica-de-close-up-extremo-desde-10-cm-y-control-de-luz",
+      "text": "Técnica de close-up extremo desde 10 cm y control de luz"
+    },
+    {
+      "id": "alimentacion-codigos-led-y-temperaturas-de-revelado",
+      "text": "Alimentación, códigos LED y temperaturas de revelado"
+    },
+    {
+      "id": "errores-comunes-en-selfies-y-close-up-que-debes-evitar",
+      "text": "Errores comunes en selfies y close-up que debes evitar"
+    }
+  ],
+  "html": "<h2 id=\"por-que-la-instax-wide-evo-elimina-el-error-de-paralaje-optico\">Por qué la Instax Wide Evo elimina el error de paralaje óptico</h2>\n<p>En la fotografía instantánea tradicional, el error de paralaje aparece cuando el visor óptico está desplazado respecto al eje de la lente principal. Al acercarte a menos de 90 cm en modelos analógicos, la escena visible por la mirilla no coincide con lo que impresiona la película, cortando frentes o desplazando sujetos. Eso obliga a acoplar lentes de aproximación y compensar el encuadre visualmente, como detallamos en <a href=\"/camaras-instax/fujifilm-instax-mini-12-vs-mini-40-vs-mini-99/\">Fujifilm Instax Mini 12 vs Mini 40 vs Mini 99: Comparativa Real de Óptica y Uso</a>.</p>\n<p>La <strong>Fujifilm Instax Wide Evo</strong> resuelve este desfase porque es una cámara híbrida con encuadre directo a través del objetivo (TTL). Su sensor CMOS de 1/3 de pulgada captura la escena mediante una óptica fija de <strong>16 mm f/2.4</strong> (equivalente en 35 mm) y la muestra en su pantalla LCD trasera de 3,5 pulgadas y 460.000 puntos. No existe paralaje óptico: cada milímetro del monitor coincide exactamente con la copia final de 62 × 99 mm sobre cartucho Instax Wide de 86 × 108 mm.</p>\n<blockquote>En la Instax Wide Evo la pantalla LCD ofrece encuadre TTL exacto incluso a 10 cm; el único desfase residual aparece al mirar el espejo frontal durante un selfie sin supervisión en pantalla.</blockquote> <h2 id=\"como-lograr-selfies-nitidos-y-sin-distorsion-paso-a-paso\">Cómo lograr selfies nítidos y sin distorsión paso a paso</h2>\n<p>Aunque desaparece el paralaje entre visor y lente, disparar un autorretrato con un gran angular de 16 mm exige controlar la distancia de trabajo y el bloqueo de foco para no deformar facciones ni perder nitidez.</p> <h3>1. Distancia recomendada y conmutador Wide Angle</h3>\n<ul> <li><strong>Selfie individual (40 a 55 cm):</strong> es la distancia óptima a brazo extendido. Evita acercarte por debajo de 30 cm porque la focal de 16 mm exagera la nariz y estira los laterales del rostro.</li> <li><strong>Selfie grupal (60 a 100 cm):</strong> activa la palanca física <strong>WIDE ANGLE</strong>. Con tarjeta microSD grabarás a 4608 × 3456 píxeles (aprox. 16 MP); con el modo desactivado, el sensor recorta a 2560 × 1920 píxeles, reduciendo la curvatura periférica en retratos individuales.</li>\n</ul> <h3>2. Espejo frontal frente a disparo remoto Bluetooth</h3>\n<p>El espejo frontal para selfies facilita la composición rápida, pero está situado a unos 25 mm del eje de la lente. Si miras fijo al espejo al disparar, tus ojos parecerán ligeramente desviados en la impresión. Comprueba tu postura en el espejo, dirige la mirada al centro del barril de 16 mm y dispara. Para precisión absoluta sobre trípode sin ese desfase lateral, empareja el móvil por <strong>Bluetooth 5.1</strong> con la app Instax Wide Evo y usa el visor remoto en directo junto al temporizador de 2 s o 10 s.</p> <h3>3. Enfoque automático facial y bloqueo a medio botón</h3>\n<p>Frente a las cámaras instantáneas de foco fijo, la Wide Evo incorpora <strong>AF Simple y AF con Detección Facial</strong> asistido por iluminador frontal. Presiona el disparador a medio recorrido para bloquear enfoque y exposición (AF/AE) hasta confirmar el recuadre verde sobre el rostro; después pulsa por completo sin sacudir la cámara, clave cuando la medición elige obturaciones lentas entre 1/4 s y 1/60 s en interior.</p> <h2 id=\"tecnica-de-close-up-extremo-desde-10-cm-y-control-de-luz\">Técnica de close-up extremo desde 10 cm y control de luz</h2>\n<p>La cámara activa el enfoque macro de forma automática desde <strong>10 cm hasta infinito</strong> sin lentes externas, superando las restricciones mecánicas explicadas en <a href=\"/camaras-instax/guia-modos-y-ajustes-instax-mini-12/\">Modos, Diales y Ajustes de Exposición de la Instax Mini 12</a>. Aun así, fotografiar objetos o detalles entre 10 y 25 cm exige ajustar el flash y la compensación de luz.</p> <h3>Suprime el flash por debajo de 30 cm</h3>\n<p>El alcance efectivo del flash integrado abarca estrictamente de <strong>30 cm a 1,5 metros</strong>. Si disparas en Automático o Forzado a 15 cm, el destello quemará las altas luces, lavará las texturas y proyectará la sombra del barril sobre la parte inferior de la foto. Selecciona <strong>Flash Suprimido</strong> siempre que trabajes entre 10 y 30 cm e ilumina el sujeto con luz natural lateral.</p> <h3>Compensación EV e ISO en primeros planos</h3>\n<p>La película Instax Wide conserva sensibilidad química fija de <strong>ISO 800</strong>, mientras el sensor digital varía entre <strong>ISO 100 y 1600</strong> con medición TTL de 256 zonas y velocidades de 1/4 s a 1/8000 s. Ante objetos claros bajo sol intenso, ajusta el dial entre <strong>-0,3 EV y -0,7 EV</strong> (escala total de -2,0 a +2,0 EV en pasos de 1/3 EV). En contraluces exteriores, sube a +0,7 EV y aplica estas <a href=\"/trucos/recomendaciones-para-tomar-fotos-instantaneas-en-la-playa/\">10 Recomendaciones Clave para Tomar Fotos Instantáneas en la Playa como un Profesional</a> para evitar reflejos parásitos.</p> <h2 id=\"alimentacion-codigos-led-y-temperaturas-de-revelado\">Alimentación, códigos LED y temperaturas de revelado</h2>\n<p>La constancia eléctrica y el control térmico determinan tanto la velocidad de captura como el equilibrio cromático del revelado.</p> <h3>Batería interna Li-ion frente a pilas AA 1,5 V y NiMH 1,2 V</h3>\n<p>Modelos analógicos como la Instax Wide 400 dependen de 4 pilas AA en serie: las alcalinas de 1,5 V suman 6,0 V nominales, frente a solo 4,8 V en recargables NiMH de 1,2 V, diferencia que ralentiza el condensador del flash o dispara avisos falsos de batería baja. La <strong>Instax Wide Evo</strong> elimina esa caída de tensión mediante una <strong>batería interna de iones de litio</strong> recargable por USB-C (5 V, carga en 2 a 3 horas) que rinde unas <strong>100 impresiones por ciclo</strong> y sostiene con firmeza la expulsión motorizada de 16 segundos.</p> <h3>Códigos del indicador LED frontal y margen térmico</h3>\n<ul> <li><strong>LED fijo encendido (cámara apagada):</strong> carga USB-C activa; el equipo no carga encendido.</li> <li><strong>LED apagado tras 2–3 horas:</strong> carga completada al 100 %.</li> <li><strong>LED parpadeando rápido en carga:</strong> error térmico de protección fuera del rango operativo de <strong>+5 °C a +40 °C</strong> (humedad 20 % a 80 % sin condensación).</li> <li><strong>LED intermitente en disparo:</strong> cuenta atrás del autodisparador de 2 s o 10 s.</li>\n</ul> <h3>Tiempos reales de revelado según temperatura</h3>\n<p>Tras accionar la manivela de impresión, la transferencia y salida toman ~16 segundos y el revelado completo tarda <strong>90 segundos a 20–25 °C</strong>. Bajo 10 °C el proceso se alarga a 3 o 4 minutos con dominantes cian o verdosas (protege la copia recién salida en un bolsillo interior); sobre 35 °C aumentan el contraste y los tonos magenta.</p> <h2 id=\"errores-comunes-en-selfies-y-close-up-que-debes-evitar\">Errores comunes en selfies y close-up que debes evitar</h2>\n<ul> <li><strong>Mantener el flash activo bajo 30 cm:</strong> quema el primer plano y genera sombra inferior del barril.</li> <li><strong>Acercarte a 15 cm con Wide Angle encendido:</strong> el angular de 16 mm distorsiona el rostro; retrocede a 45 cm o apaga el conmutador.</li> <li><strong>Mirar fijo al espejo frontal:</strong> desvía la mirada en la copia por los ~25 mm de separación respecto al objetivo.</li> <li><strong>Disparar sin bloqueo AF a medio botón:</strong> el enfoque puede irse al fondo entre dos caras si falla la detección facial.</li> <li><strong>Cargar la cámara encendida o bajo +5 °C:</strong> el controlador USB-C detiene la carga y hace parpadear el LED frontal.</li>\n</ul>",
+  "words": 1628,
+  "image": null
+}
