@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/compatibilidad-pelicula-polaroid-600-vintage/",
+  "slug": "compatibilidad-pelicula-polaroid-600-vintage",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "datePublished": "2027-02-17",
+  "dateModified": "2027-02-17",
+  "title": "Qué Película Exacta Funciona en la Polaroid 600 Vintage y Cuál Evitar",
+  "seoTitle": "Película compatible Polaroid 600 vintage: guía exacta",
+  "metaDescription": "Descubre qué película compatible Polaroid 600 vintage funciona sin fallos, por qué i-Type y SX-70 dan problemas y cómo evitar velados o atascos.",
+  "primaryKeyword": "pelicula compatible polaroid 600 vintage",
+  "requiresImage": false,
+  "quickAnswer": "La única película compatible para una Polaroid 600 vintage es la película Polaroid 600 (Color o Blanco y Negro, ISO 640, formato 107 × 88 mm), porque incorpora la batería plana de 6 V necesaria para el motor y el flash. Evita cartuchos i-Type (sin batería), SX-70 (ISO 160, subexpone 2 pasos), Polaroid Go y cualquier película Fujifilm Instax.",
+  "keyPoints": [
+    "Solo la película Polaroid 600 (ISO 640, 107 × 88 mm) funciona directamente gracias a su batería plana de litio de 6 V integrada.",
+    "Los cartuchos actuales incluyen 8 exposiciones; el contador mecánico vintage empieza en 10 y se detiene en el número 2.",
+    "Evita i-Type (sin batería, la cámara no enciende), SX-70 (ISO 160, subexpone 2 EV), Polaroid Go y cualquier formato Instax.",
+    "Un LED rojo/ámbar indica carga del flash (3-6 s); si supera los 15-20 s sin pasar a verde, la batería de 6 V del pack está agotada.",
+    "Revelado óptimo entre 13 °C y 28 °C durante 10-15 minutos en Color 600 (5-10 minutos en B&N) sin agitar la fotografía."
+  ],
+  "comparison": {
+    "columns": [
+      "Película / Formato",
+      "Medidas marco / imagen (mm)",
+      "Sensibilidad ISO",
+      "Batería 6 V integrada",
+      "Compatibilidad Polaroid 600 vintage"
+    ],
+    "rows": [
+      [
+        "Polaroid 600 (Color / B&N)",
+        "107 × 88 mm / 79 × 79 mm",
+        "ISO 640",
+        "Sí (litio 6 V)",
+        "100 % compatible (8 fotos por pack)"
+      ],
+      [
+        "Polaroid i-Type",
+        "107 × 88 mm / 79 × 79 mm",
+        "ISO 640",
+        "No (sin batería)",
+        "Incompatible: la cámara no enciende ni expulsa"
+      ],
+      [
+        "Polaroid SX-70",
+        "107 × 88 mm / 79 × 79 mm",
+        "ISO 160",
+        "Sí (litio 6 V)",
+        "No recomendada: subexpone 2 pasos completos (2 EV)"
+      ],
+      [
+        "Polaroid Go",
+        "66,6 × 53,9 mm / 47 × 46 mm",
+        "ISO 640",
+        "No (sin batería)",
+        "Incompatible: tamaño mini, no encaja en bahía 600"
+      ],
+      [
+        "Fujifilm Instax (Mini / Square / Wide)",
+        "86×54 / 86×72 / 108×86 mm",
+        "ISO 800",
+        "No (cámara usa AA/Li-ion)",
+        "Incompatible: exposición trasera y medidas distintas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película 600 oficial con batería 6 V"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type (solo cámaras modernas)"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara moderna compatible con 600 e i-Type"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar película Polaroid i-Type en una Polaroid 600 vintage?",
+      "a": "No de forma directa. Aunque el cartucho i-Type mide 107 × 88 mm y usa emulsión ISO 640 idéntica, no incluye la batería plana de 6 V en su base, por lo que una Polaroid 600 vintage no encenderá ni expulsará el protector negro."
+    },
+    {
+      "q": "¿Por qué el contador de mi Polaroid 600 marca 2 cuando ya no salen más fotos?",
+      "a": "Las cajas actuales de Polaroid 600 incluyen 8 exposiciones debido al mayor grosor de la química moderna, mientras que las cámaras clásicas traen un contador mecánico que desciende desde 10. Cuando la ventanilla marca «2», el cartucho está vacío."
+    },
+    {
+      "q": "¿Qué significa que el LED trasero de la Polaroid 600 se quede en rojo o tarde mucho en ponerse verde?",
+      "a": "Un LED rojo o ámbar fijo o parpadeante indica que el condensador del flash está cargando, lo cual dura entre 3 y 6 segundos con una batería de 6 V en buen estado. Si tarda más de 15-20 segundos o no cambia a verde, la batería del cartucho está agotada."
+    },
+    {
+      "q": "¿Cuánto tarda en revelarse una fotografía Polaroid 600 y a qué temperatura?",
+      "a": "La Color 600 tarda entre 10 y 15 minutos en revelar su tono y contraste definitivos, mientras que la Blanco y Negro 600 completa el proceso en 5 a 10 minutos, siempre dentro de una ventana térmica de 13 °C a 28 °C y sin agitar la foto."
+    }
+  ],
+  "toc": [
+    {
+      "id": "la-unica-pelicula-100-compatible-con-tu-polaroid-600-vintage",
+      "text": "La única película 100 % compatible con tu Polaroid 600 vintage"
+    },
+    {
+      "id": "peliculas-que-debes-evitar-en-una-polaroid-600-y-por-que-fallan",
+      "text": "Películas que debes evitar en una Polaroid 600 y por qué fallan"
+    },
+    {
+      "id": "como-cargar-el-cartucho-paso-a-paso-y-leer-los-codigos-led",
+      "text": "Cómo cargar el cartucho paso a paso y leer los códigos LED"
+    },
+    {
+      "id": "tiempos-de-revelado-temperaturas-y-errores-comunes",
+      "text": "Tiempos de revelado, temperaturas y errores comunes"
+    },
+    {
+      "id": "conservacion-de-cartuchos-y-verificacion-previa",
+      "text": "Conservación de cartuchos y verificación previa"
+    }
+  ],
+  "html": "<p>Recuperar una Polaroid Sun 600, OneStep Close Up o Impulse suele generar la misma duda al comprar película: qué <strong>película compatible Polaroid 600 vintage</strong> funciona sin fallos en el obturador. Aunque varias cajas parecen iguales, las cámaras 600 fabricadas desde los años ochenta dependen de tres requisitos estrictos: sensibilidad ISO 640, chasis de 107 × 88 mm y una batería integrada de 6 V.</p> <h2 id=\"la-unica-pelicula-100-compatible-con-tu-polaroid-600-vintage\">La única película 100 % compatible con tu Polaroid 600 vintage</h2>\n<p>Solo los cartuchos etiquetados como <strong>Polaroid 600</strong> (Color 600, Blanco y Negro 600 y ediciones especiales de la serie 600) funcionan directamente en cualquier Polaroid 600 clásica sin adaptadores. Cada lámina mide <strong>107 × 88 mm</strong> en su marco exterior y ofrece un área de imagen de <strong>79 × 79 mm</strong> con sensibilidad nativa <strong>ISO 640</strong>.</p>\n<p>Ten presente un detalle mecánico: los cartuchos actuales de Polaroid 600 traen <strong>8 fotografías</strong> por el mayor grosor de las capas químicas modernas, mientras que el contador de tu cámara vintage empieza en 10. Cuando la ventanilla marque «2», el paquete habrá terminado su última exposición y no debes forzar el disparador.</p> <h3>Por qué la batería integrada de 6 V es clave (y no usa pilas AA)</h3>\n<p>A diferencia de cámaras instantáneas actuales con compartimento de pilas —donde usar alcalinas AA de 1,5 V frente a recargables NiMH de 1,2 V modifica el reciclado del flash al bajar de 3,0 V a 2,4 V por par—, una Polaroid 600 clásica carece de ranura para pilas o puerto USB. Toda la energía del motor de arrastre, el solenoide del obturador, el enfoque sonar y el condensador del flash proviene de una <strong>batería plana de litio de 6 V</strong> alojada en la base del propio cartucho.</p>\n<p>Cada paquete nuevo estrena alimentación. Tras agotar las 8 fotos, esa batería conserva entre 5,6 V y 6,0 V residuales, ideales para comprobar el motor y el flash de una cámara rescatada antes de gastar película nueva.</p> <h2 id=\"peliculas-que-debes-evitar-en-una-polaroid-600-y-por-que-fallan\">Películas que debes evitar en una Polaroid 600 y por qué fallan</h2>\n<p>El error más habitual es comprar otro formato cuadrado por parecido visual o menor precio. Estas son las incompatibilidades exactas:</p>\n<ul>\n<li><strong>Polaroid i-Type (ISO 640, 107 × 88 mm):</strong> comparte emulsión y tamaño con la 600, pero <strong>no incluye batería</strong>. Está pensada para modelos modernos con batería recargable interna, como detallamos en <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-polaroid-onestep-plus/\">Polaroid Now Gen 2 vs Polaroid OneStep+: Comparativa de Óptica, Película y Costo por Foto</a>. Si cargas i-Type en una 600 vintage, la cámara no encenderá ni expulsará el protector negro.</li>\n<li><strong>Polaroid SX-70 (ISO 160, 107 × 88 mm):</strong> incorpora batería de 6 V, pero su sensibilidad es cuatro veces menor que la ISO 640 del fotómetro 600. Obtendrás fotos subexpuestas en <strong>2 pasos completos (2 EV)</strong>, casi negras en interiores y muy oscuras al sol incluso llevando el compensador de exposición al máximo hacia el lado claro.</li>\n<li><strong>Polaroid Go (66,6 × 53,9 mm):</strong> su imagen útil de 47 × 46 mm y su chasis sin batería son demasiado pequeños para la bahía 600.</li>\n<li><strong>Fujifilm Instax Mini, Square y Wide (ISO 800):</strong> carecen de batería, difieren en formato (Mini 86 × 54 mm, Square 86 × 72 mm y Wide 108 × 86 mm) y se exponen por el reverso, al revés que Polaroid. Para esas cámaras revisa <a href=\"/peliculas-y-papel/que-pelicula-usa-instax-mini-12/\">Descubre el Papel Adecuado para la Instax Mini 12 y Potencia Tus Fotografías</a> o <a href=\"/camaras-polaroid/mejores-camaras-instantaneas-lomography-creativas/\">Mejores Cámaras Instantáneas Lomography: Lomo'Instant Automat, Square y Wide</a>.</li>\n<li><strong>Polaroid Spectra / Image (102 × 103 mm aprox.):</strong> formato ancho descontinuado que no cabe físicamente en la compuerta 600.</li>\n</ul> <blockquote><p><strong>¿Conviene trasvasar i-Type a un cartucho 600 vacío?</strong> Aunque es posible en oscuridad total con bolsa cambiadora, el riesgo de velar hojas, rayar la emulsión o sufrir atascos si la batería usada cae bajo carga de 5,4 V supera al ahorro en cámaras antiguas.</p></blockquote> <h2 id=\"como-cargar-el-cartucho-paso-a-paso-y-leer-los-codigos-led\">Cómo cargar el cartucho paso a paso y leer los códigos LED</h2>\n<p>Antes de insertar un paquete nuevo en una cámara veterana, limpia la mecánica y verifica las señales de carga:</p>\n<ul>\n<li><strong>Limpia los rodillos metálicos:</strong> abre la compuerta y pasa un paño húmedo con agua tibia por ambos cilindros girándolos con el dedo. La pasta seca genera puntos blancos repetitivos cada 38 mm.</li>\n<li><strong>Revisa la fecha de producción:</strong> Polaroid marca en la caja la fecha de fabricación, no de caducidad. Úsala dentro de los <strong>12 meses</strong> siguientes para asegurar 6 V estables.</li>\n<li><strong>Inserta recto hasta el clic:</strong> desliza el cartucho con los contactos hacia abajo y cierra la tapa; el motor expulsará la cartulina protectora en menos de 2 segundos.</li>\n<li><strong>Lee el LED del flash:</strong> en modelos como Sun 600, OneStep Close Up o Impulse, al abrir el flash o pulsar el disparador a mitad, el piloto trasero luce en <strong>rojo o ámbar</strong> durante <strong>3 a 6 segundos</strong> mientras carga el condensador. Al cambiar a <strong>verde fijo</strong> (o apagarse en primeras Sun 600 de un solo LED), ya puedes disparar. Si tarda más de 15-20 segundos o sigue rojo, la batería de 6 V está agotada.</li>\n</ul> <h2 id=\"tiempos-de-revelado-temperaturas-y-errores-comunes\">Tiempos de revelado, temperaturas y errores comunes</h2>\n<p>Tras la expulsión, el revelado químico es muy sensible al manejo y al clima:</p>\n<ul>\n<li><strong>Tiempos reales:</strong> la película <strong>Color 600 tarda de 10 a 15 minutos</strong> (primeros trazos hacia los 90-120 segundos) y la <strong>Blanco y Negro 600</strong> entre <strong>5 y 10 minutos</strong>.</li>\n<li><strong>Rango de 13 °C a 28 °C:</strong> bajo 13 °C las fotos salen azuladas y subreveladas; sobre 28 °C viran a magenta o naranja lavado. En invierno guarda la copia en un bolsillo interior tibia y oscura.</li>\n<li><strong>No agites la copia:</strong> sacudirla separa el reactivo y crea manchas dentro del marco de 79 × 79 mm. Déjala boca abajo 60 segundos sobre una mesa.</li>\n<li><strong>Distancia mínima:</strong> las lentes fijas 600 enfocan desde <strong>1,2 metros</strong> (<strong>0,6 metros</strong> con lente Close Up activada); acercarte más produce retratos borrosos.</li>\n</ul> <h2 id=\"conservacion-de-cartuchos-y-verificacion-previa\">Conservación de cartuchos y verificación previa</h2>\n<p>Guarda los paquetes cerrados en horizontal en la nevera entre <strong>4 °C y 10 °C</strong>, nunca en el congelador, y atempéralos <strong>1 hora antes</strong> de cargar la cámara. Si disparas con mucha frecuencia, combinar tu unidad clásica con una cámara moderna compatible con i-Type y 600 reducirá el costo por foto sin renunciar al formato cuadrado.</p>",
+  "words": 1454,
+  "image": null
+}

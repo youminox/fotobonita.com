@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-polaroid/limpieza-rodillos-cuidado-polaroid-i-2/",
+  "slug": "limpieza-rodillos-cuidado-polaroid-i-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "datePublished": "2027-01-14",
+  "dateModified": "2027-01-14",
+  "title": "Cómo Limpiar los Rodillos y Proteger el Objetivo de la Polaroid I-2",
+  "seoTitle": "Cómo limpiar rodillos y objetivo de la Polaroid I-2",
+  "metaDescription": "Guía técnica para limpiar los rodillos de la Polaroid I-2 sin dañar el eje y proteger su objetivo de 98 mm con filtro de 49 mm para copias perfectas.",
+  "primaryKeyword": "limpiar rodillos polaroid i-2",
+  "requiresImage": false,
+  "quickAnswer": "Para limpiar los rodillos de la Polaroid I-2, vacía el compartimento, pasa un paño sin pelusa ligeramente humedecido en agua limpia girándolos por completo y déjalos secar antes de cerrar. Nunca uses alcohol ni disolventes. Protege el objetivo de 98 mm instalando un filtro UV de 49 mm y limpia la ventana LiDAR con pera de aire.",
+  "keyPoints": [
+    "Limpia los rodillos metálicos cada 2 o 3 cartuchos usando únicamente agua limpia y un paño sin pelusa, girándolos 360° y esperando a que sequen por completo.",
+    "Instala un filtro UV o protector slim de 49 mm en el objetivo de 98 mm f/8: el fotómetro de la Polaroid I-2 mide detrás de la rosca y no exige compensación.",
+    "Mantén despejada la ventana del sensor LiDAR con pera de aire y microfibra seca para evitar errores de enfoque entre 0,4 m y 2 m.",
+    "Revela siempre entre 13 °C y 28 °C (10–15 min en color y 5–10 min en B&N) para que la pasta alcalina fluya de manera uniforme por los rodillos.",
+    "Evita descargar por completo la batería USB-C de litio durante meses: por debajo de 2,5 V–3,0 V el sistema BMS bloquea la carga normal."
+  ],
+  "comparison": {
+    "columns": [
+      "Componente o parámetro",
+      "Especificación Polaroid I-2",
+      "Mantenimiento / rango óptimo",
+      "Síntoma si falla o está sucio"
+    ],
+    "rows": [
+      [
+        "Rodillos de arrastre metálicos",
+        "Doble eje en puerta frontal (marco 107 × 88 mm)",
+        "Inspección cada cartucho; limpieza con agua cada 2–3 paquetes",
+        "Puntos blancos repetitivos, bandas sin revelar o aviso \"Film Jam\""
+      ],
+      [
+        "Objetivo y rosca frontal",
+        "98 mm f/8 (3 elementos) + rosca física de 49 mm",
+        "Filtro UV/protector slim 49 mm + soplado con pera de aire",
+        "Pérdida de contraste, halos con luz lateral o arañazos en recubrimiento"
+      ],
+      [
+        "Sensor LiDAR y fotómetro",
+        "Enfoque continuo 0,4 m–∞; lectura tras la rosca de 49 mm",
+        "Limpiar ventana LiDAR con microfibra seca sin grasa",
+        "Desenfoque entre 0,4 m y 2 m o aviso \"Lens Cap\" involuntario"
+      ],
+      [
+        "Película compatible y revelado",
+        "i-Type (ISO 640), 600 (ISO 640), SX-70 (ISO 160)",
+        "13 °C a 28 °C; 10–15 min (color) / 5–10 min (B&N)",
+        "Tonos azul-verdosos bajo 13 °C o rojizos sobre 28 °C"
+      ],
+      [
+        "Alimentación eléctrica",
+        "Batería interna Li-Ion USB-C 5 V / 2 A (~15 paquetes)",
+        "No descargar bajo 2,5–3,0 V (bloqueo BMS); vigilar OLED",
+        "Aviso \"Battery Critical\" o cámara sin respuesta al conectar USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara protagonista"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type recomendada"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película 600 compatible"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo limpiar los rodillos de la Polaroid I-2 con alcohol isopropílico?",
+      "a": "No. El alcohol isopropílico, la acetona y los limpiacristales pueden resecar o alterar el acabado metálico de tracción de los rodillos de la Polaroid I-2, provocando que la película patine o distribuya mal la pasta reveladora. Usa exclusivamente un paño sin pelusa o bastoncillo ligeramente humedecido con agua limpia y deja secar por completo."
+    },
+    {
+      "q": "¿Un filtro protector de 49 mm altera la exposición o el enfoque LiDAR de la Polaroid I-2?",
+      "a": "No. La Polaroid I-2 sitúa su célula de medición de luz detrás de la rosca frontal de 49 mm, por lo que compensa automáticamente la presencia de un filtro protector transparente o UV. Solo conviene usar montura delgada (slim) para que la tapa del objetivo cierre con firmeza y no genere viñeteo."
+    },
+    {
+      "q": "¿Cada cuántos cartuchos debo limpiar los rodillos de mi Polaroid I-2?",
+      "a": "La frecuencia recomendada es inspeccionarlos visualmente al terminar cada cartucho de 8 fotos y realizar una limpieza con agua cada 2 o 3 paquetes. Debes limpiarlos de inmediato si se rompe una cápsula de revelado, si aparece el mensaje \"Film Jam\" en el panel OLED o si ves marcas blancas repetidas a intervalos fijos en tus copias."
+    },
+    {
+      "q": "¿Por qué mi Polaroid I-2 no muestra códigos LED ni responde al conectarla por USB-C?",
+      "a": "Aunque las cámaras analógicas antiguas mostraban errores mediante LED rojo, ámbar o verde, la Polaroid I-2 usa su pantalla OLED para avisos directos como \"Film Jam\", \"Lens Cap\" o \"Battery Critical\". Si tras varios meses guardada a cero ni siquiera enciende al enchufarla por USB-C, la batería interna de litio puede haber bajado de 2,5–3,0 V activando el bloqueo de seguridad BMS."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-los-rodillos-y-el-objetivo-de-la-polaroid-i-2-exigen-un-",
+      "text": "Por qué los rodillos y el objetivo de la Polaroid I-2 exigen un mantenimiento riguroso"
+    },
+    {
+      "id": "como-limpiar-los-rodillos-de-la-polaroid-i-2-paso-a-paso",
+      "text": "Cómo limpiar los rodillos de la Polaroid I-2 paso a paso"
+    },
+    {
+      "id": "proteccion-del-objetivo-de-98-mm-rosca-de-49-mm-y-sensor-lidar",
+      "text": "Protección del objetivo de 98 mm, rosca de 49 mm y sensor LiDAR"
+    },
+    {
+      "id": "temperatura-tiempos-de-revelado-y-estabilidad-electrica",
+      "text": "Temperatura, tiempos de revelado y estabilidad eléctrica"
+    },
+    {
+      "id": "errores-comunes-y-cuando-diagnosticar-una-averia-interna",
+      "text": "Errores comunes y cuándo diagnosticar una avería interna"
+    }
+  ],
+  "html": "<h2 id=\"por-que-los-rodillos-y-el-objetivo-de-la-polaroid-i-2-exigen-un-\">Por qué los rodillos y el objetivo de la Polaroid I-2 exigen un mantenimiento riguroso</h2>\n<p>La <strong>Polaroid I-2</strong> combina una óptica de tres elementos de <strong>98 mm f/8</strong> con enfoque continuo por láser <strong>LiDAR</strong> (de 0,4 m a infinito) y un mecanismo de arrastre de precisión diseñado para película instantánea <strong>i-Type</strong> (ISO 640), <strong>600</strong> (ISO 640) y <strong>SX-70</strong> (ISO 160). A diferencia de modelos más básicos, su elevada resolución óptica hace visible de inmediato cualquier defecto derivado de un mantenimiento descuidado.</p>\n<p>Cada vez que disparas, los dos rodillos metálicos situados en la compuerta frontal aplastan la cápsula inferior del marco de 107 × 88 mm y extienden una capa uniforme de pasta reveladora alcalina sobre el área de imagen de 79 × 79 mm. Si queda residuo seco adherido al acero, la presión se vuelve irregular y aparecen puntos blancos repetitivos, bandas sin revelar o bloqueos que disparan el aviso <strong>\"Film Jam\"</strong> en la pantalla OLED.</p> <h2 id=\"como-limpiar-los-rodillos-de-la-polaroid-i-2-paso-a-paso\">Cómo limpiar los rodillos de la Polaroid I-2 paso a paso</h2>\n<h3>Frecuencia recomendada y herramientas seguras</h3>\n<p>Inspecciona visualmente los rodillos cada vez que agotes un cartucho de 8 exposiciones y realiza una limpieza completa cada <strong>2 o 3 paquetes</strong>, o al instante si sufres una fuga de pasta química. Solo necesitas agua destilada o filtrada y un paño de microfibra sin pelusa o bastoncillos de algodón prensado.</p>\n<p>Nunca emplees alcohol isopropílico, acetona, limpiacristales con amoníaco ni papel de cocina. Los disolventes alteran el acabado de tracción del acero, mientras que la celulosa suelta fibras capaces de atascar los engranajes laterales.</p>\n<h3>Procedimiento técnico sin forzar los engranajes</h3>\n<ul> <li><strong>Apaga la cámara y vacía el compartimento:</strong> comprueba que no quede ningún cartucho cargado. Si necesitas abrir la compuerta con película dentro, hazlo únicamente en oscuridad absoluta.</li> <li><strong>Abre la puerta frontal con suavidad:</strong> libera el pestillo sin tirar en ángulo. Si notas holgura o resistencia al cerrar de nuevo el conjunto, consulta nuestra guía sobre <a href=\"/problemas-y-soluciones/la-tapa-de-mi-camara-instantanea-no-cierra-como-arreglarlo/\">La Tapa de mi Cámara Instantánea no Cierra: Cómo Arreglar el Problema Rápidamente</a>.</li> <li><strong>Humedece ligeramente el paño:</strong> escurre todo exceso de agua; la tela debe estar apenas húmeda al tacto para evitar filtraciones hacia el motor o la electrónica.</li> <li><strong>Limpia y gira los 360° completos:</strong> frota a lo largo de ambos cilindros metálicos y hazlos rotar suavemente con el dedo limpio para limpiar toda la circunferencia, ya que la pasta seca suele ocultarse en la cara posterior.</li> <li><strong>Secado total obligatorio:</strong> repasa con una zona seca del paño y espera entre 5 y 10 minutos con la puerta abierta antes de cargar un nuevo paquete.</li>\n</ul>\n<blockquote><strong>Consejo de taller:</strong> limpia siempre los rodillos con la cámara apoyada sobre una mesa estable y seca primero cualquier resto en las esquinas de la compuerta antes de pasar el paño por el eje metálico.</blockquote> <h2 id=\"proteccion-del-objetivo-de-98-mm-rosca-de-49-mm-y-sensor-lidar\">Protección del objetivo de 98 mm, rosca de 49 mm y sensor LiDAR</h2>\n<h3>Ventaja del fotómetro tras la rosca de filtros de 49 mm</h3>\n<p>Una de las virtudes técnicas más prácticas de la Polaroid I-2 es su <strong>rosca frontal integrada de 49 mm</strong>. A diferencia de las Polaroid clásicas, el sensor de medición de luz se ubica <strong>detrás de la rosca de filtros</strong>. Esto permite montar de forma permanente un filtro protector transparente o UV multicapa de 49 mm sin calcular compensaciones manuales de exposición.</p>\n<p>Elige filtros de montura delgada (<em>slim</em>) para que la tapa rígida original siga encajando con firmeza y no aparezca viñeteo mecánico al enfocar cerca de 0,4 m. En playas o entornos con polvo en suspensión, ese cristal de 49 mm absorbe la abrasión que dañaría el recubrimiento antirreflejos de la lente de 98 mm.</p>\n<h3>Limpieza segura de la lente, el visor y la ventana LiDAR</h3>\n<p>Antes de rozar el cristal con un paño, usa una <strong>pera de aire manual</strong> para expulsar partículas de sílice que actuarían como lija. Después, limpia desde el centro hacia el borde en movimientos circulares suaves con microfibra óptica seca o humedecida con líquido específico para lentes.</p>\n<p>No descuides la pequeña ventana del <strong>telémetro LiDAR</strong> junto al objetivo. La grasa de los dedos dispersa el haz infrarrojo y provoca fallos de enfoque en retratos entre 0,4 m y 2 m. Si dejas la tapa puesta al encender o disparas en oscuridad total, la pantalla OLED mostrará la alerta <strong>\"Lens Cap\"</strong>, que puedes confirmar pulsando OK al trabajar en modo Bulb (hasta 99 horas).</p> <h2 id=\"temperatura-tiempos-de-revelado-y-estabilidad-electrica\">Temperatura, tiempos de revelado y estabilidad eléctrica</h2>\n<p>Unos rodillos impecables no compensan una química fuera de rango térmico. La emulsión Polaroid trabaja de forma óptima entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C, la pasta reveladora se espesa, exige mayor esfuerzo de arrastre a los rodillos y genera copias subexpuestas con dominante azulada o verdosa; protege la foto recién expulsada bajo el escudo frontal, pásala a un bolsillo interior cálido y no la agites jamás. Por encima de 28 °C surgen tonos rojizos o amarillentos por sobrerrevelado y, tras ráfagas continuas con flash, la cámara puede mostrar un aviso térmico que obliga a apagarla 5 minutos.</p>\n<p>Respeta siempre los <strong>tiempos de revelado</strong>: de <strong>10 a 15 minutos</strong> para película a color i-Type y 600, y de <strong>5 a 10 minutos</strong> en blanco y negro. Para conservar paquetes cerrados durante meses sin degradar la pasta, guárdalos en frío sin congelar aplicando pautas similares a las de <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-mini-macaron/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Mini Macaron</a>.</p>\n<p>En el apartado eléctrico, la Polaroid I-2 prescinde de pilas AA externas (donde otras cámaras instantáneas sufren caídas de tensión al cambiar alcalinas de <strong>1,5 V</strong> por recargables NiMH de <strong>1,2 V</strong>). Su energía proviene de una <strong>batería interna de polímero de litio</strong> recargable por <strong>USB-C (5 V / 2 A)</strong> con autonomía cercana a 15 paquetes. Aunque uses cartuchos 600 o SX-70 —que incorporan una pila de 6 V frente a los i-Type sin batería—, la I-2 se alimenta siempre de su celda interna. Vigila el porcentaje en el panel OLED (en lugar de los códigos LED ámbar, verde o rojo parpadeante de modelos clásicos), atiende el aviso <strong>\"Battery Critical\"</strong> y evita guardarla descargada meses: bajo <strong>2,5 V–3,0 V</strong>, el circuito BMS activa un bloqueo por descarga profunda.</p> <h2 id=\"errores-comunes-y-cuando-diagnosticar-una-averia-interna\">Errores comunes y cuándo diagnosticar una avería interna</h2>\n<p>Los fallos de mantenimiento más frecuentes nacen de las prisas al cambiar de cartucho:</p>\n<ul> <li><strong>Tirar con pinzas de una foto atascada:</strong> ante un aviso <em>\"Film Jam\"</em>, apaga el equipo y retira el cartucho con suavidad sin arañar el acero del rodillo.</li> <li><strong>Usar toallitas húmedas cosméticas:</strong> dejan glicerina y aceites que hacen patinar la película y provocan manchas irregulares en el borde inferior.</li> <li><strong>Descuidar los muelles de contacto:</strong> los restos de cartulina negra pueden acumularse en el compartimento e interferir con el conteo de exposiciones.</li>\n</ul>\n<p>Si tras limpiar los rodillos y recargar por USB-C persisten los atascos del motor, rayas longitudinales fijas o lecturas erráticas del fotómetro, revisa nuestra guía de <a href=\"/camaras-polaroid/solucion-fallos-comunes-polaroid-i-2/\">Fallos Frecuentes de la Polaroid I-2: Diagnóstico Rápido y Arreglo</a> para descartar fallos de calibración o desgaste mecánico.</p>",
+  "words": 1674,
+  "image": null
+}

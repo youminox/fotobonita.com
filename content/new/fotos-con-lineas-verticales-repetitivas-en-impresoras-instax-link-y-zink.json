@@ -1,0 +1,133 @@
+{
+  "path": "/guias-y-soluciones/fotos-con-lineas-verticales-repetitivas-en-impresoras-instax-link-y-zink/",
+  "slug": "fotos-con-lineas-verticales-repetitivas-en-impresoras-instax-link-y-zink",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "datePublished": "2027-01-29",
+  "dateModified": "2027-01-29",
+  "title": "Cómo Eliminar Líneas Verticales o Marcas de Rodillo en Impresoras Instax Link y ZINK: Solución Paso a Paso",
+  "seoTitle": "Quitar líneas verticales y marcas en Instax Link y ZINK",
+  "metaDescription": "¿Tus fotos salen con líneas verticales o marcas repetitivas en Instax Link o ZINK? Aprende a limpiar rodillos, calibrar el cabezal y evitar fallos.",
+  "primaryKeyword": "fotos con lineas verticales repetitivas impresora instax link zink",
+  "requiresImage": false,
+  "quickAnswer": "Las líneas verticales y marcas periódicas en impresoras Instax Link y ZINK tienen dos orígenes claros: rayas continuas por suciedad en el cabezal térmico o barra de exposición OLED, y marcas repetitivas cada 19 a 25 mm por pasta reveladora seca en los rodillos. Limpia los rodillos con alcohol isopropílico y pasa la hoja azul SmartSheet antes de sustituir el cartucho.",
+  "keyPoints": [
+    "Las marcas equidistantes cada 19 a 25 mm corresponden al perímetro de un rodillo de 6 a 8 mm de diámetro contaminado con polvo o pasta reveladora seca.",
+    "Una línea vertical continua de extremo a extremo apunta al cabezal térmico fijo en ZINK (50 × 76 mm) o a la rendija OLED de 318 dpi en Instax Link.",
+    "Limpia rodillos y cabezales únicamente con hisopos sin pelusa y alcohol isopropílico al 99 %, respetando 5 a 10 minutos de enfriamiento y secado.",
+    "En ZINK pasa la hoja azul SmartSheet del mismo paquete hasta 2 veces antes de abrir el compartimento para recalibrar la curva térmica.",
+    "Evita caídas de tensión usando cargadores USB de 5 V / 2 A (y pilas AA alcalinas de 1,5 V frente a NiMH de 1,2 V en equipos compatibles) y mantén la temperatura entre 15 °C y 32 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma visual",
+      "Patrón / Medida",
+      "Sistema afectado",
+      "Causa técnica",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Marcas claras u oscuras repetitivas",
+        "Cada 19 a 25 mm en vertical",
+        "Instax Link (Mini, Square y Wide)",
+        "Pasta reveladora seca o polvo sobre rodillos metálicos de 6–8 mm de diámetro",
+        "Limpiar rodillos con microfibra seca y alcohol isopropílico al 99 % sin abrir el cartucho con película virgen"
+      ],
+      [
+        "Línea fina continua cian, magenta o amarilla",
+        "Ancho 0,1–0,3 mm a lo largo de 76 mm",
+        "ZINK (Canon Zoemini 2, Xiaomi, Kodak)",
+        "Residuo de polímero adherido o fallo en microresistencia del cabezal térmico",
+        "Pasar la hoja azul SmartSheet 2 veces y limpiar la barra cerámica con alcohol isopropílico al 99 %"
+      ],
+      [
+        "Franja vertical blanca o sin revelar",
+        "Línea fija de 62 mm de alto",
+        "Instax Link (318 dpi OLED)",
+        "Polvo o fibra bloqueando la rendija de la barra de exposición OLED",
+        "Soplar con pera de aire manual a 10 cm de distancia tras retirar el cartucho vacío"
+      ],
+      [
+        "Bandas transversales (banding horizontal)",
+        "Franjas cada 2 a 4 mm en todo el ancho",
+        "Instax Link y ZINK",
+        "Caída de tensión (< 3,5 V) por batería baja o puerto USB de 0,5 A; frío bajo 10 °C",
+        "Cargar al 100 % con adaptador de 5 V / 2 A e imprimir entre 18 °C y 25 °C"
+      ],
+      [
+        "Bordes manchados o revelado incompleto",
+        "Áreas de 3 a 5 mm sin contraste",
+        "Cámaras Instax AA y ZINK húmedo",
+        "Pilas AA NiMH de 1,2 V con bajo par motor o papel ZINK curvado por humedad > 65 %",
+        "Usar alcalinas de 1,5 V en cámaras de pilas y guardar papel ZINK en bolsa sellada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora Instax Link recomendada"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora ZINK con SmartSheet"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora Instax formato ancho"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cada cuántos milímetros se repite una marca causada por un rodillo sucio?",
+      "a": "Los rodillos de presión y arrastre de las impresoras Instax Link y ZINK miden entre 6 y 8 mm de diámetro, lo que equivale a un perímetro de entre 19 y 25 mm. Si una partícula de polvo o pasta reveladora queda adherida al rodillo, presiona el papel en el mismo punto en cada vuelta completa, creando marcas equidistantes a ese intervalo."
+    },
+    {
+      "q": "¿Puedo usar una tarjeta SmartSheet de otra marca o de un paquete anterior en mi impresora ZINK?",
+      "a": "No. Cada tarjeta azul SmartSheet incluye un código de barras calibrado para el lote químico y la curva de calentamiento específica de su fabricante y paquete de 10 hojas. Usar una tarjeta de otra marca o de un paquete antiguo puede desajustar la temperatura del cabezal y generar tintes o líneas adicionales."
+    },
+    {
+      "q": "¿Influye el cargador USB o el voltaje de las pilas en las rayas y bandas de impresión?",
+      "a": "Sí. En impresoras Instax Link y ZINK con batería Li-ion de 3,7 V, imprimir por debajo del 15 % o alimentadas desde un puerto USB de 5 V / 0,5 A provoca microparadas del motor paso a paso. En cámaras instantáneas que usan pilas AA, sustituir alcalinas de 1,5 V por recargables NiMH de 1,2 V reduce el par de los rodillos y puede dejar bandas desiguales."
+    },
+    {
+      "q": "¿Puedo limpiar los rodillos de una Instax Link sin desperdiciar las fotos que quedan en el cartucho?",
+      "a": "Debes esperar a consumir las 10 exposiciones antes de abrir la tapa trasera para no velar la película ISO 800 restante. Una vez vacío el cartucho, limpia los rodillos metálicos por la ranura superior de salida con un bastoncillo sin pelusa ligeramente humedecido en alcohol isopropílico al 99 % y espera 5 minutos a que seque por completo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-lineas-verticales-y-marcas-repetitivas-segun-la",
+      "text": "Por qué aparecen líneas verticales y marcas repetitivas según la tecnología"
+    },
+    {
+      "id": "diagnostico-rapido-medir-patrones-en-milimetros-y-leer-los-codig",
+      "text": "Diagnóstico rápido: medir patrones en milímetros y leer los códigos LED"
+    },
+    {
+      "id": "como-limpiar-los-rodillos-en-impresoras-instax-link-paso-a-paso",
+      "text": "Cómo limpiar los rodillos en impresoras Instax Link paso a paso"
+    },
+    {
+      "id": "como-eliminar-rayas-en-impresoras-zink-canon-zoemini-y-xiaomi",
+      "text": "Cómo eliminar rayas en impresoras ZINK (Canon Zoemini y Xiaomi)"
+    },
+    {
+      "id": "voltajes-bateria-y-temperatura-causas-ocultas-del-banding",
+      "text": "Voltajes, batería y temperatura: causas ocultas del banding"
+    },
+    {
+      "id": "errores-comunes-que-agravan-las-marcas",
+      "text": "Errores comunes que agravan las marcas"
+    }
+  ],
+  "html": "<h2 id=\"por-que-aparecen-lineas-verticales-y-marcas-repetitivas-segun-la\">Por qué aparecen líneas verticales y marcas repetitivas según la tecnología</h2>\n<p>Aunque parezcan el mismo fallo, las rayas en una impresora <strong>Fujifilm Instax Link</strong> y en una impresora <strong>ZINK</strong> nacen de mecanismos opuestos. Identificar el origen exacto evita gastar cartuchos en pruebas inútiles y protege el cabezal durante la limpieza.</p>\n<p>En la serie Instax Link (Mini Link 2/3, Square Link y Wide Link), una barra OLED fija proyecta a <strong>318 dpi (12,5 puntos/mm)</strong> sobre película química <strong>ISO 800</strong>. Luego, dos rodillos metálicos rompen la bolsa inferior de reactivo y lo extienden durante la expulsión. Al igual que en las <a href=\"/guias-y-soluciones/camaras-instantaneas-que-no-desperdician-pelicula/\">Cámaras Instantáneas que No Desperdician Película: Híbridas con Previsualización</a>, cualquier residuo incrustado en esos rodillos marca la copia en cada vuelta.</p>\n<p>En cambio, las impresoras ZINK (Canon Zoemini 2, Xiaomi Pocket Photo Printer) no usan tinta líquida: aplican calor sobre papel multicapa de <strong>50 × 76 mm</strong> con cristales de tinte cian, magenta y amarillo. Una línea vertical continua delata suciedad o un fallo eléctrico sobre microresistencias fijas del cabezal térmico.</p> <h2 id=\"diagnostico-rapido-medir-patrones-en-milimetros-y-leer-los-codig\">Diagnóstico rápido: medir patrones en milímetros y leer los códigos LED</h2>\n<p>Antes de limpiar, mide dos copias defectuosas con una regla milimetrada. La geometría del defecto señala qué pieza falla.</p> <h3>Regla de la circunferencia: marcas cada 19 a 25 mm frente a rayas continuas</h3>\n<ul>\n<li><strong>Marcas repetitivas cada 19 a 25 mm:</strong> los rodillos de arrastre miden entre 6 y 8 mm de diámetro; su perímetro deja una huella idéntica cada 19 a 25 mm en sentido longitudinal cuando tienen polvo o pasta reveladora seca.</li>\n<li><strong>Línea vertical continua de extremo a extremo:</strong> si recorre sin cortes los 62 mm de alto de Instax Mini o los 76 mm de ZINK en la misma coordenada, el fallo está en un elemento fijo: el cabezal térmico ZINK o la rendija OLED en Instax.</li>\n<li><strong>Bandas transversales cortas:</strong> franjas horizontales cada 2 a 4 mm indican microparadas del motor durante el avance.</li>\n</ul> <h3>Códigos LED y comprobación del cartucho</h3>\n<p>En <strong>Instax Link</strong>, el LED blanco o verde fijo indica listo; el parpadeo rojo rápido señala atasco o cartucho mal encajado, y el parpadeo naranja o rojo lento alerta sobre temperatura extrema o batería baja. En <strong>ZINK</strong> (Canon Zoemini 2), un LED rojo rápido tras varias fotos advierte sobrecalentamiento del cabezal (&gt; 45–50 °C), mientras la luz azul o verde acompaña la calibración.</p>\n<p>Revisa el cartucho: la película Instax Mini mide <strong>54 × 86 mm</strong> (imagen <strong>46 × 62 mm</strong>) y la Wide <strong>108 × 86 mm</strong> (imagen <strong>99 × 62 mm</strong>). Presionar la ventana trasera fisura la bolsa de reactivo y mancha los rodillos. Consulta los formatos compatibles en <a href=\"/peliculas-y-papel/que-pelicula-usa-instax-mini-evo/\">Descubre el Tipo de Película Compatible con la Cámara Instax Mini Evo</a>.</p> <h2 id=\"como-limpiar-los-rodillos-en-impresoras-instax-link-paso-a-paso\">Cómo limpiar los rodillos en impresoras Instax Link paso a paso</h2>\n<p>No abras la puerta trasera de una Instax Link con película sin exponer dentro, porque la luz velaría la emulsión ISO 800.</p>\n<ul>\n<li><strong>Paso 1 — Extrae el cartucho vacío y apaga el equipo:</strong> agota las 10 fotos, saca el chasis, desconecta el USB-C y apaga la impresora.</li>\n<li><strong>Paso 2 — Localiza los rodillos por la ranura de salida:</strong> ilumina la boca superior (60 mm en Mini, 110 mm en Wide) para ver los dos rodillos metálicos enfrentados bajo las láminas antipolvo.</li>\n<li><strong>Paso 3 — Limpia con microfibra y alcohol isopropílico al 99 %:</strong> retira primero el polvo en seco con un bastoncillo sin pelusa. Si hay costra blanca o verdosa de pasta reveladora, humedece ligeramente el hisopo en <strong>alcohol isopropílico al 99 %</strong> (sin goteo) y limpia de extremo a extremo.</li>\n<li><strong>Paso 4 — Secado completo y soplado:</strong> espera <strong>5 minutos</strong> a que el alcohol se evapore antes de insertar un cartucho nuevo y usa una pera de aire a 10 cm para retirar fibras sin condensar humedad sobre la barra OLED.</li>\n</ul> <h2 id=\"como-eliminar-rayas-en-impresoras-zink-canon-zoemini-y-xiaomi\">Cómo eliminar rayas en impresoras ZINK (Canon Zoemini y Xiaomi)</h2>\n<p>En equipos ZINK el recorrido abierto permite combinar calibración electrónica con limpieza directa del cabezal.</p> <h3>Calibración con la hoja azul SmartSheet</h3>\n<p>La hoja azul de cada paquete de 10 copias integra un código de barras del lote y un recubrimiento ligeramente abrasivo. Colócala boca abajo bajo las 10 hojas planas de 50 × 76 mm y ejecuta el ciclo. Si persiste una línea fina cian, magenta o amarilla, pasa esa misma SmartSheet sola <strong>2 veces seguidas</strong>.</p> <h3>Limpieza manual del cabezal térmico</h3>\n<p>Si la raya sigue ahí, apaga la impresora y espera <strong>10 minutos</strong> a que enfríe el cabezal. Abre la tapa, localiza la barra cerámica frente al rodillo siliconado y desliza un hisopo sin pelusa apenas humedecido en alcohol isopropílico al 99 % en una sola dirección. Deja secar 4 minutos.</p>\n<blockquote>Si una línea vertical fina se repite exactamente en el mismo milímetro tras dos pasadas de SmartSheet y limpieza con alcohol isopropílico, una microresistencia térmica se ha quemado y requiere servicio técnico.</blockquote> <h2 id=\"voltajes-bateria-y-temperatura-causas-ocultas-del-banding\">Voltajes, batería y temperatura: causas ocultas del banding</h2>\n<p>Las bandas irregulares suelen proceder de caídas eléctricas o estrés térmico. En impresoras con batería Li-ion de <strong>3,7 V</strong>, imprimir por debajo del 15 % de carga o conectadas a puertos USB de <strong>5 V / 0,5 A</strong> reduce el voltaje cuando el motor y el cabezal demandan potencia; carga siempre con adaptadores de <strong>5 V / 2 A</strong>.</p>\n<p>Este déficit eléctrico es más acusado en cámaras instantáneas con pilas cilíndricas: frente a las <strong>alcalinas AA de 1,5 V</strong>, las recargables <strong>NiMH de 1,2 V</strong> entregan menos tensión nominal, bajan el par del motor de arrastre y provocan marcas de avance irregular. Si sufres fallos de eyección o copias oscuras en cámaras de pilas, revisa <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-instax-square-sq1-y-sq40/\">Por Qué las Fotos Salen Completamente Negras en Instax Square SQ1 y SQ40: Solución Paso a Paso</a>.</p>\n<p>Vigila también la temperatura. Instax opera entre <strong>5 °C y 40 °C</strong> (ideal 18–25 °C) con un revelado de <strong>90 segundos</strong>; bajo 10 °C la pasta espesa exige más fuerza a los rodillos y deja vetas. ZINK rinde mejor entre <strong>15 °C y 32 °C</strong>; por encima de 35 °C o tras 5 impresiones seguidas el cabezal sobrecalienta y marca franjas.</p> <h2 id=\"errores-comunes-que-agravan-las-marcas\">Errores comunes que agravan las marcas</h2>\n<ul>\n<li><strong>Usar alcohol de 70° o agua:</strong> dejan película húmeda o glicerina que hace patinar los rodillos.</li>\n<li><strong>Mezclar tarjetas SmartSheet de otra marca o lote:</strong> desajusta la curva térmica y altera los colores.</li>\n<li><strong>Agitar o doblar fotos Instax antes de 90 segundos:</strong> desplaza el químico interno creando vetas verticales.</li>\n<li><strong>Guardar papel ZINK con humedad superior al 65 %:</strong> abomba la hoja 1–2 mm y roza el cabezal.</li>\n<li><strong>Tirar de un atasco con pinzas metálicas:</strong> raya el rodillo de forma permanente cada 19 a 25 mm.</li>\n</ul>",
+  "words": 1725,
+  "image": null
+}

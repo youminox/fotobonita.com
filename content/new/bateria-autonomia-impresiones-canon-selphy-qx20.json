@@ -1,0 +1,140 @@
+{
+  "path": "/impresoras-portatiles/bateria-autonomia-impresiones-canon-selphy-qx20/",
+  "slug": "bateria-autonomia-impresiones-canon-selphy-qx20",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "datePublished": "2027-01-25",
+  "dateModified": "2027-01-25",
+  "title": "Cuántas Fotos Imprime por Carga la Canon SELPHY QX20 y Cómo Cuidar la Batería",
+  "seoTitle": "Batería Canon SELPHY QX20: Fotos por Carga y Cuidados",
+  "metaDescription": "Descubre cuántas fotos imprime por carga la Canon SELPHY QX20, sus códigos LED, tiempos USB-C de 80 min y guía técnica para cuidar su batería de litio.",
+  "primaryKeyword": "bateria cuantas fotos imprime canon selphy qx20",
+  "requiresImage": false,
+  "quickAnswer": "La Canon SELPHY QX20 imprime aproximadamente 20 fotos por carga completa a temperatura ambiente (23 °C), suficiente para un paquete completo de papel XS-20L o XC-20L. Su batería de iones de litio se recarga en unos 80 minutos mediante USB-C con un adaptador de al menos 5,0 V y 1,5 A, y conviene almacenarla al 50 % para evitar degradación.",
+  "keyPoints": [
+    "Autonomía oficial de 20 copias por carga a 23 °C, equivalente a un cartucho completo XS-20L (72,0 × 85,0 mm) o XC-20L (54,0 × 85,0 mm).",
+    "Recarga USB-C estándar en unos 80 minutos con fuente DC 5,0 V / 1,5 A o superior, y hasta 4 horas en descarga profunda.",
+    "Diagnóstico directo mediante parpadeos del LED verde CHARGE (1, 2 o 3 pulsos) y alerta térmica alterna con STATUS rojo.",
+    "Margen operativo seguro de 5 °C a 40 °C y 20 %-80 % de humedad; el frío por debajo de 10 °C reduce el lote a 12-14 fotos.",
+    "Almacenamiento recomendado entre 40 % y 60 % de carga para evitar la degradación irreversible de la celda de litio integrada."
+  ],
+  "comparison": {
+    "columns": [
+      "Estado o escenario",
+      "LED CHARGE (verde)",
+      "LED STATUS (rojo)",
+      "Referencia técnica",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Carga en curso: nivel bajo",
+        "1 parpadeo cíclico",
+        "Apagado",
+        "Carga < 30 % aprox.; entrada DC 5,0 V / 1,5 A mín.",
+        "Esperar al menos 30-45 min antes de imprimir un lote"
+      ],
+      [
+        "Carga en curso: nivel medio",
+        "2 parpadeos cíclicos",
+        "Apagado",
+        "Nivel óptimo (40 %-60 %) para almacenamiento prolongado",
+        "Desconectar si vas a guardarla más de 3 semanas"
+      ],
+      [
+        "Carga en curso: nivel alto",
+        "3 parpadeos cíclicos",
+        "Apagado",
+        "Cerca de completar los ~80 min de carga estándar",
+        "Mantener conectada hasta luz verde fija para 20 fotos"
+      ],
+      [
+        "Carga completa al 100 %",
+        "Verde fijo (luego se apaga)",
+        "Apagado",
+        "Autonomía de ~20 hojas XS-20L (72×85 mm) o XC-20L (54×85 mm)",
+        "Desenchufar el cable USB-C y comenzar la impresión"
+      ],
+      [
+        "Pausa por temperatura fuera de rango",
+        "Parpadeo lento alterno",
+        "Parpadeo lento alterno",
+        "Fuera del margen seguro de 5 °C a 40 °C (20 %-80 % HR)",
+        "Desconectar y aclimatar el equipo a ~23 °C antes de reanudar"
+      ],
+      [
+        "Descarga profunda o batería insuficiente",
+        "Parpadeo rápido",
+        "Apagado o parpadeo rápido",
+        "Recuperación inicial hasta 4 horas tras meses sin uso",
+        "Usar cargador USB-C de 5 V / 1,5 A-2 A y esperar antes de imprimir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Impresora portátil analizada"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK ligera"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Opción doméstica de alto volumen"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede cambiar la batería interna de la Canon SELPHY QX20 cuando se desgasta?",
+      "a": "No es extraíble ni intercambiable por el usuario. La Canon SELPHY QX20 monta una batería sellada de iones de litio diseñada para todo el ciclo de vida del chasis; si tras años de uso pierde autonomía de forma severa, la sustitución debe tramitarse a través del servicio técnico autorizado de Canon."
+    },
+    {
+      "q": "¿Puedo cargar la Canon SELPHY QX20 con el cargador de mi móvil o un power bank?",
+      "a": "Sí, siempre que el cargador o power bank entregue como mínimo DC 5,0 V y 1,5 A estables por USB-C. Los cargadores rápidos USB Power Delivery modernos negocian 5 V sin problema, aunque en baterías externas conviene evitar modelos con apagado automático por bajo consumo."
+    },
+    {
+      "q": "¿Por qué mi Canon SELPHY QX20 tarda hasta 4 horas en cargar en lugar de 80 minutos?",
+      "a": "Ocurre por dos motivos habituales: usar un puerto USB de ordenador limitado a 0,5 A-0,9 A en lugar de un adaptador de 1,5 A, o haber dejado la batería en descarga profunda tras mucho tiempo guardada, lo que activa una carga lenta de protección de hasta 4 horas."
+    },
+    {
+      "q": "¿Cuántos paquetes XC-20L o XS-20L puedo imprimir lejos de un enchufe?",
+      "a": "Una carga completa rinde para un paquete entero de 20 hojas (XC-20L o XS-20L) a temperatura ambiente. Si viajas con el pack ahorro XC-60L de 60 copias o en climas fríos por debajo de 10 °C, lleva un power bank USB-C de 5 V / 2 A para recargar entre tandas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "autonomia-real-de-la-canon-selphy-qx20-cuantas-fotos-imprime-por",
+      "text": "Autonomía real de la Canon SELPHY QX20: cuántas fotos imprime por carga"
+    },
+    {
+      "id": "tiempos-de-carga-por-usb-c-voltajes-y-uso-con-power-bank",
+      "text": "Tiempos de carga por USB-C, voltajes y uso con power bank"
+    },
+    {
+      "id": "codigos-led-de-bateria-carga-y-temperatura",
+      "text": "Códigos LED de batería, carga y temperatura"
+    },
+    {
+      "id": "factores-ambientales-y-comparativa-energetica",
+      "text": "Factores ambientales y comparativa energética"
+    },
+    {
+      "id": "protocolo-practico-para-cuidar-la-bateria",
+      "text": "Protocolo práctico para cuidar la batería"
+    },
+    {
+      "id": "errores-comunes-que-acortan-su-vida-util",
+      "text": "Errores comunes que acortan su vida útil"
+    }
+  ],
+  "html": "<h2 id=\"autonomia-real-de-la-canon-selphy-qx20-cuantas-fotos-imprime-por\">Autonomía real de la Canon SELPHY QX20: cuántas fotos imprime por carga</h2>\n<p>De fábrica, la <strong>Canon SELPHY QX20</strong> ofrece una autonomía oficial de <strong>20 copias por carga completa</strong> a temperatura ambiente (23 °C) con su batería interna de iones de litio en estado óptimo. Esa cifra coincide exactamente con un paquete estándar <strong>XS-20L</strong> cuadrado (72,0 × 85,0 mm) o un cartucho <strong>XC-20L</strong> tamaño tarjeta (54,0 × 85,0 mm), mientras que el pack ahorro XC-60L de 60 hojas exige tres ciclos completos.</p>\n<p>Para valorar esas 20 impresiones en un cuerpo de <strong>102,2 × 145,8 × 32,9 mm y 455 gramos</strong>, hay que considerar su sublimación térmica a <strong>287 × 287 ppp</strong> y 256 niveles por color. Frente a sistemas ZINK sin tinta o cámaras instantáneas de rodillos, la QX20 realiza cuatro pasadas térmicas por hoja (amarillo, magenta, cian y capa protectora) en unos <strong>40 segundos por copia</strong>.</p>\n<p>En tandas continuas dentro de casa obtendrás entre 18 y 20 fotos; si imprimes dos imágenes por semana, las reconexiones Wi-Fi y el reposo dejan el rendimiento práctico en <strong>15 a 17 copias reales</strong>. Respecto a la generación previa que comparamos en <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-canon-selphy-qx10/\">Instax Mini Link 2 vs Canon SELPHY QX10: Comparativa de Calidad de Color y Costo por Copia</a>, el salto a USB-C y doble formato mejora la agilidad sin perder estabilidad térmica.</p> <h2 id=\"tiempos-de-carga-por-usb-c-voltajes-y-uso-con-power-bank\">Tiempos de carga por USB-C, voltajes y uso con power bank</h2>\n<h3>Requisitos eléctricos: umbral de 5,0 V y 1,5 A</h3>\n<p>Su batería integrada no extraíble se recarga mediante <strong>USB Tipo C</strong> con una entrada nominal de <strong>DC 5,0 V ± 0,5 V y mínimo 1,5 A</strong> (7,5 W). Usando un adaptador compatible —como Canon PD-E1, PD-E2 o cualquier cargador certificado de 5 V / 1,5 A o más—, la carga completa demora unos <strong>80 minutos</strong> a 23 °C.</p>\n<p>Si la celda entra en descarga profunda (primer uso o meses sin carga), el circuito de protección reduce la corriente inicial y el proceso tarda <strong>hasta 4 horas</strong>. En puertos USB de ordenador limitados a 5 V y 0,5 A–0,9 A, la recarga también supera las 3 horas.</p> <h3>Imprimir conectada y baterías externas</h3>\n<p>Puedes imprimir con el cable USB-C enchufado, aunque la batería sigue actuando como tampón para los picos térmicos. Con un <em>power bank</em> portátil, elige salidas estables de al menos <strong>5 V / 2 A</strong> y evita modelos con apagado automático por bajo consumo que corten la energía mientras editas en <em>SELPHY Photo Layout</em>.</p> <h2 id=\"codigos-led-de-bateria-carga-y-temperatura\">Códigos LED de batería, carga y temperatura</h2>\n<p>La QX20 carece de pantalla y comunica su estado mediante dos diodos: <strong>CHARGE</strong> (verde) y <strong>STATUS</strong> (rojo):</p>\n<ul>\n<li><strong>CHARGE parpadea 1 vez en verde:</strong> carga activa con nivel bajo (aproximadamente bajo el 30 %).</li>\n<li><strong>CHARGE parpadea 2 veces en verde:</strong> carga activa con nivel medio, apta para tandas cortas.</li>\n<li><strong>CHARGE parpadea 3 veces en verde:</strong> carga activa con nivel alto, próxima al 100 %.</li>\n<li><strong>CHARGE verde fijo:</strong> carga completa; con la impresora apagada se apaga tras unos segundos.</li>\n<li><strong>Parpadeo verde rápido en CHARGE/STATUS:</strong> batería demasiado baja para imprimir o fallo puntual de celda.</li>\n<li><strong>STATUS rojo lento + CHARGE verde lento:</strong> carga pausada por temperatura fuera de rango seguro.</li>\n</ul> <h2 id=\"factores-ambientales-y-comparativa-energetica\">Factores ambientales y comparativa energética</h2>\n<h3>Temperatura operativa (5 °C – 40 °C) y humedad (20 % – 80 %)</h3>\n<p>Canon especifica un entorno de trabajo entre <strong>5 °C y 40 °C</strong> con humedad relativa del <strong>20 % al 80 %</strong> sin condensación. Por debajo de 10 °C aumenta la resistencia interna del litio, cae el voltaje bajo la carga térmica de 40 segundos y la autonomía desciende a <strong>12 o 14 copias</strong>. Por encima de 38–40 °C, la electrónica detiene la carga por seguridad.</p>\n<p>A diferencia de la película química, cuya emulsión vira de tono con el frío como explicamos en <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-instax-link-wide/\">Tecnología de Impresión de la Instax Link Wide: Durabilidad Frente a Humedad y Luz</a>, la sublimación térmica mantiene colores fieles bajo su laminado sellado. Eso sí, jamás apliques a la QX20 los cuidados del papel químico detallados en <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-mini-clasica/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Mini Clásica</a>: refrigerar electrónica y baterías de litio genera condensación interna dañina.</p> <h3>Litio integrado frente a equipos con pilas AA</h3>\n<p>En cámaras instantáneas con <strong>pilas AA alcalinas de 1,5 V</strong> o <strong>NiMH recargables de 1,2 V</strong>, la caída de tensión solo alarga el reciclado del flash. En una impresora de sublimación térmica, la celda interna de litio mantiene un voltaje estable capaz de sostener la temperatura del cabezal durante todo el ciclo sin añadir volumen al chasis.</p> <h2 id=\"protocolo-practico-para-cuidar-la-bateria\">Protocolo práctico para cuidar la batería</h2>\n<p>Mantener la salud química de la celda más allá de los primeros cientos de ciclos depende de cuatro rutinas sencillas y de configurar bien el apagado automático desde la app móvil:</p>\n<ul>\n<li><strong>Almacenamiento al 40 %–60 %:</strong> si no vas a usarla más de tres semanas, guárdala a media carga (dos parpadeos verdes al conectarla), nunca al 0 % ni al 100 %.</li>\n<li><strong>Recargas parciales frecuentes:</strong> el litio no sufre efecto memoria; recargar tras 8 o 10 fotos reduce el desgaste frente a descargas totales repetidas.</li>\n<li><strong>Impresión agrupada y apagado rápido:</strong> imprime lotes de 5 a 10 copias seguidas para aprovechar el calor residual y apaga el equipo nada más terminar, evitando que el Wi-Fi Direct drene energía en espera.</li>\n<li><strong>Superficie ventilada y cable certificado:</strong> evita cargarla sobre tejidos gruesos, junto a radiadores o bajo el sol directo, y utiliza siempre cables USB-C de buena sección.</li>\n</ul>\n<blockquote><strong>Consejo de taller:</strong> Comprueba siempre el código LED antes de lanzar un lote completo de 20 hojas; un corte por batería crítica a mitad de la pasada cian inutiliza la lámina y desperdicia cinta.</blockquote> <h2 id=\"errores-comunes-que-acortan-su-vida-util\">Errores comunes que acortan su vida útil</h2>\n<p>El fallo principal es <strong>guardar la QX20 completamente descargada</strong> al acabar un cartucho XC-20L o XS-20L. La autodescarga empuja la celda por debajo del umbral de seguridad, fuerza cargas lentas de recuperación de hasta 4 horas y degrada su capacidad máxima de forma irreversible.</p>\n<p>También perjudica utilizar <strong>cargadores USB antiguos de 5 V / 0,5 A</strong> mientras intentas imprimir o forzar tandas seguidas en ambientes por encima de 40 °C sin dejar reposar el cabezal dos minutos entre paquetes. Si aparece el parpadeo alterno lento en rojo y verde, desconecta el cable y espera a que la impresora vuelva a temperatura ambiente antes de reanudar.</p>",
+  "words": 1550,
+  "image": null
+}

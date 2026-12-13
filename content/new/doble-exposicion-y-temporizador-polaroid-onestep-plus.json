@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/doble-exposicion-y-temporizador-polaroid-onestep-plus/",
+  "slug": "doble-exposicion-y-temporizador-polaroid-onestep-plus",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "datePublished": "2027-01-19",
+  "dateModified": "2027-01-19",
+  "title": "Cómo Hacer Doble Exposición y Usar el Temporizador en la Polaroid OneStep+",
+  "seoTitle": "Doble Exposición y Temporizador en Polaroid OneStep+",
+  "metaDescription": "Aprende a hacer doble exposición por Bluetooth y activar el temporizador de 8 s o 1-12 s en la Polaroid OneStep+. Códigos LED, EV, mm y consejos clave.",
+  "primaryKeyword": "doble exposicion polaroid onestep+",
+  "requiresImage": false,
+  "quickAnswer": "Para hacer doble exposición en la Polaroid OneStep+ debes vincularla por Bluetooth a la app Polaroid, que retiene la película tras el primer disparo y compensa -1 EV por toma antes de expulsarla. Para activar el temporizador, pulsa dos veces el botón + hasta verlo naranja fijo (8 segundos) o configúralo entre 1 y 12 segundos desde la aplicación.",
+  "keyPoints": [
+    "La doble exposición en la Polaroid OneStep+ solo se activa mediante Bluetooth LE desde la app oficial de Polaroid, aplicando -1 EV automático por toma.",
+    "El temporizador funciona de forma autónoma pulsando dos veces el botón + (naranja fijo, 8 segundos) o desde la app entre 1 y 12 segundos.",
+    "Ajusta el selector superior entre la lente estándar de 103 mm (60 cm a infinito) y la lente retrato de 89 mm (30 a 60 cm) antes de disparar.",
+    "Su batería Li-Ion de 1100 mAh (3,7 V) evita las caídas de tensión típicas de pilas AA (1,5 V alcalinas / 1,2 V NiMH) al reciclar el flash.",
+    "Utiliza película i-Type o 600 (ISO 640, 107 × 88 mm) y revela durante 10 a 15 minutos entre 13 °C y 28 °C para evitar dominantes cromáticas."
+  ],
+  "comparison": {
+    "columns": [
+      "Función / Modo",
+      "Activación",
+      "Código LED",
+      "Tiempo / Exposición",
+      "Distancia y Notas"
+    ],
+    "rows": [
+      [
+        "Doble Exposición",
+        "App Polaroid (Bluetooth LE)",
+        "Azul parpadeante → Azul fijo",
+        "2 tomas con -1 EV automático",
+        "103 mm (≥60 cm) o 89 mm (30–60 cm); ideal con trípode 1/4\"-20"
+      ],
+      [
+        "Temporizador Físico",
+        "2 pulsaciones botón +",
+        "Naranja fijo → Naranja parpadeante",
+        "Cuenta atrás fija de 8 segundos",
+        "Medición automática; alcance efectivo del flash hasta 2,5 m"
+      ],
+      [
+        "Temporizador App",
+        "App Polaroid (Self-Timer)",
+        "Azul fijo en cámara",
+        "Configurable de 1 a 12 segundos",
+        "Compatible con Modo Manual (obturación y apertura)"
+      ],
+      [
+        "Disparo Remoto / Ruido",
+        "App Polaroid (Remote / Noise)",
+        "Azul fijo en cámara",
+        "Instantáneo al pulsar o por audio",
+        "Evita vibraciones al disparar sin tocar el cuerpo"
+      ],
+      [
+        "Estado de Cartucho y Energía",
+        "Automático al encender",
+        "8 LEDs naranjas / LED trasero",
+        "1 LED = 1 foto; Rojo = baja / Verde = llena",
+        "Batería Li-Ion 1100 mAh; película ISO 640 (10–15 min a 13–28 °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película nativa i-Type (16 fotos)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película compatible 600 con batería"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Sucesora con doble exposición integrada"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede hacer doble exposición en la Polaroid OneStep+ sin usar la aplicación móvil?",
+      "a": "No. A diferencia de las Polaroid Now o Now+, la OneStep+ carece de combinación de botones físicos para retener la película tras el primer disparo. Es obligatorio emparejarla por Bluetooth con la app oficial de Polaroid para que el motor de expulsión espere hasta la segunda captura."
+    },
+    {
+      "q": "¿Cómo sé que el temporizador físico de la Polaroid OneStep+ está activado correctamente?",
+      "a": "Tras pulsar dos veces el botón frontal +, el anillo luminoso quedará encendido en color naranja fijo. Cuando presiones el disparador rojo principal, ese LED naranja empezará a parpadear durante 8 segundos exactos antes de accionar el obturador."
+    },
+    {
+      "q": "¿Puedo usar pilas AA o qué película necesita la Polaroid OneStep+?",
+      "a": "La Polaroid OneStep+ no utiliza pilas AA externas (ni alcalinas de 1,5 V ni NiMH de 1,2 V); funciona con una batería interna recargable Li-Ion de 1100 mAh mediante cable micro-USB. Admite tanto cartuchos Polaroid i-Type (sin pila, más económicos) como Polaroid 600 (con batería de 6 V integrada), ambos en formato 107 × 88 mm e ISO 640."
+    },
+    {
+      "q": "¿Por qué mis fotos en doble exposición salen demasiado claras o desenfocadas?",
+      "a": "Si salen quemadas, suele deberse a superponer dos escenas muy luminosas sin aplicar compensación negativa (-EV) adicional sobre el ajuste automático de la app. Si salen borrosas, comprueba que el selector superior no haya quedado en la lente retrato de 89 mm (30 a 60 cm) al disparar sujetos a más de 60 cm, donde corresponde la lente estándar de 103 mm."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-la-doble-exposicion-en-la-polaroid-onestep",
+      "text": "Cómo funciona la doble exposición en la Polaroid OneStep+"
+    },
+    {
+      "id": "paso-a-paso-para-lograr-una-doble-exposicion-equilibrada",
+      "text": "Paso a paso para lograr una doble exposición equilibrada"
+    },
+    {
+      "id": "como-usar-el-temporizador-en-la-polaroid-onestep",
+      "text": "Cómo usar el temporizador en la Polaroid OneStep+"
+    },
+    {
+      "id": "alimentacion-electrica-codigos-led-y-control-termico-del-revelad",
+      "text": "Alimentación eléctrica, códigos LED y control térmico del revelado"
+    },
+    {
+      "id": "errores-comunes-al-usar-doble-exposicion-y-temporizador",
+      "text": "Errores comunes al usar doble exposición y temporizador"
+    }
+  ],
+  "html": "<h2 id=\"como-funciona-la-doble-exposicion-en-la-polaroid-onestep\">Cómo funciona la doble exposición en la Polaroid OneStep+</h2>\n<p>A diferencia de modelos posteriores con atajos en el cuerpo, la <strong>doble exposición en la Polaroid OneStep+</strong> no se activa mediante botones físicos. Esta cámara instantánea necesita emparejarse por Bluetooth Low Energy (BLE) con la aplicación oficial de Polaroid para iOS o Android. El sistema electrónico inhibe el motor de expulsión tras el primer disparo y mantiene la lámina de <strong>107 × 88 mm</strong> (área de imagen de <strong>79 × 79 mm</strong>) inmóvil en el plano focal hasta completar la segunda captura.</p>\n<p>Con película Polaroid i-Type o 600 de sensibilidad <strong>ISO 640</strong>, sumar dos exposiciones completas quemaría las altas luces. Al elegir el modo de doble exposición en la app, la cámara subexpone automáticamente cada toma alrededor de <strong>-1 EV</strong>. Si quieres profundizar en cómo gestionar la luz en cámaras similares sin móvil, consulta nuestra guía sobre <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-now-gen-2/\">cómo regular la compensación de exposición (+/- EV) en la Polaroid Now Gen 2</a>.</p> <h2 id=\"paso-a-paso-para-lograr-una-doble-exposicion-equilibrada\">Paso a paso para lograr una doble exposición equilibrada</h2>\n<p>Para conseguir superposiciones limpias sin zonas lavadas ni pérdida de detalle, conviene seguir una secuencia técnica precisa antes de pulsar el disparador virtual.</p> <h3>1. Selección de lente y emparejamiento Bluetooth</h3>\n<p>En la parte superior frontal se ubica el selector mecánico de doble óptica. Elige la focal adecuada antes de encender la cámara:</p>\n<ul>\n<li><strong>Lente estándar de 103 mm:</strong> enfocada de <strong>60 cm a infinito</strong> para paisajes, retratos de grupo y arquitectura.</li>\n<li><strong>Lente retrato de 89 mm:</strong> calibrada entre <strong>30 cm y 60 cm</strong> para primeros planos definidos.</li>\n</ul>\n<p>Enciende la cámara y pulsa una vez el botón frontal <strong>+</strong> junto al objetivo. El LED <strong>parpadeará en azul</strong> buscando señal y quedará en <strong>azul fijo</strong> al vincularse con la aplicación. Para encuadres exactos entre ambas tomas, fíjala en un trípode mediante su rosca inferior de <strong>1/4\"-20</strong>.</p> <h3>2. Captura secuencial: silueta primero, textura después</h3>\n<p>En la emulsión instantánea Polaroid, las sombras de la primera toma dejan el haluro de plata prácticamente virgen para recibir luz en el segundo disparo, mientras que las zonas brillantes quedan saturadas.</p>\n<blockquote>Dispara primero una silueta oscura a contraluz sobre un fondo luminoso y rellena esa sombra en la segunda exposición con texturas, vegetación o luces urbanas.</blockquote>\n<p>En la app, selecciona Doble Exposición, decide si usarás el flash y dispara la primera foto. El obturador actuará sin expulsar la copia. Reencuadra la segunda imagen evitando superponer dos cielos despejados y vuelve a disparar: los rodillos expulsarán la fotografía combinada bajo la lengüeta oscura.</p> <h2 id=\"como-usar-el-temporizador-en-la-polaroid-onestep\">Cómo usar el temporizador en la Polaroid OneStep+</h2>\n<p>La OneStep+ ofrece dos formas de disparo retardado: un modo integrado en la carcasa y otro configurable desde el smartphone.</p> <h3>Temporizador físico de 8 segundos desde el botón +</h3>\n<p>No hace falta llevar el teléfono para hacer autorretratos o fotos grupales:</p>\n<ul>\n<li>Enciende la cámara, verifica la lente (103 mm u 89 mm) y pulsa el botón frontal <strong>+ dos veces seguidas</strong>.</li>\n<li>El botón <strong>+</strong> lucirá en <strong>naranja fijo</strong> indicando que el retardo está armado.</li>\n<li>Pulsa el disparador rojo: el LED naranja <strong>parpadeará</strong> durante una cuenta atrás de <strong>8 segundos</strong> antes de abrir el obturador.</li>\n</ul>\n<p>Este modo emplea la medición automática estándar y activa el flash en interiores, con alcance efectivo de 0,6 a 2,5 metros.</p> <h3>Temporizador de 1 a 12 segundos y disparo remoto en la app</h3>\n<p>Con la cámara conectada en azul fijo, entra en <strong>Self-Timer</strong> dentro de la aplicación para elegir un retardo de <strong>1 a 12 segundos</strong>. La ventaja frente al botón físico es poder combinar la cuenta atrás con el <strong>Modo Manual</strong> (ajustando velocidad de obturación y apertura) o sustituir el retardo por el disparador remoto y el activador por sonido.</p> <h2 id=\"alimentacion-electrica-codigos-led-y-control-termico-del-revelad\">Alimentación eléctrica, códigos LED y control térmico del revelado</h2>\n<p>Conocer la gestión energética de la cámara y la sensibilidad térmica del papel evita atascos y dominantes de color.</p> <h3>Batería Li-Ion frente a pilas AA y cartuchos Polaroid 600</h3>\n<p>La OneStep+ integra una batería recargable de iones de litio de <strong>1100 mAh</strong> (3,7 V nominales, carga por micro-USB de 5 V) con hasta 60 días de autonomía. Su LED trasero luce en <strong>rojo</strong> con carga baja o en proceso y cambia a <strong>verde</strong> al completarse.</p>\n<p>Frente a cámaras instantáneas alimentadas por pilas AA externas —donde las alcalinas entregan <strong>1,5 V</strong> y las recargables NiMH trabajan a <strong>1,2 V</strong>, sufriendo caídas de tensión que ralentizan la carga del condensador del flash—, esta celda Li-Ion mantiene estable el reciclado entre disparos. Además, aunque admite cartuchos Polaroid 600 (con pila de 6 V integrada), resulta más económico cargar película <strong>i-Type sin batería</strong> de 8 fotos, un formato de capacidad muy distinta a los carretes tradicionales, como explicamos en <a href=\"/curiosidades/cuantas-fotos-se-pueden-sacar-con-un-rollo/\">¿Cuántas fotos caben en un rollo? Descubre la capacidad completa</a>.</p> <h3>Lectura de los 8 LEDs superiores y temperatura de revelado</h3>\n<p>La barra superior de <strong>8 LEDs naranjas</strong> indica el estado del paquete cargado:</p>\n<ul>\n<li><strong>1 a 8 luces fijas:</strong> número exacto de copias restantes.</li>\n<li><strong>8 luces parpadeando:</strong> cartucho agotado (0 fotos).</li>\n<li><strong>Patrón en zig-zag:</strong> expulsión de la lámina negra inicial o cartucho mal asentado.</li>\n<li><strong>Parpadeo alterno de 2 luces a cada lado:</strong> puerta del compartimento abierta.</li>\n</ul>\n<p>Tras la expulsión, protege la copia 10 segundos bajo la lengüeta y guárdala boca abajo. La película en color tarda <strong>10 a 15 minutos</strong> en revelar (5 a 10 minutos en blanco y negro) a una temperatura óptima de <strong>13 °C a 28 °C</strong>. Por debajo de 13 °C aparecen tonos verdosos o azulados y por encima de 28 °C dominantes magentas, un comportamiento térmico similar al detallado en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-soft-lavender/\">cómo afecta el frío o calor al revelado de Instax Mini Soft Lavender</a>.</p> <h2 id=\"errores-comunes-al-usar-doble-exposicion-y-temporizador\">Errores comunes al usar doble exposición y temporizador</h2>\n<p>Evita estos cuatro fallos frecuentes antes de gastar tu cartucho de ocho exposiciones:</p>\n<ul>\n<li><strong>Dejar la lente en 89 mm para fotos de grupo:</strong> usar el temporizador de 8 segundos a dos metros sin volver al selector de 103 mm desenfoca toda la escena.</li>\n<li><strong>Superponer dos fondos claros sin compensar:</strong> dispara siempre con -1 EV adicional si ambas escenas tienen cielos luminosos o paredes blancas.</li>\n<li><strong>Perder la conexión Bluetooth a mitad:</strong> cerrar la app o alejar el teléfono más de 10 metros entre el primer y segundo disparo interrumpe la doble exposición.</li>\n<li><strong>Disparar con el LED trasero en rojo:</strong> una batería agotada puede impedir el destello del flash tras el temporizador o detener los rodillos durante la expulsión.</li>\n</ul>",
+  "words": 1520,
+  "image": null
+}

@@ -1,0 +1,122 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-canon-selphy-qx20/",
+  "slug": "calibracion-color-y-brillo-canon-selphy-qx20",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "datePublished": "2027-01-17",
+  "dateModified": "2027-01-17",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Canon SELPHY QX20",
+  "seoTitle": "Cómo Ajustar Color y Bordes en App Canon SELPHY QX20",
+  "metaDescription": "Guía técnica para ajustar color, contraste y bordes en la app de Canon SELPHY QX20. Domina perfiles térmicos, papel XS-20L, XC-20L y códigos LED.",
+  "primaryKeyword": "ajustar color app canon selphy qx20",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar el color, el contraste y los bordes en la app SELPHY Photo Layout con la Canon SELPHY QX20, desactiva la optimización automática en fotos ya editadas, compensa la densidad térmica subiendo el brillo ligeramente, selecciona margen Estrecho, Normal, Ancho o sin bordes en tres lados para papel XC-20L o XS-20L y confirma que el indicador LED STATUS esté blanco fijo.",
+  "keyPoints": [
+    "Desactiva la optimización automática de SELPHY Photo Layout (v4.0+) en fotos ya editadas para evitar doble contraste y pieles saturadas.",
+    "Compensa la pantalla móvil (800+ nits) bajando su brillo al 50 % y subiendo la exposición en la app entre +10 % y +15 %.",
+    "Configura bordes en papel cuadrado XS-20L (72 × 85 mm, área 68 × 68 mm) o tarjeta XC-20L (54 × 85 mm, sin bordes en 3 lados).",
+    "Imprime dentro del rango térmico de 5 °C a 40 °C y con batería USB-C cargada (80 min de carga para unas 20 copias de 40 s).",
+    "Vigila los códigos LED STATUS y CHARGE: el parpadeo alterno rojo-verde alerta de temperatura fuera de rango antes de dañar el color."
+  ],
+  "comparison": {
+    "columns": [
+      "Formato / Ajuste",
+      "Medidas hoja (mm)",
+      "Área imprimible (mm)",
+      "Ajuste recomendado en app",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "XS-20L Cuadrado con borde",
+        "72,0 × 85,0 mm",
+        "Hasta 68 × 68 mm (con marco)",
+        "Margen Estrecho o Normal; optimización automática desactivada si hay edición previa",
+        "Reencuadre íntegro de fotos 3:2 o 4:3 sin amputar bordes"
+      ],
+      [
+        "XS-20L Cuadrado estándar",
+        "72,0 × 85,0 mm",
+        "68 × 68 mm (franja inferior blanca)",
+        "Brillo +10 % en interiores y margen de seguridad de 3 mm respecto al borde azul",
+        "Álbumes cuadrados y pegatinas con fecha o nota manuscrita"
+      ],
+      [
+        "XC-20L Tarjeta margen clásico",
+        "54,0 × 85,0 mm",
+        "54 × 70 mm",
+        "Margen Normal o Ancho; contraste -5 % en retratos de alto rango dinámico",
+        "Retratos verticales y recuerdos tamaño tarjeta con dedicatoria"
+      ],
+      [
+        "XC-20L Sin bordes en 3 lados",
+        "54,0 × 85,0 mm",
+        "Hasta 54 × 85 mm (sangrado en 3 cantos)",
+        "Modo sin bordes 3 lados; mantener ojos y texto a más de 2 mm del filo",
+        "Tarjetas adhesivas, scrapbooking y diseño creativo a sangre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Impresora portátil térmica protagonista"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa de sobremesa 10×15 cm"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa química instantánea móvil"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos impresas con la Canon SELPHY QX20 salen más oscuras que en el móvil?",
+      "a": "Las pantallas OLED de los smartphones actuales alcanzan más de 800 nits y muestran colores en espacio amplio Display P3, mientras que el papel térmico refleja la luz ambiente. Para igualar la densidad percibida, baja el brillo del móvil al 50 % en luz neutra antes de editar y sube el brillo en SELPHY Photo Layout entre +10 % y +15 %."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el papel XS-20L y el XC-20L al configurar bordes en la app?",
+      "a": "El papel cuadrado XS-20L mide 72,0 × 85,0 mm con un área imprimible de hasta 68 × 68 mm y franja blanca inferior. El formato tarjeta XC-20L mide 54,0 × 85,0 mm y permite imprimir con margen clásico (54 × 70 mm) o sin bordes en tres lados (hasta 54 × 85 mm) manteniendo una banda inferior para escribir."
+    },
+    {
+      "q": "¿Cómo interpretar cuando el LED STATUS parpadea en rojo y verde alternativamente?",
+      "a": "El parpadeo alterno lento en rojo y verde del piloto STATUS indica que la impresora está fuera de su ventana térmica operativa (5 °C a 40 °C). Traslada la Canon SELPHY QX20 a un entorno templado sin condensación y espera unos minutos antes de enviar el siguiente trabajo."
+    },
+    {
+      "q": "¿Debo dejar activada la optimización automática de SELPHY Photo Layout si edito en Lightroom?",
+      "a": "No es recomendable. Si ya ajustaste exposición, contraste o balance de blancos en Lightroom o en el editor del teléfono, mantener activa la optimización automática de SELPHY Photo Layout aplica una segunda curva de procesamiento que suele empastar sombras y sobrecalentar los tonos de piel."
+    }
+  ],
+  "toc": [
+    {
+      "id": "gestion-de-color-en-selphy-photo-layout-optimizacion-automatica-",
+      "text": "Gestión de color en SELPHY Photo Layout: optimización automática frente a edición manual"
+    },
+    {
+      "id": "como-configurar-bordes-margenes-y-formatos-xs-20l-y-xc-20l-sin-r",
+      "text": "Cómo configurar bordes, márgenes y formatos XS-20L y XC-20L sin recortes"
+    },
+    {
+      "id": "flujo-paso-a-paso-para-calibrar-color-contraste-y-bordes-en-la-a",
+      "text": "Flujo paso a paso para calibrar color, contraste y bordes en la app"
+    },
+    {
+      "id": "variables-fisicas-que-alteran-el-resultado-temperatura-energia-y",
+      "text": "Variables físicas que alteran el resultado: temperatura, energía y tiempos"
+    },
+    {
+      "id": "codigos-led-de-la-canon-selphy-qx20-y-errores-comunes-al-calibra",
+      "text": "Códigos LED de la Canon SELPHY QX20 y errores comunes al calibrar"
+    }
+  ],
+  "html": "<p>Cuando una copia sale más oscura, cálida o recortada de lo que ves en el teléfono, el fallo rara vez procede del cabezal: suele ocurrir al <strong>ajustar color en la app de la Canon SELPHY QX20</strong> sin compensar el salto entre una pantalla OLED de 800 nits en espacio Display P3 y un soporte térmico físico. Esta impresora trabaja por sublimación térmica en 256 niveles por canal (24 bits, 16,8 millones de colores) a 287 × 287 dpi.</p> <p>Dominar <strong>SELPHY Photo Layout</strong> (versión 4.0 o superior en iOS y Android) te permite controlar sombras, equilibrar tonos de piel y aprovechar los papeles adhesivos XS-20L y XC-20L sin desperdiciar cartuchos.</p> <h2 id=\"gestion-de-color-en-selphy-photo-layout-optimizacion-automatica-\">Gestión de color en SELPHY Photo Layout: optimización automática frente a edición manual</h2> <p>La app de Canon integra una función de <strong>Optimización automática de imagen</strong> que ajusta histogramas, detecta rostros y refuerza la nitidez en detalles como cabello o texto. Dejarla activa por sistema provoca contrastes duros y tonos anaranjados cuando la toma ya pasó por Lightroom, Snapseed o el editor nativo del móvil.</p> <h3>Cuándo desactivar la corrección automática</h3> <ul>\n<li><strong>Archivos editados o RAW revelados:</strong> desactiva la optimización automática en los ajustes previos de la app para evitar una doble curva de contraste que empaste negros y sature los rojos.</li>\n<li><strong>Tomas directas con luz difícil:</strong> mantenla encendida solo en archivos sin retocar con sombras muy cerradas, donde el procesador de la QX20 aclara las zonas oscuras sin quemar las altas luces.</li>\n</ul> <h3>Calibración manual de brillo, contraste y tono</h3> <p>Para igualar pantalla y papel, baja el brillo del móvil al 50 % bajo luz neutra antes de editar. En el panel de ajuste aplica entre <strong>+10 % y +15 % de brillo</strong> en interiores y reduce el contraste entre -5 % y -10 % si hay sombras densas. Frente al papel ZINK o la emulsión química analizada en nuestra guía <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-hp-sprocket-panorama/\">Instax Mini Link 2 vs HP Sprocket Panorama: Comparativa de Calidad de Color y Costo por Copia</a>, la sublimación de Canon logra degradados muy suaves, pero penaliza cualquier subexposición de partida.</p> <h2 id=\"como-configurar-bordes-margenes-y-formatos-xs-20l-y-xc-20l-sin-r\">Cómo configurar bordes, márgenes y formatos XS-20L y XC-20L sin recortes</h2> <p>La QX20 admite dos tamaños de papel adhesivo: el cuadrado <strong>XS-20L</strong> y el formato tarjeta <strong>XC-20L</strong> (también en caja de 60 copias XC-60L). Cada soporte requiere un ajuste específico de proporción en la app.</p> <h3>Medidas físicas exactas y área imprimible en milímetros</h3> <p>El papel cuadrado <strong>XS-20L</strong> mide <strong>72,0 × 85,0 mm</strong> y ofrece una zona útil máxima de <strong>68 × 68 mm</strong>, dejando una banda inferior blanca para notas. El formato tarjeta <strong>XC-20L</strong> mide <strong>54,0 × 85,0 mm</strong> y permite un área de <strong>54 × 70 mm</strong> con franja inferior clásica o de hasta <strong>54 × 85 mm</strong> al activar la impresión sin bordes en tres lados.</p> <h3>Márgenes Estrecho, Normal, Ancho o sin bordes en tres lados</h3> <ul>\n<li><strong>Sin bordes en tres lados (XC-20L):</strong> la fotografía llega hasta los cantos superior, izquierdo y derecho conservando la franja inferior blanca. Como la impresora recorta entre 1,5 y 2 mm de sangrado, separa rostros y texto del perímetro.</li>\n<li><strong>Con borde (Estrecho, Normal o Ancho):</strong> ideal para encajar fotos 3:2 o 16:9 dentro del papel cuadrado XS-20L sin amputar los laterales. Si prefieres proporciones alargadas de película química, consulta <a href=\"/peliculas-y-papel/que-pelicula-usa-instax-mini-12/\">Descubre el Papel Adecuado para la Instax Mini 12 y Potencia Tus Fotografías</a>.</li>\n</ul> <blockquote>Regla de encuadre: en la vista previa de SELPHY Photo Layout, deja siempre al menos 3 mm de margen interno entre los sujetos principales y el borde azul de recorte.</blockquote> <h2 id=\"flujo-paso-a-paso-para-calibrar-color-contraste-y-bordes-en-la-a\">Flujo paso a paso para calibrar color, contraste y bordes en la app</h2> <p>Repite este protocolo cada vez que cambies de casete para mantener consistencia cromática:</p> <ul>\n<li><strong>1. Conexión Wi-Fi directa (2,4 GHz):</strong> enciende la QX20 y escanea el código QR bajo la tapa de tinta (IEEE 802.11b/g), o introduce manualmente la clave de 9 dígitos si hay poca luz; un enlace directo muy similar al detallado en <a href=\"/impresoras-portatiles/como-conectar-movil-canon-selphy-cp1500/\">Cómo Conectar la Canon SELPHY CP1500 a iPhone y Android por Bluetooth o WiFi</a>.</li>\n<li><strong>2. Plantilla y tamaño:</strong> selecciona <em>Select &amp; Print</em> o <em>Collage</em> y verifica arriba el formato elegido (72 × 85 mm o 54 × 85 mm).</li>\n<li><strong>3. Encuadre y margen:</strong> elige entre <em>Sin bordes</em> o borde <em>Estrecho, Normal o Ancho</em>, alinea el horizonte y comprueba el sangrado.</li>\n<li><strong>4. Ajuste de color:</strong> desactiva la optimización automática si editaste fuera de la app, sube el brillo (+10 % orientativo) y evita saturar en exceso los filtros.</li>\n<li><strong>5. Ciclo de cuatro pasadas:</strong> imprime en unos <strong>40 segundos</strong> (amarillo, magenta, cian y laminado protector frente a agua, aceite y gases, con duración estimada de hasta 100 años en álbum).</li>\n</ul> <h2 id=\"variables-fisicas-que-alteran-el-resultado-temperatura-energia-y\">Variables físicas que alteran el resultado: temperatura, energía y tiempos</h2> <p>La transferencia térmica exige trabajar entre <strong>5 °C y 40 °C</strong> y con una humedad del <strong>20 % al 80 % sin condensación</strong>. Por debajo de 5 °C el color pierde densidad; por encima de 40 °C o tras tandas largas seguidas, las altas luces pierden limpieza.</p> <p>A diferencia de cámaras instantáneas que alimentan motor y flash con pilas AA —donde las alcalinas de <strong>1,5 V</strong> rinden distinto que las NiMH recargables de <strong>1,2 V</strong>—, la QX20 monta una batería de litio recargable por <strong>USB-C en unos 80 minutos</strong> para unas <strong>20 copias por carga</strong>. Además, frente a los 90 segundos de revelado de una película ISO 800 o los 10 a 15 minutos que necesita Polaroid para estabilizar el contraste, aquí obtienes la copia seca en 40 segundos para corregir de inmediato.</p> <h2 id=\"codigos-led-de-la-canon-selphy-qx20-y-errores-comunes-al-calibra\">Códigos LED de la Canon SELPHY QX20 y errores comunes al calibrar</h2> <p>El cuerpo de 102,2 × 145,8 × 32,9 mm (455 g) comunica su estado mediante los pilotos <strong>STATUS</strong> y <strong>CHARGE</strong>:</p> <ul>\n<li><strong>STATUS blanco fijo:</strong> lista para imprimir.</li>\n<li><strong>STATUS blanco parpadeando lento, normal o rápido:</strong> arranque, impresión en marcha o aviso para retirar la copia.</li>\n<li><strong>STATUS rojo y verde alternando lento:</strong> temperatura fuera del rango de 5 °C a 40 °C; espera en un entorno templado.</li>\n<li><strong>STATUS rojo parpadeante o rápido:</strong> error de consumible (ver mensaje en la app) o reinicio necesario.</li>\n<li><strong>CHARGE verde parpadeando (1 a 3 pulsos) o fijo:</strong> nivel de carga USB-C en curso o batería al 100 %.</li>\n</ul> <p>Evita editar con el modo True Tone o filtro nocturno activo en la pantalla del teléfono, y nunca tires de la lámina antes de completar la cuarta pasada de barniz protector.</p> <p>Como buena práctica de laboratorio portátil, reserva la primera hoja de un lote nuevo como carta de prueba con un retrato iluminado y una escala de grises neutra. Así verificarás al instante si tu teléfono exige +10 % de brillo o bajar el contraste antes de lanzar diez copias seguidas.</p>",
+  "words": 1593,
+  "image": null
+}

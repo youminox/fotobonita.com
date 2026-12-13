@@ -1,0 +1,135 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-canon-selphy-qx10/",
+  "slug": "como-conectar-movil-canon-selphy-qx10",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "datePublished": "2027-02-01",
+  "dateModified": "2027-02-01",
+  "title": "Cómo Conectar la Canon SELPHY QX10 a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Canon SELPHY QX10 a iPhone y Android: Guía WiFi",
+  "metaDescription": "Aprende a conectar la Canon SELPHY QX10 a iPhone y Android por Wi-Fi Direct con QR, permisos clave, códigos LED y solución de cortes sin Bluetooth.",
+  "primaryKeyword": "conectar canon selphy qx10 iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Canon SELPHY Square QX10 no utiliza Bluetooth; se conecta exclusivamente mediante Wi-Fi Direct (2,4 GHz) usando la app oficial SELPHY Photo Layout en iPhone y Android. Enciende la impresora, abre la tapa del cartucho de tinta para escanear el código QR con la app, concede permisos de Red local o Ubicación y acepta mantener la red QX10 aunque no tenga internet.",
+  "keyPoints": [
+    "Sin Bluetooth integrado: la Canon SELPHY QX10 usa Wi-Fi Direct (IEEE 802.11b/g a 2,4 GHz) gestionado desde la app SELPHY Photo Layout.",
+    "Código QR y clave de 9 dígitos: se encuentran impresos en la etiqueta interior al abrir la tapa del compartimento de tinta.",
+    "Permisos obligatorios: activa «Red local» en iPhone (iOS) y «Ubicación (GPS)» junto con «Dispositivos cercanos» en Android.",
+    "Alimentación exigente: batería interna de ion-litio (carga Micro-B a DC 5,0 V / ≥ 1,0 A en ~2 h) para picos térmicos de hasta 62 W.",
+    "Ventana térmica estricta: opera entre 5 °C y 40 °C; si el LED STATUS parpadea en rojo y verde alternos, detiene la carga o impresión."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Indicador",
+      "Especificación o Patrón LED",
+      "Comportamiento Técnico",
+      "Acción en iPhone / Android"
+    ],
+    "rows": [
+      [
+        "Protocolo inalámbrico",
+        "Wi-Fi Direct 2,4 GHz (IEEE 802.11b/g)",
+        "Crea el punto de acceso temporal QX10-xxxxxx sin usar Bluetooth ni router.",
+        "Conecta desde la app SELPHY Photo Layout; desactiva Asistencia Wi-Fi o cambio inteligente."
+      ],
+      [
+        "Credenciales de acceso",
+        "QR único + clave alfanumérica de 9 dígitos",
+        "Etiqueta situada dentro de la tapa del compartimento del cartucho de tinta.",
+        "Escanea el QR con la app o introduce los 9 dígitos manualmente en Ajustes Wi-Fi."
+      ],
+      [
+        "Alimentación y batería",
+        "Ion-litio integrada (DC 5,0 V / mín. 1,0 A)",
+        "Picos de hasta 62 W; carga Micro-B en ~2 h para ~20 copias por ciclo.",
+        "Usa cargador USB de al menos 5 V / 1 A; evita puertos de ordenador de baja corriente."
+      ],
+      [
+        "Formato y tiempo de copia",
+        "XS-20L 72 × 85 mm (área hasta 68 × 68 mm)",
+        "Sublimación 287 × 287 ppp en 4 pasadas y laminado seco en ~43 s.",
+        "Carga hasta 10 hojas en la bandeja con la cara brillante hacia arriba."
+      ],
+      [
+        "LED STATUS blanco fijo",
+        "Luz blanca continua en diodo superior",
+        "Impresora lista y en espera para recibir trabajos por Wi-Fi Direct.",
+        "Envía la foto desde SELPHY Photo Layout; parpadeo rápido indica retirar copia."
+      ],
+      [
+        "LED STATUS rojo y verde",
+        "Parpadeo lento alterno rojo y verde",
+        "Temperatura fuera del rango operativo permitido (5 °C a 40 °C).",
+        "Aclimata la impresora en interior antes de reanudar la carga o impresión."
+      ],
+      [
+        "LED STATUS rojo intermitente",
+        "Parpadeo rojo regular o rápido",
+        "Error de papel/tinta, tapa abierta o bloqueo crítico de hardware.",
+        "Revisa el aviso en la app o reinicia manteniendo pulsado el botón de encendido."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Sucesora con USB-C y doble formato"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa de sobremesa Wi-Fi 10×15 cm"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa portátil con Bluetooth directo"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi iPhone o Android no encuentra la Canon SELPHY QX10 por Bluetooth?",
+      "a": "Porque la Canon SELPHY Square QX10 no incorpora chip Bluetooth. Solo se comunica mediante Wi-Fi Direct en banda de 2,4 GHz (IEEE 802.11b/g). Para vincularla debes usar la app oficial SELPHY Photo Layout y escanear el código QR interior o conectarte manualmente al SSID QX10-xxxxxx."
+    },
+    {
+      "q": "¿Dónde está la contraseña Wi-Fi de la Canon SELPHY QX10 si no puedo escanear el QR?",
+      "a": "Abre la tapa del compartimento del cartucho de tinta: en la etiqueta adhesiva interior verás el código QR y, justo debajo, una contraseña alfanumérica de 9 caracteres. Si fue cambiada y no la recuerdas, enciende la impresora y mantén pulsado el botón de encendido hasta que el LED STATUS se apague y vuelva a parpadear para restablecerla de fábrica."
+    },
+    {
+      "q": "¿Por qué se corta la conexión Wi-Fi con la QX10 a mitad de la impresión?",
+      "a": "Al no tener salida a internet la red QX10-xxxxxx, iOS y Android intentan volver automáticamente a los datos móviles o al Wi-Fi de casa. En iPhone desactiva «Asistencia para Wi-Fi» en Ajustes > Datos móviles; en Android confirma «Mantener conexión» en el aviso del sistema y desactiva el cambio inteligente de red."
+    },
+    {
+      "q": "¿Puedo imprimir fotos mientras cargo la Canon SELPHY QX10 con un power bank?",
+      "a": "Sí, siempre que la batería externa entregue al menos DC 5,0 V y 1,0 A (1000 mA) estables mediante cable USB Micro-B y el entorno esté entre 5 °C y 40 °C. No obstante, con batería baja el LED STATUS parpadeará en verde y conviene usar un cargador de pared de 5 V / 1 A o superior para completar la carga en unas 2 horas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-o-wi-fi-direct-como-se-comunica-la-canon-selphy-qx10",
+      "text": "¿Bluetooth o Wi-Fi Direct? Cómo se comunica la Canon SELPHY QX10"
+    },
+    {
+      "id": "preparacion-previa-alimentacion-a-5-v-autonomia-y-codigo-qr",
+      "text": "Preparación previa: alimentación a 5 V, autonomía y código QR"
+    },
+    {
+      "id": "como-conectar-la-canon-selphy-qx10-a-iphone-ios-paso-a-paso",
+      "text": "Cómo conectar la Canon SELPHY QX10 a iPhone (iOS) paso a paso"
+    },
+    {
+      "id": "como-conectar-la-canon-selphy-qx10-a-android-paso-a-paso",
+      "text": "Cómo conectar la Canon SELPHY QX10 a Android paso a paso"
+    },
+    {
+      "id": "codigos-led-rango-termico-y-errores-frecuentes-al-imprimir",
+      "text": "Códigos LED, rango térmico y errores frecuentes al imprimir"
+    }
+  ],
+  "html": "<p>Intentar emparejar la <strong>Canon SELPHY Square QX10</strong> desde los ajustes de Bluetooth del teléfono es el motivo principal por el que muchos usuarios piensan que su unidad falla. Con unas dimensiones de 102,2 × 143,3 × 31,0 mm y 445 g de peso, esta impresora portátil prescinde por completo del módulo Bluetooth y opera mediante una red <strong>Wi-Fi Direct propia en la banda de 2,4 GHz (IEEE 802.11b/g)</strong>. Conocer su arquitectura de red, la ubicación exacta de su clave de 9 dígitos y los permisos que exigen iOS y Android evita cortes durante los 43 segundos que tarda cada copia.</p> <h2 id=\"bluetooth-o-wi-fi-direct-como-se-comunica-la-canon-selphy-qx10\">¿Bluetooth o Wi-Fi Direct? Cómo se comunica la Canon SELPHY QX10</h2>\n<p>A diferencia de otras impresoras de bolsillo centradas en la inmediatez del emparejamiento, la QX10 transmite archivos RGB de 24 bits (256 niveles por color) a una resolución nativa de 287 × 287 ppp sobre papel adhesivo XS-20L de 72 × 85 mm, con un área imprimible de 68 × 68 mm, 65 × 65 mm o 62 × 62 mm según el margen seleccionado. Ese volumen de datos requiere el ancho de banda de un enlace Wi-Fi punto a punto en lugar de un canal Bluetooth de baja energía.</p>\n<p>Al encenderse, la impresora genera un punto de acceso temporal cuyo identificador (SSID) sigue el formato <strong>QX10-xxxxxx</strong>. No necesitas router doméstico ni cobertura móvil: el teléfono se conecta directamente a través de la aplicación gratuita <strong>SELPHY Photo Layout</strong>. Si valoras modelos que sí integran Bluetooth puro frente a este sistema, consulta nuestra <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-canon-selphy-qx10/\">Instax Mini Link 2 vs Canon SELPHY QX10: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"preparacion-previa-alimentacion-a-5-v-autonomia-y-codigo-qr\">Preparación previa: alimentación a 5 V, autonomía y código QR</h2>\n<p>Antes de iniciar el enlace inalámbrico, conviene asegurar la estabilidad eléctrica. La SELPHY QX10 integra una batería de ion-litio diseñada para soportar picos de hasta 62 W en el cabezal térmico durante la sublimación, una demanda inviable con pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V habituales en cámaras instantáneas clásicas. Su entrada de carga Micro-B admite <strong>DC 5,0 V ±0,5 V (máximo 900 mA)</strong> y exige un cargador USB o batería externa de al menos <strong>5,0 V y 1000 mA (1,0 A)</strong>.</p>\n<ul> <li><strong>Tiempo de carga y autonomía:</strong> una recarga completa tarda aproximadamente 2 horas a temperatura ambiente y rinde para unas 20 impresiones por ciclo.</li> <li><strong>Ubicación del QR y contraseña:</strong> abre la tapa del compartimento del cartucho de tinta. En el adhesivo interior verás el <strong>código QR</strong> único de tu impresora y, justo debajo, la contraseña alfanumérica predeterminada de 9 caracteres.</li> <li><strong>Carga de papel y cinta:</strong> coloca el cartucho de tinta térmica y hasta 10 hojas del kit XS-20L con la cara brillante hacia arriba antes de encender el equipo. Si combinas impresión portátil con cámaras instantáneas, te resultará útil revisar <a href=\"/curiosidades/como-se-carga-la-camara-instantanea/\">Cómo Cargar una Cámara Instantánea: Guía Paso a Paso</a>.</li>\n</ul> <h2 id=\"como-conectar-la-canon-selphy-qx10-a-iphone-ios-paso-a-paso\">Cómo conectar la Canon SELPHY QX10 a iPhone (iOS) paso a paso</h2>\n<p>En iPhone y iPad, la gestión de redes locales sin acceso a internet es restrictiva. Sigue esta secuencia exacta para que iOS no bloquee el diálogo de conexión:</p>\n<ul> <li><strong>1. Instala y autoriza la aplicación:</strong> descarga SELPHY Photo Layout desde la App Store. En el primer inicio concede acceso a la cámara, a tus fotos y verifica que el interruptor de <strong>Red local</strong> esté activo dentro de Ajustes de iOS &gt; SELPHY.</li> <li><strong>2. Enciende la QX10:</strong> mantén pulsado el botón de encendido hasta que el LED superior (STATUS) parpadee brevemente en blanco y quede encendido de forma continua.</li> <li><strong>3. Escanea el código QR:</strong> abre el asistente de registro de impresora en la app, enfoca el QR situado dentro del compartimento de tinta y pulsa aceptar cuando iOS solicite permiso para unirse a la red Wi-Fi QX10-xxxxxx.</li>\n</ul>\n<h3>Ajustes críticos en iPhone si la transferencia se interrumpe</h3>\n<p>Si el iPhone se conecta durante unos segundos y vuelve al Wi-Fi doméstico o a datos 4G/5G, desactiva temporalmente <strong>Asistencia para Wi-Fi</strong> (Ajustes &gt; Datos móviles, al final del menú) y pausa cualquier VPN activa. Al detectar que la red de la impresora no tiene salida a internet, iOS conmuta por defecto a datos celulares y aborta el envío.</p> <h2 id=\"como-conectar-la-canon-selphy-qx10-a-android-paso-a-paso\">Cómo conectar la Canon SELPHY QX10 a Android paso a paso</h2>\n<p>En teléfonos Android, el bloqueo más frecuente no reside en la clave, sino en los permisos de geolocalización vinculados al escaneo de redes Wi-Fi cercanas.</p>\n<ul> <li><strong>1. Activa la Ubicación (GPS):</strong> antes de abrir SELPHY Photo Layout, enciende la ubicación del sistema y concede a la app permisos de <strong>Ubicación precisa</strong>, <strong>Dispositivos cercanos</strong> y <strong>Cámara</strong>.</li> <li><strong>2. Registro por QR o manual:</strong> escanea el QR del compartimento de tinta desde la app. Si la cámara no enfoca con poca luz, elige el registro manual, entra en Ajustes &gt; Wi-Fi de Android, selecciona la red QX10-xxxxxx e introduce los 9 dígitos impresos debajo del código QR.</li> <li><strong>3. Confirma la red sin internet:</strong> cuando Android muestre el aviso de que la red Wi-Fi no tiene acceso a internet, tócalo y pulsa <strong>Mantener conexión</strong> o <strong>Conectar solo esta vez</strong>.</li>\n</ul>\n<blockquote>En capas como Samsung One UI, Xiaomi HyperOS/MIUI o Google Pixel, si la barra de envío se detiene a mitad del proceso, desactiva la opción de «Cambio automático a datos móviles» o «Wi-Fi inteligente» en los ajustes avanzados de Wi-Fi hasta completar tus impresiones.</blockquote> <h2 id=\"codigos-led-rango-termico-y-errores-frecuentes-al-imprimir\">Códigos LED, rango térmico y errores frecuentes al imprimir</h2>\n<p>La Canon SELPHY QX10 informa de su estado operativo mediante dos indicadores frontales: <strong>STATUS</strong> (superior) y <strong>CHARGE</strong> (inferior). Frente a las películas instantáneas químicas ISO 800, cuyos tiempos y equilibrio de color varían notablemente con el frío o el calor —como explicamos en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-contact-sheet/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Contact Sheet</a>—, la QX10 aplica sublimación térmica en cuatro pasadas con sobrelaminado protector y entrega la copia seca en 43 segundos. Puedes comparar esa protección física frente al revelado fotoquímico en <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-instax-link-wide/\">Tecnología de Impresión de la Instax Link Wide: Durabilidad Frente a Humedad y Luz</a>.</p>\n<p>Para proteger la batería de ion-litio y el cabezal, el firmware detiene cualquier operación fuera del rango de <strong>5 °C a 40 °C</strong> (20 %–80 % de humedad relativa). Así se interpretan sus señales luminosas:</p>\n<ul> <li><strong>STATUS blanco fijo o parpadeo rápido:</strong> luz continua indica impresora lista; parpadeo rápido avisa de que debes retirar la hoja impresa de la ranura.</li> <li><strong>STATUS rojo intermitente:</strong> error de consumible o cubierta abierta (papel agotado, cartucho vacío o atasco); revisa el detalle en la app.</li> <li><strong>STATUS rojo y verde alternos lentos:</strong> temperatura fuera de la ventana de 5 °C–40 °C; carga e impresión pausadas por protección térmica.</li> <li><strong>CHARGE verde lento o fijo:</strong> parpadeo lento indica carga en curso con el equipo apagado; luz fija confirma carga completa antes de apagarse en reposo.</li> <li><strong>Restablecer contraseña Wi-Fi:</strong> con la impresora encendida, mantén pulsado el botón de encendido; tras 1 segundo se apagará el LED STATUS, sigue presionando hasta que parpadee de nuevo y suelta para restaurar la clave original de 9 dígitos.</li>\n</ul>",
+  "words": 1764,
+  "image": null
+}

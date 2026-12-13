@@ -1,0 +1,122 @@
+{
+  "path": "/camaras-polaroid/enfoque-y-retratos-polaroid-i-2/",
+  "slug": "enfoque-y-retratos-polaroid-i-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "datePublished": "2027-01-06",
+  "dateModified": "2027-01-06",
+  "title": "Distancia de Enfoque, Lentes y Retratos Nítidos con la Polaroid I-2",
+  "seoTitle": "Enfoque y retratos Polaroid I-2: guía de lente 98 mm",
+  "metaDescription": "Domina el enfoque en retratos con la Polaroid I-2: lente de 98 mm, LiDAR desde 0,4 m, control f/8-f/64, paralaje, perfiles ISO y revelado.",
+  "primaryKeyword": "enfoque retratos polaroid i-2",
+  "requiresImage": false,
+  "quickAnswer": "Para lograr retratos nítidos con la Polaroid I-2, sitúa al sujeto entre 0,8 y 1,5 metros, haz medio disparo para fijar el enfoque LiDAR (mínimo 40 cm) y selecciona f/8 o f/11 en prioridad de apertura. Compensa el paralaje bajo 1,2 metros, dispara sobre 1/60 s y ajusta el perfil ISO 640 o 160.",
+  "keyPoints": [
+    "Lente de 98 mm (equivalente a 38 mm en paso universal) con enfoque continuo por sensor LiDAR desde 0,4 m hasta infinito.",
+    "El punto dulce para retratos está entre f/8 y f/16; cerrar a f/32 o f/64 introduce difracción y velocidades lentas.",
+    "Compensación obligatoria de paralaje del visor óptico en distancias inferiores a 1,2 m para no cortar la parte superior del encuadre.",
+    "Selección manual imprescindible del perfil ISO 640 (i-Type/600) frente a ISO 160 (SX-70) y control seguro bajo 12 V en el puerto sync de 2,5 mm.",
+    "Control térmico de revelado entre 13 °C y 28 °C (10-15 min en color; 5-10 min en blanco y negro) para evitar dominantes cian o rojizas."
+  ],
+  "comparison": {
+    "columns": [
+      "Distancia de retrato",
+      "Encuadre aproximado (98 mm)",
+      "Apertura recomendada",
+      "Compensación de paralaje",
+      "Riesgo técnico principal"
+    ],
+    "rows": [
+      [
+        "0,4 m – 0,6 m",
+        "Primer plano cerrado",
+        "f/11 – f/16",
+        "Alta (dejar aire superior en visor)",
+        "Plano focal muy fino; cualquier movimiento desenfoca los ojos"
+      ],
+      [
+        "0,7 m – 1,1 m",
+        "Busto y hombros",
+        "f/8 – f/11",
+        "Moderada (ajustar por debajo de 1,2 m)",
+        "Exceso de luz diurna a 1/250 s sin filtro ND de 49 mm"
+      ],
+      [
+        "1,2 m – 2,0 m",
+        "Medio cuerpo",
+        "f/8 – f/16",
+        "Mínima",
+        "Velocidades inferiores a 1/60 s en interior sin flash o trípode"
+      ],
+      [
+        "2,1 m – 3,5 m",
+        "Cuerpo entero o grupo",
+        "f/16 – f/22",
+        "Despreciable",
+        "Caída de alcance del flash integrado en exteriores nocturnos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara protagonista con lente 98 mm y LiDAR"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película recomendada ISO 640 (pack doble)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Alternativa compatible ISO 640"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál es la mejor apertura para retratos nítidos con la Polaroid I-2?",
+      "a": "Para retratos individuales de medio cuerpo o busto, f/8 ofrece la mejor separación del fondo y permite mantener velocidades seguras sobre 1/60 s. Si fotografías primeros planos por debajo de 0,7 m o retratos de dos personas, cierra a f/11 o f/16 para garantizar nitidez de pestañas a orejas sin entrar en la zona de difracción (f/32 a f/64)."
+    },
+    {
+      "q": "¿Por qué mis retratos cercanos salen cortados por arriba si los encuadré bien en el visor?",
+      "a": "La Polaroid I-2 utiliza un visor óptico desplazado respecto a la lente de 98 mm, no un sistema réflex a través del objetivo. A distancias inferiores a 1,2 m, ese error de paralaje hace que la cámara capture ligeramente más abajo de lo que ves en la mirilla; debes dejar margen extra sobre la cabeza tras bloquear el enfoque LiDAR."
+    },
+    {
+      "q": "¿Puedo usar película SX-70 o 600 en la Polaroid I-2 sin perder exposición correcta?",
+      "a": "Sí, la cámara acepta cartuchos i-Type (ISO 640), 600 (ISO 640) y SX-70 (ISO 160), pero no identifica el tipo automáticamente. Al insertar un paquete SX-70 es imprescindible seleccionar manualmente su perfil en el menú OLED trasero; si lo dejas en ISO 640, el fotómetro subexpondrá dos pasos completos."
+    },
+    {
+      "q": "¿Qué significan los iconos parpadeantes del visor y qué temperaturas arruinan el revelado?",
+      "a": "Un icono de flash parpadeando indica que el condensador sigue reciclando y aún no debes disparar, mientras el icono de trípode avisa de velocidad lenta con riesgo de trepidación. Para el revelado óptimo, mantén la copia en oscuridad entre 13 °C y 28 °C durante 10-15 minutos en color o 5-10 minutos en blanco y negro."
+    }
+  ],
+  "toc": [
+    {
+      "id": "optica-de-98-mm-y-telemetria-lidar-como-enfoca-la-polaroid-i-2",
+      "text": "Óptica de 98 mm y telemetría LiDAR: cómo enfoca la Polaroid I-2"
+    },
+    {
+      "id": "apertura-f-8-a-f-64-profundidad-de-campo-y-difraccion",
+      "text": "Apertura f/8 a f/64, profundidad de campo y difracción"
+    },
+    {
+      "id": "paralaje-del-visor-y-tecnica-paso-a-paso-para-retratos",
+      "text": "Paralaje del visor y técnica paso a paso para retratos"
+    },
+    {
+      "id": "pelicula-compatible-perfil-iso-y-voltajes-en-flash-externo",
+      "text": "Película compatible, perfil ISO y voltajes en flash externo"
+    },
+    {
+      "id": "indicadores-en-pantalla-led-y-control-termico-del-revelado",
+      "text": "Indicadores en pantalla, LED y control térmico del revelado"
+    }
+  ],
+  "html": "<p>Conseguir un <strong>enfoque de retratos en la Polaroid I-2</strong> consistente exige superar el hábito de disparar al azar típico de las cámaras instantáneas de foco fijo. Frente a los modelos de consumo que emplean zonas ópticas preestablecidas, la Polaroid I-2 integra un objetivo de tres elementos con motor paso a paso y telemetría láser LiDAR. Esta arquitectura brinda control real sobre el plano focal, pero impone exigencias técnicas —paralaje cercano, difracción a diafragmas cerrados y ajuste manual de perfil ISO— que deciden si una copia de 79 × 79 mm sale afilada o blanda.</p> <h2 id=\"optica-de-98-mm-y-telemetria-lidar-como-enfoca-la-polaroid-i-2\">Óptica de 98 mm y telemetría LiDAR: cómo enfoca la Polaroid I-2</h2> <p>El conjunto óptico monta una lente de <strong>98 mm</strong> con tres elementos de policarbonato y acrílico de grado óptico con recubrimiento antirreflejos. Sobre película integral cuadrada (marco de 107 × 88 mm), esa focal equivale aproximadamente a un <strong>38 mm en paso universal de 35 mm</strong>: un ángulo equilibrado para retratos de medio cuerpo sin la distorsión facial de los grandes angulares.</p> <p>El enfoque continuo abarca desde <strong>0,4 metros (400 mm) hasta infinito</strong>. Al pulsar el disparador a mitad de recorrido, el sensor LiDAR (Light Detection and Ranging) emite un haz infrarrojo para medir con precisión la distancia y ordena al motor paso a paso mover las lentes. A diferencia del sonar ultrasónico clásico, el LiDAR conserva su fiabilidad en interiores oscuros.</p> <h3>Errores frecuentes al medir con LiDAR</h3> <ul>\n<li><strong>Disparar tras cristales o espejos:</strong> El haz láser rebota en el vidrio y enfoca la superficie del cristal a 0,5 m en lugar del rostro situado detrás.</li>\n<li><strong>Sujetos descentrados:</strong> La lectura apunta al centro del visor. Si encuadras al modelo en un tercio lateral sin bloquear antes el enfoque sobre sus ojos, el láser medirá el fondo.</li>\n<li><strong>Movimientos tras el bloqueo:</strong> A menos de un metro, inclinarse 10 cm después del medio disparo desplaza el rostro fuera del plano nítido.</li>\n</ul> <h2 id=\"apertura-f-8-a-f-64-profundidad-de-campo-y-difraccion\">Apertura f/8 a f/64, profundidad de campo y difracción</h2> <p>Su obturador central ofrece velocidades de <strong>1/250 s hasta 30 segundos</strong> (más modo Bulb de hasta 99 horas), junto a un diafragma continuo de <strong>f/8 a f/64</strong>. Esta flexibilidad marca una diferencia radical frente a cuerpos básicos analizados en <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-polaroid-now-plus-gen-2/\">Polaroid Now Gen 2 vs Polaroid Now+ Gen 2: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h3>Punto dulce para retratos frente a la difracción</h3> <p>A máxima apertura (<strong>f/8</strong>) entre 0,6 m y 1,0 m, la profundidad de campo es reducida para una instantánea: separa con suavidad al sujeto del fondo, pero exige clavar la distancia en los ojos. Para obtener nitidez homogénea de pestañas a orejas o fotografiar parejas, cierra a <strong>f/11 o f/16</strong>, donde el diseño óptico rinde su mayor contraste.</p> <p>Evita trabajar a <strong>f/32 o f/64</strong> en retratos creyendo que todo ganará foco. En esta lente de 98 mm, cerrar más allá de f/22 introduce difracción óptica que suaviza el detalle fino y baja la velocidad bajo 1/30 s, elevando el riesgo de trepidación a pulso.</p> <h2 id=\"paralaje-del-visor-y-tecnica-paso-a-paso-para-retratos\">Paralaje del visor y técnica paso a paso para retratos</h2> <p>Aunque su visor óptico es luminoso, la Polaroid I-2 no es una réflex SLR: la mirilla queda desplazada arriba y a un lado respecto a la lente de 98 mm. Desde 1,5 m la desviación es mínima, pero entre <strong>0,4 m y 1,2 m</strong> el error de paralaje desplaza la toma real hacia abajo respecto a lo visto, cortando la frente del sujeto si no se corrige.</p> <ul>\n<li><strong>Paso 1 — Modo y apertura:</strong> Selecciona Prioridad de Apertura (Av) en <strong>f/8</strong> para retratos individuales o <strong>f/11</strong> para dos personas.</li>\n<li><strong>Paso 2 — Control de luz intensa:</strong> Con película ISO 640 a pleno sol, f/8 suele exigir más de 1/250 s y sobreexponer. Enrosca un filtro ND en su rosca frontal de <strong>49 mm</strong> para conservar la apertura deseada.</li>\n<li><strong>Paso 3 — Bloqueo LiDAR:</strong> Centra el visor en los ojos, pulsa hasta la mitad y comprueba en la pantalla interna la distancia exacta (por ejemplo, 0,9 m).</li>\n<li><strong>Paso 4 — Compensación de paralaje:</strong> Por debajo de 1,2 m, sube ligeramente el encuadre tras bloquear el foco para dejar aire extra sobre la cabeza antes de disparar.</li>\n</ul> <blockquote>Regla práctica: si el visor indica velocidades inferiores a 1/60 s en modo Av o Manual, activa el flash, abre hacia f/8 o monta la cámara en trípode mediante su rosca de 1/4 de pulgada.</blockquote> <h2 id=\"pelicula-compatible-perfil-iso-y-voltajes-en-flash-externo\">Película compatible, perfil ISO y voltajes en flash externo</h2> <p>La Polaroid I-2 admite cartuchos <strong>i-Type (ISO 640)</strong>, <strong>600 (ISO 640)</strong> y <strong>SX-70 (ISO 160)</strong>. Al no detectar la sensibilidad automáticamente, debes elegir el perfil correcto en el menú OLED tras cargar cada paquete: olvidar cambiar de ISO 640 a ISO 160 con SX-70 subexpone la toma dos pasos completos. Para repasar diferencias entre emulsiones modernas, consulta <a href=\"/camaras-polaroid/compatibilidad-pelicula-polaroid-now-gen-2/\">Qué Película Exacta Funciona en la Polaroid Now Gen 2 y Cuál Evitar</a>.</p> <h3>Batería USB-C, puerto sync de 2,5 mm y voltajes</h3> <p>La cámara prescinde de pilas intercambiables e integra una batería de polímero de litio de 3,7 V recargable por USB-C (15 a 28 cartuchos por carga según uso de flash). No obstante, el control de voltajes resulta crítico al usar su puerto de sincronización mono de <strong>2,5 mm</strong> (sincronizable hasta 1/250 s):</p> <ul>\n<li><strong>Disparadores y flashes a pilas:</strong> En emisores inalámbricos o flashes externos, las pilas <strong>AA alcalinas de 1,5 V</strong> pierden estabilidad de disparo al caer bajo 1,2 V; las recargables <strong>AA NiMH de 1,2 V</strong> mantienen una descarga plana y reciclado constante.</li>\n<li><strong>Tensión de disparo segura:</strong> El puerto de 2,5 mm carece de aislamiento de alta tensión. Conectar flashes antiguos de estudio con salidas de 200 V a 300 V puede quemar la electrónica interna; emplea únicamente disparadores modernos por debajo de 12 V.</li>\n</ul> <h2 id=\"indicadores-en-pantalla-led-y-control-termico-del-revelado\">Indicadores en pantalla, LED y control térmico del revelado</h2> <p>La I-2 combina una pantalla OLED trasera y una barra LCM ámbar dentro del visor óptico para comunicar su estado sin códigos crípticos:</p> <ul>\n<li><strong>Icono de flash parpadeando:</strong> El condensador está recargando; espera a que quede fijo antes de disparar.</li>\n<li><strong>Icono de trípode:</strong> Velocidad lenta con riesgo alto de trepidación manual.</li>\n<li><strong>Contador «0» intermitente:</strong> Fin de cartucho o fallo mecánico verificable por Bluetooth desde la app de Polaroid.</li>\n<li><strong>LED de carga y temporizador:</strong> El LED del puerto USB-C pasa de ámbar/rojo a verde al completar la carga, mientras el LED frontal acelera su parpadeo en los últimos segundos del temporizador.</li>\n</ul> <p>Tras la expulsión bajo la lengüeta protectora, el revelado exige oscuridad total durante <strong>10 a 15 minutos en película color</strong> y <strong>5 a 10 minutos en blanco y negro</strong>. Mantén el cartucho entre <strong>13 °C y 28 °C</strong>: por debajo de 13 °C las pieles viran a cian verdoso; por encima de 28 °C dominan tonos rojizos y cae el contraste. Para proteger tus retratos revelados a largo plazo, sigue las recomendaciones de <a href=\"/trucos/como-evitar-que-tus-fotos-instantaneas-se-arruinen-con-el-tiempo/\">Cómo Evitar que tus Fotos Instantáneas se Arruinen con el Tiempo: Consejos Prácticos y Efectivos</a>.</p>",
+  "words": 1586,
+  "image": null
+}

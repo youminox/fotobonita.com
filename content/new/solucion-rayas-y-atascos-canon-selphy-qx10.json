@@ -1,0 +1,127 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-canon-selphy-qx10/",
+  "slug": "solucion-rayas-y-atascos-canon-selphy-qx10",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "datePublished": "2027-02-09",
+  "dateModified": "2027-02-09",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Canon SELPHY QX10",
+  "seoTitle": "Limpiar Cabezal, Rayas y Atascos en Canon SELPHY QX10",
+  "metaDescription": "Aprende a limpiar el cabezal térmico y solucionar rayas o atascos en Canon SELPHY QX10 paso a paso: códigos LED, cinta de tinta y mantenimiento.",
+  "primaryKeyword": "solucionar rayas atascos canon selphy qx10",
+  "requiresImage": false,
+  "quickAnswer": "Para solucionar rayas o atascos en la Canon SELPHY QX10, apágala, extrae el cartucho XS-20L y tensa la cinta térmica girando su engranaje según la flecha. Limpia la barra cerámica del cabezal en seco con un paño de microfibra sin pelusa, evitando alcohol o agua, y retira cualquier papel atascado en sentido recto sin forzar los rodillos internos.",
+  "keyPoints": [
+    "La Canon SELPHY QX10 imprime por sublimación térmica a 287 × 287 dpi en 4 pasadas (~43 s), por lo que el cabezal debe limpiarse siempre en seco sin alcohol ni líquidos.",
+    "Las rayas horizontales o arrugas de color suelen corregirse retirando el cartucho XS-20L y tensando su cinta con la rueda dentada lateral en el sentido de la flecha.",
+    "Nunca tires de lado ni con fuerza de una hoja atascada: extráela en línea recta y revisa con linterna que no queden restos de papel de ≥2 mm en el sensor.",
+    "Los LED STATUS y CHARGE alertan de sobrecalentamiento (>40 °C), frío (<5 °C) o cargadores USB inferiores a 5 V / 1.000 mA.",
+    "No reutilices hojas atascadas ni toques la cara brillante de 68 × 68 mm para evitar manchas y adherencias sobre los rodillos."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o indicador LED",
+      "Causa técnica probable",
+      "Tolerancia o dato clave",
+      "Acción correctiva recomendada"
+    ],
+    "rows": [
+      [
+        "Líneas blancas verticales continuas",
+        "Polvo o residuo adherido a la barra térmica o grasa en el papel",
+        "Resolución 287 × 287 dpi en 4 pasadas (~43 s por copia)",
+        "Limpiar cabezal en seco con microfibra y usar pera de aire"
+      ],
+      [
+        "Bandas horizontales o arrugas de color",
+        "Cinta del cartucho XS-20L destensada o casete mal encajado",
+        "Lámina 72 × 85 mm (área imprimible 68 × 68 mm)",
+        "Girar rueda lateral del cartucho según la flecha sin pasarse"
+      ],
+      [
+        "Atasco o LED STATUS rojo intermitente",
+        "Hoja curvada, cara brillante invertida o recorte en sensor",
+        "Paso recto en chasis de 102,2 × 143,3 × 31,0 mm (445 g)",
+        "Extraer papel en recto y revisar con linterna restos de ≥2 mm"
+      ],
+      [
+        "STATUS rojo lento + CHARGE verde lento",
+        "Temperatura o humedad fuera del rango seguro de operación",
+        "Rango operativo de 5 °C a 40 °C y 20 %–80 % de humedad",
+        "Desconectar cargador USB y dejar enfriar en reposo 15 min"
+      ],
+      [
+        "STATUS rojo rápido + CHARGE verde rápido",
+        "Batería degradada o cargador USB con potencia insuficiente",
+        "Entrada DC 5,0 V (±0,5 V) máx. 900 mA (~20 copias/carga)",
+        "Usar adaptador certificado 5 V / ≥1.000 mA y reiniciar equipo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Sucesora portátil por sublimación"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa de sobremesa SELPHY"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Álbum para formato cuadrado"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede limpiar el cabezal de la Canon SELPHY QX10 con alcohol isopropílico o bastoncillos?",
+      "a": "No. El cabezal térmico de la Canon SELPHY QX10 tiene un recubrimiento vítreo protector que se degrada con alcohol isopropílico, agua o limpiadores químicos, y los bastoncillos de algodón dejan fibras que se queman al calentar. Límpialo exclusivamente en seco con una pera de aire y una gamuza de microfibra óptica sin pelusas."
+    },
+    {
+      "q": "¿Por qué salen rayas blancas verticales siempre en el mismo sitio de la foto?",
+      "a": "Una raya blanca vertical continua y siempre en la misma posición indica que una partícula de polvo o resto de polímero está pegada justo sobre uno de los elementos calefactores del cabezal térmico, impidiendo que vaporice el tinte en esa columna de 287 dpi. Con una limpieza en seco en un solo sentido suele desaparecer de inmediato."
+    },
+    {
+      "q": "¿Qué significa cuando el LED STATUS parpadea en rojo lento y CHARGE en verde lento?",
+      "a": "El parpadeo lento simultáneo de STATUS en rojo y CHARGE en verde indica que la batería o el cuerpo interno superaron el rango térmico seguro de 5 °C a 40 °C y la carga se pausó por protección. Desconecta el cable USB, apaga la impresora y déjala estabilizarse a temperatura ambiente antes de volver a imprimir."
+    },
+    {
+      "q": "¿Se puede recuperar una cinta del cartucho XS-20L si quedó floja tras un atasco?",
+      "a": "Sí, siempre que no esté rota ni rasgada por completo. Extrae el casete XS-20L y gira suavemente el engranaje lateral siguiendo la dirección de la flecha grabada hasta que la lámina plástica vuelva a quedar lisa y tensa, deteniéndote en cuanto desaparezca la holgura para no desperdiciar paneles de color."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-rayas-y-atascos-en-la-canon-selphy-qx10",
+      "text": "Por qué aparecen rayas y atascos en la Canon SELPHY QX10"
+    },
+    {
+      "id": "como-limpiar-el-cabezal-termico-paso-a-paso-sin-danarlo",
+      "text": "Cómo limpiar el cabezal térmico paso a paso sin dañarlo"
+    },
+    {
+      "id": "como-solucionar-atascos-de-papel-y-destensar-la-cinta-xs-20l",
+      "text": "Cómo solucionar atascos de papel y destensar la cinta XS-20L"
+    },
+    {
+      "id": "interpretacion-de-codigos-led-temperatura-y-alimentacion-usb",
+      "text": "Interpretación de códigos LED, temperatura y alimentación USB"
+    },
+    {
+      "id": "ajustes-en-la-app-y-errores-comunes-que-acortan-la-vida-util",
+      "text": "Ajustes en la app y errores comunes que acortan la vida útil"
+    },
+    {
+      "id": "mantenimiento-preventivo-para-imprimir-sin-fallos",
+      "text": "Mantenimiento preventivo para imprimir sin fallos"
+    }
+  ],
+  "html": "<p>Cuando necesitas <strong>solucionar rayas atascos canon selphy qx10</strong>, el primer error habitual es tratarla como una impresora de inyección doméstica. La Canon SELPHY Square QX10 funciona por sublimación térmica a 287 × 287 dpi con 256 niveles por canal y completa cada copia en unos 43 segundos tras cuatro pasadas internas: amarillo, magenta, cian y una capa protectora laminada.</p> <p>Su chasis compacto de 102,2 × 143,3 × 31,0 mm y 445 gramos exige tolerancias mínimas entre rodillos, cinta y cabezal cerámico. A diferencia de la fotografía instantánea química —condicionada por película ISO 800, tiempos de revelado sensibles al frío o caídas de tensión entre pilas alcalinas AA de 1,5 V y NiMH de 1,2 V—, en la QX10 casi todas las rayas y bloqueos provienen de polvo seco, holgura en la cinta XS-20L o errores térmicos.</p> <h2 id=\"por-que-aparecen-rayas-y-atascos-en-la-canon-selphy-qx10\">Por qué aparecen rayas y atascos en la Canon SELPHY QX10</h2> <p>Cada anomalía sobre el papel adhesivo XS-20L (hoja de 72 × 85 mm con área útil de 68 × 68 mm) delata una zona concreta del recorrido:</p> <ul>\n<li><strong>Líneas blancas verticales fijas:</strong> una mota de polvo o residuo polimérico adherido a la línea calefactora bloquea la transferencia de tinte desde la cinta.</li>\n<li><strong>Bandas horizontales con arrugas de color:</strong> la lámina del cartucho perdió tensión o no encajó hasta hacer clic en sus guías.</li>\n<li><strong>Manchas o zonas pálidas:</strong> grasa dactilar sobre la cara brillante del papel que repele el tinte vaporizado.</li>\n<li><strong>Atascos al iniciar la carga:</strong> hojas curvadas por humedad, cargadas al revés o un recorte olvidado junto al sensor óptico.</li>\n</ul> <p>Al comparar este mecanismo con equipos de sobremesa, verás paralelismos claros con lo detallado en <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-canon-selphy-cp1500/\">Instax Mini Link 2 vs Canon SELPHY CP1500: Comparativa de Calidad de Color y Costo por Copia</a>, ya que ambas SELPHY requieren rodillos impecables para evitar marcas.</p> <h2 id=\"como-limpiar-el-cabezal-termico-paso-a-paso-sin-danarlo\">Cómo limpiar el cabezal térmico paso a paso sin dañarlo</h2> <p>El cabezal de la QX10 es una fina barra cerámica con recubrimiento vítreo que se limpia estrictamente en seco en menos de cinco minutos.</p> <h3>Preparación y herramientas seguras</h3> <p>Prepara una pera de aire manual (sin aerosoles químicos) y una gamuza de microfibra óptica seca sin pelusas. Apaga la impresora, desconecta el cable USB y espera diez minutos si acabas de imprimir varias fotos para no tocar piezas calientes.</p> <h3>Limpieza en seco del cabezal y rodillos</h3> <ul>\n<li><strong>Extrae el cartucho XS-20L:</strong> abre la compuerta lateral y apoya el casete sobre una superficie limpia para no ensuciar la película de tinta.</li>\n<li><strong>Sopla la bahía interna:</strong> aplica cinco ráfagas suaves con la pera de aire sobre el alojamiento del cartucho y los rodillos de arrastre visibles.</li>\n<li><strong>Limpia la barra térmica en un sentido:</strong> envuelve el dedo índice con la microfibra seca, localiza la tira brillante superior del compartimento y desliza el paño suavemente de izquierda a derecha una sola vez, sin frotar de ida y vuelta.</li>\n<li><strong>Revisa la bandeja inferior:</strong> retira las hojas sujetándolas por los bordes y elimina cualquier pelusa de la guía plástica.</li>\n</ul> <blockquote><strong>Advertencia técnica:</strong> jamás uses alcohol isopropílico, agua ni bastoncillos de algodón sobre el cabezal de la QX10. Los disolventes dañan el esmalte protector térmico y las fibras de algodón se funden al imprimir, dejando rayas blancas irreversibles.</blockquote> <h2 id=\"como-solucionar-atascos-de-papel-y-destensar-la-cinta-xs-20l\">Cómo solucionar atascos de papel y destensar la cinta XS-20L</h2> <p>Si una lámina queda atrapada entre la segunda y tercera pasada por la ranura trasera, tirar de golpe suele desalinear los engranajes o rasgar el cartucho.</p> <h3>Extracción segura del papel atascado</h3> <p>Apaga el equipo y abre la tapa del cartucho. Si la hoja no está pegada a la cinta, sujétala por el borde visible y tira en línea recta siguiendo el plano de salida, sin doblar hacia arriba ni lateralmente. Si notas resistencia térmica porque el papel se adhirió a la película plástica, gira despacio el engranaje del casete para despegarlo milímetro a milímetro. Después, inspecciona la cavidad con una linterna: un fragmento de apenas 2 mm en una esquina activa el sensor y repite el atasco.</p> <h3>Ajuste del engranaje del cartucho XS-20L</h3> <p>Cuando la cinta queda floja o arrugada tras un bloqueo, retira el cartucho y gira la rueda dentada lateral en el sentido de la flecha hasta dejar la película lisa y tensa. Detente justo al eliminar la holgura para no saltar paneles útiles del lote de 20 hojas. Antes de recargar papel, confirma que la cara brillante apunte según el diagrama interno y separa las hojas para evitar doble alimentación estática.</p> <h2 id=\"interpretacion-de-codigos-led-temperatura-y-alimentacion-usb\">Interpretación de códigos LED, temperatura y alimentación USB</h2> <p>Los LED <strong>STATUS</strong> y <strong>CHARGE</strong> señalan la causa exacta antes de revisar la app SELPHY Photo Layout:</p> <ul>\n<li><strong>STATUS rojo intermitente (CHARGE apagado):</strong> error de carga, bandeja vacía, papel al revés o cartucho agotado; verifica el aviso en la app.</li>\n<li><strong>STATUS rojo rápido (CHARGE apagado):</strong> error de sistema; apaga, espera 30 segundos y reinicia.</li>\n<li><strong>STATUS rojo lento y CHARGE verde lento:</strong> fuera del rango térmico operativo (5 °C a 40 °C y 20 %–80 % de humedad); deja enfriar sin cable.</li>\n<li><strong>STATUS rojo rápido y CHARGE verde rápido:</strong> fallo de batería o fuente de alimentación deficiente.</li>\n</ul> <p>En exteriores o celebraciones conviene controlar el calor ambiente y la batería igual que en <a href=\"/trucos/como-tomar-polaroid-en-eventos/\">Cómo Tomar Fotos Polaroid En Eventos: Consejos y Trucos para Capturar Momentos Inolvidables</a>. La batería interna rinde unas 20 copias por carga y exige entrada DC 5,0 V (±0,5 V) con un máximo de 900 mA; usa siempre un cargador de 5 V y al menos 1.000 mA para evitar caídas de voltaje a mitad de pasada.</p> <h2 id=\"ajustes-en-la-app-y-errores-comunes-que-acortan-la-vida-util\">Ajustes en la app y errores comunes que acortan la vida útil</h2> <p>Antes de repetir limpiezas físicas, imprime un degradado uniforme desde SELPHY Photo Layout y revisa que los márgenes o filtros no generen bandas falsas; puedes comparar buenas prácticas de ajuste digital en <a href=\"/impresoras-portatiles/calibracion-color-y-brillo-instax-square-link/\">Cómo Ajustar Color, Contraste y Bordes en la App de Instax Square Link</a>.</p> <p>Evita además cuatro errores frecuentes:</p> <ul>\n<li><strong>Reutilizar hojas atascadas:</strong> la capa térmica ya transferida cambia su espesor y provoca nuevos bloqueos.</li>\n<li><strong>Almacenar cartuchos sobre el 80 % de humedad:</strong> reblandece el recubrimiento receptor del XS-20L y pega la cinta.</li>\n<li><strong>Cerrar la tapa con el casete desalineado:</strong> un milímetro de holgura arruga la cinta desde la primera foto.</li>\n<li><strong>Imprimir tandas largas al sol:</strong> superar los 40 °C internos activa el bloqueo térmico de seguridad.</li>\n</ul> <h2 id=\"mantenimiento-preventivo-para-imprimir-sin-fallos\">Mantenimiento preventivo para imprimir sin fallos</h2> <p>Cierra siempre ambas compuertas al guardar la QX10 para sellar el paso contra polvo, transpórtala en funda acolchada y carga la batería hasta que CHARGE quede verde fijo antes de viajar. Manipula las láminas de 72 × 85 mm por los bordes, actualiza el firmware desde la app y archiva las fotos en un álbum protegido de luz UV para mantener intacto el laminado.</p>",
+  "words": 1633,
+  "image": null
+}

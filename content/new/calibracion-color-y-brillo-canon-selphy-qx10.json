@@ -1,0 +1,116 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-canon-selphy-qx10/",
+  "slug": "calibracion-color-y-brillo-canon-selphy-qx10",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "datePublished": "2027-02-04",
+  "dateModified": "2027-02-04",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Canon SELPHY QX10",
+  "seoTitle": "Ajustar Color, Contraste y Bordes en Canon SELPHY QX10",
+  "metaDescription": "Aprende a ajustar color, contraste, brillo y bordes en la app de Canon SELPHY QX10 con papel XS-20L para lograr copias fieles sin sombras empastadas.",
+  "primaryKeyword": "ajustar color app canon selphy qx10",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color, contraste y bordes en la app de Canon SELPHY QX10, abre SELPHY Photo Layout, carga la imagen y entra en el editor antes de imprimir. Sube un punto el brillo para compensar la pantalla del móvil, suaviza sombras muy contrastadas, ajusta el área útil entre 65×65 mm y 68×68 mm sobre papel XS-20L y guarda ese perfil.",
+  "keyPoints": [
+    "La Canon SELPHY QX10 imprime a 287 × 287 ppp en ~43 segundos mediante 4 pasadas térmicas sobre papel XS-20L de 72,0 × 85,0 mm.",
+    "Levantar el brillo entre +10 % y +15 % en SELPHY Photo Layout compensa el exceso de luminancia de las pantallas OLED móviles.",
+    "Puedes elegir un margen cuadrado clásico de 65 × 65 mm con zona inferior escribible o ampliar la foto hasta 68 × 68 mm.",
+    "Mantén el equipo entre 15 °C y 30 °C, recárgalo a 5 V / 1,0 A (~120 min) y vigila el parpadeo LED rojo/verde por protección térmica."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario o condición de disparo",
+      "Ajuste de brillo y contraste en app",
+      "Color, filtro y borde recomendado",
+      "Parámetro técnico crítico (ISO, mm, °C)"
+    ],
+    "rows": [
+      [
+        "Retrato en interior con luz tenue",
+        "Brillo +10 % a +15 %; contraste -5 % a 0 %",
+        "Saturación neutra; borde clásico blanco (65 × 65 mm)",
+        "Evitar ruido ISO 1600–3200; revisar piel sin True Tone"
+      ],
+      [
+        "Exterior soleado con sombras duras",
+        "Brillo +5 %; contraste -10 % para rescatar negros",
+        "Sin filtros cálidos; recorte máximo hasta 68 × 68 mm",
+        "Temperatura ambiente ideal entre 15 °C y 30 °C"
+      ],
+      [
+        "Boda o evento con iluminación cálida",
+        "Brillo +10 %; contraste equilibrado (+5 %)",
+        "Reducir tono amarillo; margen inferior ancho escribible",
+        "Dejar 2 mm de sangrado antes del borde troquelado XS-20L"
+      ],
+      [
+        "Lote continuo de más de 8 copias",
+        "Mantener perfil guardado (preajuste fijo)",
+        "Evitar cargas extra en magenta por calor acumulado",
+        "Reposar 2 min tras 8 hojas; cargador 5 V / 1,0 A (120 min)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Sucesora directa USB-C compatible con papel XS-20L y formatos extra"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa de sobremesa con pantalla LCD y ajuste directo R/B/C/Y"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Competidora portátil con app propia para comparar flujo de color y bordes"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis copias de la Canon SELPHY QX10 salen más oscuras que en la pantalla del móvil?",
+      "a": "Ocurre porque las pantallas OLED del móvil emiten luz propia entre 500 y 1.000 nits, mientras que el papel XS-20L refleja la luz ambiente. Sube el brillo entre +10 % y +15 % en SELPHY Photo Layout, baja el brillo del teléfono al 65 % al editar y desactiva True Tone o Night Shift."
+    },
+    {
+      "q": "¿Qué tamaño exacto tiene el área imprimible y el borde del papel XS-20L?",
+      "a": "El pliego físico mide 72,0 × 85,0 mm con dorso adhesivo. Por defecto la app imprime un área de 65 × 65 mm para dejar el borde inferior ancho donde escribir, aunque permite ampliar el diseño hasta 68 × 68 mm sin perder la lámina protectora Overcoat."
+    },
+    {
+      "q": "¿Qué significa el parpadeo rojo y verde en los LED de la SELPHY QX10?",
+      "a": "Un parpadeo lento simultáneo o alterno en rojo y verde indica que la batería interna está fuera del rango térmico seguro (5 °C a 40 °C) y la carga se ha pausado por protección. Desconecta el cable Micro-USB, deja reposar la impresora a temperatura ambiente y utiliza un cargador de 5 V / 1,0 A."
+    },
+    {
+      "q": "¿Puedo guardar mis ajustes de color y contraste para reutilizarlos en varias fotos?",
+      "a": "Sí. Una vez calibrados el brillo, el contraste y el balance cromático en una fotografía dentro de SELPHY Photo Layout, puedes guardar esa configuración como preajuste personalizado para aplicarla con un toque a toda la serie de copias."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-interpreta-el-color-la-sublimacion-termica-de-la-selphy-qx1",
+      "text": "Cómo interpreta el color la sublimación térmica de la SELPHY QX10"
+    },
+    {
+      "id": "paso-a-paso-para-calibrar-brillo-contraste-y-color-en-selphy-pho",
+      "text": "Paso a paso para calibrar brillo, contraste y color en SELPHY Photo Layout"
+    },
+    {
+      "id": "configuracion-de-bordes-encuadre-y-area-imprimible-en-papel-xs-2",
+      "text": "Configuración de bordes, encuadre y área imprimible en papel XS-20L"
+    },
+    {
+      "id": "temperatura-alimentacion-electrica-y-codigos-led-de-diagnostico",
+      "text": "Temperatura, alimentación eléctrica y códigos LED de diagnóstico"
+    },
+    {
+      "id": "errores-frecuentes-al-ajustar-la-app-de-la-qx10-y-como-evitarlos",
+      "text": "Errores frecuentes al ajustar la app de la QX10 y cómo evitarlos"
+    }
+  ],
+  "html": "<p>Dominar cómo <strong>ajustar color en la app de Canon SELPHY QX10</strong> marca la diferencia entre copias planas o subexpuestas y recuerdos con gradación tonal limpia. Con unas dimensiones compactas de 102,2 × 143,3 × 31,0 mm y 445 g de peso, esta impresora portátil de sublimación térmica alcanza 287 × 287 ppp reales sobre papel adhesivo Canon XS-20L de 72,0 × 85,0 mm. Sin embargo, su fidelidad cromática depende directamente de cómo prepares la luminancia, el contraste y los márgenes en <em>SELPHY Photo Layout</em> antes de pulsar el botón de impresión.</p> <h2 id=\"como-interpreta-el-color-la-sublimacion-termica-de-la-selphy-qx1\">Cómo interpreta el color la sublimación térmica de la SELPHY QX10</h2>\n<p>A diferencia de las emulsiones fotoquímicas instantáneas que tardan unos 90 segundos en estabilizarse en formato Instax o entre 10 y 15 minutos en películas Polaroid a 20 °C, la QX10 transfiere tintes sólidos mediante calor en cuatro pasadas consecutivas: amarillo, magenta, cian y una lámina protectora transparente (<em>Overcoat</em>). Todo el ciclo dura unos 43 segundos a temperatura ambiente y entrega 256 gradaciones por canal sin grano aparente.</p>\n<p>El desajuste más habitual nace al comparar la pantalla OLED de un teléfono (capaz de emitir entre 500 y 1.000 nits en espacio Display P3) frente a un soporte reflectivo. Cuando imprimes sin compensar, las sombras por debajo del 15 % de luminosidad se empastan y las pieles ganan un matiz rojizo. Asimismo, si el archivo procede de una escena nocturna disparada a ISO 1600 o ISO 3200, el ruido cromático de los canales azul y rojo se vuelve visible al reescalarse a 287 ppp. Si dudas sobre cómo rinde frente a tecnología láser sobre película química, revisa nuestra comparativa <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-canon-selphy-qx10/\">Instax Mini Link 3 vs Canon SELPHY QX10: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"paso-a-paso-para-calibrar-brillo-contraste-y-color-en-selphy-pho\">Paso a paso para calibrar brillo, contraste y color en SELPHY Photo Layout</h2>\n<h3>1. Conexión directa y preparación previa del archivo</h3>\n<p>Enciende la impresora manteniendo pulsado el botón de alimentación y abre <em>SELPHY Photo Layout</em> en iOS o Android. Selecciona el modelo <strong>SELPHY SQUARE QX10</strong> y enlaza mediante Wi-Fi Direct escaneando el código QR alojado bajo la tapa del cartucho. Antes de editar, desactiva filtros de lectura nocturna como <em>True Tone</em> o <em>Night Shift</em> y fija el brillo de tu móvil alrededor del 65 % para juzgar la exposición con realismo.</p>\n<h3>2. Ajuste fino de luminosidad, contraste y tono</h3>\n<p>Dentro del modo <em>Fotos</em> o <em>Collage</em>, elige tu imagen y pulsa sobre ella para abrir el panel de edición. Sigue este orden técnico para evitar correcciones destructivas:</p>\n<ul>\n<li><strong>Brillo (+10 % a +15 % en interiores):</strong> levanta ligeramente los medios tonos en retratos o escenas bajo luz tenue para impedir que los cabellos oscuros pierdan detalle tras la pasada de cian.</li>\n<li><strong>Contraste moderado (-5 % a +5 %):</strong> la lámina <em>Overcoat</em> brillante ya aporta profundidad perceptual; evita empujar el contraste por encima de +10 % en archivos con rango dinámico justo.</li>\n<li><strong>Balance de color y saturación:</strong> en bodas o locales iluminados con bombillas cálidas (2.700 K–3.200 K), reduce ligeramente los tonos amarillos o la saturación general para mantener blancos neutros en vestidos y fondos.</li>\n<li><strong>Guardado de preajustes:</strong> almacena tu combinación dentro de la app para replicar exactamente el mismo perfil cromático en toda una serie de fotografías.</li>\n</ul>\n<h3>3. Filtros creativos frente a corrección neutra</h3>\n<p><em>SELPHY Photo Layout</em> incluye filtros rápidos (suave, vívido o blanco y negro) pensados para unificar el aspecto de álbumes temáticos. Utilízalos solo después de corregir la exposición base: aplicar un filtro cálido sobre una foto tomada a ISO 800 bajo iluminación mixta suele exagerar las dominantes naranjas. Si trabajas también con impresoras Fujifilm, te resultará útil contrastar este flujo con <a href=\"/impresoras-portatiles/calibracion-color-y-brillo-instax-mini-link-3/\">Cómo Ajustar Color, Contraste y Bordes en la App de Instax Mini Link 3</a>.</p> <h2 id=\"configuracion-de-bordes-encuadre-y-area-imprimible-en-papel-xs-2\">Configuración de bordes, encuadre y área imprimible en papel XS-20L</h2>\n<p>El consumible oficial Canon XS-20L mide exactamente <strong>72,0 × 85,0 mm</strong> y cuenta con dorso adhesivo troquelado. De fábrica, la app propone un encuadre cuadrado clásico de aproximadamente <strong>65 × 65 mm</strong>, dejando un margen inferior más ancho pensado para escribir fechas o dedicatorias a mano con rotulador permanente fino. No obstante, puedes ampliar el área de impresión hasta un máximo de <strong>68 × 68 mm</strong> si priorizas aprovechar toda la superficie útil.</p>\n<h3>Marcos, color de fondo y sangrado de seguridad</h3>\n<p>En la pestaña de diseño puedes alternar entre impresión con borde limpio, marcos decorativos o retículas de hasta cuatro tomas en formato collage, además de cambiar el color del lienzo entre blanco puro, negro o tonos pastel. Respeta siempre un margen de seguridad interno de al menos 2 mm respecto al borde troquelado para que las cabezas o textos superpuestos no sufran recortes durante el arrastre mecánico. Este formato cuadrado adhesivo funciona de maravilla en libros de firmas; si preparas un evento, combina estos ajustes con los consejos de la <a href=\"/trucos/como-tomar-polaroid-en-bodas/\">Guía Completa: Cómo Tomar Polaroid en Bodas para Capturar Momentos Únicos</a>.</p> <h2 id=\"temperatura-alimentacion-electrica-y-codigos-led-de-diagnostico\">Temperatura, alimentación eléctrica y códigos LED de diagnóstico</h2>\n<p>La precisión térmica del cabezal depende tanto de la calibración digital como del entorno físico. Canon especifica un rango operativo de <strong>5 °C a 40 °C</strong>, aunque la mayor estabilidad de color se logra entre 15 °C y 30 °C. Por encima de 35 °C y tras imprimir una bandeja completa de 10 hojas seguidas, el cabezal tiende a sobretransferir magenta si no dejas reposar la unidad dos minutos.</p>\n<p>En cuanto a energía, la QX10 prescinde de pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V (habituales en cámaras instantáneas clásicas) e integra una batería de iones de litio para unas 20 copias por carga. Recárgala mediante su puerto Micro-USB con un adaptador certificado de 5 V y al menos 1,0 A durante unos 120 minutos; fuentes de menor amperaje provocan caídas de tensión y pausas prematuras. Vigila los indicadores luminosos de estado:</p>\n<ul>\n<li><strong>Luz verde fija:</strong> impresora lista para recibir datos por Wi-Fi o carga completada.</li>\n<li><strong>Parpadeo lento rojo y verde:</strong> batería fuera del umbral térmico seguro; desconecta el cable y deja atemperar en interior.</li>\n<li><strong>Parpadeo rápido rojo y verde:</strong> anomalía eléctrica o fallo de batería interna; reinicia y comprueba el cargador de 5 V / 1,0 A.</li>\n<li><strong>Luz roja fija o intermitente:</strong> atasco de papel XS-20L, cinta agotada o cubierta lateral mal cerrada.</li>\n</ul> <h2 id=\"errores-frecuentes-al-ajustar-la-app-de-la-qx10-y-como-evitarlos\">Errores frecuentes al ajustar la app de la QX10 y cómo evitarlos</h2>\n<p>Incluso con archivos bien expuestos, cuatro descuidos cotidianos arruinan el resultado final sobre papel XS-20L:</p>\n<ul>\n<li><strong>Editar con filtros de pantalla activos:</strong> calibrar tonos de piel bajo luz nocturna ámbar en el teléfono produce impresiones frías y azuladas.</li>\n<li><strong>Duplicar nitidez en retratos comprimidos:</strong> enviar capturas descargadas de mensajería con alta compresión genera halos artificiales al pasar por el reescalado de 287 ppp.</li>\n<li><strong>Apurar el cartucho con manos húmedas:</strong> manipular la cara brillante del papel antes de que termine la cuarta pasada del <em>Overcoat</em> deja huellas permanentes bajo el sellado térmico.</li>\n<li><strong>Mezclar formatos sin revisar el recorte:</strong> imprimir fotos verticales 4:3 o 16:9 sin reencuadrar dentro del área de 65 × 65 mm corta elementos clave en los laterales.</li>\n</ul>\n<blockquote><strong>Regla práctica de taller:</strong> cuando imprimas una serie importante, realiza una única copia de prueba, obsérvala bajo luz natural indirecta de 5.000 K y guarda tu ajuste definitivo como preajuste en <em>SELPHY Photo Layout</em> antes de lanzar el resto del lote.</blockquote>",
+  "words": 1653,
+  "image": null
+}

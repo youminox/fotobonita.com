@@ -1,0 +1,123 @@
+{
+  "path": "/peliculas-y-papel/viajar-avion-rayos-x-instax-square-white/",
+  "slug": "viajar-avion-rayos-x-instax-square-white",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "datePublished": "2027-01-22",
+  "dateModified": "2027-01-22",
+  "title": "Cómo Proteger Instax Square White de los Escáneres de Rayos X y CT en Aeropuertos",
+  "seoTitle": "Rayos X y CT en Aeropuertos: Protege Instax Square White",
+  "metaDescription": "Evita velados por rayos X y escáneres CT en aeropuertos con tu Instax Square White (ISO 800). Guía técnica de inspección manual, temperatura y baterías.",
+  "primaryKeyword": "rayos x aeropuerto instax square white",
+  "requiresImage": false,
+  "quickAnswer": "Nunca factures tu película Instax Square White (ISO 800) en la maleta de bodega ni la pases por escáneres CT 3D de cabina, ya que una sola exposición provoca velado grisáceo y bandas en el revelado. Lleva los cartuchos en una bolsa transparente en tu equipaje de mano, solicita inspección manual al agente de seguridad y transporta copias ya reveladas en álbum aparte.",
+  "keyPoints": [
+    "La película Instax Square White tiene sensibilidad ISO 800 y se vela en una sola pasada por escáneres CT 3D de cabina o EDS de bodega.",
+    "Lleva los cartuchos sellados en una bolsa transparente de 1 litro dentro del equipaje de mano y pide inspección manual (hand-check), nunca uses bolsas emplomadas en escáneres CT.",
+    "Respeta el rango operativo de 5 °C a 40 °C: el revelado estándar de 90 segundos (a 20–25 °C) se alarga hasta 5 minutos en climas fríos.",
+    "Transporta pilas CR2 de 3V en cabina, evita NiMH de 1,2V en cámaras AA de 1,5V y vigila el parpadeo rápido naranja (2–4 Hz) del LED por voltaje bajo o atasco.",
+    "Las copias ya reveladas de 86 × 72 mm no son fotosensibles y cruzan los filtros sin daños protegidas en un álbum rígido."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario o equipo",
+      "Nivel de riesgo (ISO 800)",
+      "Efecto sobre la película",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Inspección manual (hand-check)",
+        "Nulo",
+        "Sin alteración química ni velado",
+        "Solicitar siempre antes de la cinta"
+      ],
+      [
+        "Rayos X 2D convencionales (cabina)",
+        "Bajo a medio (acumulativo)",
+        "Ligero velo tras 3 o más pasadas",
+        "Pedir revisión manual si hay escalas"
+      ],
+      [
+        "Escáner CT 3D (cabina moderna)",
+        "Muy alto (1 sola pasada)",
+        "Velo gris o amarillo, pérdida de contraste y bandas",
+        "Evitar siempre; exigir revisión manual"
+      ],
+      [
+        "Escáner EDS de bodega",
+        "Crítico (destrucción total)",
+        "Velado completo y daño por frío extremo (-20 °C)",
+        "Nunca facturar cartuchos sin revelar"
+      ],
+      [
+        "Bolsas emplomadas en escáner CT",
+        "Alto (contraproducente)",
+        "El operador sube la potencia del haz para atravesarla",
+        "Usar bolsa transparente de 1 litro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-square-film-20",
+      "role": "Película principal recomendada"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Cámara compatible de viaje"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Protección para copias reveladas"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Los escáneres de rayos X del aeropuerto dañan las fotos Instax Square White ya reveladas?",
+      "a": "No. Una vez que el revelado químico se completa (aproximadamente 90 segundos a 20–25 °C), las láminas Instax Square White de 86 × 72 mm dejan de ser fotosensibles. Puedes pasar tus fotos terminadas por cualquier escáner de rayos X o CT de aeropuerto sin riesgo de velado ni pérdida de color, preferiblemente dentro de un álbum rígido para evitar arañazos."
+    },
+    {
+      "q": "¿Qué hago si el agente de seguridad se niega a hacer inspección manual de mis cartuchos?",
+      "a": "Si el filtro solo tiene arcos 2D convencionales y el agente rechaza la revisión manual, una única pasada aislada suele ser tolerable para ISO 800, aunque conviene minimizar escalas. Si se trata de un escáner CT 3D cilíndrico, explica con calma que la película es de alta sensibilidad ISO 800, muestra el envoltorio de aluminio sellado en tu bolsa transparente y pide hablar con un supervisor para una prueba de trazas manual."
+    },
+    {
+      "q": "¿Puedo llevar la cámara Instax SQ1 o SQ40 con un cartucho a medio usar en el equipaje de mano?",
+      "a": "No es recomendable. Si el agente exige inspeccionar la cámara manualmente o pide abrir la tapa trasera al no ver el interior en pantalla, la luz velará las láminas restantes y el contador volverá a la posición inicial. Termina el cartucho antes del vuelo o retira las fotos restantes y transporta la cámara vacía en el equipaje de mano."
+    },
+    {
+      "q": "¿Qué significan los parpadeos naranjas en el LED de mi cámara Instax durante un viaje en avión?",
+      "a": "Un LED naranja fijo durante 2 a 6 segundos indica carga normal del condensador del flash. Un parpadeo rápido (2 a 4 Hz) señala pilas CR2 de 3V descargadas (o voltaje insuficiente si usas NiMH de 1,2V en modelos AA), cartucho vacío o atasco en los rodillos. Un parpadeo lento o alterno avisa de temperatura fuera de rango (5 °C a 40 °C) o apertura de tapa trasera."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-afectan-los-rayos-x-y-escaneres-ct-a-la-pelicula-iso-800",
+      "text": "Cómo afectan los rayos X y escáneres CT a la película ISO 800"
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-pasar-el-control-de-seguridad",
+      "text": "Protocolo paso a paso para pasar el control de seguridad"
+    },
+    {
+      "id": "medidas-tiempos-de-revelado-y-temperatura-en-destino",
+      "text": "Medidas, tiempos de revelado y temperatura en destino"
+    },
+    {
+      "id": "baterias-voltajes-y-codigos-led-en-camaras-e-impresoras-de-viaje",
+      "text": "Baterías, voltajes y códigos LED en cámaras e impresoras de viaje"
+    },
+    {
+      "id": "errores-frecuentes-al-volar-con-instax-square-white",
+      "text": "Errores frecuentes al volar con Instax Square White"
+    }
+  ],
+  "html": "<p>Viajar con película instantánea exige planificar el paso por los filtros de seguridad antes de cerrar la maleta. Al abordar la protección frente a los <strong>rayos x aeropuerto instax square white</strong>, el punto crítico es la sensibilidad química de la emulsión: cada lámina trabaja a <strong>ISO 800</strong>, cuatro veces más sensible que un carrete estándar de ISO 200. Con la expansión de los escáneres de tomografía computarizada (CT) en cabina, una sola pasada por la cinta puede velar un paquete de 10 exposiciones antes de disparar la primera foto.</p> <h2 id=\"como-afectan-los-rayos-x-y-escaneres-ct-a-la-pelicula-iso-800\">Cómo afectan los rayos X y escáneres CT a la película ISO 800</h2>\n<p>No todos los equipos del aeropuerto emiten la misma radiación sobre los haluros de plata de tu <strong>Instax Square White</strong> (lámina de 86 × 72 mm e imagen de 62 × 62 mm). Identificar el escáner determina si necesitas revisión manual.</p> <h3>Escáneres 2D clásicos frente a tomografía computarizada (CT)</h3>\n<p>Los túneles 2D tradicionales usan haces planos de baja dosis; aunque el daño es acumulativo tras varias escalas, una pasada aislada rara vez altera una emulsión ISO 800. En cambio, los escáneres CT 3D (como Smiths Detection HI-SCAN o Analogic) rotan un haz de alta energía que vela la película en una sola pasada, causando pérdida de contraste en negros, velo grisáceo o amarillento y bandas onduladas.</p>\n<p>Para reconocer un escáner CT antes de llegar a la bandeja, fíjate en el volumen del túnel: los equipos CT son cabinas más largas y redondeadas o cilíndricas (donde no hace falta sacar portátiles ni líquidos), mientras los arcos 2D convencionales tienen un cajón metálico compacto.</p> <h3>El peligro de la bodega: escáneres EDS y choque térmico</h3>\n<p>Facturar película en la maleta de bodega destruye el material. Los sistemas EDS de equipaje facturado emplean haces muy potentes que velan por completo el ISO 800 al instante. Además, en bodega o pista las temperaturas oscilan entre -20 °C y 45 °C, espesando el reactivo alcalino de la cápsula inferior e impidiendo que los rodillos lo extiendan bien.</p>\n<blockquote><strong>Nota técnica:</strong> No uses bolsas emplomadas en escáneres CT modernos. Al detectar una masa opaca, el operador sube la potencia de radiación o detiene la cinta para inspeccionar tu equipaje.</blockquote> <h2 id=\"protocolo-paso-a-paso-para-pasar-el-control-de-seguridad\">Protocolo paso a paso para pasar el control de seguridad</h2>\n<p>Para cruzar filtros internacionales con cartuchos de 90 × 76 × 20 mm intactos, sigue estos pasos ante el personal de seguridad:</p>\n<ul>\n<li><strong>Lleva la cámara vacía:</strong> Transporta tu Instax Square SQ1 o SQ40 sin paquete cargado. Si hay un cartucho abierto dentro, el agente no podrá verificarlo sin abrir la tapa trasera y velar la primera lámina.</li>\n<li><strong>Usa una bolsa transparente de 1 litro:</strong> Saca las cajas de cartón, conserva los sobres de aluminio sellados y agrúpalos en una bolsa hermética para agilizar la inspección visual y el test de trazas (ETD).</li>\n<li><strong>Solicita inspección manual (hand-check):</strong> Entrega la bolsa directamente al agente indicando que contiene película fotográfica ISO 800 incompatible con escáneres CT.</li>\n<li><strong>Separa las copias reveladas:</strong> Una foto ya revelada no es fotosensible y puede cruzar la cinta sin riesgo.</li>\n</ul>\n<p>Ten presente que en aeropuertos europeos (normativa EASA/AENA) o estadounidenses (TSA) el agente puede realizar un frotis químico sobre el envoltorio de aluminio sin abrirlo. Mantener el sello original de fábrica facilita que comprueben que no hay manipulación interna y acelera la autorización en menos de dos minutos.</p>\n<p>Si almacenas excedentes al regresar, aplica las pautas de conservación en frío de nuestra guía sobre <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-mini-contact-sheet/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Mini Contact Sheet</a>, válidas también para evitar cristalizaciones químicas en película cuadrada.</p> <h2 id=\"medidas-tiempos-de-revelado-y-temperatura-en-destino\">Medidas, tiempos de revelado y temperatura en destino</h2>\n<p>Superado el aeropuerto, la estabilidad térmica decide la fidelidad cromática. Cada lámina Instax Square White mide 86 × 72 mm con área útil de 62 × 62 mm, un formato mayor que los 54 × 86 mm de la serie Mini que analizamos en <a href=\"/peliculas-y-papel/instax-mini-contact-sheet-vs-instax-mini-rainbow/\">Instax Mini Contact Sheet vs Instax Mini Rainbow: Diferencias en Color, Medidas y Costo por Foto</a>.</p>\n<p>Su rango operativo es de <strong>5 °C a 40 °C</strong>. Entre 20 °C y 25 °C, el revelado tarda unos <strong>90 segundos</strong>. Por debajo de 10 °C se alarga hasta 3 o 5 minutos con dominantes cian; por encima de 35 °C los blancos viran a magenta. En destinos fríos, guarda la foto recién expulsada bajo el abrigo como explicamos en <a href=\"/trucos/como-tomar-instax-mini-en-navidad/\">Cómo Tomar Fotos Perfectas con Instax Mini en Navidad: Guía Completa</a>.</p> <h2 id=\"baterias-voltajes-y-codigos-led-en-camaras-e-impresoras-de-viaje\">Baterías, voltajes y códigos LED en cámaras e impresoras de viaje</h2>\n<p>Las normas aéreas prohíben facturar pilas de litio sueltas: llévalas siempre en cabina dentro de su blíster o con los bornes protegidos. Las cámaras <strong>Instax SQ1</strong> y <strong>SQ40</strong> usan dos pilas de litio <strong>CR2 de 3V</strong> (unas 300 fotos de autonomía), mientras la impresora Square Link integra una batería Li-ion interna de 3,7V recargable por USB-C a 5V.</p>\n<p>Si viajas con cámaras Instax alimentadas por pilas AA (como la Mini 12 con 2× AA o la Wide 400 con 4× AA), prioriza alcalinas de <strong>1,5V</strong> frente a recargables <strong>NiMH de 1,2V</strong>. Esa caída de 0,3V por celda ralentiza la carga del condensador del flash y provoca apagados prematuros con frío. Vigila estos códigos LED:</p>\n<ul>\n<li><strong>LED naranja fijo (2 a 6 s):</strong> Carga normal del condensador del flash tras encender o disparar.</li>\n<li><strong>Parpadeo rápido naranja (2 a 4 Hz):</strong> Voltaje bajo en pilas CR2 de 3V o AA, cartucho agotado o atasco de rodillos.</li>\n<li><strong>Parpadeo lento o alterno:</strong> Temperatura fuera de rango (5 °C a 40 °C) o interrupción tras abrir la tapa trasera.</li>\n</ul> <h2 id=\"errores-frecuentes-al-volar-con-instax-square-white\">Errores frecuentes al volar con Instax Square White</h2>\n<p>Evita estos cinco fallos habituales en aeropuertos y traslados:</p>\n<ul>\n<li><strong>Dejar cartuchos al sol tras aterrizar:</strong> Superar los 40 °C en coche o mochila degrada la emulsión aunque el sobre esté cerrado.</li>\n<li><strong>Fiar la película a carteles antiguos de \"seguro hasta ISO 1600\":</strong> Esa señalización corresponde a rayos X 2D, no a escáneres CT 3D.</li>\n<li><strong>Abrir la tapa trasera en pleno vuelo para contar fotos:</strong> Aunque hayas hecho tres disparos, la apertura de la puerta expone las siete láminas restantes a la luz de cabina y reinicia el contador mecánico a la letra \"S\".</li>\n<li><strong>Agitar o doblar la lámina antes de 90 segundos:</strong> Desplaza el reactivo alcalino húmedo y produce manchas en el marco blanco.</li>\n<li><strong>Transportar copias sueltas sin funda:</strong> La fricción raya el acabado brillante; protégelas en un álbum específico rígido.</li>\n</ul>\n<p>Siguiendo esta rutina de inspección manual, control térmico entre 5 °C y 40 °C y alimentación con el voltaje correcto, tus cartuchos Instax Square White llegarán a destino con la química intacta y el contraste original.</p>",
+  "words": 1591,
+  "image": null
+}

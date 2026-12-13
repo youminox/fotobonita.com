@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-polaroid-onestep-plus/",
+  "slug": "control-exposicion-ev-polaroid-onestep-plus",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "datePublished": "2027-01-22",
+  "dateModified": "2027-01-22",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid OneStep+",
+  "seoTitle": "Compensación de Exposición (+/- EV) en Polaroid OneStep+",
+  "metaDescription": "Aprende a regular el +/- EV en la Polaroid OneStep+ con su selector físico y app Bluetooth: lentes 89/103 mm, ISO 640, LEDs y tiempos de revelado.",
+  "primaryKeyword": "compensacion exposicion polaroid onestep+",
+  "requiresImage": false,
+  "quickAnswer": "Para regular la compensación de exposición en la Polaroid OneStep+, desliza el selector frontal derecho del objetivo hacia + (+½ EV) para aclarar contraluces o hacia - (-½ EV) para evitar zonas quemadas con flash cercano. Si necesitas ajustes mayores en película ISO 640, conecta la cámara por Bluetooth a la app Polaroid en modo Manual y calibra apertura y obturación.",
+  "keyPoints": [
+    "El selector físico frontal ajusta exactamente ±½ EV para película ISO 640 de formato integral (79 × 79 mm).",
+    "En primeros planos de 0,3 a 0,9 m con la lente de 89 mm y flash, bajar a -½ EV evita quemar los tonos de piel.",
+    "El modo Manual vía Bluetooth (botón +) amplía el control más allá de ±½ EV con aperturas de f/12 a f/64 y obturación hasta 30 s.",
+    "La batería interna de 3,7 V (1.100 mAh) estabiliza el flash mejor que sistemas con pilas AA de 1,5 V o NiMH de 1,2 V; no dispares si el LED trasero está en rojo o naranja.",
+    "Espera 10–15 min (color) o 5–10 min (B&N) entre 13 °C y 28 °C antes de juzgar si necesitas corregir el EV."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de luz",
+      "Selector físico",
+      "Ajuste EV real",
+      "Óptica y distancia",
+      "App Bluetooth / Flash"
+    ],
+    "rows": [
+      [
+        "Contraluz o nieve brillante",
+        "Posición superior (+)",
+        "+½ EV",
+        "103 mm (0,9 m a ∞)",
+        "Flash apagado o modo Manual +1 EV"
+      ],
+      [
+        "Día nublado o luz suave",
+        "Centro neutro (0)",
+        "0 EV",
+        "103 mm (1,2 m a 2,5 m)",
+        "Automático estándar con flash de apoyo"
+      ],
+      [
+        "Primer plano de retrato con flash",
+        "Posición inferior (-)",
+        "-½ EV",
+        "89 mm (0,3 m a 0,9 m)",
+        "Flash activo o intensidad reducida en app"
+      ],
+      [
+        "Interior oscuro a más de 2,5 m",
+        "Centro neutro (0)",
+        "+1 EV a +2 EV vía app",
+        "103 mm sobre trípode",
+        "Modo Manual (f/12, obturación lenta o Bulb)"
+      ],
+      [
+        "Verano extremo (> 30 °C)",
+        "Posición inferior (-)",
+        "-½ EV",
+        "89 mm o 103 mm",
+        "Enfriar copia en sombra 10–15 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película principal recomendada (ISO 640)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película compatible con pila de 6 V"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Sucesora directa con Bluetooth y EV"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuánto corrige exactamente el interruptor físico +/- EV de la Polaroid OneStep+?",
+      "a": "El conmutador físico situado a la derecha del barril frontal solo modifica la exposición en medio paso exacto (+½ EV o -½ EV). Si necesitas correcciones de ±1 EV, ±2 EV o velocidades de hasta 30 segundos, debes conectar la cámara por Bluetooth a la app Polaroid y usar el modo Manual."
+    },
+    {
+      "q": "¿Conviene activar -½ EV al usar la lente de retrato de 89 mm?",
+      "a": "No es obligatorio, pero ayuda mucho cuando disparas a menos de 0,6 metros con el flash activado. La intensidad del destello a corta distancia tiende a lavar los tonos de piel claros en película ISO 640, por lo que bajar a -½ EV conserva mejor las texturas del rostro."
+    },
+    {
+      "q": "¿Por qué mis fotos salen subexpuestas aunque ponga +½ EV con el LED trasero en naranja?",
+      "a": "Cuando el LED trasero brilla en naranja o rojo, la batería de 3,7 V no recarga el condensador del flash a plena potencia, provocando copias oscuras aunque el selector esté en +½ EV. Carga la cámara por Micro-USB hasta ver el LED verde antes de hacer pruebas de exposición."
+    },
+    {
+      "q": "¿Cuánto tiempo debo esperar antes de decidir si ajusto el +/- EV en la siguiente foto?",
+      "a": "Espera entre 10 y 15 minutos en película i-Type o 600 a color, y de 5 a 10 minutos en blanco y negro, siempre boca abajo y entre 13 °C y 28 °C. Evaluar la foto en los primeros minutos induce a compensar de más en el siguiente disparo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-selector-fisico-ev-y-la-doble-optica",
+      "text": "Cómo funciona el selector físico +/- EV y la doble óptica"
+    },
+    {
+      "id": "ajuste-fino-por-bluetooth-mas-alla-de-medio-paso-ev",
+      "text": "Ajuste fino por Bluetooth: más allá de medio paso EV"
+    },
+    {
+      "id": "alimentacion-voltajes-y-codigos-led-que-afectan-a-la-exposicion",
+      "text": "Alimentación, voltajes y códigos LED que afectan a la exposición"
+    },
+    {
+      "id": "temperatura-ambiente-y-tiempos-de-revelado-al-evaluar-el-ev",
+      "text": "Temperatura ambiente y tiempos de revelado al evaluar el EV"
+    },
+    {
+      "id": "errores-comunes-al-regular-el-ev-y-como-evitarlos",
+      "text": "Errores comunes al regular el +/- EV y cómo evitarlos"
+    }
+  ],
+  "html": "<p>Dominar la <strong>compensacion exposicion polaroid onestep+</strong> marca la diferencia entre un cartucho lleno de copias lavadas o empastadas y ocho fotografías equilibradas desde el primer disparo. A diferencia de los sensores digitales, la emulsión química instantánea integral trabaja con un rango dinámico estrecho: un error de apenas un paso completo puede quemar un cielo despejado o hundir las sombras de un interior.</p> <p>La OneStep+ ofrece dos vías complementarias para corregir el fotómetro: un interruptor físico frontal de ±½ EV y el control por Bluetooth desde la aplicación oficial. Antes de ajustarlos, conviene repasar <a href=\"/trucos/como-lograr-una-buena-exposicion-con-tu-camara-instantanea/\">cómo lograr una buena exposición con tu cámara instantánea</a> para entender cómo interactúan la dirección de la luz y el flash.</p> <h2 id=\"como-funciona-el-selector-fisico-ev-y-la-doble-optica\">Cómo funciona el selector físico +/- EV y la doble óptica</h2> <p>En el lateral derecho del barril frontal (mirando la cámara de frente) se ubica el conmutador deslizante de tres posiciones: centro neutro (0 EV), posición superior o signo más (<strong>+½ EV</strong>, aclarar) y posición inferior o signo menos (<strong>-½ EV</strong>, oscurecer). Este mando desplaza la medición del fotómetro en medio paso de luz, recalculando la combinación entre velocidad de obturación (desde 1/125 s hasta exposiciones largas) y apertura efectiva (entre f/12 y f/64) para película de sensibilidad fija <strong>ISO 640</strong> y un área de imagen de 79 × 79 mm.</p> <p>Esta corrección se combina con el selector superior de doble lente. La OneStep+ alterna mecánicamente entre un objetivo estándar de <strong>103 mm</strong> (campo de visión de 41° vertical por 40° horizontal, enfocado de 0,9 m a infinito) y una lente de retrato de <strong>89 mm</strong> pensada para distancias cortas de 0,3 m a 0,9 m. Al fotografiar rostros entre 40 y 60 cm con la óptica de 89 mm y el flash activo, el destello tiende a quemar la piel; pasar a <strong>-½ EV</strong> conserva textura sin oscurecer el fondo.</p> <h3>Escenarios concretos para cada posición del selector</h3> <ul>\n<li><strong>Posición +½ EV (aclarar):</strong> Úsala en retratos a contraluz sin flash de relleno, paisajes nevados, arena clara o fachadas blancas que engañan al fotómetro y oscurecen al sujeto principal.</li>\n<li><strong>Posición neutra (0 EV):</strong> Ideal en días nublados luminosos o con luz solar lateral suave, manteniendo al sujeto entre 1,2 m y 2,5 m cuando disparas con flash.</li>\n<li><strong>Posición -½ EV (oscurecer):</strong> Recomendada en primeros planos con la lente de 89 mm bajo flash directo, atardeceres intensos o sujetos iluminados frente a fondos muy oscuros.</li>\n</ul> <h2 id=\"ajuste-fino-por-bluetooth-mas-alla-de-medio-paso-ev\">Ajuste fino por Bluetooth: más allá de medio paso EV</h2> <p>Frente a modelos más sencillos como los que comparamos en nuestra guía <a href=\"/camaras-polaroid/polaroid-go-gen-2-vs-polaroid-onestep-plus/\">Polaroid Go Gen 2 vs Polaroid OneStep+: comparativa de óptica, película y costo por foto</a>, la OneStep+ añade Bluetooth mediante el botón frontal <strong>+</strong>. Al vincularla con la app Polaroid y abrir el modo Manual, el fotómetro envía su lectura en directo mostrando una barra calibrada en 0 EV.</p> <p>Este modo rompe el límite de ±0,5 EV del interruptor físico: permite fijar la apertura (f/12, f/16, f/22, f/32 o f/64), elegir velocidades desde 1/125 s hasta 30 segundos o modo Bulb y regular la potencia del flash. Para aplicar +1 EV o -1,5 EV reales sobre trípode, deja primero el selector físico en 0 EV y ajusta los parámetros en pantalla sin sumar compensaciones dobles. Si buscas diales mecánicos con medición TTL directa, puedes consultar <a href=\"/camaras-polaroid/como-usar-polaroid-i-2/\">cómo usar la Polaroid I-2 por primera vez sin desperdiciar fotos</a>.</p> <h2 id=\"alimentacion-voltajes-y-codigos-led-que-afectan-a-la-exposicion\">Alimentación, voltajes y códigos LED que afectan a la exposición</h2> <p>La consistencia del obturador electrónico y el reciclado del condensador del flash dependen de la estabilidad eléctrica. La Polaroid OneStep+ integra una batería recargable de iones de litio de <strong>3,7 V y 1.100 mAh</strong> (carga por Micro-USB, hasta 60 días de autonomía). Esta tensión regulada evita las caídas típicas de las cámaras instantáneas alimentadas por pilas <strong>AA alcalinas de 1,5 V</strong> o recargables <strong>NiMH de 1,2 V</strong>, cuyo voltaje nominal inferior por celda puede ralentizar el destello si el circuito no compensa la diferencia.</p> <p>Gracias a esa fuente interna de 3,7 V, acepta cartuchos <strong>Polaroid i-Type</strong> (sin batería) y también película <strong>Polaroid 600</strong> (que incluye batería de <strong>6 V</strong> en la base), manteniendo idéntico ISO 640. Revisa siempre los LEDs antes de compensar:</p> <ul>\n<li><strong>LED trasero junto al Micro-USB:</strong> Verde fijo confirma carga completa y flash listo; naranja indica batería baja; rojo señala carga crítica o recarga en curso. Disparar en naranja o rojo produce destellos pobres que simulan subexposición.</li>\n<li><strong>Barra superior de 8 LEDs naranjas:</strong> Muestra las fotos restantes (cada punto equivale a dos tomas). Parpadea en zig-zag al expulsar el cartón inicial, alterna izquierda y derecha si la puerta está abierta y parpadea al unísono cuando el cartucho se agota.</li>\n<li><strong>LED azul del botón (+):</strong> Parpadea al buscar emparejamiento Bluetooth y queda fijo cuando la app controla la exposición.</li>\n</ul> <h2 id=\"temperatura-ambiente-y-tiempos-de-revelado-al-evaluar-el-ev\">Temperatura ambiente y tiempos de revelado al evaluar el EV</h2> <p>Nunca cambies el +/- EV tras mirar una copia recién expulsada. La química Polaroid trabaja de forma óptima entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C los reactivos se frenan, reduciendo el contraste y virando hacia tonos cian o verdosos; protege la foto bajo el abrigo junto al cuerpo en lugar de forzar +½ EV.</p> <p>Por encima de 28 °C el revelado se acelera, aclarando altas luces con matices cálidos o magentas. Con más de 30 °C en verano, ajustar <strong>-½ EV</strong> ayuda a retener detalle mientras enfrías la copia en sombra. Respeta la lengüeta negra protectora los primeros segundos y espera boca abajo <strong>10 a 15 minutos</strong> en color (o <strong>5 a 10 minutos</strong> en blanco y negro) antes de repetir una toma.</p> <h2 id=\"errores-comunes-al-regular-el-ev-y-como-evitarlos\">Errores comunes al regular el +/- EV y cómo evitarlos</h2> <h3>Fallos frecuentes que arruinan cartuchos completos</h3> <ul>\n<li><strong>Olvidar la palanca desplazada:</strong> Dejar el selector en +½ EV o -½ EV tras una escena puntual desvía las siete fotos restantes del paquete.</li>\n<li><strong>Subir a +½ EV de noche fuera de alcance:</strong> Más allá de 2,5 metros el flash no ilumina al sujeto; usa trípode y modo Manual Bluetooth.</li>\n<li><strong>Disparar con la lente de 89 mm a más de 0,9 m:</strong> El desenfoque óptico se confunde a menudo con pérdida de contraste por exposición incorrecta.</li>\n<li><strong>Evaluar la densidad antes de tiempo:</strong> Corregir la siguiente foto al minuto dos suele provocar sobrecompensaciones hacia -½ EV.</li>\n</ul> <blockquote>Regla práctica de campo: devuelve el selector frontal al centro justo después de expulsar cada copia y anota en el marco blanco trasero si usaste +½ EV o -½ EV para crear tu propia tabla de referencia.</blockquote>",
+  "words": 1514,
+  "image": null
+}

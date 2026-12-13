@@ -1,0 +1,133 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-canon-selphy-qx20/",
+  "slug": "como-conectar-movil-canon-selphy-qx20",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "datePublished": "2027-01-14",
+  "dateModified": "2027-01-14",
+  "title": "Cómo Conectar la Canon SELPHY QX20 a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Canon SELPHY QX20 a iPhone y Android: Guía WiFi",
+  "metaDescription": "Aprende a conectar la Canon SELPHY QX20 a iPhone y Android paso a paso. Descubre por qué usa WiFi Direct en vez de Bluetooth, códigos LED y soluciones.",
+  "primaryKeyword": "conectar canon selphy qx20 iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Canon SELPHY QX20 no utiliza Bluetooth, sino conexión Wi-Fi Direct (2,4 GHz). Para emparejarla con iPhone o Android, descarga SELPHY Photo Layout (v4.0 o superior), enciende la impresora, abre la tapa del cartucho para escanear el código QR desde la aplicación y confirma la unión a la red temporal del dispositivo.",
+  "keyPoints": [
+    "La Canon SELPHY QX20 no utiliza Bluetooth: se enlaza exclusivamente por Wi-Fi Direct (2,4 GHz) creando su propia red local para hasta 6 dispositivos.",
+    "Requiere la aplicación SELPHY Photo Layout en versión 4.0.0 o superior y escaneo del código QR oculto dentro de la tapa del cartucho de tinta.",
+    "Imprime por sublimación térmica a 287 × 287 ppp en ~40 segundos sobre papel adhesivo XS-20L (72 × 85 mm) y XC-20L (54 × 85 mm).",
+    "En iOS debes activar 'Red Local' y pausar VPN; en Android hay que aceptar 'Mantener conexión' ante redes sin internet y desactivar el cambio automático a datos.",
+    "Si cambiaste la clave Wi-Fi y el QR falla, mantén pulsado el botón de encendido hasta que el LED STATUS se apague y vuelva a parpadear para restaurar el equipo."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Indicador",
+      "Especificación o Estado",
+      "Comportamiento técnico",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Protocolo de enlace",
+        "Wi-Fi Direct IEEE 802.11b/g (2,4 GHz)",
+        "Crea un SSID propio sin router para hasta 6 móviles; no usa Bluetooth",
+        "Conectar desde SELPHY Photo Layout v4.0+ mediante QR"
+      ],
+      [
+        "Soportes compatibles",
+        "XS-20L (72,0 × 85,0 mm) / XC-20L (54,0 × 85,0 mm)",
+        "Sublimación térmica a 287 × 287 ppp en ~40 segundos por copia",
+        "Comprobar el código QR interior al cargar el cartucho"
+      ],
+      [
+        "Alimentación y carga",
+        "Batería litio interna vía USB-C (5 V / 1,5 A)",
+        "Carga en ~80 min (~20 copias); sustituye pilas AA de 1,5 V / NiMH 1,2 V",
+        "Usar cargador estable de 1,5 A; evitar puertos de baja corriente"
+      ],
+      [
+        "LED STATUS blanco",
+        "Fijo / Parpadeo lento, medio o rápido",
+        "Lento: arranque; fijo: lista; medio: imprimiendo; rápido: retirar copia",
+        "Esperar a luz fija antes de lanzar trabajos o retirar la foto"
+      ],
+      [
+        "LED STATUS rojo + CHARGE verde",
+        "Parpadeo lento simultáneo",
+        "Pausa automática por temperatura fuera de rango (15–35 °C / 5–40 °C)",
+        "Reposar la impresora en ambiente templado antes de imprimir"
+      ],
+      [
+        "Error de QR / Red local",
+        "No enlaza tras cambiar clave o en iOS/Android",
+        "iOS exige Red Local; Android corta si detecta Wi-Fi sin internet",
+        "Activar Red Local, mantener Wi-Fi sin internet o resetear por botón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Impresora protagonista (Wi-Fi Direct)"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa portátil ZINK con Bluetooth"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora instantánea Bluetooth"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Canon SELPHY QX20 se puede conectar por Bluetooth al iPhone o Android?",
+      "a": "No. La Canon SELPHY QX20 no incluye chip Bluetooth; se conecta exclusivamente mediante Wi-Fi Direct en la banda de 2,4 GHz creando su propia red local. Esto permite transferir fotografías a 287 × 287 ppp sin pérdida agresiva de calidad desde la app SELPHY Photo Layout (v4.0 o superior)."
+    },
+    {
+      "q": "¿Dónde está el código QR para conectar la Canon SELPHY QX20 al móvil?",
+      "a": "El código QR, junto con el nombre de red (SSID) y la contraseña de fábrica, se encuentra impreso en una etiqueta adhesiva en la cara interior de la tapa del compartimento del cartucho de tinta. Solo tienes que abrir esa compuerta lateral para escanearlo desde la aplicación."
+    },
+    {
+      "q": "¿Por qué mi móvil se desconecta de la SELPHY QX20 al instante de emparejarse?",
+      "a": "Como la red Wi-Fi Direct de la impresora no tiene acceso a internet, iOS y Android suelen saltar automáticamente a los datos móviles o al router doméstico. En Android debes pulsar 'Mantener conexión' y desactivar el cambio inteligente de red; en iPhone conviene activar 'Red Local' y desactivar temporalmente VPN o la reconexión automática a tu Wi-Fi habitual."
+    },
+    {
+      "q": "¿Qué hago si cambié la contraseña Wi-Fi de la QX20 y ya no funciona el código QR?",
+      "a": "El código QR solo contiene la clave original de fábrica. Para recuperarla, enciende la impresora, mantén pulsado el botón de encendido durante al menos 1 segundo hasta que la luz STATUS se apague y sigue presionando hasta que vuelva a parpadear. Al soltarlo, la configuración Wi-Fi quedará restablecida."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-canon-selphy-qx20-usa-wi-fi-direct-y-no-bluetooth",
+      "text": "¿Por qué la Canon SELPHY QX20 usa Wi-Fi Direct y no Bluetooth?"
+    },
+    {
+      "id": "requisitos-previos-aplicacion-soportes-y-condiciones-termicas",
+      "text": "Requisitos previos: aplicación, soportes y condiciones térmicas"
+    },
+    {
+      "id": "como-conectar-la-canon-selphy-qx20-a-iphone-ios-paso-a-paso",
+      "text": "Cómo conectar la Canon SELPHY QX20 a iPhone (iOS) paso a paso"
+    },
+    {
+      "id": "como-conectar-la-canon-selphy-qx20-a-android-paso-a-paso",
+      "text": "Cómo conectar la Canon SELPHY QX20 a Android paso a paso"
+    },
+    {
+      "id": "codigos-led-status-y-charge-y-errores-comunes-de-conexion",
+      "text": "Códigos LED (STATUS y CHARGE) y errores comunes de conexión"
+    },
+    {
+      "id": "como-restablecer-la-contrasena-wi-fi-y-evitar-desconexiones",
+      "text": "Cómo restablecer la contraseña Wi-Fi y evitar desconexiones"
+    }
+  ],
+  "html": "<h2 id=\"por-que-la-canon-selphy-qx20-usa-wi-fi-direct-y-no-bluetooth\">¿Por qué la Canon SELPHY QX20 usa Wi-Fi Direct y no Bluetooth?</h2>\n<p>Uno de los tropiezos más habituales al intentar <strong>conectar la Canon SELPHY QX20 a iPhone y Android</strong> ocurre en el menú Bluetooth del móvil: la impresora no aparece porque <strong>carece de Bluetooth</strong>. Canon diseñó este chasis de <strong>102,2 × 32,9 × 145,8 mm</strong> y <strong>455 g</strong> para operar exclusivamente mediante <strong>Wi-Fi Direct (IEEE 802.11b/g en 2,4 GHz)</strong>, generando su propio punto de acceso sin router.</p>\n<p>Esta arquitectura responde al peso de los archivos para sublimación térmica. Frente a los equipos ZINK o químicos analizados en <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-polaroid-hi-print-gen-2/\">Instax Mini Link 3 vs Polaroid Hi-Print Gen 2: Comparativa de Calidad de Color y Costo por Copia</a>, la QX20 imprime a <strong>287 × 287 ppp</strong> con <strong>256 tonos por color (16,8 millones de colores)</strong> en <strong>40 segundos</strong>. Su red enlaza hasta <strong>6 dispositivos</strong>, y su batería interna —cargada por <strong>USB-C (5 V / 1,5 A) en 80 minutos</strong> para unas <strong>20 copias</strong>— reemplaza las pilas <strong>AA alcalinas de 1,5 V o NiMH de 1,2 V</strong> para sostener la demanda del cabezal térmico.</p> <h2 id=\"requisitos-previos-aplicacion-soportes-y-condiciones-termicas\">Requisitos previos: aplicación, soportes y condiciones térmicas</h2>\n<p>Antes de emparejar el teléfono, verifica cuatro parámetros técnicos que garantizan una transferencia estable:</p>\n<ul>\n<li><strong>Aplicación actualizada:</strong> instala <strong>SELPHY Photo Layout (v4.0.0 o superior)</strong> en iOS o Android; versiones previas no gestionan el perfil de la QX20.</li>\n<li><strong>Papel compatible:</strong> utiliza kits adhesivos <strong>XS-20L cuadrado (72,0 × 85,0 mm)</strong> o <strong>XC-20L / XC-60L tarjeta (54,0 × 85,0 mm)</strong>. A diferencia de los consumibles químicos de la <a href=\"/curiosidades/como-se-llama-el-papel-para-camara-instantanea/\">Guía Completa: ¿Cómo se llama el papel para cámara instantánea?</a> —que revelan entre 90 segundos y 15 minutos—, aquí la copia sale seca y laminada.</li>\n<li><strong>Temperatura ambiente:</strong> imprime entre <strong>15 °C y 35 °C</strong> (límite operativo de <strong>5 °C a 40 °C</strong>) para evitar bloqueos térmicos.</li>\n<li><strong>Exposición e ISO:</strong> evita enviar capturas nocturnas forzadas a <strong>ISO 1600 o 3200</strong> con ruido elevado, ya que la definición térmica acentúa el grano digital.</li>\n</ul> <h2 id=\"como-conectar-la-canon-selphy-qx20-a-iphone-ios-paso-a-paso\">Cómo conectar la Canon SELPHY QX20 a iPhone (iOS) paso a paso</h2>\n<h3>Emparejamiento directo mediante código QR</h3>\n<p>El método más rápido en iOS lee la etiqueta interna del equipo para automatizar el enlace Wi-Fi Direct sin teclear claves:</p>\n<ul>\n<li>Enciende la impresora hasta que el LED <strong>STATUS quede iluminado en blanco fijo</strong>.</li>\n<li>Abre la <strong>tapa lateral del cartucho de tinta</strong> para localizar en su interior el <strong>código QR</strong>, el SSID y la contraseña de fábrica.</li>\n<li>Ejecuta <strong>SELPHY Photo Layout</strong>, concede permiso a tus fotos y pulsa registrar impresora seleccionando <strong>SELPHY QX20</strong>.</li>\n<li>Escanea el código QR desde la cámara integrada de la app y acepta el aviso de iOS: <em>«¿Deseas unirte a la red Wi-Fi?»</em>.</li>\n</ul>\n<h3>Permisos de iOS que bloquean la transferencia</h3>\n<p>Si el emparejamiento falla tras escanear el QR, abre <strong>Ajustes &gt; SELPHY Photo Layout</strong> y activa <strong>Red Local</strong>; sin este permiso, iOS impide comunicarse con la subred de 2,4 GHz. Desactiva también cualquier <strong>VPN o la Retransmisión Privada de iCloud</strong> durante la impresión, y desmarca la reconexión automática a tu Wi-Fi doméstico si el iPhone abandona el punto de acceso de la QX20 por no tener internet.</p> <h2 id=\"como-conectar-la-canon-selphy-qx20-a-android-paso-a-paso\">Cómo conectar la Canon SELPHY QX20 a Android paso a paso</h2>\n<h3>Vinculación por QR y redes sin acceso a internet</h3>\n<p>En Android (Samsung, Xiaomi, Pixel y similares), el sistema requiere permisos específicos para descubrir redes locales en 2,4 GHz:</p>\n<ul>\n<li>Al abrir <strong>SELPHY Photo Layout (v4.0+)</strong>, concede acceso a <strong>Cámara</strong> y <strong>Ubicación / Dispositivos cercanos</strong> para detectar el SSID de la impresora.</li>\n<li>Con la QX20 lista en blanco fijo, abre la tapa del cartucho y escanea el <strong>código QR</strong> desde la aplicación.</li>\n<li>Cuando Android avise de que la red Wi-Fi no tiene internet, pulsa <strong>Mantener conexión</strong>; si ignoras el mensaje, el teléfono volverá a datos 4G/5G y cortará la cola de impresión.</li>\n</ul>\n<h3>Conexión manual y ajuste de datos adaptativos</h3>\n<p>Si la luz ambiental impide leer el QR o cambiaste la clave previa, entra en <strong>Ajustes &gt; Wi-Fi</strong>, selecciona manualmente el SSID de la etiqueta e introduce la contraseña. En capas como One UI o HyperOS, desactiva temporalmente <strong>Cambio inteligente a datos móviles</strong> o <strong>Asistente Wi-Fi</strong> para evitar microcortes mientras la impresora procesa archivos pesados.</p> <h2 id=\"codigos-led-status-y-charge-y-errores-comunes-de-conexion\">Códigos LED (STATUS y CHARGE) y errores comunes de conexión</h2>\n<p>Los testigos frontales permiten diagnosticar si un fallo proviene de la red Wi-Fi, de la batería o de la temperatura:</p>\n<ul>\n<li><strong>STATUS blanco:</strong> parpadeo lento indica inicio; fijo señala lista para imprimir; parpadeo medio marca envío o las cuatro pasadas térmicas (amarillo, magenta, cian y laminado); parpadeo rápido pide retirar la copia.</li>\n<li><strong>CHARGE verde (equipo apagado cargando):</strong> un parpadeo equivale a carga baja; dos a nivel medio; tres a nivel alto; luz fija indica 100 %.</li>\n<li><strong>STATUS rojo lento + CHARGE verde lento:</strong> pausa térmica por operar fuera de <strong>15–35 °C</strong>; espera a que el cabezal recupere temperatura.</li>\n<li><strong>STATUS rojo rápido o verde parpadeante:</strong> exige reiniciar el equipo o cargar la batería. Para prevenir marcas físicas o suciedad en rodillos de arrastre de equipos portátiles, consulta <a href=\"/impresoras-portatiles/solucion-rayas-y-atascos-instax-mini-link-2/\">Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Instax Mini Link 2</a>.</li>\n</ul>\n<blockquote><strong>Nota técnica:</strong> el código QR solo enlaza con la contraseña original de fábrica. Si la modificaste en la app y la olvidaste, el escaneo fallará hasta restablecer la impresora.</blockquote> <h2 id=\"como-restablecer-la-contrasena-wi-fi-y-evitar-desconexiones\">Cómo restablecer la contraseña Wi-Fi y evitar desconexiones</h2>\n<p>La Canon SELPHY QX20 no dispone de orificio físico de reinicio. Si olvidaste la contraseña personalizada, llenaste los seis cupos de memoria o sufres desconexiones repetidas, restablece los parámetros de fábrica desde el botón de encendido:</p>\n<ul>\n<li>Enciende la impresora con normalidad.</li>\n<li>Mantén pulsado el <strong>botón de encendido al menos 1 segundo</strong> hasta que el LED <strong>STATUS</strong> se apague.</li>\n<li><strong>Sigue presionando sin soltar</strong> hasta que <strong>STATUS</strong> empiece a parpadear de nuevo; suelta entonces para restaurar el SSID y la clave originales.</li>\n</ul>\n<p>Tras reconectar mediante el código QR, verifica dentro de SELPHY Photo Layout si existe alguna actualización de firmware pendiente para optimizar la estabilidad del enlace.</p>",
+  "words": 1504,
+  "image": null
+}

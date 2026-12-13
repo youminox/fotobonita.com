@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/bateria-autonomia-impresiones-canon-selphy-qx10/",
+  "slug": "bateria-autonomia-impresiones-canon-selphy-qx10",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "datePublished": "2027-02-12",
+  "dateModified": "2027-02-12",
+  "title": "Cuántas Fotos Imprime por Carga la Canon SELPHY QX10 y Cómo Cuidar la Batería",
+  "seoTitle": "Batería Canon SELPHY QX10: Fotos por Carga y Cuidados",
+  "metaDescription": "Descubre cuántas fotos imprime por carga la Canon SELPHY QX10, qué significan sus luces LED y cómo cuidar su batería de litio para alargar su vida útil.",
+  "primaryKeyword": "bateria cuantas fotos imprime canon selphy qx10",
+  "requiresImage": false,
+  "quickAnswer": "La Canon SELPHY QX10 imprime unas 20 fotografías por carga completa a temperatura ambiente (20-25 °C) con papel XS-20L de 72 × 85 mm. Su batería interna de polímero de litio (7,4 V y 850 mAh) tarda unos 120 minutos en cargarse por Micro-USB usando un adaptador de 5 V y mínimo 1 A, rindiendo un cartucho completo por ciclo.",
+  "keyPoints": [
+    "Autonomía oficial de 20 fotos por carga (16 a 20 en uso real), equivalente a un paquete completo XS-20L de 72 × 85 mm (área 68 × 68 mm).",
+    "Batería interna Li-Po no extraíble de 7,4 V y 850 mAh (6,29 Wh) optimizada para calentar el cabezal térmico de 287 × 287 ppp durante ~43 segundos por hoja.",
+    "Recarga en unos 120 minutos mediante puerto Micro-USB con adaptadores DC 5,0 V y mínimo 1 A (hasta 4 horas tras descarga profunda).",
+    "Ventana térmica segura entre 5 °C y 40 °C; el parpadeo alterno rojo y verde de STATUS y CHARGE indica pausa automática por temperatura.",
+    "Almacenamiento óptimo al 40-60 % de carga cada 3-4 meses, evitando guardar la celda al 0 % o al 100 % durante semanas."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador / Condición",
+      "Estado de los LEDs (STATUS / CHARGE)",
+      "Causa técnica",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Carga normal en curso",
+        "CHARGE parpadea lento en verde",
+        "Entrada DC 5,0 V / ≥ 1 A activa (Micro-USB)",
+        "Esperar aprox. 120 min hasta luz fija"
+      ],
+      [
+        "Carga completada (100 %)",
+        "CHARGE verde fijo (luego se apaga)",
+        "Pack Li-Po 7,4 V / 850 mAh al máximo",
+        "Desconectar cable; lista para ~20 fotos"
+      ],
+      [
+        "Batería baja antes de imprimir",
+        "STATUS parpadea en verde",
+        "Tensión insuficiente para 4 pasadas térmicas",
+        "Recargar antes de lanzar otra copia XS-20L"
+      ],
+      [
+        "Fuera de rango térmico",
+        "STATUS rojo lento + CHARGE verde lento",
+        "Temperatura fuera de 5 °C a 40 °C",
+        "Apagar, desconectar y enfriar en sombra"
+      ],
+      [
+        "Error interno de batería",
+        "CHARGE parpadea rápido en verde",
+        "Fallo en celda P0930-LF o descarga profunda",
+        "Reposar 15 min y probar carga de hasta 4 h"
+      ],
+      [
+        "Error general de impresora",
+        "STATUS parpadea rápido en rojo",
+        "Bloqueo mecánico o fallo de comunicación",
+        "Reiniciar y revisar app SELPHY Photo Layout"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Sucesora con carga rápida USB-C"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa doméstica con corriente AC"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora portátil de mayor autonomía"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo imprimir con la Canon SELPHY QX10 enchufada a un power bank si la batería está agotada?",
+      "a": "No de forma instantánea si la celda está al 0 %. La Canon SELPHY QX10 alimenta el cabezal térmico directamente desde su batería Li-Po de 7,4 V; necesita recuperar un nivel mínimo de carga antes de iniciar las pasadas de sublimación, aunque sí puedes mantenerla enchufada a 5 V / 1 A o 2 A mientras imprimes con algo de carga previa."
+    },
+    {
+      "q": "¿Es necesario dejar descansar la QX10 entre impresiones para proteger la batería?",
+      "a": "Para un paquete completo de 20 fotos XS-20L no es obligatorio, pero en días calurosos (por encima de 28-30 °C) conviene hacer pausas de 2 o 3 minutos cada 6 u 8 copias. Así evitas que el calor del cabezal supere los 40 °C internos y dispare el corte térmico que detiene la impresión y la carga."
+    },
+    {
+      "q": "¿Por qué mi Canon SELPHY QX10 tarda más de dos horas en cargarse por completo?",
+      "a": "Un cable Micro-USB estándar con cargador certificado de 5,0 V y al menos 1.000 mA (1 A) tarda unos 120 minutos. Si conectas la impresora a un puerto USB de ordenador limitado a 500 mA o la batería sufrió una descarga profunda tras meses guardada, el ciclo completo puede alargarse hasta las 4 horas."
+    },
+    {
+      "q": "¿Se puede cambiar la batería interna de la Canon SELPHY QX10 cuando se degrada?",
+      "a": "La batería interna de polímero de litio (referencia P0930-LF de 7,4 V y 850 mAh) está sellada dentro del chasis y Canon no contempla el reemplazo por el usuario. Tras cientos de ciclos, si la autonomía cae por debajo de 6-8 copias, es necesario acudir a un servicio técnico autorizado para sustituir la celda."
+    }
+  ],
+  "toc": [
+    {
+      "id": "autonomia-real-de-la-canon-selphy-qx10-cuantas-fotos-imprime-por",
+      "text": "Autonomía real de la Canon SELPHY QX10: cuántas fotos imprime por carga"
+    },
+    {
+      "id": "especificaciones-electricas-por-que-no-usa-pilas-aa-y-tiempos-de",
+      "text": "Especificaciones eléctricas: por qué no usa pilas AA y tiempos de carga"
+    },
+    {
+      "id": "codigos-led-de-bateria-carga-y-temperatura-en-la-selphy-qx10",
+      "text": "Códigos LED de batería, carga y temperatura en la SELPHY QX10"
+    },
+    {
+      "id": "como-cuidar-la-bateria-paso-a-paso-para-alargar-su-vida-util",
+      "text": "Cómo cuidar la batería paso a paso para alargar su vida útil"
+    },
+    {
+      "id": "errores-comunes-y-cuando-conviene-cambiar-a-qx20-o-cp1500",
+      "text": "Errores comunes y cuándo conviene cambiar a QX20 o CP1500"
+    }
+  ],
+  "html": "<h2 id=\"autonomia-real-de-la-canon-selphy-qx10-cuantas-fotos-imprime-por\">Autonomía real de la Canon SELPHY QX10: cuántas fotos imprime por carga</h2>\n<p>A temperatura ambiente (entre 20 °C y 25 °C) y con la batería al 100 %, la <strong>Canon SELPHY QX10 imprime aproximadamente 20 fotografías por carga</strong>. Esa cifra equivale exactamente a un paquete de consumible Canon XS-20L, compuesto por un cartucho de cinta térmica y 20 hojas adhesivas de <strong>72 × 85 mm</strong> con un área imprimible cuadrada de <strong>68 × 68 mm</strong>.</p>\n<p>En uso real fuera de laboratorio, el rendimiento habitual se sitúa entre <strong>16 y 20 copias por ciclo</strong>. La diferencia frente a modelos de exposición óptica o papel térmico ZINK —como analizamos en <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-hp-sprocket-select/\">Instax Mini Link 3 vs HP Sprocket Select: Comparativa de Calidad de Color y Costo por Copia</a>, donde las impresoras Instax superan las 90 copias— radica en la sublimación térmica de tinta.</p>\n<p>Mientras un sistema Instax solo proyecta luz LED sobre película fotosensible, la QX10 calienta su cabezal de <strong>287 × 287 ppp</strong> en cuatro pasadas consecutivas por hoja: amarillo, cian, magenta y una capa protectora transparente. Cada copia tarda unos <strong>43 segundos</strong> en completarse, exigiendo picos de corriente sostenidos que consumen alrededor del 5 % de capacidad por foto.</p> <h2 id=\"especificaciones-electricas-por-que-no-usa-pilas-aa-y-tiempos-de\">Especificaciones eléctricas: por qué no usa pilas AA y tiempos de carga</h2>\n<p>La QX10 monta una <strong>batería interna no extraíble de polímero de litio (Li-Po)</strong> de <strong>7,4 V y 850 mAh (6,29 Wh)</strong>, con unas dimensiones de <strong>56,0 × 54,2 × 6,4 mm</strong> dentro de un chasis de <strong>102,2 × 143,3 × 31,0 mm</strong> y <strong>445 g</strong>. Al combinar dos celdas en serie, entrega un voltaje nominal imposible de igualar con pilas cilíndricas domésticas.</p>\n<p>En cámaras analógicas instantáneas —como detallamos en <a href=\"/peliculas-y-papel/que-pelicula-usa-instax-mini-12/\">Descubre el Papel Adecuado para la Instax Mini 12 y Potencia Tus Fotografías</a>— bastan dos pilas AA porque el revelado químico (entre 90 segundos y varios minutos) no gasta energía eléctrica; allí solo importa elegir entre alcalinas de <strong>1,5 V</strong> o recargables NiMH de <strong>1,2 V</strong> para alimentar el flash y el rodillo. En la SELPHY QX10, la resistencia térmica del cabezal requiere la estabilidad de descarga de una Li-Po de 7,4 V.</p>\n<p>La recarga se realiza por el puerto <strong>Micro-USB</strong> lateral con un adaptador de <strong>DC 5,0 V y al menos 1.000 mA (1 A)</strong>. Una carga completa demora unos <strong>120 minutos (2 horas)</strong> a temperatura ambiente, aunque tras meses sin uso o una descarga profunda puede extenderse hasta <strong>4 horas</strong> mientras el circuito recupera la tensión mínima de seguridad.</p> <h2 id=\"codigos-led-de-bateria-carga-y-temperatura-en-la-selphy-qx10\">Códigos LED de batería, carga y temperatura en la SELPHY QX10</h2>\n<p>Al prescindir de pantalla, la QX10 indica el estado eléctrico mediante dos LEDs frontales: <strong>STATUS</strong> y <strong>CHARGE</strong>. Conocer cada patrón evita errores de diagnóstico:</p>\n<ul>\n<li><strong>CHARGE parpadeando lento en verde:</strong> carga activa en curso (apagada o en espera).</li>\n<li><strong>CHARGE fijo en verde:</strong> carga completa al 100 %; se apaga automáticamente tras unos minutos en reposo.</li>\n<li><strong>STATUS fijo en verde:</strong> impresora encendida y lista para recibir archivos vía Wi-Fi Direct.</li>\n<li><strong>STATUS parpadeando en verde:</strong> batería baja. Conéctala antes de imprimir para evitar que el cabezal se detenga a mitad de una pasada de color.</li>\n<li><strong>STATUS parpadeando lento en rojo y CHARGE lento en verde:</strong> protección térmica activada por salir del rango de <strong>5 °C a 40 °C</strong>; la carga se pausa hasta que el equipo se enfríe.</li>\n<li><strong>CHARGE parpadeando rápido en verde:</strong> error interno en la celda de batería.</li>\n<li><strong>STATUS parpadeando rápido en rojo:</strong> fallo general de sistema; reinicia la impresora y revisa el aviso en la app <strong>SELPHY Photo Layout</strong>.</li>\n</ul> <h2 id=\"como-cuidar-la-bateria-paso-a-paso-para-alargar-su-vida-util\">Cómo cuidar la batería paso a paso para alargar su vida útil</h2>\n<h3>1. Trabaja entre 5 °C y 40 °C y deja enfriar el cabezal</h3>\n<p>Canon especifica un entorno operativo de <strong>5 °C a 40 °C</strong> y humedad del <strong>20 % al 80 %</strong>. Si imprimes un cartucho entero de 20 fotos seguidas en verano, el calor del cabezal eleva la temperatura interna y puede disparar el corte térmico. Haz pausas de dos o tres minutos cada 6 u 8 copias y mantén limpio el paso de papel para evitar esfuerzos del motor; las pautas de mantenimiento de <a href=\"/impresoras-portatiles/solucion-rayas-y-atascos-instax-square-link/\">Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Instax Square Link</a> sirven como referencia útil para prevenir atascos por polvo.</p> <h3>2. Usa cargadores de 5 V / 1 A a 2 A y cables cortos</h3>\n<p>Evita cargar la QX10 desde puertos USB 2.0 de ordenador limitados a <strong>500 mA</strong>, ya que duplican el tiempo de espera y provocan caídas de tensión si imprimes mientras carga. Emplea un cargador de pared certificado de <strong>5,0 V (1 A o 2 A)</strong>. Recuerda que la QX10 no negocia carga rápida USB-PD de 9 V o 12 V: siempre admite 5 V estándar por Micro-USB.</p> <h3>3. Almacena la impresora entre el 40 % y el 60 % de carga</h3>\n<p>Guardar una batería Li-Po durante meses al 100 % (8,4 V en este pack) o al 0 % acelera la pérdida de capacidad. Si no vas a imprimir en varias semanas, déjala cerca del <strong>50 %</strong> (unas 10 fotos restantes tras una carga completa), guárdala en un lugar seco entre <strong>15 °C y 25 °C</strong> y recárgala cada tres o cuatro meses.</p> <blockquote><strong>Consejo práctico:</strong> edita las fotos y elige los marcos en la app antes de encender la impresora. Mantener el Wi-Fi Direct activo durante 15 minutos mientras decides el encuadre consume energía equivalente a dos impresiones.</blockquote> <h2 id=\"errores-comunes-y-cuando-conviene-cambiar-a-qx20-o-cp1500\">Errores comunes y cuándo conviene cambiar a QX20 o CP1500</h2>\n<p>Un fallo frecuente es enchufar la impresora completamente agotada (0 %) esperando imprimir al instante por corriente directa. La QX10 no realiza bypass directo al cabezal: necesita recuperar un umbral mínimo de batería antes de arrancar la sublimación. Asimismo, dejarla dentro del coche al sol por encima de 40 °C puede hinchar la celda de 6,4 mm y reducir la autonomía a la mitad en pocos meses.</p>\n<p>Si necesitas recargas más rápidas en movilidad, la <strong>Canon SELPHY QX20</strong> mantiene las ~20 copias por carga pero sustituye el Micro-USB por <strong>USB-C de 5,0 V y 1,5 A</strong>, bajando el tiempo de carga a unos <strong>80 minutos</strong>. Para tiradas domésticas continuas conectada a la pared, una <strong>Canon SELPHY CP1500</strong> con alimentación AC directa es la opción más eficiente.</p>",
+  "words": 1535,
+  "image": null
+}
