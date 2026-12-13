@@ -1,0 +1,132 @@
+{
+  "path": "/camaras-polaroid/solucion-fallos-comunes-polaroid-sx-70/",
+  "slug": "solucion-fallos-comunes-polaroid-sx-70",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "datePublished": "2027-03-23",
+  "dateModified": "2027-03-23",
+  "title": "Fallos Frecuentes de la Polaroid SX-70: Diagnóstico Rápido y Arreglo",
+  "seoTitle": "Problemas y soluciones Polaroid SX-70: guía técnica",
+  "metaDescription": "Diagnóstico y arreglo de fallos en Polaroid SX-70: motor bloqueado, voltaje 6V, obturador pegado, película ISO 160 vs 600, rodillos y temperatura.",
+  "primaryKeyword": "problemas soluciones polaroid sx-70",
+  "requiresImage": false,
+  "quickAnswer": "La mayoría de los fallos en una Polaroid SX-70 se deben a baterías de cartucho por debajo de 5,5 V, acopladores del motor agrietados, rodillos con reactivo seco o película Polaroid 600 (ISO 640) usada sin filtro ND. Mide el cartucho a 6,0 V, limpia los rodillos y protege cada copia de 13 °C a 28 °C durante 15 minutos.",
+  "keyPoints": [
+    "La Polaroid SX-70 requiere 6,0 V nominales (mínimo 5,3-5,5 V bajo carga) desde la batería integrada en el cartucho; 4 pilas NiMH de 1,2 V (4,8 V) causan bloqueos.",
+    "Un motor que zumba en vacío sin expulsar la copia suele indicar el acoplador plástico del eje roto, cuya solución estable es sustituirlo por latón.",
+    "Disparar película Polaroid 600 (ISO 640) en una SX-70 calibrada para ISO 160 sobreexpone +2 EV salvo que uses un filtro ND 0,6 (4x) o adaptes la placa ECM.",
+    "Los rodillos de acero inoxidable sucios dejan marcas cada 38-40 mm, mientras que revelar por debajo de 13 °C o fuera de la ventana de 10-15 minutos en oscuridad altera el color."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma observado",
+      "Causa técnica probable",
+      "Comprobación rápida",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Cámara muerta sin ruido al disparar",
+        "Cartucho bajo 5,2 V o contactos oxidados",
+        "Medir 6,0 V en los contactos del paquete",
+        "Cargar paquete nuevo o limpiar lengüetas con alcohol 99 %"
+      ],
+      [
+        "Motor zumba continuo sin expulsar foto",
+        "Acoplador plástico del motor partido",
+        "Escuchar giro en vacío sin avance del brazo",
+        "Sustituir por acoplador mecanizado en latón"
+      ],
+      [
+        "Visor negro y espejo bloqueado arriba",
+        "Caída bajo carga (4,8 V NiMH) o ciclo interrumpido",
+        "No forzar el plegado (175 x 100 x 25 mm)",
+        "Insertar cartucho de 6,0 V reales para completar el ciclo"
+      ],
+      [
+        "Fotos completamente blancas en exterior",
+        "Película 600 (ISO 640) sin ND o fotocélula sucia",
+        "Confirmar cartucho ISO 160 y rueda L/D centrada",
+        "Añadir filtro ND 0,6 (4x) o limpiar/calibrar fotocélula"
+      ],
+      [
+        "Manchas o puntos repetidos cada 38-40 mm",
+        "Reactivo seco en los rodillos de acero inoxidable",
+        "Abrir puerta frontal y revisar restos blancos",
+        "Limpiar rodillos con microfibra y agua destilada"
+      ],
+      [
+        "Tonos verdosos y bajo contraste al revelar",
+        "Revelado por debajo de 13 °C o tiempo insuficiente",
+        "Verificar temperatura ambiente y espera de 10-15 min",
+        "Proteger en oscuridad junto al cuerpo a 20-25 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película 600 compatible con filtro ND"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Alternativa moderna con enfoque LiDAR y control manual"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Polaroid actual con controles creativos y batería USB-C"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar película Polaroid 600 en una SX-70 sin modificarla?",
+      "a": "Sí, siempre que compenses los 2 pasos de diferencia (+2 EV) entre la película SX-70 nativa (ISO 160) y la Polaroid 600 (ISO 640). Puedes colocar un filtro ND 0,6 (4x) sobre el cartucho o el objetivo de 116 mm, o encargar la modificación del condensador en la placa electrónica."
+    },
+    {
+      "q": "¿Por qué falla la SX-70 al probarla con un adaptador de pilas recargables NiMH?",
+      "a": "Porque cuatro pilas NiMH recargables de 1,2 V suman solo 4,8 V, frente a los 6,0 V nominales de la batería Polapulse original o de cuatro alcalinas AA de 1,5 V. Por debajo de 5,3 V bajo carga, el motor pierde par y el espejo queda bloqueado a mitad de ciclo."
+    },
+    {
+      "q": "¿Qué hago si el visor de mi Polaroid SX-70 se queda negro con el espejo arriba?",
+      "a": "No la fuerces para plegar el cuerpo, ya que doblarás las bielas internas. Inserta un cartucho nuevo con al menos 6,0 V en sus bornes para que los interruptores S3/S5/S9 completen la secuencia y devuelvan el espejo a su posición de reposo."
+    },
+    {
+      "q": "¿Cuánto tarda en revelarse la película SX-70 moderna y a qué temperatura?",
+      "a": "La película actual de Polaroid para SX-70 necesita entre 10 y 15 minutos en oscuridad total para completar el revelado, idealmente entre 13 °C y 28 °C. Si hace frío, guárdala en un bolsillo interior tras la expulsión para evitar dominantes verdosas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "diagnostico-electrico-inicial-voltaje-6v-pilas-y-senales",
+      "text": "Diagnóstico eléctrico inicial: voltaje 6V, pilas y señales"
+    },
+    {
+      "id": "bloqueo-del-espejo-acoplador-del-motor-y-contactos",
+      "text": "Bloqueo del espejo, acoplador del motor y contactos"
+    },
+    {
+      "id": "fallos-de-exposicion-y-enfoque-en-el-objetivo-116-mm-f-8",
+      "text": "Fallos de exposición y enfoque en el objetivo 116 mm f/8"
+    },
+    {
+      "id": "defectos-en-la-copia-rodillos-tiempos-y-temperatura",
+      "text": "Defectos en la copia: rodillos, tiempos y temperatura"
+    },
+    {
+      "id": "cinco-errores-comunes-que-agravan-la-averia",
+      "text": "Cinco errores comunes que agravan la avería"
+    },
+    {
+      "id": "cuando-reparar-la-sx-70-frente-a-elegir-una-polaroid-actual",
+      "text": "Cuándo reparar la SX-70 frente a elegir una Polaroid actual"
+    }
+  ],
+  "html": "<h2 id=\"diagnostico-electrico-inicial-voltaje-6v-pilas-y-senales\">Diagnóstico eléctrico inicial: voltaje 6V, pilas y señales</h2>\n<p>Ante una unidad que no dispara o se detiene a mitad de ciclo, casi todos los <strong>problemas y soluciones de la Polaroid SX-70</strong> parten de la alimentación. Esta réflex plegable carece de compartimento interno para pilas: recibe energía de la batería plana Polapulse integrada en cada cartucho de 88 x 107 mm (área útil de 79 x 79 mm).</p>\n<p>El motor DC de alto par y el solenoide exigen <strong>6,0 V nominales</strong> y al menos <strong>5,3-5,5 V bajo carga</strong>. Un paquete caducado que marque 4,9 V en vacío caerá por debajo de 4,5 V al arrancar, dejando el espejo arriba o la foto a medio salir. En adaptadores externos de taller, cuatro pilas alcalinas AA de 1,5 V suman 6,0 V reales; en cambio, cuatro recargables NiMH de 1,2 V entregan solo <strong>4,8 V</strong>, provocando bloqueos y obturadores colgados. Para comparar cómo actúa la caída de voltaje en cámaras modernas con pilas AA, consulta nuestra guía de <a href=\"/problemas-y-soluciones/mi-camara-instax-no-responde-guia-de-soluciones/\">Soluciones Efectivas: Qué Hacer Cuando tu Cámara Instax No Responde</a>.</p>\n<p>Las SX-70 clásicas (Original, Model 2, Model 3 y Alpha 1) <strong>no incluyen códigos LED</strong> en el visor ni en el chasis; solo flashes reutilizables como el MiNT Flash Bar 2 muestran un LED verde o rojo de carga lista y potencia. En la cámara el diagnóstico es acústico y mecánico:</p>\n<ul>\n<li><strong>Sin sonido al pulsar el botón rojo:</strong> cartucho bajo 5,2 V, contactos sulfatados o interruptor S1 sucio.</li>\n<li><strong>Zumbido agudo continuo sin expulsión:</strong> acoplador plástico del eje del motor partido.</li>\n<li><strong>Clic del solenoide sin giro del motor:</strong> tren de engranajes trabado o caída brusca de tensión.</li>\n</ul> <h2 id=\"bloqueo-del-espejo-acoplador-del-motor-y-contactos\">Bloqueo del espejo, acoplador del motor y contactos</h2>\n<h3>Acoplador de motor agrietado y espejo arriba</h3>\n<p>El acoplador plástico entre el eje del motor y el primer engranaje se raja por fatiga térmica tras décadas de uso. El motor gira en vacío sin mover el brazo selector ni bajar el espejo. Pegarlo con adhesivo rápido dura apenas unos disparos; la solución definitiva es instalar un <strong>acoplador mecanizado en latón</strong>.</p>\n<p>Si el visor queda negro con el espejo levantado, <strong>nunca fuerces el cierre del chasis</strong> (175 x 100 x 25 mm plegada). Forzar los tirantes dobla las bielas internas y desajusta el plano focal. Inserta un cartucho nuevo de 6,0 V para que los interruptores S3/S5/S9 completen el ciclo hasta reposo.</p> <h3>Limpieza de contactos del compartimento</h3>\n<p>Cuando un cartucho viejo fuga electrolito sobre las dos pletinas del fondo, limpia el polvo blanquecino con un bastoncillo apenas humedecido en vinagre blanco y aclara con alcohol isopropílico al 99 %. Si los microinterruptores laterales del fuelle quedan sucios, la cámara puede disparar doble o no detener el motor.</p> <h2 id=\"fallos-de-exposicion-y-enfoque-en-el-objetivo-116-mm-f-8\">Fallos de exposición y enfoque en el objetivo 116 mm f/8</h2>\n<h3>Fotocélula oxidada, obturador pegado y rueda L/D</h3>\n<p>La SX-70 mide luz continuamente entre <strong>1/175 s y 14 segundos</strong> mediante una fotocélula junto al objetivo. Si la ventanilla acumula opacidad o la célula envejece, obtendrás copias blancas incluso girando la rueda Lighten/Darken al extremo oscuro (-1,5 EV aprox.). Además, la grasa migrada desde el helicoidal pega las láminas del obturador abiertas (foto blanca) o cerradas (foto negra), requiriendo limpieza ultrasónica en seco.</p> <h3>Error de ISO: película SX-70 (160) vs Polaroid 600 (640)</h3>\n<p>La electrónica estándar está calibrada para emulsión SX-70 de <strong>ISO 160</strong>. Cargar película Polaroid 600 (<strong>ISO 640</strong>) sin adaptar sobreexpone <strong>2 pasos (+2 EV)</strong> y quema las luces. Usa un <strong>filtro ND 0,6 (4x)</strong> sobre el cartucho o solicita el cambio del condensador en la placa ECM.</p> <h3>Fallo de enfoque manual y módulo Sonar</h3>\n<p>La lente de 4 elementos de vidrio (<strong>116 mm f/8</strong>) enfoca desde <strong>264 mm (26,4 cm)</strong> hasta infinito mediante el telémetro partido Fresnel. Si la rueda gira loca, suele faltar el clip en E del engranaje intermedio; en modelos Sonar, verifica que el pasador del motor ultrasónico enganche el anillo frontal sin patinar.</p> <h2 id=\"defectos-en-la-copia-rodillos-tiempos-y-temperatura\">Defectos en la copia: rodillos, tiempos y temperatura</h2>\n<h3>Rodillos de acero inoxidable sucios</h3>\n<p>Rayas verticales, esquinas opacas sin reactivo o puntos repetidos cada 38-40 mm indican restos secos en los rodillos frontales. Abre la puerta del cartucho y límpialos girándolos con un paño húmedo en agua destilada, sin usar objetos metálicos. Añade un protector opaco retráctil (film shield) para evitar veladuras durante la eyección.</p> <h3>Tiempos de revelado, rango térmico y conservación</h3>\n<p>La emulsión Polaroid SX-70 actual tarda entre <strong>10 y 15 minutos</strong> en revelarse en oscuridad (primeros trazos a los 2-3 minutos). Dispara y revela entre <strong>13 °C y 28 °C</strong> (óptimo 21 °C): por debajo de 13 °C salen dominantes verdosas y conviene guardar la copia junto al cuerpo (~20-25 °C); por encima de 28 °C aparecen tonos magenta. Conserva los cartuchos sin abrir en nevera entre 4 °C y 10 °C sin congelar y atempera una hora antes, siguiendo pautas como las de <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-square-white/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Square White</a>.</p> <h2 id=\"cinco-errores-comunes-que-agravan-la-averia\">Cinco errores comunes que agravan la avería</h2>\n<ul>\n<li><strong>Plegar la cámara con el espejo arriba:</strong> dobla las bielas de soporte y arruina el enfoque a infinito.</li>\n<li><strong>Probar con pilas NiMH de 1,2 V:</strong> entregar 4,8 V simula averías falsas de motor o solenoide.</li>\n<li><strong>Aplicar aceites en spray sobre el obturador:</strong> bloquea definitivamente las palas metálicas y mancha las lentes.</li>\n<li><strong>Disparar película 600 sin filtro ND 0,6:</strong> produce fotos quemadas confundidas con fotocélula muerta.</li>\n<li><strong>Limpiar espejo o pantalla Fresnel con alcohol:</strong> opaca la superficie acrílica y daña el recubrimiento frontal.</li>\n</ul>\n<blockquote><strong>Criterio de diagnóstico rápido:</strong> antes de desmontar tornillos, verifica un cartucho a 6,0 V reales, limpia ambos rodillos y confirma que usas ISO 160 o filtro ND 0,6 con película 600.</blockquote> <h2 id=\"cuando-reparar-la-sx-70-frente-a-elegir-una-polaroid-actual\">Cuándo reparar la SX-70 frente a elegir una Polaroid actual</h2>\n<p>Si el fuelle está intacto y el objetivo 116 mm no tiene hongos, una revisión completa con acoplador de latón y ajuste a ISO 640 preserva una experiencia réflex única. Si la placa electrónica presenta corrosión severa o prefieres batería USB-C, película i-Type más asequible y control manual sin mantenimiento mecánico, conviene valorar modelos modernos como detallamos en <a href=\"/camaras-polaroid/polaroid-i-2-vs-kodak-mini-shot-2-retro/\">Polaroid I-2 vs Kodak Mini Shot 2 Retro: Comparativa de Óptica, Película y Costo por Foto</a>.</p>",
+  "words": 1505,
+  "image": null
+}

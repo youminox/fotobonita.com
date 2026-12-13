@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-kodak-dock-plus-4pass/",
+  "slug": "como-conectar-movil-kodak-dock-plus-4pass",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "datePublished": "2027-03-29",
+  "dateModified": "2027-03-29",
+  "title": "Cómo Conectar la Kodak Dock Plus 4PASS a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Kodak Dock Plus 4PASS: Guía iPhone y Android",
+  "metaDescription": "Conecta tu Kodak Dock Plus 4PASS (PD460) a iPhone y Android por Bluetooth o dock USB-C. Aclara la duda del Wi-Fi, permisos de app y códigos LED.",
+  "primaryKeyword": "conectar kodak dock plus 4pass iphone android",
+  "requiresImage": false,
+  "quickAnswer": "Para conectar la Kodak Dock Plus 4PASS (PD460) a iPhone o Android, enchúfala a su adaptador de 24 V, enciéndela hasta ver el LED blanco fijo e instala la app KODAK Photo Printer. Puedes vincularla por Bluetooth (sin Wi-Fi nativo) seleccionando el equipo en la app o acoplar el móvil directamente al puerto USB-C superior o al adaptador Lightning incluido.",
+  "keyPoints": [
+    "La Kodak Dock Plus 4PASS (PD460) no integra Wi-Fi: se conecta por Bluetooth o mediante su dock físico USB-C (y adaptador Lightning incluido).",
+    "Necesita obligatoriamente su fuente de alimentación DC 24 V / 2,5 A para mover el cabezal térmico de sublimación a 300 × 300 dpi.",
+    "Admite hasta 20 hojas de 4 × 6 pulgadas (101,6 × 152,4 mm) con la cara brillante hacia arriba y tarda entre 50 y 60 segundos por copia.",
+    "En Android 12+ requiere permiso de Dispositivos cercanos y en iOS acceso completo a Fotos y Bluetooth dentro de la app KODAK Photo Printer.",
+    "El LED blanco fijo indica reposo; el parpadeo rojo durante 10 segundos señala ausencia de papel o cartucho mal encajado."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Estado",
+      "Especificación / Señal LED",
+      "Compatibilidad / Significado",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Conexión Wi-Fi / Wi-Fi Direct",
+        "No disponible en PD460",
+        "Solo presente en series anteriores como PD-450W",
+        "Usar Bluetooth o dock USB-C / Lightning con la app oficial"
+      ],
+      [
+        "Conexión Bluetooth",
+        "KODAK Instant-XXXX / PrintaCase-XXXX",
+        "iOS y Android vía app KODAK Photo Printer",
+        "Aceptar permisos de Fotos y Dispositivos cercanos; PIN 12345678 si lo pide"
+      ],
+      [
+        "Dock físico superior",
+        "USB-C integrado + adaptador Lightning",
+        "iPhone 15/16+ (USB-C), iPhone previos (Lightning) y Android USB-C",
+        "Retirar fundas de más de 2 mm de grosor y encender antes la base"
+      ],
+      [
+        "Alimentación eléctrica",
+        "DC 24 V / 2,5 A (sin batería interna)",
+        "No funciona con pilas AA ni por USB estándar de 5 V",
+        "Usar exclusivamente el transformador original de 24 V incluido"
+      ],
+      [
+        "LED blanco fijo / parpadeante",
+        "Fijo: lista / Parpadeante: imprimiendo o firmware",
+        "Ciclo normal 4PASS de 50 a 60 s (101,6 × 152,4 mm)",
+        "Dejar 160 mm libres detrás y no desconectar durante firmware"
+      ],
+      [
+        "LED rojo parpadeante",
+        "10 s rojo y vuelve a blanco / Rojo continuo",
+        "Sin papel (máx. 20 hojas), sin cartucho PHC o fallo de firmware",
+        "Revisar cara brillante arriba, encajar cartucho hasta el clic o reiniciar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora de sobremesa 4PASS protagonista"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 4PASS de 60 copias"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa 10x15 cm con Wi-Fi nativo"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Kodak Dock Plus 4PASS (PD460) tiene Wi-Fi para imprimir desde el router?",
+      "a": "No. La Kodak Dock Plus 4PASS actual (modelo PD460) no integra antena Wi-Fi ni Wi-Fi Direct. Para enviar fotografías sin cables utiliza exclusivamente Bluetooth a través de la app KODAK Photo Printer, o bien el acoplamiento físico por USB-C o adaptador Lightning."
+    },
+    {
+      "q": "¿Qué PIN pide el Bluetooth de la Kodak Dock Plus si lo solicita?",
+      "a": "Si el menú Bluetooth del móvil te solicita una clave al vincular manualmente Kodak Instant-XXXX, introduce 12345678. En la mayoría de teléfonos iPhone y Android ni siquiera hace falta emparejar desde ajustes: basta con conceder permisos a la app KODAK Photo Printer y seleccionarla dentro de la aplicación."
+    },
+    {
+      "q": "¿Por qué parpadea en rojo el LED de la Kodak Dock Plus al intentar imprimir?",
+      "a": "Una luz roja parpadeante durante unos 10 segundos indica falta de papel, atasco en la bandeja o cartucho PHC mal encajado. Verifica que el cassette no supere las 20 hojas, que el lado brillante esté hacia arriba y que el cartucho de cinta haya hecho clic al insertarlo. Si parpadea en rojo de forma continua, reinicia la impresora tras un fallo de actualización de firmware."
+    },
+    {
+      "q": "¿Puedo conectar un iPhone o Android al dock físico sin quitar la funda?",
+      "a": "Sí, pero debes retirar fundas con bordes inferiores superiores a 2 mm para que el pin USB-C o el adaptador Lightning haga tope eléctrico completo. Además, enciende primero la impresora con su fuente de 24 V antes de apoyar el teléfono para que negocie datos y carga correctamente."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-dock-fisico-o-wi-fi-como-se-comunica-la-pd460",
+      "text": "Bluetooth, dock físico o Wi-Fi: cómo se comunica la PD460"
+    },
+    {
+      "id": "preparacion-del-hardware-y-del-cartucho-antes-de-emparejar",
+      "text": "Preparación del hardware y del cartucho antes de emparejar"
+    },
+    {
+      "id": "como-conectar-la-kodak-dock-plus-4pass-a-iphone-ios",
+      "text": "Cómo conectar la Kodak Dock Plus 4PASS a iPhone (iOS)"
+    },
+    {
+      "id": "como-conectar-la-kodak-dock-plus-4pass-a-android",
+      "text": "Cómo conectar la Kodak Dock Plus 4PASS a Android"
+    },
+    {
+      "id": "codigos-led-temperatura-limite-y-errores-comunes",
+      "text": "Códigos LED, temperatura límite y errores comunes"
+    }
+  ],
+  "html": "<p>Muchos usuarios adquieren la <strong>Kodak Dock Plus 4PASS (modelo PD460)</strong> esperando vincularla al router doméstico por Wi-Fi o usarla sin cables como una impresora portátil de bolsillo. Sin embargo, este equipo compacto de sobremesa (168 × 111 × 70 mm y 760 g) opera bajo una arquitectura específica: combina transferencia inalámbrica por <strong>Bluetooth</strong> con un <strong>conector físico USB-C superior</strong> (más adaptador Lightning para iPhone anteriores) y requiere corriente continua mediante su fuente externa de <strong>24 V y 2,5 A</strong>.</p> <h2 id=\"bluetooth-dock-fisico-o-wi-fi-como-se-comunica-la-pd460\">Bluetooth, dock físico o Wi-Fi: cómo se comunica la PD460</h2>\n<p>Antes de iniciar el emparejamiento conviene despejar la duda más repetida: <strong>la Kodak Dock Plus PD460 no incluye antena Wi-Fi ni soporta Wi-Fi Direct</strong>. Esa conectividad pertenecía a modelos anteriores como la serie PD-450W. En la PD460, Kodak sustituyó la red inalámbrica por un enlace Bluetooth directo gestionado desde la aplicación oficial <strong>KODAK Photo Printer</strong>, manteniendo el acoplamiento físico superior como segunda vía de datos y carga.</p>\n<p>Si necesitas imprimir desde varios ordenadores o móviles repartidos por casa a través del router, este modelo no cubrirá ese flujo; para ese escenario resulta más adecuado revisar opciones con red inalámbrica como las analizadas en <a href=\"/impresoras-portatiles/canon-selphy-cp1500-vs-canon-selphy-qx20/\">Canon SELPHY CP1500 vs Canon SELPHY QX20: Comparativa de Calidad de Color y Costo por Copia</a>. En cambio, si buscas colocar el móvil sobre la base o enviar fotos desde el sofá en la misma habitación, el Bluetooth de la PD460 responde sin configuraciones de red.</p> <h3>Por qué exige 24 V y no funciona a pilas ni por USB de 5 V</h3>\n<p>A diferencia de una cámara instantánea básica que opera con dos pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V, el cabezal térmico de sublimación 4PASS demanda picos de corriente elevados para transferir los tintes amarillo, magenta y cian sobre papel de <strong>4 × 6 pulgadas (101,6 × 152,4 mm)</strong> y sellar la lámina protectora. Por ese motivo depende de un adaptador <strong>DC 24 V / 2,5 A</strong> y carece de batería interna. Como ventaja añadida, al acoplar el teléfono al puerto superior, la base suministra energía para recargar el móvil mientras imprime.</p> <h2 id=\"preparacion-del-hardware-y-del-cartucho-antes-de-emparejar\">Preparación del hardware y del cartucho antes de emparejar</h2>\n<p>La mayoría de los fallos que parecen errores de Bluetooth provienen de una instalación incompleta del papel o del cartucho. Completa estos ajustes antes de abrir la aplicación:</p>\n<ul>\n<li><strong>Conexión eléctrica y arranque:</strong> enchufa el cable de 24 V en la parte trasera y mantén pulsado el botón de encendido durante 2 segundos hasta que el indicador muestre luz <strong>blanca fija</strong>.</li>\n<li><strong>Colocación del cartucho 4PASS (PHC-40, PHC-60 o PHC-80):</strong> abre la tapa lateral e inserta el cartucho de cinta hasta oír un clic claro. Nunca toques la película ni gires los rodillos manualmente.</li>\n<li><strong>Carga del cassette frontal:</strong> extrae la bandeja, coloca como máximo <strong>20 hojas</strong> con la cara brillante hacia arriba y empújala hasta que quede al ras del chasis.</li>\n<li><strong>Margen trasero libre:</strong> deja al menos 160 mm despejados detrás de la impresora; en cada copia a 300 × 300 dpi la hoja entra y sale cuatro veces del chasis durante un ciclo de <strong>50 a 60 segundos</strong>.</li>\n</ul> <h2 id=\"como-conectar-la-kodak-dock-plus-4pass-a-iphone-ios\">Cómo conectar la Kodak Dock Plus 4PASS a iPhone (iOS)</h2>\n<p>En iPhone puedes imprimir por vía inalámbrica o acoplando el terminal en la base. Los iPhone 15, 16 y posteriores utilizan el puerto USB-C integrado; los modelos previos con Lightning requieren encajar primero el adaptador Lightning suministrado en la caja.</p> <h3>Pasos para conectar por Bluetooth en iOS</h3>\n<ul>\n<li><strong>Paso 1:</strong> descarga e instala la aplicación gratuita <strong>KODAK Photo Printer</strong> desde la App Store.</li>\n<li><strong>Paso 2:</strong> activa el Bluetooth en los ajustes del iPhone. No hace falta emparejar desde el menú de iOS antes de abrir la app, pero si decides vincularlo manualmente y solicita clave, introduce el PIN predeterminado <strong>12345678</strong>.</li>\n<li><strong>Paso 3:</strong> abre la app de Kodak y acepta dos permisos obligatorios: <strong>Bluetooth</strong> y <strong>acceso completo a Fotos</strong>. Si eliges acceso limitado, las capturas nuevas no aparecerán en la galería de la app.</li>\n<li><strong>Paso 4:</strong> selecciona la imagen, pulsa imprimir y elige la unidad identificada como <strong>KODAK Instant-XXXX</strong> o <strong>KODAK PrintaCase-XXXX</strong>.</li>\n</ul> <h3>Conexión directa por dock físico en iPhone</h3>\n<p>Retira cualquier funda cuyo borde inferior supere los <strong>2 mm de grosor</strong>, ya que impide que la clavija haga contacto completo. Con la impresora ya encendida en blanco fijo, acopla el iPhone verticalmente y abre la app: el canal de datos se activa de inmediato mientras el teléfono comienza a cargarse.</p> <h2 id=\"como-conectar-la-kodak-dock-plus-4pass-a-android\">Cómo conectar la Kodak Dock Plus 4PASS a Android</h2>\n<p>En Android la conexión sigue la misma lógica, aunque conviene vigilar los permisos de escaneo inalámbrico según la versión del sistema operativo.</p>\n<ul>\n<li><strong>Permisos de Bluetooth en Android:</strong> en Android 12 o superior entra en Ajustes, Aplicaciones, KODAK Photo Printer, Permisos y habilita <strong>Dispositivos cercanos</strong>. En Android 11 o anteriores deberás activar también la <strong>Ubicación</strong> para que el escaneo Bluetooth Low Energy detecte la impresora.</li>\n<li><strong>Vinculación manual alternativa:</strong> si la aplicación tarda más de 15 segundos en listar el equipo, abre los ajustes Bluetooth de Android, selecciona <strong>KODAK Instant-XXXX</strong>, introduce el código <strong>12345678</strong> y vuelve a la app.</li>\n<li><strong>Uso del dock USB-C:</strong> apoya el móvil centrado sobre el conector retráctil. Si tu teléfono lleva el puerto USB-C desplazado o usa funda gruesa, prioriza el enlace Bluetooth para no forzar la soldadura del conector.</li>\n</ul> <blockquote><strong>Recomendación técnica de nitidez:</strong> para llenar una copia de 101,6 × 152,4 mm a 300 × 300 dpi sin pixelado conviene partir de archivos de al menos 1200 × 1800 píxeles. Evita recortes agresivos o fotos con ruido elevado por ISO extremo; si tus capturas salen movidas antes incluso de enviarlas a imprimir, consulta nuestra guía sobre <a href=\"/problemas-y-soluciones/como-solucionar-fotos-borrosas-en-camaras-instantaneas/\">Cómo Solucionar Fotos Borrosas en Cámaras Instantáneas: Guía Paso a Paso</a>.</blockquote> <h2 id=\"codigos-led-temperatura-limite-y-errores-comunes\">Códigos LED, temperatura límite y errores comunes</h2>\n<p>A diferencia de impresoras de bolsillo con indicadores multicolor —como las comparadas en <a href=\"/impresoras-portatiles/instax-link-wide-vs-hp-sprocket-panorama/\">Instax Link Wide vs HP Sprocket Panorama: Comparativa de Calidad de Color y Costo por Copia</a>—, la PD460 resume todo su diagnóstico mediante un único piloto blanco y rojo.</p>\n<p>Vigila también la temperatura de trabajo: el límite oficial es de <strong>40 °C (104 °F)</strong>. Tras imprimir tandas largas de más de 15 copias seguidas, la impresora puede detenerse automáticamente por protección térmica del cabezal; espera unos minutos a que enfríe sin desenchufarla.</p>\n<ul>\n<li><strong>Papel colocado del revés:</strong> si la cara mate mira hacia arriba, los tintes no fijan bien y provocan manchas o atascos.</li>\n<li><strong>Acoplar el móvil con la base apagada:</strong> si conectas el teléfono antes de encender la PD460, algunos terminales negocian solo carga eléctrica y bloquean el envío de fotos hasta reconectar.</li>\n<li><strong>Interrumpir actualizaciones de firmware:</strong> cuando el LED parpadea en blanco durante una actualización desde la app, no retires el cable de 24 V; si pasa a <strong>rojo parpadeante continuo</strong>, reinicia impresora y teléfono para repetir el proceso.</li>\n</ul>",
+  "words": 1642,
+  "image": null
+}

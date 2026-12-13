@@ -1,0 +1,135 @@
+{
+  "path": "/albumes-y-accesorios/como-configurar-app-marco-frameo-10-1-pulgadas/",
+  "slug": "como-configurar-app-marco-frameo-10-1-pulgadas",
+  "category": "albumes-y-accesorios",
+  "cluster": "albumes-y-accesorios",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "datePublished": "2027-03-22",
+  "dateModified": "2027-03-22",
+  "title": "Cómo Configurar y Enviar Fotos desde el Móvil al Marco Frameo 10.1 pulgadas",
+  "seoTitle": "Configurar marco digital Frameo 10.1 pulgadas paso a paso",
+  "metaDescription": "Aprende a configurar tu marco digital Frameo 10.1 pulgadas paso a paso: red Wi-Fi 2,4 GHz, código de vínculo, ajuste de encuadre y envío desde el móvil.",
+  "primaryKeyword": "configurar marco digital frameo 10.1 pulgadas",
+  "requiresImage": false,
+  "quickAnswer": "Para configurar un marco digital Frameo de 10,1 pulgadas, conéctalo a su adaptador de 5V/2A, selecciona idioma y red Wi-Fi de 2,4 GHz y actualiza el sistema. Pulsa «Añadir amigo» para generar el código de diez dígitos (válido doce horas), introdúcelo en la app Frameo de tu móvil, ajusta el punto de enfoque 16:10 y envía tandas de hasta diez fotos.",
+  "keyPoints": [
+    "Requiere adaptador de corriente estable de 5V/2A (10 W) y red Wi-Fi de 2,4 GHz con cifrado WPA2-PSK sin Band Steering.",
+    "El vínculo entre móvil y marco usa un código de 10 dígitos válido durante 12 horas desde la opción «Añadir amigo», sin cuentas en la nube.",
+    "Su panel IPS de 1280 × 800 px (16:10) reescala los JPEG a ~250–450 KB y admite envíos de hasta 10 fotos o vídeos de 15 s (100 MB).",
+    "Para evitar recortes en retratos 4:3 o copias instantáneas escaneadas a 300–600 DPI, ajusta el punto de enfoque o activa «Ajustar al marco».",
+    "La ranura de expansión admite tarjetas microSD de hasta 32 GB en formato FAT32; ajusta el brillo al 55–70 % y activa el Modo Reposo nocturno."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Especificación Frameo 10,1\"",
+      "Fallo típico al configurar",
+      "Ajuste o solución recomendada"
+    ],
+    "rows": [
+      [
+        "Resolución y proporción",
+        "1280 × 800 px IPS (16:10, ~149 PPP)",
+        "Recortes en fotos verticales 4:3 o 1:1",
+        "Fijar punto de enfoque o usar Ajustar al marco"
+      ],
+      [
+        "Dimensiones y área visible",
+        "~263 × 182 × 23 mm / 217 × 135 mm útiles",
+        "Orientación bloqueada al cambiar soporte",
+        "Dejar rotación automática activa por acelerómetro"
+      ],
+      [
+        "Alimentación eléctrica",
+        "Adaptador DC 5V / 2A (10 W)",
+        "Reinicios en bucle usando puertos USB de 0,5A–1A",
+        "Emplear siempre transformador regulado de 5V/2A"
+      ],
+      [
+        "Conectividad Wi-Fi",
+        "802.11 b/g/n en 2,4 GHz (WPA2-PSK)",
+        "Error de IP con Band Steering 2,4/5 GHz unificado",
+        "Crear SSID exclusivo 2,4 GHz sin aislamiento AP"
+      ],
+      [
+        "Código y envío móvil",
+        "10 dígitos (12 h) | 10 fotos o 15 s (100 MB)",
+        "Código caducado o envío de lotes >10 archivos",
+        "Regenerar código en «Añadir amigo» y enviar por tandas"
+      ],
+      [
+        "Memoria y tarjeta microSD",
+        "16/32 GB eMMC + microSD máx. 32 GB",
+        "Tarjeta de 64 GB en exFAT no reconocida",
+        "Formatear microSD ≤32 GB en FAT32 antes de importar"
+      ],
+      [
+        "Brillo y temperatura",
+        "200–250 cd/m² | 0 °C a 40 °C operativos",
+        "Altas luces quemadas y retención por calor >45 °C",
+        "Bajar brillo al 55–70 % y activar Modo Reposo nocturno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "marco-digital-wifi-frameo",
+      "role": "Marco digital Wi-Fi principal"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida para envío digital e impreso"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Archivo físico complementario"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi marco Frameo 10.1 pulgadas no detecta o no se conecta a mi Wi-Fi?",
+      "a": "La gran mayoría de marcos Frameo de 10,1 pulgadas incorporan únicamente radio Wi-Fi de 2,4 GHz (802.11 b/g/n). Si tu router combina 2,4 GHz y 5 GHz bajo un mismo nombre de red, separa temporalmente el SSID de 2,4 GHz con seguridad WPA2-PSK y desactiva el aislamiento de clientes para completar la vinculación."
+    },
+    {
+      "q": "¿El marco Frameo necesita estar conectado permanentemente a internet para mostrar las fotos?",
+      "a": "No. Una vez descargadas en la memoria eMMC interna de 16 GB o 32 GB, el marco reproduce las fotografías y vídeos sin necesidad de conexión. Solo requiere Wi-Fi para recibir envíos nuevos desde la app móvil o descargar actualizaciones de firmware."
+    },
+    {
+      "q": "¿Cómo evito que Frameo recorte las cabezas en fotos verticales o copias instantáneas?",
+      "a": "El panel tiene proporción 16:10, mientras que los móviles suelen disparar en 4:3 y las cámaras instantáneas en formatos 3:2 o 1:1. Pulsa sobre cada foto en la app para centrar el punto de enfoque antes de enviarla o activa la opción «Ajustar al marco» en Ajustes > Mostrar para ver el fotograma completo sin recortes."
+    },
+    {
+      "q": "¿Cuántos familiares pueden enviar fotos al mismo marco Frameo con el código?",
+      "a": "Cada código numérico de 10 dígitos caduca a las 12 horas y sirve para un usuario o dispositivo concreto, pero puedes generar tantos códigos distintos como necesites desde «Añadir amigo» para que familiares y amigos envíen fotos al mismo marco."
+    }
+  ],
+  "toc": [
+    {
+      "id": "hardware-alimentacion-y-limites-termicos-del-panel",
+      "text": "Hardware, alimentación y límites térmicos del panel"
+    },
+    {
+      "id": "como-configurar-tu-marco-digital-frameo-10-1-pulgadas-paso-a-pas",
+      "text": "Cómo configurar tu marco digital Frameo 10.1 pulgadas paso a paso"
+    },
+    {
+      "id": "envio-desde-el-movil-encuadre-16-10-y-fotos-instantaneas",
+      "text": "Envío desde el móvil, encuadre 16:10 y fotos instantáneas"
+    },
+    {
+      "id": "ajustes-de-brillo-modo-reposo-y-copia-en-microsd",
+      "text": "Ajustes de brillo, modo reposo y copia en microSD"
+    },
+    {
+      "id": "diagnostico-rapido-codigos-led-y-fallos-habituales",
+      "text": "Diagnóstico rápido: códigos LED y fallos habituales"
+    }
+  ],
+  "html": "<p>Configurar un marco digital de 10,1 pulgadas con sistema Frameo lleva menos de diez minutos, pero omitir la banda Wi-Fi adecuada, la relación de aspecto nativa o la potencia del cargador provoca cortes de red y retratos recortados. Este formato monta un panel IPS de 1280 × 800 píxeles (relación 16:10, ~149 PPP) en un chasis de unos 263 × 182 × 23 mm con área útil aproximada de 217 × 135 mm.</p> <p>Dominar sus ajustes resulta clave tanto para fotos de móvil como para digitalizaciones de fotografía instantánea. A continuación tienes la guía técnica completa desde el primer encendido.</p> <h2 id=\"hardware-alimentacion-y-limites-termicos-del-panel\">Hardware, alimentación y límites térmicos del panel</h2>\n<p>Antes de tocar la pantalla, revisa el suministro eléctrico. Aunque muchos usuarios enchufan el cable al puerto USB de un televisor, la placa y la retroiluminación LED exigen un adaptador regulado de <strong>5V / 2A (10 W)</strong>. Usar fuentes de 5V / 1A provoca caídas de tensión durante las descargas Wi-Fi y reinicios en bucle, un fallo equivalente al de las cámaras instantáneas alimentadas con pilas NiMH de 1,2V frente a alcalinas AA de 1,5V.</p> <ul> <li><strong>Panel táctil IPS:</strong> 1280 × 800 píxeles (16:10), ángulo de visión de 178° y luminancia máxima de 200 a 250 cd/m².</li> <li><strong>Memoria:</strong> 16 GB o 32 GB eMMC internos (11 a 26 GB libres) más ranura microSD de hasta 32 GB en formato FAT32.</li> <li><strong>Temperatura operativa:</strong> 0 °C a 40 °C; evita repisas sobre radiadores o sol directo por encima de 45 °C para prevenir retenciones de imagen.</li> <li><strong>Conectividad:</strong> Wi-Fi 802.11 b/g/n en 2,4 GHz (solo las revisiones recientes añaden doble banda de 5 GHz).</li>\n</ul> <h2 id=\"como-configurar-tu-marco-digital-frameo-10-1-pulgadas-paso-a-pas\">Cómo configurar tu marco digital Frameo 10.1 pulgadas paso a paso</h2>\n<p>Enrosca el soporte trasero en posición horizontal o vertical —el acelerómetro gira la interfaz automáticamente— y sigue esta secuencia inicial para evitar bloqueos de red.</p> <h3>Conexión Wi-Fi y actualización de firmware</h3>\n<p>El asistente pide idioma, zona horaria y red inalámbrica. Si tu router mezcla 2,4 GHz y 5 GHz bajo un mismo nombre (Band Steering), el marco suele quedarse bloqueado al negociar IP. Habilita un SSID dedicado en <strong>2,4 GHz con cifrado WPA2-PSK</strong> y desactiva el aislamiento de clientes (AP Isolation). Tras conectar, nombra el marco (por ejemplo, «Salón») e instala la actualización OTA disponible para corregir caché de vídeo y mejorar el reescalado.</p> <h3>Emparejamiento mediante código de 10 dígitos y gestión de invitados</h3>\n<p>Frameo prescinde de cuentas en la nube en el marco y usa envío cifrado directo. Pulsa <strong>Añadir amigo</strong> en la pantalla para obtener un código de diez dígitos válido durante <strong>12 horas</strong>. En la app Frameo de iOS o Android, introduce ese código, escribe tu nombre de remitente y espera la notificación de vínculo en el marco. Puedes repetir la operación para varios familiares; cada usuario recibe su propio código temporal y, desde <strong>Ajustes &gt; Gestionar amigos</strong>, puedes revocar accesos o activar el envío de reacciones sin exponer tu contraseña Wi-Fi.</p> <h2 id=\"envio-desde-el-movil-encuadre-16-10-y-fotos-instantaneas\">Envío desde el móvil, encuadre 16:10 y fotos instantáneas</h2>\n<p>El fallo más frecuente al enviar imágenes es ignorar el cambio de proporción: los móviles disparan en 4:3 (1,33:1), muchas cámaras en 3:2 y las copias cuadradas en 1:1, frente al panel panorámico <strong>16:10 (1,6:1)</strong>.</p> <h3>Punto de enfoque y modo de visualización</h3>\n<p>La app permite enviar hasta <strong>10 fotos por tanda</strong> o un vídeo de 15 segundos (máximo 100 MB), añadiendo un pie de foto opcional de hasta 200 caracteres. Antes de pulsar enviar, toca cada miniatura para colocar el círculo de enfoque sobre los rostros o el sujeto principal. En el marco, abre <strong>Ajustes &gt; Mostrar</strong> y elige <strong>Rellenar marco</strong> (recorta bordes para ocupar toda la pantalla) o <strong>Ajustar al marco</strong> (conserva el fotograma completo con bandas laterales difuminadas, recomendable al mezclar tomas verticales y horizontales).</p> <h3>Integrar copias instantáneas sin perder detalle</h3>\n<p>Frameo reescala cada JPEG entrante a 1280 × 800 píxeles (250–450 KB por archivo), permitiendo guardar más de 25.000 fotos en 16 GB. Si digitalizas película instantánea —como hojas Instax Mini de 86 × 54 mm con imagen de 62 × 46 mm, ISO 800 y revelado completo en unos 90 segundos a 20–25 °C—, escanea a 300–600 DPI evitando reflejos del acetato.</p> <p>Para lograr tonos equilibrados desde la toma original, consulta <a href=\"/trucos/como-lograr-una-buena-exposicion-con-tu-camara-instantanea/\">Cómo Lograr una Buena Exposición con tu Cámara Instantánea: Guía Paso a Paso</a>. Si combinas envíos digitales con película física, ahorra por disparo revisando <a href=\"/peliculas-y-papel/packs-ahorro-pelicula-instax-mini-mas-baratos-por-foto/\">Packs Ahorro de Película Instax Mini: Dónde Salen Más Baratas por Foto</a> y protege tus copias en papel siguiendo <a href=\"/albumes-y-accesorios/como-pegar-sin-danar-quimica-instax-wide-400-y-300/\">Cómo Pegar Fotos de Instax Wide 400 y 300 en Scrapbooks sin Dañar la Emulsión</a>.</p> <h2 id=\"ajustes-de-brillo-modo-reposo-y-copia-en-microsd\">Ajustes de brillo, modo reposo y copia en microSD</h2>\n<p>El brillo de fábrica supera el 85 %, lo que lava las altas luces en interiores. Sitúa la luminancia entre <strong>55 % y 70 %</strong> (160–190 cd/m²) y programa el <strong>Modo Reposo</strong> en <strong>Ajustes &gt; Pantalla</strong> (por ejemplo, de 23:00 a 07:30) para alargar la vida útil del panel y reducir el consumo en espera por debajo de 1 W. Fija intervalos de 45–60 segundos en escritorio o 5–10 minutos en salón.</p> <p>Para importar lotes masivos sin pasar por el móvil o crear copias de seguridad, inserta una tarjeta microSD de hasta 32 GB formateada en FAT32 y entra en <strong>Ajustes &gt; Gestionar fotos &gt; Importar o Exportar</strong>. Las tarjetas exFAT de 64 GB o más suelen fallar al montarse si no se reformatean previamente.</p> <h2 id=\"diagnostico-rapido-codigos-led-y-fallos-habituales\">Diagnóstico rápido: códigos LED y fallos habituales</h2>\n<ul> <li><strong>Nube tachada en pantalla:</strong> hay Wi-Fi local pero no salida al servidor; reinicia el router y revisa el puerto 443.</li> <li><strong>Código de 10 dígitos inválido:</strong> superó las 12 horas o ya se canjeó; genera otro desde «Añadir amigo».</li> <li><strong>Indicadores LED de estado:</strong> en chasis o adaptadores con diodo integrado, la luz verde o azul fija indica 5V estables; el parpadeo rápido durante transferencias microSD señala escritura activa (no extraigas la tarjeta); un LED rojo fijo o apagado delata caída por debajo de 4,7V.</li> <li><strong>Vídeos mudos:</strong> comprueba que no superen 15 segundos y sube el volumen desde el menú superior deslizante.</li>\n</ul> <blockquote><strong>Consejo si es para regalar:</strong> vincula el marco en tu casa, precarga 25 fotos con pies de foto activados y fija el horario nocturno antes de entregarlo; el destinatario solo tendrá que introducir su contraseña Wi-Fi.</blockquote>",
+  "words": 1540,
+  "image": null
+}

@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-instax-wide-300-y-400/",
+  "slug": "contador-marcado-en-s-no-baja-en-instax-wide-300-y-400",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "datePublished": "2027-04-26",
+  "dateModified": "2027-04-26",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Instax Wide 300 y 400: Solución Paso a Paso",
+  "seoTitle": "Contador en S no baja en Instax Wide 300 y 400: Solución",
+  "metaDescription": "¿Tu Instax Wide 300 o 400 se queda en S y no avanza? Descubre el reset con pilas AA de 1,5V, códigos LED y cómo desbloquear el contador paso a paso.",
+  "primaryKeyword": "contador marcado en s no baja instax wide 300 400",
+  "requiresImage": false,
+  "quickAnswer": "Cuando el contador de tu Instax Wide 300 o 400 se queda en «S» y no baja a 10, casi siempre se debe a una caída de voltaje que impide expulsar el protector negro inicial. Enciende la cámara, retira las pilas con el objetivo extendido, espera 60 segundos, inserta cuatro AA alcalinas nuevas de 1,5 V respetando la polaridad y dispara.",
+  "keyPoints": [
+    "La letra «S» significa Start y espera a que el motor expulse la lámina protectora negra inicial para cambiar a «10».",
+    "Cuatro pilas alcalinas AA nuevas de 1,5 V (6,0 V) evitan los bloqueos que producen las recargables NiMH de 1,2 V (4,8 V).",
+    "El reinicio en caliente consiste en retirar las pilas con el objetivo extendido y esperar 45 a 60 segundos antes de reponerlas.",
+    "En la Instax Wide 400, un anillo de enfoque mal encajado entre zonas activa el parpadeo rápido y bloquea el obturador.",
+    "Nunca tires a la fuerza de una lámina atascada ni abras la tapa trasera a plena luz para no velar las 10 exposiciones."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Fujifilm Instax Wide 300",
+      "Fujifilm Instax Wide 400",
+      "Efecto en el contador «S»"
+    ],
+    "rows": [
+      [
+        "Tipo de contador",
+        "Pantalla LCD monocroma trasera",
+        "Dial mecánico con ventana acrílica",
+        "La Wide 300 puede congelarse en LCD; la 400 depende de la leva de puerta"
+      ],
+      [
+        "Alimentación requerida",
+        "4 pilas AA alcalinas 1,5 V (6,0 V)",
+        "4 pilas AA alcalinas 1,5 V (6,0 V)",
+        "Pilas NiMH de 1,2 V (4,8 V) detienen el motor al expulsar el protector"
+      ],
+      [
+        "Señal de error LED",
+        "LED naranja/rojo rápido junto al visor",
+        "LED frontal rápido (error) o lento+rápido (pila)",
+        "Confirma caída de tensión, anillo mal encajado o bloqueo de arrastre"
+      ],
+      [
+        "Encendido y objetivo 95 mm f/14",
+        "Collar giratorio junto al disparador",
+        "Anillo frontal (OFF / 0,9–3,0 m / 3,0 m–∞)",
+        "Si el anillo de la Wide 400 queda a mitad de giro, bloquea la salida inicial"
+      ],
+      [
+        "Película y rango térmico",
+        "Instax Wide ISO 800 (86 × 108 mm), 5 °C–40 °C",
+        "Instax Wide ISO 800 (86 × 108 mm), 5 °C–40 °C",
+        "Por debajo de 5 °C cae el amperaje y el revelado supera los 90 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-400",
+      "role": "Cámara analógica de formato ancho con contador mecánico"
+    },
+    {
+      "id": "instax-wide-film-20",
+      "role": "Paquete doble de película Instax Wide compatible (20 fotos)"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil Wide sin arrastre mecánico de cámara"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo abrir la puerta trasera si el contador sigue en S para recolocar el cartucho?",
+      "a": "No la abras a plena luz del día. Si la lámina negra protectora ya salió o asomó y abres la compuerta, velarás las 10 hojas del cartucho. Realiza primero el reinicio eléctrico con pilas alcalinas nuevas de 1,5 V y, si necesitas revisar el interior, hazlo dentro de un cuarto totalmente a oscuras o una bolsa opaca de cambio."
+    },
+    {
+      "q": "¿Por qué fallan las pilas recargables AA si están recién cargadas?",
+      "a": "Aunque quepan físicamente, cuatro pilas recargables NiMH entregan 4,8 V nominales (1,2 V cada una) frente a los 6,0 V de cuatro alcalinas de 1,5 V. Durante el pico simultáneo del flash y del motor que expulsa el protector de 108 mm, el voltaje cae por debajo del umbral mínimo y el sistema congela el contador en S."
+    },
+    {
+      "q": "¿Cómo se hace el reinicio completo cuando el LED parpadea rápido en la Instax Wide 400?",
+      "a": "Enciende la cámara con el objetivo extendido, extrae las cuatro pilas sin apagarla, espera entre 45 y 60 segundos para descargar los condensadores, revisa el diagrama asimétrico de polaridad del compartimento e inserta cuatro AA alcalinas nuevas del mismo blíster antes de pulsar el disparador."
+    },
+    {
+      "q": "¿El anillo de enfoque puede bloquear el disparo inicial en la Instax Wide 400?",
+      "a": "En la Instax Wide 400, si el anillo del objetivo (95 mm f/14) no encaja con un clic firme en «0,9 m – 3,0 m» o «3,0 m – ∞», el interruptor interno impide el disparo y activa el parpadeo rápido del LED, dejando el contador mecánico bloqueado en S."
+    }
+  ],
+  "toc": [
+    {
+      "id": "que-significa-la-s-y-diferencias-entre-instax-wide-300-y-400",
+      "text": "Qué significa la «S» y diferencias entre Instax Wide 300 y 400"
+    },
+    {
+      "id": "causas-por-las-que-el-contador-en-s-no-avanza",
+      "text": "Causas por las que el contador en «S» no avanza"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-desbloquear-el-contador-en-s",
+      "text": "Solución paso a paso para desbloquear el contador en «S»"
+    },
+    {
+      "id": "errores-comunes-que-agravan-el-bloqueo",
+      "text": "Errores comunes que agravan el bloqueo"
+    },
+    {
+      "id": "cuando-acudir-al-servicio-tecnico-y-alternativas-portatiles",
+      "text": "Cuándo acudir al servicio técnico y alternativas portátiles"
+    }
+  ],
+  "html": "<p>Ver el <strong>contador marcado en S que no baja en Instax Wide 300 y 400</strong> es una incidencia frecuente tras cargar un cartucho nuevo. La letra «S» (Start) indica que la cámara detecta un paquete recién instalado y espera que pulses el disparador para expulsar la lámina plástica negra protectora (dark slide). Si al apretar el botón no sale nada, el LED parpadea o la pantalla sigue clavada en «S», la electrónica ha detenido el ciclo para proteger el motor de arrastre.</p> <p>Aunque el síntoma es idéntico en ambas cámaras de Fujifilm, la arquitectura de la Instax Wide 300 y la Wide 400 cambia la forma en que miden el conteo y notifican los fallos. Conocer esta diferencia permite desbloquear el equipo en minutos sin velar la película.</p> <h2 id=\"que-significa-la-s-y-diferencias-entre-instax-wide-300-y-400\">Qué significa la «S» y diferencias entre Instax Wide 300 y 400</h2> <p>Cada paquete de película Instax Wide ISO 800 mide 86 × 108 mm en formato total (62 × 99 mm de imagen útil) e incluye 10 exposiciones protegidas por una placa frontal opaca. Al cerrar la compuerta trasera, el sistema sitúa el contador en «S» y solo desciende a «10» cuando el motor empuja esa lámina a través de los rodillos.</p> <ul>\n<li><strong>Instax Wide 300 (contador digital LCD):</strong> Utiliza una pantalla monocroma trasera conectada a la placa base. Un microinterruptor detecta el cierre de la tapa y el paso del dark slide; si falta potencia durante la expulsión, el LCD permanece en «S» o parpadea.</li>\n<li><strong>Instax Wide 400 (contador mecánico):</strong> Elimina el panel LCD para priorizar la simplicidad. Usa un dial físico tras una ventana acrílica, accionado por una leva unida al pestillo de la puerta y al tren de engranajes.</li>\n</ul> <p>Si comparas formatos antes de reponer cartuchos, consulta nuestra comparativa <a href=\"/peliculas-y-papel/instax-square-black-frame-vs-instax-wide-clasica/\">Instax Square Black Frame vs Instax Wide Clásica: Diferencias en Color, Medidas y Costo por Foto</a>, o revisa <a href=\"/curiosidades/cuantas-fotos-tiene-un-cartucho-de-polaroid/\">Descubre Cuántas Fotos Puedes Tomar con un Cartucho de Polaroid</a> para entender por qué Instax ofrece 10 tomas frente a 8 en otros sistemas.</p> <h2 id=\"causas-por-las-que-el-contador-en-s-no-avanza\">Causas por las que el contador en «S» no avanza</h2> <h3>1. Caída de tensión: AA alcalinas de 1,5 V frente a NiMH de 1,2 V</h3> <p>En la mayoría de casos, el bloqueo es eléctrico, no mecánico. Al disparar un cartucho nuevo, la cámara exige un pico de corriente simultáneo para sostener el condensador del flash, extender el objetivo de 95 mm f/14 y mover el motor que expulsa una lámina de 108 mm de ancho.</p> <p>Cuatro AA alcalinas nuevas entregan <strong>6,0 V nominales</strong> (1,5 V por pila). En cambio, cuatro recargables NiMH suman solo <strong>4,8 V nominales</strong> (1,2 V por celda), muy cerca del umbral mínimo de corte. Unas pilas alcalinas económicas o envejecidas caen bajo carga por debajo de 4,6 V y detienen el arrastre antes de que el contador marque «10».</p> <h3>2. Códigos LED de diagnóstico en ambos modelos</h3> <ul>\n<li><strong>Parpadeo lento continuo:</strong> Carga normal del flash (3 a 6 segundos). Espera a que la luz quede fija antes de disparar.</li>\n<li><strong>Parpadeo lento seguido de rápido (Wide 400):</strong> Alerta directa de voltaje insuficiente en las pilas AA.</li>\n<li><strong>Parpadeo rápido continuo:</strong> En la Wide 400 señala error operativo (anillo del objetivo a mitad de giro o lámina trabada). En la Wide 300, el LED naranja junto al visor parpadeando rápido con la «S» inmóvil indica fallo de alimentación o bloqueo de inicio.</li>\n</ul> <h3>3. Cartucho mal asentado, leva trabada o frío extremo</h3> <p>Si la marca amarilla del cartucho no coincide con la pestaña amarilla interna, el dark slide choca contra el chasis en lugar de entrar recto en los rodillos. También afecta la temperatura: Fujifilm establece un rango operativo de <strong>5 °C a 40 °C</strong> (con revelado cercano a 90 segundos entre 15 °C y 25 °C). Por debajo de 5 °C, las pilas entregan menos amperios y la lámina se endurece.</p> <h2 id=\"solucion-paso-a-paso-para-desbloquear-el-contador-en-s\">Solución paso a paso para desbloquear el contador en «S»</h2> <blockquote><strong>Advertencia:</strong> No abras la puerta trasera a plena luz si sospechas que la tapa negra ya salió, o velarás las 10 fotos. Ante la duda, trabaja dentro de una bolsa oscura o una habitación sin luz.</blockquote> <h3>Paso 1: Reinicio eléctrico en caliente con el objetivo extendido</h3> <ul>\n<li>Enciende la cámara para desplegar el objetivo de 95 mm: gira el collar en la Wide 300 o coloca el anillo frontal en <strong>0,9 m – 3,0 m</strong> en la Wide 400.</li>\n<li>Con la cámara encendida, abre la tapa lateral y extrae las cuatro pilas AA.</li>\n<li>Espera <strong>45 a 60 segundos</strong> para descargar por completo los condensadores internos.</li>\n<li>Coloca cuatro <strong>pilas AA alcalinas nuevas de 1,5 V</strong> del mismo paquete. Revisa el diagrama moldeado dentro del compartimento, porque la polaridad en las Instax Wide no sigue el orden alterno tradicional.</li>\n</ul> <h3>Paso 2: Comprueba el anillo de enfoque y expulsa el protector</h3> <p>Confirma que el objetivo encaje con clic en <strong>0,9 m – 3,0 m</strong> o <strong>3,0 m – ∞</strong> (un punto intermedio bloquea la Wide 400 y activa el parpadeo rápido). Cuando el LED quede fijo, deja libre la ranura superior de 108 mm y pulsa una vez el disparador: el protector negro saldrá en unos 2 segundos y el contador pasará de «S» a «10».</p> <h3>Paso 3: Revisa el cartucho y la leva de reinicio</h3> <p>Si el motor suena forzado o la lámina asoma sin avanzar, apaga la cámara y retira las pilas. En oscuridad total, abre la compuerta trasera, alinea las marcas amarillas y comprueba que la pequeña leva junto a la bisagra vuelva libremente al cerrar la tapa (en la Wide 400 es la pieza que reinicia el dial en «S» y libera el trinquete hacia «10»).</p> <h2 id=\"errores-comunes-que-agravan-el-bloqueo\">Errores comunes que agravan el bloqueo</h2> <ul>\n<li><strong>Tirar de la lámina atascada:</strong> No jales el dark slide con alicates ni con fuerza manual; los piñones de la reductora son plásticos y pueden partirse.</li>\n<li><strong>Usar pilas salinas o mezclar cargas:</strong> Las pilas «Heavy Duty» provocan caídas bruscas de tensión que también dejan copias subexpuestas, un fallo parecido al explicado en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-now-y-now-plus/\">Por Qué las Fotos Salen Completamente Negras en Polaroid Now y Now+: Solución Paso a Paso</a>.</li>\n<li><strong>Exponer la cámara a frío intenso:</strong> Sacar la cámara de un entorno bajo cero sin aclimatarla ralentiza el motor y alarga el revelado mucho más allá de los 90 segundos nominales.</li>\n</ul> <h2 id=\"cuando-acudir-al-servicio-tecnico-y-alternativas-portatiles\">Cuándo acudir al servicio técnico y alternativas portátiles</h2> <p>Si tras el reinicio en caliente con cuatro alcalinas de 1,5 V nuevas el LED sigue parpadeando rápido o escuchas chasquidos sin giro de rodillos, existe un daño en el tren de engranajes o en el interruptor de la puerta trasera y conviene acudir al soporte oficial de Fujifilm.</p> <p>Para evitar futuros bloqueos, extrae siempre las pilas si guardarás la cámara más de 30 días y almacénala entre 15 °C y 25 °C. Además, si necesitas copias panorámicas de 86 × 108 mm en eventos sin arriesgar cartuchos ni depender de levas mecánicas, una impresora portátil como la <strong>Instax Wide Link</strong> permite imprimir desde el teléfono con total fiabilidad.</p>",
+  "words": 1646,
+  "image": null
+}

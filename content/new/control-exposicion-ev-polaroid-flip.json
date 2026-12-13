@@ -1,0 +1,133 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-polaroid-flip/",
+  "slug": "control-exposicion-ev-polaroid-flip",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "datePublished": "2027-04-02",
+  "dateModified": "2027-04-02",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Flip",
+  "seoTitle": "Compensación de Exposición (+/- EV) en Polaroid Flip",
+  "metaDescription": "Aprende a regular la compensación de exposición (+/- EV) en la Polaroid Flip: pasos con el botón MODE, alertas LED, medición sonar y errores comunes.",
+  "primaryKeyword": "compensacion exposicion polaroid flip",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar la compensación de exposición (+/- EV) en la Polaroid Flip, mantén pulsado el botón MODE hasta ver el icono EV en la pantalla trasera. Pulsa brevemente para elegir +0,5 EV (barra superior), 0 EV (centro) o -0,5 EV (barra inferior) y vuelve a mantener pulsado MODE, o espera 7 segundos, para confirmar el ajuste.",
+  "keyPoints": [
+    "Acceso físico a +0,5 EV, 0 EV y -0,5 EV manteniendo pulsado el botón trasero MODE hasta visualizar el icono EV.",
+    "El ajuste EV se mantiene activo entre disparos consecutivos y solo se reinicia manualmente o al cerrar la tapa abatible.",
+    "Fotómetro ponderado al centro (~80 % del encuadre) con obturación de 1/200 s a 30 s y 4 lentes hiper-focales (94,17 mm a 106,99 mm).",
+    "El LED rojo del visor avisa de sobreexposición (barra superior), subexposición (barra inferior) y bloqueo por distancia menor a 0,4 m («c»).",
+    "La película i-Type/600 (ISO 640) requiere compensación según temperatura: +0,5 EV bajo 13 °C y -0,5 EV sobre 28 °C durante sus 10-15 min de revelado."
+  ],
+  "comparison": {
+    "columns": [
+      "Ajuste o Aviso LED",
+      "Indicador en Cámara / Visor",
+      "Efecto Técnico en Exposición",
+      "Escenario y Temperatura Ideal"
+    ],
+    "rows": [
+      [
+        "+0,5 EV (+1/2 paso)",
+        "Icono EV + barra superior en pantalla trasera",
+        "Aumenta la luz un 50 % sobre la lectura automática (80 % central)",
+        "Contraluz, sujetos oscuros sobre fondo claro o frío (< 13 °C)"
+      ],
+      [
+        "0 EV (Neutro)",
+        "Icono EV + barra central en pantalla trasera",
+        "Exposición automática estándar (1/200 s a 30 s, f/8,5–f/66,6)",
+        "Luz equilibrada, escenas diurnas suaves entre 13 °C y 28 °C"
+      ],
+      [
+        "-0,5 EV (-1/2 paso)",
+        "Icono EV + barra inferior en pantalla trasera",
+        "Reduce la entrada de luz un 50 % protegiendo altas luces",
+        "Nieve, playa, sol directo o calor ambiental (> 28 °C)"
+      ],
+      [
+        "Aviso Sobreexposición",
+        "LED rojo en visor + EV con barra superior",
+        "Permite disparar pero advierte riesgo de luces quemadas",
+        "Seleccionar -0,5 EV o reencuadrar hacia sombra abierta"
+      ],
+      [
+        "Aviso Subexposición",
+        "LED rojo en visor + EV con barra inferior",
+        "Permite disparar pero advierte falta de luz en emulsión ISO 640",
+        "Activar flash (hasta 4,5 m a f/8) o subir a +0,5 EV"
+      ],
+      [
+        "Bloqueo «c» (Cerca)",
+        "Letra «c» parpadeante + LED rojo en visor",
+        "Bloquea el obturador para evitar desenfoque bajo 0,4 m (400 mm)",
+        "Retroceder al rango de lente 1 (94,17 mm, 0,4–0,77 m)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película principal ISO 640 sin batería para Polaroid Flip"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película clásica ISO 640 compatible con Polaroid Flip"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Alternativa profesional con dial físico de ±2 EV y control manual"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Polaroid Flip reinicia la compensación EV después de cada fotografía?",
+      "a": "No. Una vez confirmado el ajuste (+0,5 EV o -0,5 EV) mediante pulsación larga en MODE o tras esperar 7 segundos, la Polaroid Flip mantiene esa compensación en los disparos consecutivos. Solo vuelve a 0 EV cuando lo cambias manualmente o al cerrar la tapa abatible para apagar la cámara."
+    },
+    {
+      "q": "¿Puedo ajustar pasos de +/- 1 EV o +/- 2 EV directamente desde la cámara?",
+      "a": "Desde el cuerpo físico la cámara ofrece tres posiciones rápidas (+0,5 EV, 0 EV y -0,5 EV) mediante el botón MODE. Si necesitas ajustes más finos, velocidades de obturación específicas o modo Bulb hasta 99 horas, puedes emparejarla por Bluetooth con la aplicación móvil Polaroid App."
+    },
+    {
+      "q": "¿Qué significa la letra «c» parpadeante en la pantalla al intentar exponer?",
+      "a": "La letra «c» parpadeante junto al LED rojo indica que el sensor sonar detecta un objeto a menos de 0,4 metros (400 mm). Por debajo de esa distancia la lente cercana de 94,17 mm no puede enfocar y la cámara bloquea el disparo hasta que te separes al menos a 0,4–0,77 metros."
+    },
+    {
+      "q": "¿Cambia la exposición si uso película Polaroid 600 en lugar de i-Type en la Flip?",
+      "a": "Ambas tienen sensibilidad ISO 640 y miden igual (107 × 88 mm con área de 79 × 79 mm), pero la i-Type carece de batería integrada y es más económica. Si cargas película 600, la Flip ignora su pila interna de 6 V y usa exclusivamente su batería recargable de 3,7 V por USB-C."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-fotometro-y-la-optica-de-la-polaroid-flip",
+      "text": "Cómo funciona el fotómetro y la óptica de la Polaroid Flip"
+    },
+    {
+      "id": "paso-a-paso-para-regular-la-compensacion-de-exposicion-ev",
+      "text": "Paso a paso para regular la compensación de exposición (+/- EV)"
+    },
+    {
+      "id": "codigos-led-del-visor-y-diagnostico-antes-de-disparar",
+      "text": "Códigos LED del visor y diagnóstico antes de disparar"
+    },
+    {
+      "id": "cuando-usar-0-5-ev-0-ev-o-0-5-ev-segun-luz-y-temperatura",
+      "text": "Cuándo usar +0,5 EV, 0 EV o -0,5 EV según luz y temperatura"
+    },
+    {
+      "id": "voltajes-bateria-y-su-efecto-real-en-el-flash-y-la-exposicion",
+      "text": "Voltajes, batería y su efecto real en el flash y la exposición"
+    },
+    {
+      "id": "errores-comunes-al-compensar-la-exposicion-y-como-evitarlos",
+      "text": "Errores comunes al compensar la exposición y cómo evitarlos"
+    }
+  ],
+  "html": "<p>Dominar la <strong>compensación de exposición en la Polaroid Flip</strong> marca la diferencia entre copias lavadas o empastadas y fotografías instantáneas con detalle en luces y sombras. Aunque esta cámara integra medición automática de escena y enfoque ultrasónico, la emulsión química conserva una latitud estrecha que exige intervenir cuando la luz engaña al fotómetro.</p> <h2 id=\"como-funciona-el-fotometro-y-la-optica-de-la-polaroid-flip\">Cómo funciona el fotómetro y la óptica de la Polaroid Flip</h2>\n<p>Antes de tocar cualquier ajuste, conviene entender qué mide la cámara. La Polaroid Flip emplea un fotómetro de zona única ponderada al centro que evalúa aproximadamente el <strong>80 % del encuadre óptico</strong>. Con esa lectura calcula automáticamente la combinación entre una obturación electrónica de <strong>1/200 s a 30 segundos</strong> y una apertura efectiva de <strong>f/8,5 a f/66,6</strong>.</p>\n<p>La apertura está vinculada a su torreta hiperfocal giratoria de cuatro lentes de PMMA guiadas por un sensor <strong>sonar ultrasónico</strong> activo entre 0,4 m y 4 m:</p>\n<ul>\n<li><strong>Lente 1 (94,17 mm):</strong> zona de 0,4 m a 0,77 m, optimizada a 0,65 m.</li>\n<li><strong>Lente 2 (97,75 mm):</strong> zona de 0,77 m a 1,03 m, punto óptimo en 0,85 m.</li>\n<li><strong>Lente 3 (101,4 mm):</strong> plano medio de 1,03 m a 1,68 m, calibrada a 1,2 m.</li>\n<li><strong>Lente 4 (106,99 mm):</strong> distancia de 1,68 m hasta infinito, foco óptimo en 2,5 m.</li>\n</ul>\n<p>A diferencia de una réflex manual —como detallamos en <a href=\"/camaras-polaroid/enfoque-y-retratos-polaroid-sx-70/\">Distancia de Enfoque, Lentes y Retratos Nítidos con la Polaroid SX-70</a>—, el sonar elige la lente en milisegundos incluso a oscuras. Aun así, el fotómetro promedia tonos medios: si un sujeto viste de negro frente a un muro blanco, la medición automática subexpondrá el rostro salvo que compenses positivamente.</p> <h2 id=\"paso-a-paso-para-regular-la-compensacion-de-exposicion-ev\">Paso a paso para regular la compensación de exposición (+/- EV)</h2>\n<p>El control físico del EV en la Polaroid Flip se realiza desde el botón trasero marcado con la letra <strong>M (MODE)</strong> tras desplegar la tapa protectora:</p>\n<ul>\n<li><strong>Paso 1 (entrar en modo EV):</strong> mantén pulsado <strong>MODE</strong> hasta que aparezca el icono <strong>EV</strong> junto a una barra horizontal en la pantalla LED trasera.</li>\n<li><strong>Paso 2 (seleccionar el paso):</strong> da pulsaciones cortas en <strong>MODE</strong> para alternar entre <strong>+0,5 EV</strong> (barra superior, +1/2 paso para aclarar), <strong>0 EV</strong> (barra central neutra) y <strong>-0,5 EV</strong> (barra inferior, -1/2 paso para oscurecer).</li>\n<li><strong>Paso 3 (confirmar):</strong> mantén pulsado <strong>MODE</strong> otra vez para fijar el ajuste, o espera <strong>7 segundos</strong> sin tocar botones para que quede guardado.</li>\n</ul>\n<blockquote><p><strong>Dato operativo clave:</strong> la Polaroid Flip no reinicia el EV tras un único disparo. El ajuste permanece activo en las tomas siguientes hasta que lo cambies manualmente o cierres la tapa abatible.</p></blockquote>\n<h3>Control ampliado mediante la aplicación móvil</h3>\n<p>Si el margen de ±0,5 EV resulta corto, puedes emparejar la cámara por Bluetooth con la <strong>Polaroid App</strong>. Desde el móvil ajustas velocidades manuales, modo <strong>Bulb hasta 99 horas</strong>, potencia del flash y dobles exposiciones, una versatilidad que contrasta con modelos puramente automáticos como verás en <a href=\"/camaras-polaroid/polaroid-onestep-plus-vs-kodak-printomatic/\">Polaroid OneStep+ vs Kodak Printomatic: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"codigos-led-del-visor-y-diagnostico-antes-de-disparar\">Códigos LED del visor y diagnóstico antes de disparar</h2>\n<p>El visor óptico integra un <strong>LED rojo</strong> sincronizado con la pantalla trasera para anticipar fallos antes de gastar un cartucho:</p>\n<ul>\n<li><strong>Indicador fijo sin barras EV extremas:</strong> escena dentro del rango dinámico seguro.</li>\n<li><strong>LED del visor + icono EV con barra superior:</strong> alerta de <strong>sobreexposición</strong>. La cámara dispara, pero conviene aplicar <strong>-0,5 EV</strong> o buscar sombra abierta.</li>\n<li><strong>LED del visor + icono EV con barra inferior:</strong> alerta de <strong>subexposición</strong>. Activa el flash (alcance útil hasta <strong>4,5 metros a f/8</strong>) o selecciona <strong>+0,5 EV</strong>.</li>\n<li><strong>Letra «c» parpadeante junto al LED:</strong> sujeto a menos de <strong>0,4 m (400 mm)</strong>. El obturador se bloquea hasta que retrocedas al rango de la lente de 94,17 mm.</li>\n</ul> <h2 id=\"cuando-usar-0-5-ev-0-ev-o-0-5-ev-segun-luz-y-temperatura\">Cuándo usar +0,5 EV, 0 EV o -0,5 EV según luz y temperatura</h2>\n<p>La Flip utiliza película <strong>i-Type y 600</strong> de sensibilidad <strong>ISO 640</strong>, con formato total de <strong>107 × 88 mm</strong> y área de imagen de <strong>79 × 79 mm</strong>. Su emulsión integral tarda entre <strong>10 y 15 minutos</strong> en revelar en color (y <strong>5 a 10 minutos</strong> en blanco y negro), siendo muy sensible al ambiente.</p>\n<p>Elige <strong>+0,5 EV</strong> en contraluces, interiores luminosos tras el sujeto o temperaturas por debajo de <strong>13 °C</strong>. El frío frena la química, oscurece la copia y añade dominantes cian; compensar +0,5 EV y guardar la foto en un bolsillo templado equilibra la densidad. Usa <strong>-0,5 EV</strong> en nieve, playa, sol cenital o climas cálidos sobre <strong>28 °C</strong>, donde el calor acelera el revelado y tiende a quemar altas luces.</p>\n<p>Si observas curvaturas durante el secado en ambientes extremos, revisa nuestra <a href=\"/problemas-y-soluciones/polaroid-las-fotos-se-doblan-guia-rapida/\">Guía Rápida: ¿Por Qué las Fotos Polaroid se Doblan y Cómo Solucionarlo?</a> para proteger la copia en esos 10 a 15 minutos críticos.</p> <h2 id=\"voltajes-bateria-y-su-efecto-real-en-el-flash-y-la-exposicion\">Voltajes, batería y su efecto real en el flash y la exposición</h2>\n<p>La estabilidad eléctrica condiciona la precisión del obturador y la carga del estrobo. Muchas cámaras compactas con pilas <strong>AA alcalinas de 1,5 V</strong> pierden ritmo al usar recargables <strong>NiMH de 1,2 V</strong>, alargando el reciclado del flash y generando disparos subexpuestos. La Polaroid Flip evita ese problema con una batería interna de litio de <strong>3,7 V y 750 mAh</strong> recargable por <strong>USB-C</strong>.</p>\n<p>Aunque insertes cartuchos 600 con pila propia de 6 V, la cámara la ignora y alimenta sonar, torreta y flash desde su celda interna. Recárgala con un cargador de pared de <strong>5 V / 1 A</strong> durante unas <strong>2 horas</strong> (hasta 15 paquetes por ciclo) y evita puertos USB de portátiles con baja corriente que dejen el condensador falto de tensión en ráfagas rápidas.</p> <h2 id=\"errores-comunes-al-compensar-la-exposicion-y-como-evitarlos\">Errores comunes al compensar la exposición y cómo evitarlos</h2>\n<ul>\n<li><strong>Olvidar que el EV sigue activado:</strong> tras corregir un contraluz a +0,5 EV, disparar bajo sol directo sin volver a 0 EV ni cerrar la tapa quema el resto del paquete.</li>\n<li><strong>Apuntar el 80 % central al cielo:</strong> encuadrar demasiado cielo cierra la exposición y oscurece rostros; mide sobre tonos medios o añade +0,5 EV.</li>\n<li><strong>Apagar el flash en interiores confiando en +0,5 EV:</strong> medio paso no compensa tres pasos de déficit; provocará obturaciones lentas con trepidación.</li>\n<li><strong>Evaluar la copia antes de tiempo:</strong> revisar la foto a los 2 minutos engaña; espera siempre los 10 a 15 minutos completos bajo el escudo antes de tocar el EV.</li>\n</ul>",
+  "words": 1551,
+  "image": null
+}

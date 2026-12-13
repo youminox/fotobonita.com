@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-instax-mini-evo-y-liplay/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-instax-mini-evo-y-liplay",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "datePublished": "2027-03-30",
+  "dateModified": "2027-03-30",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Instax Mini Evo y LiPlay: Solución Paso a Paso",
+  "seoTitle": "Instax Mini Evo y LiPlay No Expulsa Lámina Negra: Solución",
+  "metaDescription": "¿Tu Instax Mini Evo o LiPlay no expulsa la lámina negra protectora? Causas por batería, sensor de tapa, atasco y solución paso a paso sin velar tus fotos.",
+  "primaryKeyword": "cartucho no expulsa lamina negra instax mini evo liplay",
+  "requiresImage": false,
+  "quickAnswer": "Si tu Instax Mini Evo o LiPlay no expulsa la lámina negra (dark slide) al cerrar la tapa, carga la batería interna 2 horas con un adaptador USB de 5V/1A (la LiPlay solo carga apagada) y pulsa el botón Reset. Si persiste, entra en un cuarto totalmente oscuro para recolocar el cartucho alineando la marca amarilla.",
+  "keyPoints": [
+    "En Instax Mini Evo y LiPlay el dark slide se expulsa automáticamente al cerrar la tapa trasera mediante un microinterruptor, sin pulsar el disparador.",
+    "La batería interna Li-ion requiere carga USB de 5 V / 1 A durante 2–3 horas (la Mini LiPlay solo carga apagada en OFF) para tener par motor suficiente.",
+    "El orificio Reset físico (5 segundos con clip) desbloquea congelamientos de firmware que impiden detectar el cierre del cartucho.",
+    "Cualquier revisión manual del cartucho de 86 × 54 mm (ISO 800) debe hacerse en oscuridad total para no velar la primera hoja.",
+    "Operar por debajo de 5 °C reduce la corriente de la batería y densifica la pasta química, elevando el riesgo de atasco y alargando el revelado hasta 3–5 minutos."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o parámetro",
+      "Causa técnica probable",
+      "Umbral / señal clave",
+      "Acción correctiva"
+    ],
+    "rows": [
+      [
+        "Silencio total al cerrar la tapa trasera",
+        "Batería Li-ion descargada o LiPlay cargada encendida",
+        "Voltaje < 3,5 V bajo carga; requiere USB 5 V / 1 A",
+        "Apagar (OFF), cargar 2–3 h hasta apagar LED y pulsar Reset 5 s"
+      ],
+      [
+        "Zumbido forzado o chasquido sin salida",
+        "Dark slide arqueado o cartucho desalineado 1–2 mm",
+        "Marca amarilla fuera de guía o espesor 0,4 mm trabado",
+        "Entrar en cuarto oscuro total, recolocar cartucho y revisar rodillos"
+      ],
+      [
+        "Contador en 0 o -- y LED parpadeante",
+        "Microinterruptor de tapa sucio o bloqueo de firmware",
+        "Aviso «Error de impresión» o falla de microSD",
+        "Extraer microSD, limpiar pestillo, pulsar Reset y cerrar firme"
+      ],
+      [
+        "Expulsión lenta y revelado > 3 min",
+        "Baja temperatura aumentando viscosidad química",
+        "Fuera de rango operativo (5 °C a 40 °C)",
+        "Templar cámara y cartucho entre 20–25 °C antes de cargar/imprimir"
+      ],
+      [
+        "Referencia: Instax analógicas (Mini 12/40)",
+        "Diferente alimentación y disparo manual de lámina",
+        "AA alcalinas 1,5 V (3,0 V) vs NiMH 1,2 V (2,4 V)",
+        "Usar alcalinas 1,5 V y pulsar obturador; en Evo/LiPlay es automático al cerrar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida protagonista"
+    },
+    {
+      "id": "instax-mini-liplay",
+      "role": "Híbrida compacta con botón Reset"
+    },
+    {
+      "id": "instax-mini-film-20",
+      "role": "Cartucho original ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo quitar la lámina negra con la mano antes de meter el cartucho en la Instax Mini Evo o LiPlay?",
+      "a": "No la retires nunca antes de meter el cartucho. Si quitas el plástico negro manualmente, al cerrar la tapa trasera el sensor activará el ciclo inicial de expulsión y la cámara sacará tu primera foto real sin exponer, desperdiciando 1 de las 10 hojas del paquete."
+    },
+    {
+      "q": "¿Se pierden las 10 fotos si abro la tapa trasera porque se atascó la lámina negra?",
+      "a": "Sí, pero solo si abres la compuerta en un cuarto completamente a oscuras, sin ventanas ni pantallas encendidas. Si la abres con luz ambiental, la primera hoja ISO 800 quedará velada (saldrá blanca) y las siguientes pueden sufrir fugas de luz en los bordes."
+    },
+    {
+      "q": "¿Dónde está exactamente el botón Reset en la Instax Mini Evo y en la Mini LiPlay?",
+      "a": "En la Instax Mini Evo está junto a la ranura de tarjeta microSD y el puerto de carga; en la Instax Mini LiPlay se ubica en el lateral junto a los botones de acceso directo de audio. Debes presionarlo suavemente durante 5 segundos con un clip o extractor de SIM con la cámara apagada."
+    },
+    {
+      "q": "¿Por qué mi Instax Mini LiPlay no carga la batería aunque la deje horas conectada?",
+      "a": "Es un detalle clave de diseño: la Instax Mini LiPlay solo habilita el circuito de carga USB cuando el interruptor de encendido está en posición OFF. Si la dejas encendida mientras la conectas al cargador de 5 V / 1 A, la batería no recuperará la corriente de pico necesaria para mover el motor."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-la-expulsion-del-dark-slide-en-instax-mini-evo-y-l",
+      "text": "Cómo funciona la expulsión del dark slide en Instax Mini Evo y LiPlay"
+    },
+    {
+      "id": "causas-principales-por-las-que-el-cartucho-no-expulsa-la-lamina-",
+      "text": "Causas principales por las que el cartucho no expulsa la lámina negra"
+    },
+    {
+      "id": "solucion-paso-a-paso-sin-velar-el-carrete",
+      "text": "Solución paso a paso sin velar el carrete"
+    },
+    {
+      "id": "codigos-led-avisos-en-pantalla-y-temperatura-operativa",
+      "text": "Códigos LED, avisos en pantalla y temperatura operativa"
+    },
+    {
+      "id": "errores-comunes-que-danan-el-mecanismo-o-el-carrete",
+      "text": "Errores comunes que dañan el mecanismo o el carrete"
+    }
+  ],
+  "html": "<p>Cuando insertas un carrete nuevo en tu Fujifilm Instax Mini Evo o Instax Mini LiPlay y cierras la tapa trasera, el comportamiento normal es escuchar un zumbido breve mientras la ranura superior expulsa automáticamente la lámina negra protectora (<em>dark slide</em>) y el contador digital marca <strong>10</strong>. Si la cámara guarda silencio, hace un chasquido forzado o muestra <strong>0</strong> en pantalla, existe un bloqueo eléctrico, mecánico o de firmware que debes resolver antes de abrir la compuerta y velar la película ISO 800.</p> <h2 id=\"como-funciona-la-expulsion-del-dark-slide-en-instax-mini-evo-y-l\">Cómo funciona la expulsión del dark slide en Instax Mini Evo y LiPlay</h2>\n<p>A diferencia de las cámaras instantáneas analógicas donde presionas el disparador para sacar la cubierta negra, tanto la <strong>Instax Mini Evo</strong> (87 × 122,9 × 36 mm) como la <strong>Instax Mini LiPlay</strong> (82,5 × 122,9 × 36,7 mm) integran un microinterruptor en el marco de la tapa trasera. Al encajar el pestillo, el sensor ordena al motor de arrastre empujar la lámina mediante una uña mecánica desde la base del cartucho.</p>\n<p>Cada paquete Instax Mini contiene 10 hojas de película ISO 800 de <strong>86 × 54 mm</strong> (área de imagen de <strong>62 × 46 mm</strong>), cubiertas por una lámina de polipropileno negro de ~0,4 mm de espesor. Ese plástico debe atravesar el par de rodillos encargados después de distribuir la pasta química para completar el revelado en unos 90 segundos a 20–25 °C. Si falta alineación o par motor, la lámina no avanza.</p> <h2 id=\"causas-principales-por-las-que-el-cartucho-no-expulsa-la-lamina-\">Causas principales por las que el cartucho no expulsa la lámina negra</h2> <h3>1. Caída de voltaje en la batería y comparación con pilas AA</h3>\n<p>La causa más habitual es una batería sin corriente de pico suficiente para mover los engranajes. Ambos modelos usan una batería interna de ion-litio (~3,7 V nominales) que carga por USB a <strong>5 V / 1 A</strong> en 2 a 3 horas (rinde unas 100 impresiones). Aunque la pantalla LCD encienda cuando la celda cae por debajo de 3,5 V bajo carga, el motor exige mayor amperaje y se detiene antes de expulsar la cubierta.</p>\n<p>Este síntoma equivale al de las cámaras Instax analógicas con pilas AA: dos alcalinas nuevas entregan <strong>3,0 V</strong> (1,5 V cada una), mientras dos recargables NiMH operan a <strong>1,2 V</strong> por celda (2,4 V totales), generando arranques débiles. En Evo y LiPlay ocurre algo similar al usar puertos de PC de 0,5 A o cables defectuosos. Además, la <strong>Instax Mini LiPlay solo carga estando apagada (OFF)</strong>; enchufarla encendida impide recuperar la tensión necesaria.</p> <h3>2. Bloqueo de firmware y sensor de compuerta desincronizado</h3>\n<p>Si el sistema híbrido queda congelado tras una transferencia Bluetooth o una caída de tensión, ignora el cierre de la tapa. El LED de estado puede quedarse fijo, parpadear sin respuesta o bloquear también el disparo; si observas ambos síntomas, consulta <a href=\"/guias-y-soluciones/luz-parpadea-lento-y-no-dispara-en-instax-mini-evo-y-liplay/\">Qué Hacer si la Luz Parpadea Lento y el Obturador No Dispara en Instax Mini Evo y LiPlay: Solución Paso a Paso</a>. También ocurre cuando el polvo impide que el pestillo presione el microinterruptor hasta el fondo.</p> <h3>3. Cartucho mal asentado o incompatibilidad de formato</h3>\n<p>La <strong>marca amarilla</strong> del carrete debe coincidir exactamente con la pestaña amarilla interna. Si entra inclinado 1 o 2 mm, el brazo empujador choca contra la carcasa plástica en lugar de enganchar la lámina. Asimismo, usar carretes caducados, deformados por calor (>40 °C) o de otro formato provoca atascos; revisa medidas y compatibilidades en <a href=\"/peliculas-y-papel/instax-mini-macaron-vs-instax-square-white/\">Instax Mini Macaron vs Instax Square White: Diferencias en Color, Medidas y Costo por Foto</a>.</p> <h2 id=\"solucion-paso-a-paso-sin-velar-el-carrete\">Solución paso a paso sin velar el carrete</h2>\n<ul>\n<li><strong>Paso 1. Carga verificada y botón Reset:</strong> Apaga la cámara y conéctala 2 horas a un cargador USB de pared de 5 V / 1 A hasta que el LED rojo o ámbar se apague. Luego localiza el orificio <strong>Reset</strong> (junto a la ranura microSD en Evo o en el lateral junto a los botones de audio en LiPlay) y presiónalo 5 segundos con un clip.</li>\n<li><strong>Paso 2. Comprobación firme del pestillo:</strong> Enciende el equipo y presiona suavemente la esquina del pestillo trasero para confirmar que el microinterruptor cierra el circuito y activa el motor.</li>\n<li><strong>Paso 3. Protocolo en cuarto oscuro total:</strong> Si el motor suena forzado o sigue mudo, entra en una habitación sin nada de luz (tampoco pantallas). A oscuras, abre la compuerta, extrae el cartucho y palpa si la lámina negra está arqueada o trabada en los rodillos. Endereza con cuidado, reubica el cartucho alineando ambas marcas amarillas y cierra hasta escuchar el clic.</li>\n<li><strong>Paso 4. Limpieza de rodillos y ranura:</strong> Con el compartimento vacío, revisa la rendija superior (~1 mm) y limpia polvo o restos de adhesivo de los rodillos con un bastoncillo seco.</li>\n</ul> <h2 id=\"codigos-led-avisos-en-pantalla-y-temperatura-operativa\">Códigos LED, avisos en pantalla y temperatura operativa</h2>\n<p>Tanto la Evo como la LiPlay operan entre <strong>5 °C y 40 °C</strong> (20 %–80 % de humedad sin condensación). Por debajo de 5 °C, la resistencia interna de la batería Li-ion sube y la pasta química se vuelve más densa, aumentando el esfuerzo del motor y alargando el revelado hasta 3 o 5 minutos. Si disparas con frío, aplica los consejos de <a href=\"/trucos/como-tomar-instax-mini-en-navidad/\">Cómo Tomar Fotos Perfectas con Instax Mini en Navidad: Guía Completa</a>.</p>\n<p>Un <strong>LED de carga que se apaga a los pocos minutos</strong> con batería vacía delata cable dañado o protección térmica. Un <strong>LED de estado parpadeante</strong> junto a mensajes como <em>«Error de impresión»</em> o <em>«Apague y encienda la cámara»</em> indica atasco mecánico o conflicto de lectura en la tarjeta microSD (retírala y reinicia). Si el contador marca <strong>0</strong> o <strong>--</strong> tras el Reset, el sensor de puerta sigue abierto.</p> <h2 id=\"errores-comunes-que-danan-el-mecanismo-o-el-carrete\">Errores comunes que dañan el mecanismo o el carrete</h2>\n<blockquote>Nunca abras la tapa trasera con luz ambiental para revisar el cartucho: basta un instante de exposición directa para velar la primera hoja ISO 800 (saldrá blanca) y dañar los bordes de la segunda.</blockquote>\n<ul>\n<li><strong>Retirar el dark slide antes de cargar:</strong> Si quitas la lámina negra a mano, la cámara expulsará y desperdiciará tu primera fotografía útil al cerrar la tapa.</li>\n<li><strong>Jalar con fuerza una lámina atascada:</strong> Tirar con pinzas mientras los engranajes están engranados puede romper los dientes plásticos del motor reductor.</li>\n<li><strong>Presionar el centro del cartucho:</strong> Sujétalo siempre por los bordes rígidos; apretar el centro arquea la lámina protectora y la traba contra la guía de salida.</li>\n<li><strong>Forzar intentos tras fallo físico:</strong> Si con batería al 100 %, carrete nuevo y Reset no hay sonido ni vibración al cerrar la compuerta, el microinterruptor o el motor requieren servicio técnico.</li>\n</ul>",
+  "words": 1574,
+  "image": null
+}

@@ -1,0 +1,122 @@
+{
+  "path": "/albumes-y-accesorios/como-configurar-app-marco-kodak-rwf-108/",
+  "slug": "como-configurar-app-marco-kodak-rwf-108",
+  "category": "albumes-y-accesorios",
+  "cluster": "albumes-y-accesorios",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "datePublished": "2027-04-01",
+  "dateModified": "2027-04-01",
+  "title": "Cómo Configurar y Enviar Fotos desde el Móvil al Marco Kodak RWF-108",
+  "seoTitle": "Cómo Configurar Marco Digital Kodak RWF-108 y su App",
+  "metaDescription": "Guía técnica para configurar el marco digital Kodak RWF-108 en Wi-Fi 2,4 GHz, enlazar la app KODAK Classic Frame y enviar fotos desde el móvil.",
+  "primaryKeyword": "configurar marco digital kodak rwf-108",
+  "requiresImage": false,
+  "quickAnswer": "Para configurar el marco digital Kodak RWF-108, aliméntalo con su cargador de 5V y 2A, enlázalo a una red Wi-Fi de 2,4 GHz y abre Cuenta en Ajustes. Descarga la app KODAK Classic Frame en iOS o Android, escanea el código QR o escribe el número de 9 dígitos en pantalla y envía tus fotos JPEG al instante.",
+  "keyPoints": [
+    "Panel táctil IPS de 10,1 pulgadas (1280 x 800 px, formato 16:10) con chasis de 266,7 x 172,7 x 40,6 mm.",
+    "Alimentación obligatoria de 5 V / 2 A y batería interna de 4000 mAh con 4 a 5 horas de autonomía portátil.",
+    "Compatible exclusivamente con redes Wi-Fi de 2,4 GHz (802.11 b/g/n) y vinculación mediante QR o código de 9 dígitos.",
+    "Soporte dual mediante la app KODAK Classic Frame, correo @mx1.kodakframes.com y ranuras SD/USB en FAT32.",
+    "Conversión recomendada de HEIC/Display P3 a JPEG en espacio sRGB para evitar desviaciones cromáticas en pantalla."
+  ],
+  "comparison": {
+    "columns": [
+      "Método de envío",
+      "Conexión o interfaz",
+      "Formatos compatibles",
+      "Capacidad y límites",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "App KODAK Classic Frame",
+        "Wi-Fi 2,4 GHz (iOS / Android)",
+        "JPEG (sRGB) y clips MP4/H.264",
+        "Hasta 9-10 fotos por tanda desde el móvil",
+        "Envíos diarios a distancia desde cualquier lugar"
+      ],
+      [
+        "Correo electrónico del marco",
+        "Wi-Fi 2,4 GHz (@mx1.kodakframes.com)",
+        "Adjuntos JPEG y PNG estándar",
+        "Limitado por tamaño del adjunto de email",
+        "Familiares que no desean instalar apps en su móvil"
+      ],
+      [
+        "Tarjeta SD / SDHC / MMC",
+        "Ranura lateral en sistema FAT32",
+        "JPEG, MP3, WMA, AVI, MPEG1/2/4, H.264",
+        "Hasta 32-64 GB recomendados sin límite de lote",
+        "Carga masiva inicial o copias escaneadas sin Wi-Fi"
+      ],
+      [
+        "Memoria USB 2.0",
+        "Puerto USB OTG en sistema FAT32",
+        "JPEG, MP3, WMA, AVI, MPEG1/2/4, H.264",
+        "Hasta 32-64 GB con copias directas a NAND",
+        "Respaldo rápido desde ordenador o cámara digital"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "marco-digital-wifi-frameo",
+      "role": "Alternativa Wi-Fi con ecosistema Frameo"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida Kodak con respaldo digital"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Archivo físico complementario para copias"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué el marco Kodak RWF-108 no detecta mi red Wi-Fi?",
+      "a": "El módulo inalámbrico del Kodak RWF-108 trabaja exclusivamente en la banda de 2,4 GHz (estándar 802.11 b/g/n) con cifrado WPA2-PSK. Si tu router emite únicamente en 5 GHz o combina ambas bandas bajo un mismo nombre SSID, debes habilitar una red separada de 2,4 GHz en la configuración del router."
+    },
+    {
+      "q": "¿Puedo alimentar el Kodak RWF-108 con cualquier cargador USB?",
+      "a": "Se recomienda usar exclusivamente el adaptador incluido de 5 V / 2 A (10 W). Los cargadores antiguos de 5 V / 1 A no entregan corriente suficiente cuando el marco descarga fotos por Wi-Fi mientras mantiene la pantalla IPS al máximo brillo, lo que provoca reinicios o cortes inalámbricos."
+    },
+    {
+      "q": "¿Cuánta memoria tiene el Kodak RWF-108 y qué tarjetas soporta?",
+      "a": "Según la revisión de hardware, integra 16 GB o 32 GB internos (suficientes para más de 10.000 imágenes JPEG optimizadas para 1280 x 800 píxeles). Además, admite tarjetas SD/SDHC/MMC y memorias USB 2.0 formateadas en FAT32 de hasta 32 GB o 64 GB."
+    },
+    {
+      "q": "¿Se pueden enviar fotos al Kodak RWF-108 sin usar la aplicación móvil?",
+      "a": "Sí. En Ajustes > Cuenta verás una dirección de correo única terminada habitualmente en @mx1.kodakframes.com; basta con enviar fotografías JPEG como archivo adjunto a ese correo. También puedes copiar carpetas completas mediante tarjeta SD o pendrive USB en formato FAT32."
+    }
+  ],
+  "toc": [
+    {
+      "id": "especificaciones-clave-y-preparacion-electrica-del-kodak-rwf-108",
+      "text": "Especificaciones clave y preparación eléctrica del Kodak RWF-108"
+    },
+    {
+      "id": "como-configurar-el-marco-digital-kodak-rwf-108-por-wi-fi-paso-a-",
+      "text": "Cómo configurar el marco digital Kodak RWF-108 por Wi-Fi paso a paso"
+    },
+    {
+      "id": "vincular-la-app-kodak-classic-frame-y-enviar-fotos-desde-el-movi",
+      "text": "Vincular la app KODAK Classic Frame y enviar fotos desde el móvil"
+    },
+    {
+      "id": "ajustes-de-color-formato-y-digitalizacion-de-fotografia-instanta",
+      "text": "Ajustes de color, formato y digitalización de fotografía instantánea"
+    },
+    {
+      "id": "calibracion-de-pantalla-y-diagnostico-de-errores-frecuentes",
+      "text": "Calibración de pantalla y diagnóstico de errores frecuentes"
+    }
+  ],
+  "html": "<p>Para <strong>configurar marco digital kodak rwf-108</strong> con estabilidad a largo plazo, conviene seguir un protocolo técnico preciso más allá del asistente inicial. Este modelo de 10,1 pulgadas integra un panel táctil IPS HD, batería interna de respaldo y conectividad inalámbrica, pero su rendimiento depende de tres pilares: alimentación regulada de 5 V, red Wi-Fi de 2,4 GHz y correcta preparación de archivos JPEG.</p> <h2 id=\"especificaciones-clave-y-preparacion-electrica-del-kodak-rwf-108\">Especificaciones clave y preparación eléctrica del Kodak RWF-108</h2>\n<p>Antes de encender la unidad, revisa sus parámetros físicos y eléctricos. El chasis mide <strong>266,7 x 172,7 x 40,6 mm</strong> con un peso aproximado de <strong>905 gramos</strong>. Monta una pantalla táctil IPS de 10,1 pulgadas y resolución de <strong>1280 x 800 píxeles</strong> (relación 16:10 y densidad cercana a 149 ppp), respaldada por 16 GB o 32 GB de memoria flash interna según lote de fabricación.</p> <h3>Alimentación, batería interna y rango térmico</h3>\n<p>Frente a equipos fotográficos portátiles basados en pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V —donde la caída de voltaje ralentiza el reciclado eléctrico—, el Kodak RWF-108 incorpora una batería de litio de <strong>4000 mAh</strong> (3,7 V nominales) y un adaptador AC/DC con salida de <strong>5 V / 2 A</strong> (10 W).</p>\n<ul>\n<li><strong>Adaptador exclusivo de 5 V / 2 A:</strong> usar cargadores genéricos de 5 V / 1 A genera caídas de tensión durante las descargas Wi-Fi y parpadeos en la retroiluminación IPS.</li>\n<li><strong>Comportamiento del LED indicador:</strong> en carga, el testigo permanece encendido en rojo o ámbar y cambia o se apaga al completar el 100 %; en modo portátil sin cable ofrece de 4 a 5 horas de reproducción continua.</li>\n<li><strong>Temperatura operativa segura:</strong> sitúa el marco entre <strong>0 °C y 40 °C</strong>. Exponerlo al sol directo tras un cristal por encima de 45 °C degrada la batería y provoca fatiga térmica en el panel LCD.</li>\n</ul> <h2 id=\"como-configurar-el-marco-digital-kodak-rwf-108-por-wi-fi-paso-a-\">Cómo configurar el marco digital Kodak RWF-108 por Wi-Fi paso a paso</h2>\n<p>Mantén pulsado el botón trasero 3 segundos para arrancar el sistema. Completa la secuencia inicial en este orden para evitar fallos de autenticación con la nube:</p>\n<ul>\n<li><strong>1. Idioma, fecha y zona horaria:</strong> selecciona español y activa la hora automática de red. Un desfase superior a 5 minutos respecto a la hora real rompe la validación SSL/TLS frente al servidor de Kodak.</li>\n<li><strong>2. Conexión Wi-Fi de 2,4 GHz:</strong> el RWF-108 utiliza estándar 802.11 b/g/n en banda de <strong>2,4 GHz</strong>; no detecta redes exclusivas de 5 GHz. Introduce la contraseña WPA2-PSK comprobando mayúsculas y caracteres especiales.</li>\n<li><strong>3. Identificador de vinculación:</strong> accede a <strong>Ajustes &gt; Cuenta</strong> en la pantalla táctil para visualizar el <strong>código QR</strong> y el <strong>código de dispositivo de 9 dígitos</strong> únicos de tu marco.</li>\n<li><strong>4. Dirección de correo propia:</strong> en ese mismo panel figura la cuenta asignada al marco (habitualmente terminada en @mx1.kodakframes.com) para recibir fotografías por email sin abrir la aplicación.</li>\n</ul> <blockquote>Consejo de red: si tu router combina 2,4 GHz y 5 GHz bajo un único nombre SSID, habilita un SSID dedicado en 2,4 GHz antes de emparejar el marco y evitarás desconexiones aleatorias.</blockquote> <h2 id=\"vincular-la-app-kodak-classic-frame-y-enviar-fotos-desde-el-movi\">Vincular la app KODAK Classic Frame y enviar fotos desde el móvil</h2>\n<p>Con el marco en línea, descarga <strong>KODAK Classic Frame</strong> en Google Play o App Store, registra tu usuario e inicia sesión para enlazar el dispositivo:</p>\n<ul>\n<li><strong>Emparejamiento por QR o código:</strong> pulsa añadir marco en la app, escanea el QR visible en el RWF-108 o introduce manualmente los 9 dígitos de Cuenta y asigna un nombre reconocible.</li>\n<li><strong>Envío por lotes:</strong> selecciona tandas de hasta 9 o 10 fotos por transferencia para no saturar la memoria temporal, ajusta el recorte a 16:10 si deseas llenar la pantalla y añade descripciones opcionales.</li>\n<li><strong>Vídeos cortos y carga local:</strong> la app envía clips MP4/H.264 de forma remota; de manera local, puedes reproducir AVI, MPEG1/2/4, M-JPEG y audio MP3 o WMA mediante tarjetas SD/SDHC/MMC o USB 2.0 en formato <strong>FAT32</strong> (hasta 32 GB o 64 GB recomendados).</li>\n</ul> <h2 id=\"ajustes-de-color-formato-y-digitalizacion-de-fotografia-instanta\">Ajustes de color, formato y digitalización de fotografía instantánea</h2>\n<p>Para lograr fidelidad cromática en el panel de <strong>1280 x 800 píxeles</strong> y combinar tus archivos móviles con copias físicas, aplica estos criterios técnicos:</p>\n<ul>\n<li><strong>Espacio sRGB y JPEG estándar:</strong> convierte capturas HEIC de iPhone y perfiles Display P3 o AdobeRGB a <strong>JPEG en espacio sRGB</strong> antes de enviarlas para evitar pieles apagadas o dominantes verdosas.</li>\n<li><strong>Escaneo de copias instantáneas:</strong> tras esperar el revelado químico completo (unos 90 segundos en película Instax ISO 800 a 20-25 °C o 10-15 minutos en Polaroid), digitaliza a 300-600 ppp; si tus tomas interiores sufren subexposición, consulta <a href=\"/problemas-y-soluciones/que-hacer-si-el-flash-de-tu-camara-instantanea-no-funciona/\">Qué Hacer si el Flash de tu Cámara Instantánea No Funciona: Soluciones y Consejos</a>.</li>\n<li><strong>Relación de aspecto:</strong> los formatos verticales de 46 x 62 mm o cuadrados de 62 x 62 mm muestran bandas laterales en pantallas 16:10, un detalle clave explicado en <a href=\"/peliculas-y-papel/instax-mini-mermaid-tail-vs-instax-square-white/\">Instax Mini Mermaid Tail vs Instax Square White: Diferencias en Color, Medidas y Costo por Foto</a>.</li>\n<li><strong>Archivo físico e híbrido:</strong> si disparas con ópticas creativas descritas en <a href=\"/albumes-y-accesorios/mejores-filtros-de-colores-close-up-para-instax-mini-evo-y-99/\">Mejores filtros de colores close-up para Instax Mini Evo y 99: Ajuste Exacto y Calidad</a>, envía el archivo digital al marco y protege el original siguiendo esta guía de <a href=\"/albumes-y-accesorios/mejores-albumes-camaras-fujifilm/\">Guía Definitiva: Cómo Elegir los Mejores Álbumes de Fotos para Cámaras Instantáneas Fujifilm</a>.</li>\n</ul> <h2 id=\"calibracion-de-pantalla-y-diagnostico-de-errores-frecuentes\">Calibración de pantalla y diagnóstico de errores frecuentes</h2>\n<p>En <strong>Ajustes &gt; Pantalla</strong>, fija el brillo entre el <strong>60 % y el 75 %</strong> para preservar contraste y alargar la vida útil del panel IPS. Configura el horario automático de reposo nocturno y activa el modo Ajustar a pantalla si no quieres recortar retratos 3:2 o 4:3.</p> <h3>Solución rápida a los fallos más habituales</h3>\n<ul>\n<li><strong>Error de vinculación o QR inválido:</strong> comprueba fecha y hora exactas en el marco, verifica que tu router no tenga aislamiento de clientes (AP Isolation) y repite el escaneo tras reiniciar el equipo.</li>\n<li><strong>La unidad SD o USB no aparece:</strong> reformatea la memoria en <strong>FAT32</strong>, reduce la profundidad de subcarpetas y borra archivos ocultos de sistema generados por macOS antes de conectarla.</li>\n<li><strong>Imágenes rotadas 90 grados:</strong> algunos editores eliminan la etiqueta EXIF de orientación; guarda la rotación definitiva desde la galería móvil o corrígela directamente con el control táctil de rotación del Kodak RWF-108.</li>\n</ul>",
+  "words": 1426,
+  "image": null
+}

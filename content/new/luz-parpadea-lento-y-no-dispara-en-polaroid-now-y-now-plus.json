@@ -1,0 +1,118 @@
+{
+  "path": "/guias-y-soluciones/luz-parpadea-lento-y-no-dispara-en-polaroid-now-y-now-plus/",
+  "slug": "luz-parpadea-lento-y-no-dispara-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "datePublished": "2027-03-12",
+  "dateModified": "2027-03-12",
+  "title": "Qué Hacer si la Luz Parpadea Lento y el Obturador No Dispara en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Luz Parpadea Lento y No Dispara en Polaroid Now y Now+",
+  "metaDescription": "¿Tu Polaroid Now o Now+ parpadea lento y no dispara? Aprende a leer sus LED, códigos c y b, elegir el voltaje USB correcto y desbloquear el obturador.",
+  "primaryKeyword": "luz parpadea lento y no dispara polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "Cuando la luz de tu Polaroid Now o Now+ parpadea lento y el obturador no dispara, la cámara activa una protección por batería baja, cargador USB-C incompatible, sujeto a menos de 550 mm o temporizador encendido. Cárgalo dos horas con un adaptador estándar de 5 V y 1 A, limpia el sensor frontal y desvincula el Bluetooth en la Now+.",
+  "keyPoints": [
+    "El parpadeo lento rojo (o código b) indica caída de tensión en la batería Li-ion de 3,7 V / 750 mAh; recarga 2 horas con un adaptador estándar de 5 V / 1 A y cable USB-A a USB-C, evitando cargadores rápidos USB-C PD.",
+    "Un LED naranja que parpadea despacio 9 segundos corresponde al autodisparador activo, mientras que el parpadeo azul lento en la Polaroid Now+ señala espera o bloqueo de sesión Bluetooth con la app móvil.",
+    "El código c en el contador trasero bloquea el obturador cuando el sujeto o una obstrucción sobre el sensor infrarrojo frontal están a menos de 550 mm (55 cm), distancia mínima de la lente de retrato de 94,96 mm.",
+    "La cámara debe operar entre 13 °C y 28 °C; nunca abras la puerta del cartucho con luz para reiniciar el mecanismo o velarás la película i-Type / 600 de 640 ISO."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador / Código",
+      "Significado técnico",
+      "Causa habitual",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "LED rojo o ámbar parpadeando lento (o código b)",
+        "Batería Li-ion 3,7 V por debajo del umbral de carga del flash",
+        "Cargador USB-C PD incompatible o descarga profunda",
+        "Cargar 2 h con adaptador 5 V / 1 A y cable USB-A a USB-C"
+      ],
+      [
+        "LED naranja frontal parpadeando lento 9 s",
+        "Autodisparador activo en cuenta regresiva",
+        "Pulsación accidental del botón frontal del temporizador",
+        "Esperar los 9 segundos o apagar la cámara para cancelar"
+      ],
+      [
+        "LED azul parpadeando lento (Now+)",
+        "Espera de enlace Bluetooth o modo app activo",
+        "Sesión abierta en app Polaroid (Apertura / Manual)",
+        "Desvincular en la app móvil y reiniciar 30 segundos"
+      ],
+      [
+        "Código c en el contador trasero",
+        "Sujeto por debajo de la distancia mínima de 550 mm",
+        "Enfoque demasiado cercano o sensor IR frontal sucio",
+        "Limpiar sensor frontal con microfibra y alejarse > 65 cm"
+      ],
+      [
+        "Código L o door en el contador trasero",
+        "Fallo en selector de lentes (95/102 mm) o puerta abierta",
+        "Polvo en el mecanismo o pestillo mal encajado",
+        "Cerrar puerta firme o reiniciar en oscuridad total (0 lux)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara analógica con carga USB-C"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Modelo avanzado con Bluetooth y app"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack doble i-Type 640 ISO compatible"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Si pongo un cartucho Polaroid 600 con batería nueva se soluciona el parpadeo lento de la Polaroid Now?",
+      "a": "No. La Polaroid Now y la Now+ funcionan exclusivamente con su batería interna recargable de ion-litio de 3,7 V y 750 mAh. Aunque introduzcas un cartucho Polaroid 600 de 640 ISO —que sí incluye una pila de 6 V en su base—, la cámara no toma energía de esa batería externa para disparar ni cargar el flash."
+    },
+    {
+      "q": "¿Puedo cargar mi Polaroid Now Gen 2 o Now+ con el cargador rápido USB-C del móvil?",
+      "a": "No es recomendable. La mayoría de cargadores rápidos modernos de 30 W a 100 W utilizan protocolos USB Power Delivery (PD) que no negocian de forma estable la salida básica de 5 V / 1 A que espera la electrónica de Polaroid, lo que deja el LED parpadeando lento sin completar la carga real. Utiliza un cable USB-A a USB-C en un cargador de pared convencional de 5 V."
+    },
+    {
+      "q": "¿Se velan las fotos si abro la puerta del cartucho para reiniciar el mecanismo cuando no dispara?",
+      "a": "Nunca la abras en una habitación iluminada porque velarás al instante las hojas superiores de 640 ISO. Si necesitas forzar un reinicio mecánico mediante la puerta frontal porque el LED sigue bloqueado, hazlo únicamente en un cuarto completamente a oscuras (0 lux) y ciérrala hasta escuchar el clic del pestillo."
+    },
+    {
+      "q": "¿Por qué aparece la letra c parpadeando en el contador trasero y no me deja hacer la foto?",
+      "a": "El código c indica que el sensor infrarrojo detecta el sujeto a menos de 550 mm (55 cm), por debajo del límite de la lente de retrato de 94,96 mm, y bloquea el obturador para evitar fotos desenfocadas. Si estás lejos del sujeto y sigue apareciendo la letra c, limpia con un bastoncillo seco la ventana del sensor situada junto al objetivo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "que-indica-la-luz-parpadeante-segun-el-color-del-led",
+      "text": "Qué indica la luz parpadeante según el color del LED"
+    },
+    {
+      "id": "voltaje-usb-c-cargadores-pd-y-comparativa-frente-a-pilas-aa-1-5-",
+      "text": "Voltaje USB-C, cargadores PD y comparativa frente a pilas AA (1,5 V vs NiMH 1,2 V)"
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-desbloquear-el-obturador",
+      "text": "Protocolo paso a paso para desbloquear el obturador"
+    },
+    {
+      "id": "errores-comunes-al-manipular-el-cartucho-y-los-rodillos",
+      "text": "Errores comunes al manipular el cartucho y los rodillos"
+    }
+  ],
+  "html": "<p>Que la <strong>luz parpadea lento y no dispara Polaroid Now</strong> (o la versión Now+) es una de las incidencias más frecuentes al trabajar con película instantánea moderna. A diferencia de las antiguas Polaroid 600 totalmente electromecánicas, las cámaras de la serie Now integran un microcontrolador que supervisa la tensión de la batería, el condensador del flash, el sensor infrarrojo de distancia y el selector motorizado de doble lente. Cuando cualquiera de esos parámetros sale de rango, la electrónica bloquea el obturador para evitar que desperdicies un fotograma de 640 ISO.</p> <p>Antes de asumir una avería de placa o abrir la puerta del cartucho —lo que velaría al instante la emulsión restante—, identifica qué diodo LED parpadea, lee el código del contador trasero y revisa el cargador empleado.</p> <h2 id=\"que-indica-la-luz-parpadeante-segun-el-color-del-led\">Qué indica la luz parpadeante según el color del LED</h2> <p>Tanto la Polaroid Now (Gen 1 y Gen 2) como la Polaroid Now+ combinan avisos luminosos por color con códigos alfanuméricos en la pantalla trasera de siete segmentos.</p> <h3>Parpadeo lento naranja, rojo o azul en los indicadores</h3> <ul> <li><strong>LED naranja frontal del temporizador:</strong> si pulsa despacio tras presionar el disparador rojo, no existe ningún fallo. El autodisparador está completando su cuenta atrás de 9 segundos antes de abrir la cortinilla. Un roce accidental sobre ese botón deja el modo activo.</li> <li><strong>LED trasero rojo o ámbar con pulso lento:</strong> señala tensión insuficiente. El motor que expulsa la copia de 107 × 88 mm (área de imagen de 79 × 79 mm) y el condensador de xenón exigen picos elevados de corriente; si la celda cae por debajo del umbral mínimo, el sistema inhibe el disparo.</li> <li><strong>LED azul parpadeante lento (exclusivo de Polaroid Now+):</strong> indica búsqueda de emparejamiento Bluetooth o una sesión activa con la aplicación móvil en modos como Prioridad de apertura, Doble exposición o Pintura de luz. Si el teléfono perdió el enlace a mitad del ajuste, la cámara queda en espera y no responde al disparador físico.</li>\n</ul> <h3>Códigos de bloqueo en el contador trasero (c, L, b y door)</h3> <p>Cuando el display posterior muestra una letra en lugar de las fotos restantes (del 8 al 1), el origen del bloqueo queda acotado de inmediato:</p> <ul> <li><strong>Código c:</strong> sujeto por debajo de la distancia mínima de enfoque de 550 mm (55 cm). La óptica alterna entre una lente de retrato de 94,96 mm (equivalente aproximado a 35 mm) para 0,55 m a 1,3 m y otra estándar de 102,35 mm (equivalente a 40 mm) desde 0,6 m hasta infinito.</li> <li><strong>Código L:</strong> atasco en el selector mecánico de lentes porque el carro interno no completó el cambio focal.</li> <li><strong>Código b parpadeando:</strong> batería críticamente descargada incapaz de cebar el flash.</li> <li><strong>Código door o 0:</strong> pestillo de la puerta frontal mal cerrado o cartucho agotado tras las 8 exposiciones.</li>\n</ul> <h2 id=\"voltaje-usb-c-cargadores-pd-y-comparativa-frente-a-pilas-aa-1-5-\">Voltaje USB-C, cargadores PD y comparativa frente a pilas AA (1,5 V vs NiMH 1,2 V)</h2> <p>Las Polaroid Now y Now+ equipan una batería interna de ion-litio de <strong>3,7 V nominales y 750 mAh (2,775 Wh)</strong>, diseñada para rendir hasta 15 cartuchos i-Type por carga completa. La Gen 1 emplea puerto Micro-USB, mientras que la Gen 2 y las Now+ incorporan conector USB-C.</p> <p>El fallo de carga más común ocurre al enchufar la cámara a cargadores rápidos USB Power Delivery (PD) de 30 W a 100 W mediante cables USB-C a USB-C. Muchos adaptadores inteligentes no negocian los <strong>5 V y 1 A</strong> que requiere la controladora de Polaroid, dejando el LED en un parpadeo lento continuo sin llenar la batería y bloqueando el obturador en cuanto intentas disparar.</p> <blockquote>Recomendación técnica: carga siempre tu Polaroid Now o Now+ con un cable USB-A a USB-C conectado a un adaptador de pared estándar de 5 V / 1 A o 5 V / 2 A (máximo 10 W), evitando puertos USB de portátil de 500 mA y cargadores rápidos multipuerto.</blockquote> <p>Esta sensibilidad eléctrica recuerda al problema clásico de las cámaras instantáneas con pilas AA. Cuatro alcalinas de <strong>1,5 V</strong> entregan <strong>6,0 V</strong> y recargan el flash en 4 o 5 segundos, mientras que cuatro recargables NiMH de <strong>1,2 V</strong> apenas suman <strong>4,8 V</strong>, una caída del 20 % que suele impedir el armado del condensador aunque los testigos luminosos enciendan. Además, aunque utilices cartuchos Polaroid 600 (que integran pila de litio de 6 V y sensibilidad de 640 ISO), la serie Now ignora esa batería externa y depende al 100 % de su celda interna de 3,7 V.</p> <h2 id=\"protocolo-paso-a-paso-para-desbloquear-el-obturador\">Protocolo paso a paso para desbloquear el obturador</h2> <p>Ejecuta estas comprobaciones en orden antes de dar por dañada la cámara:</p> <ul> <li><strong>Carga limpia de 2 horas a 5 V / 1 A:</strong> apaga el equipo y déjalo conectado hasta que el LED de carga se apague por completo al alcanzar el 100 %.</li> <li><strong>Limpieza del sensor infrarrojo frontal:</strong> limpia con un bastoncillo seco o microfibra la pequeña ventana situada junto al objetivo y al botón del temporizador. Una huella de grasa simula un obstáculo a menos de 550 mm y fuerza el código c. Aléjate más de 65 cm y pulsa el disparador a medio recorrido.</li> <li><strong>Cierre de Bluetooth y modos remotos en la Now+:</strong> abre la aplicación Polaroid, sal del modo Manual o Apertura, desvincula la cámara y apágala 30 segundos.</li> <li><strong>Reinicio de hardware seguro:</strong> en unidades con micro-orificio de reset junto al puerto de carga, presiona suavemente con un clip durante 3 segundos. En versiones sin botón externo, abre y cierra la puerta del cartucho únicamente en oscuridad total (0 lux) para no velar la película y permitir que el motor se rearme.</li> <li><strong>Control térmico entre 13 °C y 28 °C:</strong> por debajo de 13 °C la batería de litio sufre caídas de tensión repentinas y el revelado químico se vuelve lento o irregular. En salidas con frío conviene aplicar las pautas de nuestra guía sobre <a href=\"/trucos/como-tomar-polaroid-para-viajes/\">Cómo Tomar Polaroid para Viajes: Consejos y Trucos Esenciales</a>.</li>\n</ul> <h2 id=\"errores-comunes-al-manipular-el-cartucho-y-los-rodillos\">Errores comunes al manipular el cartucho y los rodillos</h2> <p>Una vez recuperado el disparo, evita prácticas que provocan nuevos bloqueos electrónicos o arruinan el revelado completo de la emulsión, cuyo proceso tarda entre <strong>10 y 15 minutos</strong> al abrigo de la luz (frente a los 90 segundos aproximados de los sistemas de Fujifilm).</p> <p>El primer error es insistir sobre el disparador rojo justo tras una foto con flash: el condensador necesita entre 4 y 6 segundos para recargarse, y pulsarlo repetidamente puede congelar el microcontrolador. El segundo error consiste en llevar la cámara suelta en una mochila sin acolchado, donde la presión lateral desalinea las lentes de 95 mm y 102 mm y dispara el código L; guardarla en una funda compartimentada como las recogidas en <a href=\"/guias-y-soluciones/mejores-mochilas-pequenas-para-camara-instantanea-y-cartuchos/\">Mejores Bolsos Bandolera para Cámara Instantánea y 4 Cartuchos Extra</a> protege tanto la óptica como el sensor de distancia.</p> <p>Por último, limpia los rodillos metálicos tras cada par de cartuchos con un paño ligeramente humedecido en agua destilada. Los restos secos de pasta alcalina endurecen el arrastre, sobrecargan el motor y dejan defectos químicos en el positivo, un problema detallado en <a href=\"/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-polaroid-600-vintage/\">Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Polaroid 600 Vintage: Solución Paso a Paso</a>.</p>",
+  "words": 1721,
+  "image": null
+}

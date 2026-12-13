@@ -1,0 +1,123 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-kodak-dock-plus-4pass/",
+  "slug": "solucion-rayas-y-atascos-kodak-dock-plus-4pass",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "datePublished": "2027-04-05",
+  "dateModified": "2027-04-05",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Kodak Dock Plus 4PASS",
+  "seoTitle": "Limpiar Cabezal, Rayas y Atascos Kodak Dock Plus 4PASS",
+  "metaDescription": "Aprende a limpiar el cabezal térmico y solucionar rayas o atascos en tu Kodak Dock Plus 4PASS: códigos LED, tensión de cinta, carga de papel y ajustes.",
+  "primaryKeyword": "solucionar rayas atascos kodak dock plus 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Para quitar rayas y atascos en la Kodak Dock Plus 4PASS, desenchufa la fuente de 24 V durante 15 minutos, retira el casete y el cartucho PHC, y limpia el cabezal térmico con alcohol isopropílico (70 % o más) usando un bastoncillo sin pelusa. Deja secar 5 minutos, tensa la cinta y carga máximo 20 hojas.",
+  "keyPoints": [
+    "Limpia la barra térmica vítrea siempre en frío (15 minutos tras apagar) usando alcohol isopropílico ≥ 70 % y un bastoncillo sin pelusa.",
+    "Respeta el límite máximo de 20 hojas de 100 × 148 mm en el casete con la cara brillante hacia arriba y sin tocar la superficie imprimible.",
+    "Un LED rojo parpadeante durante 10 segundos señala atasco, casete ausente o cartucho PHC mal encajado; reinicia antes de tirar del papel.",
+    "Tensa manualmente el carrete del cartucho PHC si la cinta de tinte quedó floja tras un bloqueo para evitar franjas y arrugas.",
+    "Opera entre 15 °C y 35 °C (< 70 % de humedad) con el adaptador original de 24 V / 2,5 A para evitar bandas horizontales y pausas térmicas."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o código LED",
+      "Causa técnica probable",
+      "Acción correctiva",
+      "Parámetro / Límite clave"
+    ],
+    "rows": [
+      [
+        "Raya vertical blanca o de color (148 mm)",
+        "Polvo o residuo de tinte en el cabezal térmico o pliegue en la cinta PHC",
+        "Limpiar cabezal en frío con alcohol isopropílico ≥ 70 % y tensar la cinta",
+        "15 min enfriamiento / 5 min secado"
+      ],
+      [
+        "Bandas horizontales o saltos de tono",
+        "Caída de voltaje por fuente no original o suciedad en el rodillo de arrastre",
+        "Conectar adaptador CC original y limpiar el rodillo de goma inferior",
+        "Fuente CC 24 V / 2,5 A"
+      ],
+      [
+        "LED rojo parpadea 10 s y vuelve a blanco",
+        "Atasco en las 4 pasadas, exceso de hojas o cartucho PHC mal encajado",
+        "Reiniciar antes de tirar, revisar restos de papel y reasentar casete",
+        "Máximo 20 hojas (100 × 148 mm)"
+      ],
+      [
+        "Zonas mates o sin transferencia de tinta",
+        "Huellas de dedos en la cara brillante o humedad ambiental elevada",
+        "Sujetar las hojas solo por los cantos y aclimatar el papel plano",
+        "15 °C a 35 °C y < 70 % HR"
+      ],
+      [
+        "Pausa repentina tras 8-10 copias seguidas",
+        "Protección automática por sobrecalentamiento del cabezal D2T2",
+        "Esperar sin desenchufar ni cancelar actualizaciones hasta que enfríe",
+        "Ciclo de 45-50 s por copia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4PASS protagonista"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Recambio oficial cinta + 60 hojas"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa térmica 100 × 148 mm"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cada cuántas impresiones conviene limpiar el cabezal de la Kodak Dock Plus 4PASS?",
+      "a": "En uso doméstico normal dentro de un entorno limpio, basta con limpiar el cabezal térmico tras cada 80 a 120 impresiones (aproximadamente un cartucho PHC-80 o PHC-120) o de inmediato si aparece una línea vertical fija en una copia."
+    },
+    {
+      "q": "¿Puedo usar alcohol etílico de farmacia o acetona para limpiar el cabezal térmico?",
+      "a": "No es recomendable. El alcohol etílico sanitario suele contener agua o aditivos perfumados que dejan película sobre el cristal térmico, mientras que la acetona ataca los plásticos del chasis y el recubrimiento del cabezal; utiliza siempre alcohol isopropílico al 70 % o 99 %."
+    },
+    {
+      "q": "¿Por qué se rompe o arruga la cinta del cartucho PHC tras un atasco?",
+      "a": "El papel y la cinta circulan presionados por el rodillo durante las cuatro pasadas; si tiras del cartucho o del papel con fuerza durante un atasco o avanzas demasiado el carrete manualmente, la película plástica se estira o se parte al quedar enganchada en el panel adherido."
+    },
+    {
+      "q": "¿Qué ocurre si uso un adaptador distinto al original de 24 V / 2,5 A en la Kodak Dock Plus?",
+      "a": "Si conectas una fuente con menor amperaje o voltaje inestable en lugar del adaptador CC de 24 V / 2,5 A, las micro-resistencias del cabezal pierden temperatura en mitad de las pasadas de color, provocando bandas horizontales, tonos apagados o reinicios aleatorios."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-rayas-bandas-y-atascos-en-la-tecnologia-4pass",
+      "text": "Por qué aparecen rayas, bandas y atascos en la tecnología 4PASS"
+    },
+    {
+      "id": "diagnostico-rapido-segun-el-codigo-led-y-el-tipo-de-defecto",
+      "text": "Diagnóstico rápido según el código LED y el tipo de defecto"
+    },
+    {
+      "id": "como-limpiar-el-cabezal-termico-y-el-rodillo-paso-a-paso",
+      "text": "Cómo limpiar el cabezal térmico y el rodillo paso a paso"
+    },
+    {
+      "id": "como-desatascar-papel-atrapado-sin-danar-los-engranajes",
+      "text": "Cómo desatascar papel atrapado sin dañar los engranajes"
+    },
+    {
+      "id": "errores-frecuentes-de-carga-y-mantenimiento-preventivo",
+      "text": "Errores frecuentes de carga y mantenimiento preventivo"
+    }
+  ],
+  "html": "<h2 id=\"por-que-aparecen-rayas-bandas-y-atascos-en-la-tecnologia-4pass\">Por qué aparecen rayas, bandas y atascos en la tecnología 4PASS</h2>\n<p>La <strong>Kodak Dock Plus 4PASS</strong> (modelo PD460 / D-460T) no emplea inyección de tinta líquida ni cristales térmicos embebidos como el papel ZINK. Opera mediante sublimación térmica por difusión de tinte (<strong>D2T2</strong>), donde un cabezal fijo calienta una cinta plástica dividida en paneles sucesivos de tinta sólida.</p>\n<p>Para completar una copia sin bordes de <strong>100 × 148 mm</strong> (4 × 6 pulgadas), la lámina atraviesa el mecanismo cuatro veces seguidas: amarillo, magenta, cian y un laminado transparente protector. El ciclo completo tarda entre <strong>45 y 50 segundos</strong> a una nitidez equivalente a <strong>300 ppp</strong> con 256 niveles por color.</p>\n<p>Ese recorrido mecánico repetido explica su sensibilidad a fallos físicos. Mientras que en equipos de revelado químico como los de nuestra comparativa <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-instax-square-link/\">Instax Mini Link 2 vs Instax Square Link: Comparativa de Calidad de Color y Costo por Copia</a> la película avanza una sola vez ante una barra de luz, en la Dock Plus cualquier mota de polvo, esquina curvada o cinta floja altera alguna de las cuatro pasadas.</p> <h2 id=\"diagnostico-rapido-segun-el-codigo-led-y-el-tipo-de-defecto\">Diagnóstico rápido según el código LED y el tipo de defecto</h2>\n<p>Antes de abrir el compartimento del cartucho, identifica qué indica el botón luminoso de la impresora y observa la geometría exacta del defecto sobre la fotografía.</p>\n<h3>Lectura exacta de los indicadores LED</h3>\n<ul>\n<li><strong>Luz blanca fija:</strong> impresora encendida, alimentada a 24 V y lista para imprimir.</li>\n<li><strong>Luz blanca parpadeante:</strong> transferencia térmica o recepción de datos en curso desde el dock o vía inalámbrica.</li>\n<li><strong>Luz roja parpadeante durante 10 segundos (vuelve a blanco):</strong> alerta mecánica o de consumible; señala casete ausente, cartucho PHC mal encajado, bandeja sin papel o atasco en los sensores ópticos.</li>\n<li><strong>Luz roja parpadeante continua:</strong> actualización de firmware en progreso. Jamás desenchufes el adaptador mientras dure este proceso.</li>\n<li><strong>Pausa tras tandas largas:</strong> protección térmica automática cuando el cabezal supera su margen de <strong>15 °C a 35 °C</strong> tras imprimir varias copias seguidas.</li>\n</ul>\n<h3>Patrones visuales más habituales en la copia</h3>\n<p>Una <strong>raya blanca o de color recta</strong> a lo largo de los 148 mm delata suciedad puntual sobre la línea calefactora del cabezal o un pliegue longitudinal en la cinta del cartucho. En cambio, las <strong>bandas horizontales</strong> periódicas suelen originarse por patinazos del rodillo presor o por caídas de tensión con fuentes inferiores a <strong>24 V / 2,5 A</strong>.</p>\n<p>Si aparecen manchas mates o zonas donde el tinte no transfirió, suele haber huellas de dedos sobre la cara brillante del papel o humedad ambiental superior al <strong>70 % RH</strong>.</p> <h2 id=\"como-limpiar-el-cabezal-termico-y-el-rodillo-paso-a-paso\">Cómo limpiar el cabezal térmico y el rodillo paso a paso</h2>\n<p>El cabezal es una barra estrecha de vidrio y cerámica ubicada sobre la cavidad del cartucho. Limpiarlo sin seguir el orden adecuado puede fracturar sus micro-resistencias:</p>\n<ul>\n<li><strong>1. Desconexión y enfriamiento:</strong> apaga el equipo, desenchufa el cable de 24 V CC y espera entre <strong>10 y 15 minutos</strong> tras la última impresión. Aplicar alcohol en caliente genera choque térmico y deja residuos pegados.</li>\n<li><strong>2. Retirada de consumibles:</strong> extrae la bandeja frontal y abre la compuerta lateral derecha para retirar el cartucho todo-en-uno <strong>PHC</strong> (PHC-40, PHC-80 o PHC-120).</li>\n<li><strong>3. Limpieza del cabezal:</strong> humedece levemente un bastoncillo sin pelusa o paño de microfibra con <strong>alcohol isopropílico ≥ 70 %</strong> (preferible 99 %). Escurre el sobrante y desliza en una sola dirección a lo largo de los 100 mm de la barra vítrea sin presionar fuerte.</li>\n<li><strong>4. Limpieza del rodillo de arrastre:</strong> retira el polvo de papel del rodillo de goma inferior con un paño limpio, haciéndolo girar poco a poco con el dedo limpio para devolverle tracción.</li>\n<li><strong>5. Secado obligatorio:</strong> deja la tapa lateral abierta <strong>5 minutos reales</strong> antes de reinsertar el cartucho y encender la impresora.</li>\n</ul>\n<blockquote><strong>Error crítico que debes evitar:</strong> nunca uses objetos metálicos ni aire comprimido en aerosol a corta distancia; el gas condensa humedad sobre la placa y empuja pelusa hacia los engranajes.</blockquote> <h2 id=\"como-desatascar-papel-atrapado-sin-danar-los-engranajes\">Cómo desatascar papel atrapado sin dañar los engranajes</h2>\n<p>Cuando una hoja queda retenida en plena segunda o tercera pasada, tirar con fuerza por la ranura frontal puede romper los piñones plásticos o doblar la leva del sensor de paso.</p>\n<h3>Protocolo seguro de extracción y recuperación del cartucho</h3>\n<p>Empieza con un <strong>reinicio asistido</strong>: apaga la impresora y vuélvela a encender tras cinco segundos. En bloqueos leves, la rutina de arranque invierte el giro del rodillo y expulsa la hoja sin forzar el mecanismo.</p>\n<p>Si persiste el LED rojo de 10 segundos, desenchufa la corriente, retira el casete y abre la puerta lateral. Comprueba si la película del cartucho quedó adherida al papel; si está libre, saca primero el cartucho lateralmente y luego retira la hoja siguiendo su sentido natural de salida sin rasgar esquinas.</p>\n<p>Inspecciona el interior con una linterna para verificar que no quede ningún recorte de 2 o 3 mm bloqueando el sensor trasero. Antes de volver a colocar el cartucho PHC, comprueba que la cinta no quede floja: gira suavemente la rueda dentada del carrete receptor hasta dejar la película plana y tensa, avanzando solo lo mínimo necesario para saltar la zona arrugada.</p>\n<p>Cuida además la estabilidad del envío móvil: tal como explicamos en <a href=\"/impresoras-portatiles/como-conectar-movil-instax-link-wide/\">Cómo Conectar la Instax Link Wide a iPhone y Android por Bluetooth o WiFi</a>, los cortes de enlace o archivos corruptos en cola dejan trabajos colgados que conviene limpiar en la aplicación antes de reimprimir.</p> <h2 id=\"errores-frecuentes-de-carga-y-mantenimiento-preventivo\">Errores frecuentes de carga y mantenimiento preventivo</h2>\n<p>La mayoría de los atascos y fallos de color en la Kodak Dock Plus derivan del manejo del papel y del entorno de trabajo:</p>\n<ul>\n<li><strong>Superar las 20 hojas en bandeja:</strong> el casete admite un máximo estricto de <strong>20 hojas</strong>. Cargar 21 o más eleva la presión del muelle inferior, provoca doble arrastre y atasca la primera pasada amarilla.</li>\n<li><strong>Tocar la cara satinada:</strong> sujeta siempre las láminas por los cantos y colócalas con la cara brillante hacia arriba; el sebo de la piel bloquea la difusión del tinte.</li>\n<li><strong>Ignorar temperatura y humedad:</strong> opera entre <strong>15 °C y 35 °C</strong> con humedad inferior al <strong>70 %</strong> para evitar papel combado. Si viajas con material fotográfico, aplica precauciones térmicas similares a las de nuestra guía <a href=\"/trucos/como-tomar-polaroid-para-viajes/\">Cómo Tomar Polaroid para Viajes: Consejos y Trucos Esenciales</a>.</li>\n<li><strong>Archivos pequeños y fuentes genéricas:</strong> envía fotos de al menos <strong>1280 × 2448 píxeles</strong> y utiliza siempre el adaptador original de <strong>24 V / 2,5 A</strong> para evitar bandas por falta de potencia.</li>\n</ul>",
+  "words": 1542,
+  "image": null
+}

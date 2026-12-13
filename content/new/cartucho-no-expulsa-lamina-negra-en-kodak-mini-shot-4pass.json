@@ -1,0 +1,126 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-kodak-mini-shot-4pass/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "datePublished": "2027-04-13",
+  "dateModified": "2027-04-13",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Cartucho Kodak Mini Shot 4PASS no expulsa lámina negra",
+  "metaDescription": "¿Tu cartucho no expulsa la lámina negra en Kodak Mini Shot 4PASS? Descubre por qué ocurre, qué códigos LED vigilar y cómo desbloquearla paso a paso.",
+  "primaryKeyword": "cartucho no expulsa lamina negra kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Los cartuchos Kodak 4PASS no incluyen lámina negra protectora (dark slide) porque usan sublimación térmica digital y no película química fotosensible. Es normal que no expulsen ninguna cubierta al cerrarlos. Si tampoco imprime la primera foto, carga la batería interna al 100 %, presiona el cartucho hasta oír clic, tensa suavemente la cinta y pulsa el orificio Reset.",
+  "keyPoints": [
+    "Los cartuchos Kodak 4PASS carecen de lámina negra protectora (dark slide) al usar sublimación térmica D2T2 y papel no fotosensible.",
+    "La batería Li-Po de 3,7 V necesita carga alta para alimentar las cuatro pasadas térmicas de 45 a 60 segundos sin atascos.",
+    "Un LED rojo parpadeante indica tapa lateral mal cerrada, cinta adherida por calor superior a 35 °C o error de lectura.",
+    "Girar un cuarto de vuelta el engranaje lateral, limpiar contactos y usar el botón Reset resuelve la mayoría de bloqueos."
+  ],
+  "comparison": {
+    "columns": [
+      "Sistema / Modelo",
+      "Lámina inicial",
+      "Tecnología y formato",
+      "Alimentación típica",
+      "Tiempo de salida / revelado",
+      "Causa habitual de no expulsión"
+    ],
+    "rows": [
+      [
+        "Kodak Mini Shot 4PASS (C210R / C300R)",
+        "No tiene dark slide",
+        "Sublimación D2T2 (53 × 86 mm o 76 × 76 mm, 300 ppp)",
+        "Li-Po 3,7 V (620–1250 mAh)",
+        "45–60 s (0 s revelado químico)",
+        "Batería baja, tapa sin clic o cinta pegada (> 35 °C)"
+      ],
+      [
+        "Fujifilm Instax (Mini 12 / SQ1 / Wide)",
+        "Sí: dark slide negro opaco",
+        "Película química ISO 800 (54 × 86 mm a 108 × 86 mm)",
+        "2 o 4 pilas AA 1,5 V (evitar NiMH 1,2 V)",
+        "~90 s revelado químico",
+        "Voltaje insuficiente con NiMH 1,2 V o pestaña trabada"
+      ],
+      [
+        "Polaroid (i-Type / 600)",
+        "Sí: dark slide negro",
+        "Película química ISO 640 (107 × 88 mm)",
+        "Li-Ion interna o batería 6 V en cartucho",
+        "10–15 min revelado químico",
+        "Brazo selector (pick arm) desalineado o baja carga"
+      ],
+      [
+        "Impresoras ZINK (Printomatic / Zoemini 2)",
+        "Hoja azul SmartSheet",
+        "Cristales térmicos ZINK (50 × 76 mm)",
+        "Li-Po / Li-Ion 7,4 V integrada",
+        "~45–50 s (0 s revelado)",
+        "Hoja azul mal orientada o rodillos sucios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4PASS"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 4PASS"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora de sobremesa 4PASS"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es un defecto de fábrica que mi Kodak Mini Shot 4PASS no saque ninguna lámina negra al meter el cartucho?",
+      "a": "No es ningún defecto. Los cartuchos Kodak 4PASS no incorporan dark slide ni película sensible a la luz, por lo que están listos para imprimir directamente en cuanto encajan con un clic y cierras la puerta lateral."
+    },
+    {
+      "q": "¿Qué hago si la cámara parpadea en rojo tras poner un cartucho nuevo y no imprime la primera foto?",
+      "a": "Carga la batería Li-Po al 100 % con un cargador de pared de 5 V, extrae el cartucho, gira un cuarto de vuelta el engranaje del ribbon para comprobar que no está pegado, limpia los contactos dorados y pulsa el orificio Reset durante 3 segundos."
+    },
+    {
+      "q": "¿Puedo usar cartuchos de otros modelos o papel ZINK en la Kodak Mini Shot?",
+      "a": "No. Solo son compatibles los cartuchos originales Kodak 4PASS específicos de tu formato: serie ICRG-230/260 (53 × 86 mm) para Mini Shot 2 e ICRG-330/360 (76 × 76 mm) para Mini Shot 3."
+    },
+    {
+      "q": "¿Por qué la foto entra y sale varias veces antes de terminar de imprimirse?",
+      "a": "Es el funcionamiento normal de la tecnología 4PASS: el papel atraviesa el cabezal térmico cuatro veces para aplicar las capas de amarillo, magenta, cian y el laminado protector impermeable. Nunca tires de la copia hasta que se detenga por completo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-cartucho-kodak-4pass-no-lleva-lamina-negra-protectora",
+      "text": "Por qué el cartucho Kodak 4PASS no lleva lámina negra protectora"
+    },
+    {
+      "id": "comportamiento-normal-al-cargar-el-cartucho-y-codigos-led",
+      "text": "Comportamiento normal al cargar el cartucho y códigos LED"
+    },
+    {
+      "id": "bateria-voltajes-y-temperatura-causas-ocultas-del-fallo-de-arras",
+      "text": "Batería, voltajes y temperatura: causas ocultas del fallo de arrastre"
+    },
+    {
+      "id": "solucion-paso-a-paso-si-el-cartucho-4pass-esta-bloqueado-y-no-im",
+      "text": "Solución paso a paso si el cartucho 4PASS está bloqueado y no imprime"
+    },
+    {
+      "id": "errores-comunes-a-evitar-y-conservacion-de-tus-copias-laminadas",
+      "text": "Errores comunes a evitar y conservación de tus copias laminadas"
+    }
+  ],
+  "html": "<p>Cuando buscas solución porque tu <strong>cartucho no expulsa lámina negra en Kodak Mini Shot 4PASS</strong>, conviene partir de un dato clave: este sistema no incluye ningún <em>dark slide</em> de plástico negro. Si vienes de una cámara química clásica y esperas que tu Mini Shot 2 Retro (C210R) o Mini Shot 3 Retro (C300R) expulse una cubierta al cerrar la compuerta lateral, el silencio inicial del motor es normal. Ahora bien, si además de no expulsar nada la cámara bloquea la primera copia o parpadea en rojo, existe un fallo eléctrico o mecánico que puedes resolver paso a paso.</p> <h2 id=\"por-que-el-cartucho-kodak-4pass-no-lleva-lamina-negra-protectora\">Por qué el cartucho Kodak 4PASS no lleva lámina negra protectora</h2>\n<p>La confusión surge al comparar la fotografía instantánea química con el estándar <strong>4PASS (D2T2, transferencia térmica por difusión de tintes)</strong>. En sistemas analógicos como Fujifilm Instax o Polaroid, cada paquete contiene emulsión fotosensible de haluro de plata con sensibilidad de <strong>ISO 800</strong> o <strong>ISO 640</strong>. Si la luz entra antes de tiempo, el carrete se vela al instante; por eso incorporan una lámina opaca frontal que la cámara expulsa al cerrar la tapa.</p>\n<p>Los cartuchos integrados de Kodak (series <strong>ICRG-230, ICRG-260, ICRG-330 e ICRG-360</strong>) reúnen papel receptor no fotosensible —de <strong>53 × 86 mm</strong> en Mini Shot 2 y <strong>76 × 76 mm</strong> en Mini Shot 3— junto con la cinta térmica de tinta. Como la cámara captura mediante un sensor digital CMOS, no existe emulsión sensible a la luz que cubrir ni tampoco una hoja azul de calibración como en papel ZINK. Para contrastar este soporte con la película química tradicional, revisa nuestra guía <a href=\"/curiosidades/que-tipo-de-papel-son-las-fotos-polaroid/\">Descubre el Tipo de Papel Utilizado en las Fotos Polaroid: Una Guía Completa</a>.</p> <h2 id=\"comportamiento-normal-al-cargar-el-cartucho-y-codigos-led\">Comportamiento normal al cargar el cartucho y códigos LED</h2>\n<p>Al insertar un cartucho 4PASS nuevo en una Kodak Mini Shot (<strong>132,4 × 78,2 × 25,8 mm</strong> en el chasis C210R y <strong>134 × 104 × 30 mm</strong> en el C300R), el mecanismo solo realiza un breve tensado de 1 a 2 segundos o queda en espera hasta que confirmas una copia en la pantalla LCD de 1,7 pulgadas o en la app <em>KODAK Photo Printer</em>.</p> <h3>Lectura exacta de los indicadores LED</h3>\n<ul>\n<li><strong>LED rojo fijo:</strong> carga de batería activa mediante USB-C o Micro-USB según versión.</li>\n<li><strong>LED verde fijo:</strong> batería cargada al 100 % o enlace Bluetooth operativo a <strong>300 ppp</strong>.</li>\n<li><strong>LED azul parpadeante:</strong> búsqueda o emparejamiento Bluetooth con el smartphone.</li>\n<li><strong>LED rojo parpadeante:</strong> bloqueo de impresión por compuerta mal cerrada, falta de papel, cinta adherida o error de lectura del cartucho.</li>\n</ul> <h2 id=\"bateria-voltajes-y-temperatura-causas-ocultas-del-fallo-de-arras\">Batería, voltajes y temperatura: causas ocultas del fallo de arrastre</h2>\n<p>Imprimir en 4PASS exige mucha más corriente que encender la pantalla. El cabezal térmico transfiere secuencialmente tres capas de color —amarillo, magenta y cian— más un laminado protector en un ciclo de <strong>45 a 60 segundos</strong>. Al salir, la foto queda seca con <strong>0 segundos de revelado químico</strong>, frente a los 90 segundos aproximados de Instax o los 10 a 15 minutos de Polaroid.</p>\n<p>Conviene diferenciar ambas arquitecturas eléctricas. En cámaras con dos pilas AA, montar recargables <strong>NiMH de 1,2 V</strong> en vez de alcalinas de <strong>1,5 V</strong> rebaja la tensión de <strong>3,0 V a 2,4 V</strong>; esa pérdida de par motor impide a menudo expulsar el <em>dark slide</em> o marca los rodillos, como explicamos en <a href=\"/guias-y-soluciones/fotos-con-lineas-verticales-repetitivas-en-instax-mini-12-y-11/\">Cómo Eliminar Líneas Verticales o Marcas de Rodillo en Instax Mini 12 y 11: Solución Paso a Paso</a>.</p>\n<p>La Kodak Mini Shot 4PASS integra una batería <strong>Li-Po de 3,7 V</strong> (620 mAh a 1250 mAh según modelo, con autonomía de 15 a 22 fotos por carga de 1,5 horas). Aun así, sufre un colapso similar bajo el 20 % de carga o fuera de su rango térmico de <strong>0 °C a 40 °C</strong> (óptimo entre <strong>15 °C y 30 °C</strong>): por debajo de 10 °C cae el pico de amperaje y por encima de 35 °C la cinta plástica tiende a pegarse al carrete.</p> <h2 id=\"solucion-paso-a-paso-si-el-cartucho-4pass-esta-bloqueado-y-no-im\">Solución paso a paso si el cartucho 4PASS está bloqueado y no imprime</h2>\n<p>Si el LED parpadea en rojo o el motor zumba sin arrastrar la primera hoja al pulsar imprimir, sigue estos pasos sin forzar la mecánica:</p>\n<ul>\n<li><strong>Paso 1 — Carga completa en cargador de pared (5 V / 1 A–2 A):</strong> evita puertos USB de ordenador. Carga unos 90 minutos hasta lograr LED verde fijo y prueba la primera copia con el cable conectado.</li>\n<li><strong>Paso 2 — Tensa la cinta térmica manualmente:</strong> retira el cartucho y gira un cuarto de vuelta el engranaje lateral del carrete para liberar holguras o adherencias por calor, sin tocar jamás con los dedos la lámina de tinta.</li>\n<li><strong>Paso 3 — Limpia contactos y ranura de salida:</strong> pasa un paño de microfibra seco por los pines internos y revisa con linterna que no existan restos de cinta bloqueando la ranura (54 mm o 76 mm de ancho).</li>\n<li><strong>Paso 4 — Encaja hasta oír clic:</strong> introduce el cartucho recto hasta que haga tope mecánico y cierra la compuerta lateral de forma uniforme para activar el microinterruptor de seguridad.</li>\n<li><strong>Paso 5 — Reinicio por hardware (Reset):</strong> pulsa con un clip durante 3 segundos el orificio <em>Reset</em> situado junto al puerto de carga y relanza la impresión desde la pantalla LCD.</li>\n</ul> <blockquote>Diagnóstico rápido: si el motor no suena tras cargar al 100 % y pulsar Reset, revisa el cierre de la tapa lateral; si el motor chasquea sin sacar papel, el carrete interno está trabado y toca reemplazar el cartucho.</blockquote> <h2 id=\"errores-comunes-a-evitar-y-conservacion-de-tus-copias-laminadas\">Errores comunes a evitar y conservación de tus copias laminadas</h2>\n<p>Buena parte de los daños en el cabezal térmico ocurren durante las primeras pruebas. Evita estos fallos frecuentes:</p>\n<ul>\n<li><strong>Tirar del papel mientras entra y sale:</strong> la lámina entra y sale cuatro veces (amarillo, magenta, cian y laminado); sujetarla desalinea los rodillos.</li>\n<li><strong>Usar consumibles incompatibles:</strong> el papel ZINK de 50 × 76 mm no funciona en ranuras 4PASS.</li>\n<li><strong>Guardar cartuchos a más de 40 °C:</strong> el calor de un coche deforma la carcasa y funde la capa adhesiva del ribbon.</li>\n</ul>\n<p>Tras resolver el atasco, la cuarta capa laminada protege cada copia frente a huellas y salpicaduras, permitiéndote decorar álbumes y marcos con total seguridad usando propuestas de <a href=\"/guias-y-soluciones/mejores-washi-tapes-para-decorar-fotos-instax/\">Mejores Packs de Washi Tape para Decorar Marcos Instax y Polaroid</a> sin dañar la superficie impresa.</p>",
+  "words": 1492,
+  "image": null
+}

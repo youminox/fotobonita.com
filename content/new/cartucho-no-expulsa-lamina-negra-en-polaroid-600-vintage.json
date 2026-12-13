@@ -1,0 +1,128 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-polaroid-600-vintage/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-polaroid-600-vintage",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "datePublished": "2027-04-11",
+  "dateModified": "2027-04-11",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Polaroid 600 Vintage: Solución Paso a Paso",
+  "seoTitle": "Polaroid 600 No Expulsa Lámina Negra: Cómo Solucionarlo",
+  "metaDescription": "¿Tu Polaroid 600 vintage no expulsa la lámina negra? Revisa voltaje de 6V, contactos, brazo de arrastre y rodillos paso a paso para recuperar tu cámara.",
+  "primaryKeyword": "cartucho no expulsa lamina negra polaroid 600 vintage",
+  "requiresImage": false,
+  "quickAnswer": "Cuando una Polaroid 600 vintage no expulsa la lámina negra protectora al cerrar la puerta, suele deberse a una batería agotada bajo 5,5 V, un cartucho i-Type sin pila, contactos oxidados o un brazo extractor doblado. Limpia las pletinas metálicas, verifica el voltaje con un multímetro y reposiciona el brazo extractor en oscuridad total.",
+  "keyPoints": [
+    "La Polaroid 600 vintage depende al 100 % de la batería de 6 V del cartucho; los paquetes i-Type no incluyen pila y no funcionan.",
+    "Un voltaje por debajo de 5,6 V impide que el motor venza la resistencia de los rodillos frontales (0,15 a 0,25 mm).",
+    "Cuatro pilas alcalinas AA de 1,5 V suman 6,0 V válidos para pruebas, mientras que cuatro NiMH de 1,2 V caen a 4,8 V insuficientes.",
+    "Extrae siempre el cartucho en oscuridad total antes de limpiar las pletinas con alcohol al 99 % y ajustar el brazo extractor."
+  ],
+  "comparison": {
+    "columns": [
+      "Cartucho / Alimentación",
+      "Voltaje nominal",
+      "Sensibilidad ISO",
+      "Compatibilidad 600 vintage",
+      "Comportamiento en expulsión"
+    ],
+    "rows": [
+      [
+        "Polaroid 600 Original",
+        "6,0 – 6,4 V (pila interna)",
+        "ISO 640",
+        "100 % compatible",
+        "Expulsa el dark slide de 0,25 mm al instante"
+      ],
+      [
+        "Polaroid i-Type",
+        "0 V (sin batería)",
+        "ISO 640",
+        "No compatible",
+        "Motor y LED permanecen totalmente apagados"
+      ],
+      [
+        "Polaroid SX-70",
+        "6,0 V (pila interna)",
+        "ISO 160",
+        "Incompatible por muescas",
+        "Muescas inferiores bloquean la inserción directa"
+      ],
+      [
+        "Adaptador 4× AA Alcalinas",
+        "6,0 V (4 × 1,5 V)",
+        "Según película",
+        "Solo con modificación externa",
+        "Par motor estable si los contactos están limpios"
+      ],
+      [
+        "Adaptador 4× AA NiMH",
+        "4,8 V (4 × 1,2 V)",
+        "Según película",
+        "Voltaje insuficiente",
+        "El motor pierde fuerza por déficit de 1,2 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película 600 con batería 6V"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara moderna 600 e i-Type"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Control manual sin pila en cartucho"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar un cartucho Polaroid i-Type en una Polaroid 600 vintage?",
+      "a": "No. Aunque el cartucho i-Type mide exactamente 108 × 92 × 16 mm y usa película ISO 640 como el formato 600, no incluye batería en la base. Una Polaroid 600 vintage carece de pila interna y no encenderá ni expulsará el dark slide con un paquete i-Type."
+    },
+    {
+      "q": "¿Cuántas fotos pierdo si abro la cámara porque no salió la lámina negra?",
+      "a": "Si abres la puerta frontal a plena luz, velarás de forma irreversible la primera fotografía de la parte superior y posiblemente los bordes de la segunda por filtración lateral. Haz la extracción siempre dentro de una bolsa cambiadora o un cuarto totalmente oscuro para conservar las 8 exposiciones."
+    },
+    {
+      "q": "¿Qué voltaje mínimo necesita la batería del cartucho para expulsar el dark slide?",
+      "a": "Un cartucho 600 nuevo mide entre 6,0 y 6,4 V en reposo. Por debajo de 5,6 V el motor pierde par para vencer la holgura de los rodillos (0,15 a 0,25 mm), y bajo 5,0 V ni siquiera carga el condensador del flash ni enciende el LED del visor."
+    },
+    {
+      "q": "¿Sirven pilas recargables NiMH de 1,2 V en un adaptador para película 600?",
+      "a": "No es recomendable. Cuatro pilas recargables NiMH de 1,2 V solo entregan 4,8 V en serie, frente a los 6,0 V nominales que proporcionan cuatro alcalinas AA de 1,5 V. Ese descenso de 1,2 V suele provocar atascos mecánicos y cargas de flash superiores a 12 segundos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-ciclo-de-expulsion-y-codigos-led",
+      "text": "Cómo funciona el ciclo de expulsión y códigos LED"
+    },
+    {
+      "id": "diagnostico-electrico-voltaje-de-6-v-i-type-y-pilas-aa-frente-a-",
+      "text": "Diagnóstico eléctrico: voltaje de 6 V, i-Type y pilas AA frente a NiMH"
+    },
+    {
+      "id": "solucion-paso-a-paso-sin-velar-las-8-fotografias",
+      "text": "Solución paso a paso sin velar las 8 fotografías"
+    },
+    {
+      "id": "errores-habituales-que-danan-el-mecanismo-o-la-emulsion",
+      "text": "Errores habituales que dañan el mecanismo o la emulsión"
+    },
+    {
+      "id": "cuando-reparar-tu-polaroid-600-o-pasar-a-una-camara-moderna",
+      "text": "Cuándo reparar tu Polaroid 600 o pasar a una cámara moderna"
+    }
+  ],
+  "html": "<p>Que un <strong>cartucho no expulsa la lámina negra en una Polaroid 600 vintage</strong> es uno de los fallos más habituales al rescatar modelos clásicos como la Sun 600 LMS, la 636 Close Up o la Impulse. Al insertar el paquete (108 × 92 × 16 mm) y cerrar la puerta frontal, la cámara debe activar el motor para expulsar el dark slide de 0,25 mm. Si queda muda, zumba sin empujar la lámina o parpadea el LED, el fallo radica en los 6 V, los contactos o el arrastre.</p> <h2 id=\"como-funciona-el-ciclo-de-expulsion-y-codigos-led\">Cómo funciona el ciclo de expulsión y códigos LED</h2>\n<p>Las Polaroid 600 de los años ochenta y noventa carecen de pila interna. Toda la corriente proviene de una batería plana de 6 V integrada en la base del cartucho ISO 640 (fotografías de 107 × 88 mm con área útil de 79 × 79 mm). Al cerrar la compuerta, el microinterruptor activa el motor y el brazo selector empuja la lámina hacia los rodillos frontales.</p>\n<p>El visor delata el origen del bloqueo en segundos:</p>\n<ul>\n<li><strong>Silencio total y LED apagado:</strong> tensión inferior a 5,0 V, cartucho sin pila o pletinas aisladas por óxido.</li>\n<li><strong>Zumbido breve y LED rojo apagado al cargar:</strong> batería entre 5,2 y 5,5 V que colapsa bajo el pico de arranque del motor.</li>\n<li><strong>Motor girando 1 o 2 segundos sin salida:</strong> el brazo extractor patina sobre el dark slide o los rodillos frenan el avance.</li>\n<li><strong>LED verde fijo sin expulsión previa:</strong> la leva quedó detenida en un ciclo incompleto o el sensor de puerta falló.</li>\n</ul> <h2 id=\"diagnostico-electrico-voltaje-de-6-v-i-type-y-pilas-aa-frente-a-\">Diagnóstico eléctrico: voltaje de 6 V, i-Type y pilas AA frente a NiMH</h2>\n<p>El error más común es introducir un cartucho Polaroid i-Type. Aunque comparte el chasis de 108 × 92 mm y la emulsión ISO 640, los paquetes i-Type no incluyen batería y dejan cualquier cámara 600 vintage sin corriente.</p>\n<p>Con un cartucho 600 auténtico, mide las dos ventanas inferiores con un multímetro en corriente continua. Una batería sana marca entre 6,0 y 6,4 V; por debajo de 5,6 V el par motor resulta insuficiente y provoca cortes eléctricos similares a los descritos en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-600-vintage/\">Por Qué las Fotos Salen Completamente Negras en Polaroid 600 Vintage: Solución Paso a Paso</a>.</p>\n<p>Si pruebas adaptadores externos con portapilas, evita las recargables NiMH de 1,2 V: cuatro pilas apenas suman 4,8 V frente a los 6,0 V de cuatro alcalinas AA de 1,5 V. Ese déficit de 1,2 V impide vencer la presión de los rodillos y alarga la carga del condensador por encima de 12 segundos. Además, almacena los cartuchos entre 4 °C y 18 °C y dispara entre 13 °C y 28 °C para evitar caídas térmicas de voltaje y revelados lentos de más de 15 minutos.</p> <h2 id=\"solucion-paso-a-paso-sin-velar-las-8-fotografias\">Solución paso a paso sin velar las 8 fotografías</h2>\n<p>No abras la puerta frontal a plena luz: una filtración lateral puede velar la primera foto ISO 640 incluso con la lámina puesta. Sigue este orden técnico:</p> <h3>1. Retira el cartucho en oscuridad absoluta</h3>\n<p>Trabaja dentro de una bolsa cambiadora o un cuarto totalmente oscuro. Abre la compuerta, extrae el cartucho tirando de la lengüeta y verifica al tacto que la lámina negra sigue en la cara superior antes de encender la luz.</p> <h3>2. Limpia y tensa las pletinas de contacto</h3>\n<p>Ilumina el fondo derecho de la cámara para localizar las dos láminas metálicas de contacto. Retira el sulfato o la suciedad con un bastoncillo y alcohol isopropílico al 99 %, deja secar 5 minutos y levanta apenas 1 mm cualquier pletina hundida con pinzas finas.</p> <h3>3. Calibra el brazo extractor y limpia los rodillos</h3>\n<p>En la esquina trasera izquierda verás la uña del brazo extractor (pick arm). Si está doblada 1 o 1,5 mm hacia arriba, resbala sobre el dark slide sin empujarlo; corrígela suavemente hacia abajo. Limpia después los rodillos de acero con un paño húmedo sin pelusa: su holgura calibrada de 0,15 a 0,25 mm se atasca fácilmente con restos secos de pasta química.</p> <h3>4. Completa el ciclo con un cartucho de prueba</h3>\n<p>Inserta primero un paquete vacío con batería superior a 5,8 V para que el tren de engranajes complete su giro y devuelva el espejo a reposo. Después vuelve a cargar tu cartucho en oscuridad total y cierra la puerta con firmeza.</p> <h2 id=\"errores-habituales-que-danan-el-mecanismo-o-la-emulsion\">Errores habituales que dañan el mecanismo o la emulsión</h2>\n<p>Al intentar liberar una lámina atascada, conviene evitar prácticas que agravan la avería:</p>\n<ul>\n<li><strong>Tirar del dark slide con alicates desde la ranura:</strong> puede rayar el acero pulido de los rodillos y provocar manchas o líneas blancas periódicas en futuras copias.</li>\n<li><strong>Forzar cartuchos SX-70 (ISO 160):</strong> sus muescas plásticas inferiores están pensadas para impedir el encaje y alterar la exposición.</li>\n<li><strong>Golpear la carcasa mientras el motor zumba:</strong> desalinea el espejo interno y el tren de enfoque, un problema frecuente que detallamos en <a href=\"/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/\">¿Por Qué Tu Polaroid Saca Fotos Borrosas? Guía Rápida para Soluciones Efectivas</a>.</li>\n<li><strong>Disparar por debajo de 13 °C o sobre 28 °C:</strong> el frío hunde el voltaje efectivo de la pila y el calor ablanda el cartón de la lámina protectora.</li>\n</ul> <h2 id=\"cuando-reparar-tu-polaroid-600-o-pasar-a-una-camara-moderna\">Cuándo reparar tu Polaroid 600 o pasar a una cámara moderna</h2>\n<p>Si tras confirmar una batería de 6,0 V, limpiar los contactos y ajustar el brazo extractor el motor sigue sin responder, probablemente el condensador principal está agotado o el bobinado del motor sufrió desgaste. En ese punto, reparar una 600 básica suele superar el valor del propio cuerpo frente a alternativas actuales con batería USB-C y compatibilidad nativa con película i-Type y 600.</p>\n<blockquote><p>Regla de taller: si la cámara completa el ciclo con un cartucho vacío de 6 V comprobado, tu Polaroid 600 es recuperable en diez minutos sin abrir la carcasa.</p></blockquote>\n<p>Quienes buscan mayor fiabilidad de arrastre y exposición exacta pueden valorar modelos modernos con ajuste manual en nuestra comparativa de <a href=\"/guias-y-soluciones/camaras-instantaneas-con-control-manual-apertura/\">Mejores Cámaras Instantáneas con Control Manual de Apertura y Velocidad</a>, manteniendo intacto el formato cuadrado clásico de 79 × 79 mm y tiempos de revelado de 10 a 15 minutos a 21 °C.</p>",
+  "words": 1397,
+  "image": null
+}

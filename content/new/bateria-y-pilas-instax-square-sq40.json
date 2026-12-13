@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-instax/bateria-y-pilas-instax-square-sq40/",
+  "slug": "bateria-y-pilas-instax-square-sq40",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "datePublished": "2027-04-25",
+  "dateModified": "2027-04-25",
+  "title": "Qué Pilas o Batería Usa la Instax Square SQ40 y Cuántos Cartuchos Dura",
+  "seoTitle": "Batería y Pilas Instax Square SQ40: Tipo CR2 y Duración",
+  "metaDescription": "Descubre qué pilas usa la Instax Square SQ40 (CR2 3,0V), cuántos cartuchos dura cada par, voltajes seguros frente a recargables y códigos del LED.",
+  "primaryKeyword": "bateria pilas instax square sq40",
+  "requiresImage": false,
+  "quickAnswer": "La Fujifilm Instax Square SQ40 no lleva batería interna ni pilas AA: funciona con dos pilas de litio CR2 de 3,0 V (15,6 × 27 mm). Con un par nuevo rinde hasta unos 30 cartuchos Instax Square, equivalentes a 300 disparos en película ISO 800. Evita recargables de 3,7 V sin regular y cambia ambas pilas si el LED parpadea rápido.",
+  "keyPoints": [
+    "Usa 2 pilas de litio CR2 de 3,0 V (15,6 × 27,0 mm); no admite batería USB ni pilas AA o CR123A.",
+    "Autonomía oficial de unos 30 cartuchos Instax Square (300 fotos en película ISO 800 de 62 × 62 mm).",
+    "Evita pilas recargables RCR2 de 3,7 V (4,2 V pico), ya que superan los 6,0 V nominales del circuito.",
+    "El rango térmico operativo es de +5 °C a +40 °C; el frío reduce el voltaje y alarga el revelado de 90 s.",
+    "Un LED naranja en parpadeo rápido indica batería insuficiente: sustituye ambas celdas a la vez sin abrir el cartucho."
+  ],
+  "comparison": {
+    "columns": [
+      "Tipo de pila / batería",
+      "Medidas (mm)",
+      "Voltaje nominal (celda / par)",
+      "Compatibilidad SQ40",
+      "Autonomía real / Observación técnica"
+    ],
+    "rows": [
+      [
+        "CR2 Litio primaria (Li/MnO2)",
+        "15,6 × 27,0 mm",
+        "3,0 V / 6,0 V",
+        "100 % recomendada",
+        "Hasta 30 cartuchos (300 fotos); reciclado de flash ≤ 7,5 s."
+      ],
+      [
+        "RCR2 LiFePO4 o regulada",
+        "15,6 × 27,0 mm",
+        "3,0–3,2 V / 6,0–6,4 V",
+        "Compatible con menor duración",
+        "8 a 15 cartuchos por carga (280–450 mAh); voltaje seguro."
+      ],
+      [
+        "RCR2 Li-ion estándar (15270)",
+        "15,6 × 27,0 mm",
+        "3,7 V / 7,4 V (hasta 8,4 V)",
+        "No compatible (riesgo eléctrico)",
+        "Sobretensión >35 %; puede bloquear o dañar el flash."
+      ],
+      [
+        "CR123A Litio (16340)",
+        "17,0 × 34,5 mm",
+        "3,0 V / 6,0 V",
+        "Incompatible físicamente",
+        "No entra en el compartimento; la tapa no cierra."
+      ],
+      [
+        "AA Alcalina / NiMH (LR6)",
+        "14,5 × 50,5 mm",
+        "1,5 V o 1,2 V / 3,0 V o 2,4 V",
+        "Incompatible (usada en Mini 40)",
+        "Demasiado larga para SQ40; en modelos AA, la NiMH de 1,2 V suele fallar."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq40",
+      "role": "Cámara analógica Square (2× CR2)"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Película compatible 62×62 mm"
+    },
+    {
+      "id": "instax-sq1",
+      "role": "Alternativa Square con mismas pilas CR2"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se pueden usar pilas AA o recargables NiMH de 1,2 V en la Instax Square SQ40?",
+      "a": "No. Las pilas AA miden 14,5 × 50,5 mm, casi el doble de largo que las CR2 de 15,6 × 27,0 mm que exige el compartimento de la Instax Square SQ40. Las pilas AA de 1,5 V (o NiMH de 1,2 V) corresponden a modelos como la Instax Mini 40 o Mini 12."
+    },
+    {
+      "q": "¿Sirven las baterías recargables RCR2 (15270) en la Instax Square SQ40?",
+      "a": "Solo si son RCR2 reguladas a 3,0 V o de química LiFePO4 (3,2 V). Las RCR2 Li-ion estándar de 3,7 V alcanzan 4,2 V recién cargadas (8,4 V en pareja) frente a los 6,0 V nominales de la SQ40, lo que provoca errores de voltaje o riesgo de avería en el flash."
+    },
+    {
+      "q": "¿Qué hago si el LED naranja parpadea rápido y la cámara no dispara?",
+      "a": "El parpadeo rápido del LED naranja indica fallo de batería o tensión insuficiente. Apaga el objetivo a OFF, cambia ambas pilas CR2 por un par nuevo de 3,0 V y prueba de nuevo. Si persiste, abre la tapa de pilas con la cámara encendida diez segundos para reiniciar el microcontrolador."
+    },
+    {
+      "q": "¿Cuánto tiempo duran las pilas CR2 dentro de la SQ40 si apenas hago fotos?",
+      "a": "Las pilas CR2 de litio mantienen baja autodescarga y conservan carga útil hasta 10 años almacenadas a temperatura ambiente. Aun así, en uso real dentro de la cámara conviene guardar la SQ40 apagada entre +5 °C y +40 °C y retirar las pilas si pasarán muchos meses sin disparar."
+    }
+  ],
+  "toc": [
+    {
+      "id": "que-pilas-usa-la-instax-square-sq40-y-por-que-no-admite-aa-ni-us",
+      "text": "Qué pilas usa la Instax Square SQ40 y por qué no admite AA ni USB"
+    },
+    {
+      "id": "voltajes-reales-cr2-de-3-0-v-frente-a-rcr2-recargables-y-pilas-a",
+      "text": "Voltajes reales: CR2 de 3,0 V frente a RCR2 recargables y pilas AA (1,5 V vs NiMH 1,2 V)"
+    },
+    {
+      "id": "cuantos-cartuchos-dura-una-carga-y-que-factores-reducen-la-auton",
+      "text": "Cuántos cartuchos dura una carga y qué factores reducen la autonomía"
+    },
+    {
+      "id": "codigos-del-led-naranja-y-como-cambiar-las-pilas-paso-a-paso",
+      "text": "Códigos del LED naranja y cómo cambiar las pilas paso a paso"
+    },
+    {
+      "id": "errores-comunes-con-la-bateria-de-la-sq40-que-arruinan-tus-cartu",
+      "text": "Errores comunes con la batería de la SQ40 que arruinan tus cartuchos"
+    }
+  ],
+  "html": "<h2 id=\"que-pilas-usa-la-instax-square-sq40-y-por-que-no-admite-aa-ni-us\">Qué pilas usa la Instax Square SQ40 y por qué no admite AA ni USB</h2>\n<p>Si buscas datos precisos sobre la <strong>bateria pilas instax square sq40</strong>, conviene partir de su diseño eléctrico: la Fujifilm Instax Square SQ40 es una cámara analógica pura sin batería integrada ni puerto USB. Funciona exclusivamente con <strong>dos pilas cilíndricas de litio CR2 de 3,0 V</strong> (química Li/MnO2, código IEC CR15H270).</p>\n<p>Cada celda CR2 mide <strong>15,6 mm de diámetro por 27,0 mm de alto</strong>. Ese tamaño compacto permite mantener el chasis retro de la SQ40 en 134,2 × 120,2 × 60,5 mm y 453 gramos sin película ni pilas. En contraste, modelos Mini como la Instax Mini 40 usan dos pilas AA (14,5 × 50,5 mm), incompatibles físicamente con el compartimento de la SQ40.</p>\n<p>Si prefieres recargar por cable y olvidarte de comprar repuestos, necesitas una cámara híbrida con acumulador interno, como explicamos en <a href=\"/camaras-instax/instax-mini-liplay-vs-instax-square-sq20-comparativa/\">Instax Mini LiPlay vs Instax Square SQ20: Comparativa Técnica, Formato y Cuál Comprar</a>.</p> <h2 id=\"voltajes-reales-cr2-de-3-0-v-frente-a-rcr2-recargables-y-pilas-a\">Voltajes reales: CR2 de 3,0 V frente a RCR2 recargables y pilas AA (1,5 V vs NiMH 1,2 V)</h2>\n<p>Confundir formatos y voltajes es el fallo más habitual al comprar repuestos. En las cámaras Instax que sí aceptan pilas AA, pasar de alcalinas de <strong>1,5 V</strong> a recargables NiMH de <strong>1,2 V</strong> ya provoca bloqueos por baja tensión, porque dos NiMH suman 2,4 V en lugar de 3,0 V.</p>\n<p>En la SQ40 el circuito opera con dos CR2 en serie, sumando <strong>6,0 V nominales</strong> (unos 6,4 V en reposo recién abiertas). Al buscar alternativas recargables llamadas RCR2 o 15270, aparece una diferencia crítica:</p>\n<ul>\n<li><strong>CR2 desechable de litio (3,0 V):</strong> entrega 3,0 V estables por celda, alcanza entre 800 y 850 mAh y soporta los picos de corriente necesarios para cargar el flash sin recalentar la placa.</li>\n<li><strong>RCR2 Li-ion estándar (3,7 V):</strong> aunque miden 15,6 × 27,0 mm, llegan a 4,2 V recién cargadas. Dos unidades suministran entre 7,4 V y 8,4 V, una sobretensión superior al 35 % capaz de disparar errores o dañar el condensador del flash.</li>\n<li><strong>RCR2 LiFePO4 o reguladas (3,0 V / 3,2 V):</strong> incorporan química de fosfato de hierro o circuito reductor para acercarse a 6,0 V totales. Resultan seguras eléctricamente, pero su capacidad baja a 280–450 mAh y reduce la autonomía a menos de la mitad.</li>\n</ul>\n<blockquote><p><strong>Regla técnica:</strong> nunca insertes RCR2 de 3,7 V sin regulación en tu SQ40 ni compres pilas CR123A (17 × 34,5 mm), que son más anchas y largas y no caben.</p></blockquote> <h2 id=\"cuantos-cartuchos-dura-una-carga-y-que-factores-reducen-la-auton\">Cuántos cartuchos dura una carga y qué factores reducen la autonomía</h2>\n<p>Según las pruebas estándar de Fujifilm, un juego nuevo de dos pilas CR2 rinde aproximadamente <strong>30 cartuchos Instax Square</strong>, es decir, <strong>300 fotografías</strong> cuadradas en película ISO 800 (formato de lámina de 86 × 72 mm e imagen de 62 × 62 mm).</p>\n<p>En uso real, la autonomía habitual oscila entre <strong>20 y 30 cartuchos</strong> según tres condiciones de disparo:</p>\n<ul>\n<li><strong>Uso intensivo del flash:</strong> la SQ40 dispara siempre su flash automático (alcance de 0,3 a 2,2 metros) con un tiempo de reciclado de hasta 7,5 segundos con pilas nuevas. Encadenar muchas fotos seguidas en interiores o en modo Selfie (0,3 a 0,5 m) exige más corriente al condensador.</li>\n<li><strong>Temperatura ambiente (+5 °C a +40 °C):</strong> por debajo de 10 °C aumenta la resistencia interna de las pilas y cae la tensión útil. En frío también se ralentiza el revelado químico estándar de unos 90 segundos; guarda la copia recién expulsada en un bolsillo tibio para estabilizar el color.</li>\n<li><strong>Exposición y autoapagado:</strong> la cámara mide entre Lv 5,0 y 15,5 con obturador de 1/2 a 1/400 s y se apaga tras 5 minutos inactiva. Girar el anillo del objetivo a OFF entre tomas ahorra energía y ayuda a controlar mejor la luz, principio que ampliamos en <a href=\"/camaras-instax/trucos-exposicion-sol-y-sombra-instax-mini-70/\">Cómo Evitar Fotos Quemadas o Subexpuestas con la Instax Mini 70</a>.</li>\n</ul>\n<p>Cuando cubras bodas o celebraciones, aplica la prevención descrita en nuestra <a href=\"/trucos/como-tomar-instax-mini-en-eventos/\">Guía Completa: Cómo Tomar Fotos con Instax Mini en Eventos y Capturar Momentos Únicos</a>: lleva un par de CR2 selladas de reserva para no quedarte sin motor a mitad de la noche.</p> <h2 id=\"codigos-del-led-naranja-y-como-cambiar-las-pilas-paso-a-paso\">Códigos del LED naranja y cómo cambiar las pilas paso a paso</h2>\n<p>Junto al visor Galileano inverso de 0,4× hay un LED naranja que funciona como indicador de carga del flash y diagnóstico eléctrico.</p>\n<h3>Significado de cada patrón del LED</h3>\n<ul>\n<li><strong>Parpadeo lento:</strong> el flash está cargando (tarda de 3 a 10 segundos). El disparador se bloquea temporalmente para evitar tomas sin luz suficiente.</li>\n<li><strong>Luz fija encendida:</strong> condensador cargado y cámara lista para disparar.</li>\n<li><strong>Parpadeo rápido continuo:</strong> fallo de comprobación de batería o error interno; indica que las CR2 ya no entregan voltaje suficiente para el flash o el motor de eyección.</li>\n</ul>\n<h3>Pasos para sustituir las CR2 y reiniciar la cámara</h3>\n<ul>\n<li><strong>1. Apaga el objetivo:</strong> gira el anillo frontal hasta la posición OFF para retraer la lente de 65,75 mm.</li>\n<li><strong>2. Extrae ambas celdas:</strong> abre la tapa inferior del compartimento y retira las dos pilas gastadas.</li>\n<li><strong>3. Coloca dos CR2 nuevas:</strong> usa dos unidades idénticas de 3,0 V respetando la polaridad indicada en el chasis.</li>\n<li><strong>4. Comprueba el reciclado:</strong> cierra la tapa, enciende la cámara y verifica que el LED quede fijo en menos de 7,5 segundos.</li>\n<li><strong>5. Reinicio ante bloqueo:</strong> si el parpadeo rápido persiste con pilas nuevas, deja la cámara encendida, abre la tapa para retirar las pilas diez segundos y vuelve a cerrarlas para reiniciar el microcontrolador.</li>\n</ul> <h2 id=\"errores-comunes-con-la-bateria-de-la-sq40-que-arruinan-tus-cartu\">Errores comunes con la batería de la SQ40 que arruinan tus cartuchos</h2>\n<p>Muchos aparentes atascos de película son en realidad fallos de alimentación. Evita estos cuatro errores frecuentes:</p>\n<ul>\n<li><strong>Abrir la puerta trasera del cartucho:</strong> si una foto se detiene a mitad por pila agotada, basta con cambiar las CR2 sin tocar el compartimento de película. Abrirlo velará las hojas ISO 800 restantes.</li>\n<li><strong>Mezclar pilas nuevas y usadas:</strong> la celda gastada fuerza a la nueva, provoca caídas bruscas de tensión y riesgo de fugas.</li>\n<li><strong>Comprar CR2 económicas de baja descarga:</strong> las pensadas para sensores domésticos fallan tras tres o cuatro cartuchos. Elige modelos fotográficos de Panasonic, Duracell o Energizer.</li>\n<li><strong>Guardar la cámara encendida o con celdas exhaustas:</strong> un roce en la mochila retrasa el autoapagado de cinco minutos y vacía las pilas; si no la usarás durante meses, retíralas.</li>\n</ul>",
+  "words": 1509,
+  "image": null
+}

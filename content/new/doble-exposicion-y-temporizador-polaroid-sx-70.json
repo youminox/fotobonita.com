@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/doble-exposicion-y-temporizador-polaroid-sx-70/",
+  "slug": "doble-exposicion-y-temporizador-polaroid-sx-70",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "datePublished": "2027-03-07",
+  "dateModified": "2027-03-07",
+  "title": "Cómo Hacer Doble Exposición y Usar el Temporizador en la Polaroid SX-70",
+  "seoTitle": "Doble Exposición y Temporizador en la Polaroid SX-70",
+  "metaDescription": "Guía técnica para hacer doble exposición en la Polaroid SX-70 y usar su temporizador: galga sin daños, puerto de 2 pines, EV, voltajes y revelado.",
+  "primaryKeyword": "doble exposicion polaroid sx-70",
+  "requiresImage": false,
+  "quickAnswer": "Para hacer doble exposición en la Polaroid SX-70 coloca una galga metálica en la muesca trasera del cartucho dentro de una bolsa oscura, compensa entre -1 y -1,5 EV, realiza el primer disparo, retira la galga en la oscuridad y dispara de nuevo. Para el temporizador, conecta un Polaroid #132 (10-12 s) o MiNT Self(ie) Timer (3, 5 o 10 s) al puerto lateral.",
+  "keyPoints": [
+    "La Polaroid SX-70 (116 mm f/8, ISO 160, 79 × 79 mm) expulsa la foto automáticamente tras cada disparo; la doble exposición segura usa una galga de 0,2-0,3 mm en bolsa oscura.",
+    "Compensa siempre entre -1 EV y -1,5 EV al sumar dos exposiciones para evitar altas luces quemadas.",
+    "El puerto lateral de 2 pines (1,5 mm de diámetro, paso de 3,0 mm) admite el temporizador mecánico Polaroid #132 (10-12 s) o el MiNT Self(ie) Timer (3, 5 o 10 s con LED y pila CR1220).",
+    "En adaptadores externos para i-Type (ISO 640 + filtro ND 2 pasos), 4×AA alcalinas entregan 6,0 V óptimos frente a los 4,8 V nominales de 4×AA NiMH.",
+    "El revelado exige 13 °C a 27 °C durante 10-15 minutos en color (5-10 minutos en B&N) con protección lumínica inicial de 60-90 segundos."
+  ],
+  "comparison": {
+    "columns": [
+      "Método / Accesorio",
+      "Función Principal",
+      "Mecanismo o Retardo",
+      "Alimentación y Voltaje",
+      "Compatibilidad y Nivel de Riesgo"
+    ],
+    "rows": [
+      [
+        "Galga metálica en bolsa oscura",
+        "Doble exposición sin modificar la cámara",
+        "Bloquea el brazo selector (15 × 28 mm, 0,2-0,3 mm) tras el primer disparo",
+        "Batería interna del cartucho (6,0 V PolaPulse)",
+        "Todas las SX-70 (Model 1, 2, Alpha 1, Sonar); riesgo mecánico nulo si se retira en oscuridad"
+      ],
+      [
+        "Apertura rápida de puerta (Switch 6)",
+        "Doble exposición improvisada",
+        "Interrumpe el ciclo eléctrico tras exponer antes de expulsar",
+        "Batería interna del cartucho (6,0 V)",
+        "Todas las SX-70; riesgo alto de dejar el espejo bloqueado o velar la película"
+      ],
+      [
+        "Placa electrónica SX-70R / OpenSX70",
+        "Doble exposición y disparo remoto por app/dongle",
+        "Detiene el motor por software hasta confirmar la expulsión final",
+        "Cartucho 6,0 V o portapilas externo (4×AA 1,5 V = 6,0 V)",
+        "SX-70 convertidas; requiere instalación técnica interna sin riesgo de uso posterior"
+      ],
+      [
+        "Polaroid Self-Timer #132 (vintage)",
+        "Temporizador mecánico original",
+        "Relojería de cuerda fija de 10 a 12 segundos al puerto de 2 pines",
+        "Sin pilas (cierre mecánico paralelo a Switch 1)",
+        "Todas las SX-70 con puerto lateral (pines 1,5 mm, paso 3,0 mm); sin riesgo eléctrico"
+      ],
+      [
+        "MiNT Self(ie) Timer (electrónico)",
+        "Temporizador programable con aviso LED",
+        "Retardo seleccionable de 3, 5 o 10 s con parpadeo rápido los últimos 2 s",
+        "Pila de botón CR1220 (3,0 V)",
+        "Todas las SX-70 y SLR 680/690; máxima precisión para retratos en trípode"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película ISO 640 con batería 6 V (requiere filtro ND)"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack ISO 640 sin batería para adaptador externo 6 V"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Alternativa moderna con doble exposición y temporizador"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo volver a meter una foto Polaroid SX-70 ya expulsada para hacer doble exposición?",
+      "a": "No es recomendable. Una vez que la fotografía atraviesa los rodillos de acero inoxidable, la bolsa de reactivo químico se rompe e inicia el revelado de forma irreversible. Si vuelves a introducir esa hoja en el cartucho, apenas registrará imagen y puede manchar los rodillos internos. Debes evitar la expulsión tras la primera toma usando una galga bloqueadora en la bolsa oscura o una placa modificada."
+    },
+    {
+      "q": "¿Sirve cualquier disparador de cable estándar de 2,5 mm en la Polaroid SX-70?",
+      "a": "El conector remoto lateral de la Polaroid SX-70 utiliza una clavija propietaria de dos pines paralelos (1,5 mm de diámetro y 3,0 mm de separación entre centros), por lo que no admite cables de disparo estándar de 2,5 mm o 3,5 mm sin un adaptador específico ni cables de rosca mecánica clásica."
+    },
+    {
+      "q": "¿Cuánto debo compensar en la rueda EV al hacer doble exposición?",
+      "a": "En película Polaroid SX-70 nativa (ISO 160) la compensación habitual es de -1 EV a -1,5 EV girando la rueda hacia el lado negro. Si usas película Polaroid 600 o i-Type (ISO 640) con un filtro ND de 2 pasos sobre el cartucho, aplica exactamente la misma reducción de -1 a -1,5 EV para evitar que las altas luces queden quemadas al sumar dos exposiciones."
+    },
+    {
+      "q": "¿Puedo usar cuatro pilas AA recargables NiMH de 1,2 V en un adaptador externo para película i-Type?",
+      "a": "Funcionan solo si están recién cargadas (~5,5 V en conjunto), pero su tensión nominal de 4,8 V cae rápido por debajo de los 5,0 V críticos bajo la carga del motor, provocando ciclos lentos o atascos entre los rodillos. Para adaptadores externos de película i-Type en la SX-70 son más estables cuatro alcalinas de 1,5 V (6,0 V nominales) o baterías reguladas a 6 V."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-polaroid-sx-70-requiere-metodos-externos-para-doble-e",
+      "text": "Por qué la Polaroid SX-70 requiere métodos externos para doble exposición y temporizador"
+    },
+    {
+      "id": "como-hacer-doble-exposicion-en-la-polaroid-sx-70-paso-a-paso",
+      "text": "Cómo hacer doble exposición en la Polaroid SX-70 paso a paso"
+    },
+    {
+      "id": "como-usar-el-temporizador-en-la-polaroid-sx-70-y-codigos-led",
+      "text": "Cómo usar el temporizador en la Polaroid SX-70 y códigos LED"
+    },
+    {
+      "id": "voltajes-aa-1-5-v-vs-nimh-1-2-v-y-compatibilidad-de-pelicula",
+      "text": "Voltajes (AA 1,5 V vs NiMH 1,2 V) y compatibilidad de película"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-y-errores-comunes",
+      "text": "Tiempos de revelado, temperatura y errores comunes"
+    }
+  ],
+  "html": "<h2 id=\"por-que-la-polaroid-sx-70-requiere-metodos-externos-para-doble-e\">Por qué la Polaroid SX-70 requiere métodos externos para doble exposición y temporizador</h2>\n<p>La Polaroid SX-70 original es una réflex plegable electromecánica con lente de vidrio de 4 elementos de <strong>116 mm f/8</strong>, enfoque desde <strong>26,4 cm (264 mm)</strong> hasta infinito y película cuadrada nativa <strong>ISO 160</strong> de formato <strong>107 × 88 mm</strong> (área de imagen de <strong>79 × 79 mm</strong>). A diferencia de las cámaras actuales con menús digitales, al pulsar su disparador rojo se cierra un circuito interno (<em>Switch 1</em>) que ejecuta una secuencia automática indivisible: levanta el espejo, expone entre <strong>1/175 s y más de 10 s</strong>, abate el espejo y activa de inmediato el motor y el brazo selector (<em>pick arm</em>) para expulsar la hoja por los rodillos.</p>\n<p>Por ese motivo no existe un botón integrado de <strong>doble exposición en la Polaroid SX-70</strong> ni temporizador interno de serie. Todo el sistema depende de la batería plana de <strong>6,0 V</strong> integrada en cada cartucho. No obstante, aprovechando su puerto remoto lateral y una técnica limpia en bolsa oscura, puedes dominar ambas funciones sin forzar los engranajes.</p> <h2 id=\"como-hacer-doble-exposicion-en-la-polaroid-sx-70-paso-a-paso\">Cómo hacer doble exposición en la Polaroid SX-70 paso a paso</h2>\n<p>Un principio físico clave de la fotografía integral es que, en cuanto la lámina pasa por los rodillos de acero, la bolsa de reactivo estalla e inicia el revelado, imposibilitando una segunda toma. La solución segura consiste en impedir que el brazo selector empuje la fotografía tras el primer disparo sin dañar la mecánica.</p> <h3>Técnica de la galga metálica en bolsa oscura (sin abrir la puerta en marcha)</h3>\n<p>No es recomendable abrir bruscamente la compuerta frontal tras disparar para cortar la corriente: interrumpir el ciclo a medias suele dejar el espejo levantado y desincronizar los contactos. En su lugar, recorta una <strong>galga bloqueadora</strong> rígida de <strong>0,2 a 0,3 mm</strong> de grosor y unos <strong>15 × 28 mm</strong> (aprovechando el fleje metálico de un cartucho vacío) doblada en pestaña.</p>\n<ul> <li><strong>Paso 1 — Inserción a ciegas:</strong> Mete cámara, cartucho SX-70 y galga en una bolsa cambiadora opaca. Abre la compuerta, saca unos centímetros el cartucho y desliza la galga justo en la muesca trasera por donde engancha el brazo selector, sin invadir la ventana útil de <strong>79 × 79 mm</strong>. Reintroduce el cartucho, cierra la puerta y sal de la bolsa.</li> <li><strong>Paso 2 — Ajuste EV y primera toma:</strong> Al acumular dos exposiciones sobre emulsión <strong>ISO 160</strong>, la imagen tiende a quemarse. Gira la rueda de exposición hacia negro entre <strong>-1 EV y -1,5 EV</strong>; puedes ampliar este ajuste en la guía sobre <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-600-vintage/\">Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid 600 Vintage</a>. Encuadra una silueta o fondo oscuro y dispara: el motor completará su giro, pero el brazo resbalará sobre la galga dejando la lámina intacta dentro.</li> <li><strong>Paso 3 — Retirada y segundo disparo:</strong> Vuelve a la bolsa oscura, retira la galga con suavidad, cierra el frontal y dispara sobre el segundo motivo (luces o retrato luminoso) para que los rodillos expulsen la doble exposición terminada.</li>\n</ul> <h3>Alternativas electrónicas: placas SX-70R y OpenSX70</h3>\n<p>Quienes realizan múltiples exposiciones a diario suelen sustituir la placa original por una <strong>SX-70R</strong> (con control Bluetooth desde el smartphone) o firmware <strong>OpenSX70</strong>, que detienen electrónicamente el ciclo del motor hasta que confirmas la expulsión. Como opción directa sin manipulaciones, cámaras modernas como la Polaroid Now+ Gen 2 ya incluyen doble exposición y temporizador nativos.</p> <h2 id=\"como-usar-el-temporizador-en-la-polaroid-sx-70-y-codigos-led\">Cómo usar el temporizador en la Polaroid SX-70 y códigos LED</h2>\n<p>En el lateral derecho frontal de la Polaroid SX-70 hay un conector remoto propietario de <strong>2 pines</strong>: orificios de <strong>1,5 mm (0,060\")</strong>, separación entre centros de <strong>3,0 mm (0,120\")</strong> y profundidad de <strong>9,5 mm (0,375\")</strong>. Funciona en paralelo con el botón rojo; al puentear ambos pines se inicia la exposición.</p>\n<ul> <li><strong>Polaroid Self-Timer #132 (mecánico):</strong> Temporizador clásico de relojería sin pilas. Se le da cuerda girando el cuerpo, se enchufa al puerto de 2 pines y tras un retardo fijo de <strong>10 a 12 segundos</strong> su émbolo cierra el contacto eléctrico.</li> <li><strong>MiNT Self(ie) Timer (electrónico):</strong> Funciona con una pila de botón <strong>CR1220 de 3 V</strong> y permite elegir retardos exactos de <strong>3, 5 o 10 segundos</strong>.</li> <li><strong>Trípode y códigos LED:</strong> Las primeras Model 1 sin rosca 1/4\"-20 necesitan el adaptador pinza #111 (Model 2, Alpha 1 y Sonar ya integran rosca). Al encuadrar autorretratos entre <strong>26,4 cm y 1,2 m</strong>, aplica las pautas de <a href=\"/camaras-polaroid/enfoque-y-retratos-polaroid-600-vintage/\">Distancia de Enfoque, Lentes y Retratos Nítidos con la Polaroid 600 Vintage</a>. En el MiNT Self(ie) Timer, un <strong>LED rojo</strong> parpadea lento durante la cuenta atrás y acelera en los <strong>últimos 2 segundos</strong> antes del disparo (un LED tenue indica pila CR1220 agotada). En variantes SX-70 Sonar, barras de flash o placas Bluetooth, el LED rojo avisa de baja luz o carga del condensador.</li>\n</ul> <h2 id=\"voltajes-aa-1-5-v-vs-nimh-1-2-v-y-compatibilidad-de-pelicula\">Voltajes (AA 1,5 V vs NiMH 1,2 V) y compatibilidad de película</h2>\n<p>Si adaptas la SX-70 con un portapilas externo para disparar cartuchos <strong>i-Type</strong> (sin batería interna) o alimentas flashes externos, cuida la tensión de alimentación respecto a los <strong>6,0 V nominales</strong> del diseño original:</p>\n<blockquote><strong>Diferencia clave de voltaje:</strong> Cuatro pilas <strong>AA alcalinas de 1,5 V</strong> entregan <strong>6,0 V</strong> exactos, mientras que cuatro <strong>NiMH recargables de 1,2 V</strong> suman <strong>4,8 V</strong> nominales (~5,5 V recién cargadas). Aunque las NiMH manejan bien los picos de arranque del motor, por debajo de <strong>5,0 V</strong> el ciclo de expulsión pierde fuerza y puede atascar la hoja. En flashes de 2 pilas AA ocurre igual: <strong>3,0 V</strong> frente a <strong>2,4 V</strong> ralentiza el reciclado.</blockquote>\n<p>Además, tanto la película <strong>Polaroid 600</strong> como la <strong>i-Type</strong> son <strong>ISO 640</strong> (dos pasos más rápidas que la SX-70 <strong>ISO 160</strong>), por lo que en cámaras sin modificar exigen siempre un <strong>filtro ND de 2 pasos (-2 EV)</strong>.</p> <h2 id=\"tiempos-de-revelado-temperatura-y-errores-comunes\">Tiempos de revelado, temperatura y errores comunes</h2>\n<p>Protege la toma recién expulsada de la luz intensa durante los primeros <strong>60 a 90 segundos</strong> bajo el protector opaco o boca abajo. El revelado completo toma <strong>10 a 15 minutos en color</strong> y <strong>5 a 10 minutos en blanco y negro</strong>, dentro de una temperatura ideal de <strong>13 °C a 27 °C</strong> (por debajo aparecen tonos verdosos/azulados y por encima dominantes rojizas).</p>\n<ul> <li><strong>Olvidar compensar a -1 EV:</strong> Dos tomas diurnas a 0 EV sobreexponen y lavan los detalles claros.</li> <li><strong>Galga demasiado ancha:</strong> Si invade más de 15 mm el marco de 79 × 79 mm dejará una sombra negra en la esquina.</li> <li><strong>Usar NiMH descargadas:</strong> Caer de 5,0 V detiene el motor con la fotografía a medio salir de los rodillos.</li> <li><strong>Archivar antes de 24 horas:</strong> Deja curar la emulsión un día entero antes de exponerla o guardarla siguiendo <a href=\"/curiosidades/donde-poner-las-fotos-polaroid/\">Las 10 Mejores Ideas Sobre Dónde Poner las Fotos Polaroid</a>.</li>\n</ul>",
+  "words": 1709,
+  "image": null
+}

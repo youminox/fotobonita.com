@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-polaroid-now-y-now-plus/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "datePublished": "2027-04-06",
+  "dateModified": "2027-04-06",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Cartucho No Expulsa Lámina Negra: Polaroid Now y Now+",
+  "metaDescription": "¿Tu Polaroid Now o Now+ no expulsa la lámina negra al cargar el cartucho? Aprende a revisar batería, puerta, rodillos y pick arm sin velar fotos.",
+  "primaryKeyword": "cartucho no expulsa lamina negra polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "Cuando un cartucho no expulsa la lámina negra en Polaroid Now o Now+, suele deberse a batería interna baja (LED rojo o naranja), puerta cerrada sin clic o lámina doblada bajo el brazo de arrastre. Carga la cámara por completo vía USB, presiona el cierre frontal y, si persiste, extrae el cartucho en oscuridad total para inspeccionar los rodillos.",
+  "keyPoints": [
+    "Las Polaroid Now y Now+ dependen exclusivamente de su batería Li-ion interna de 3,7 V incluso cuando usas cartuchos 600 con pila de 6 V.",
+    "Un LED rojo o naranja indica caída de tensión por debajo del umbral de arranque del motor; carga 60–90 minutos a 5 V hasta obtener LED verde.",
+    "Si el contador muestra un guion (-) o permanece apagado, la compuerta frontal no cerró el microinterruptor hasta el clic mecánico.",
+    "Extrae siempre el cartucho atascado en oscuridad total sujetándolo por los bordes rígidos para evitar velar las 8 fotos ISO 640.",
+    "Limpia los rodillos de acero inoxidable con alcohol isopropílico al 70 % si notas residuos químicos que frenen la lámina de 0,25 mm."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o indicador LED",
+      "Causa técnica probable",
+      "Dato o medida clave",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "LED de batería rojo fijo o parpadeante; motor inactivo",
+        "Batería interna Li-ion por debajo del umbral de arranque",
+        "Li-ion 3,7 V (750 mAh); corte bajo ~3,4 V; carga USB 5 V",
+        "Cargar 60 a 90 min con cargador 5 V / 1–2 A hasta LED verde"
+      ],
+      [
+        "Contador LED trasero apagado o mostrando un guion (-)",
+        "La compuerta frontal no cerró el microinterruptor de carga",
+        "Cierre lateral con clic mecánico completo",
+        "Presionar la esquina inferior derecha hasta encajar el pestillo"
+      ],
+      [
+        "Contador en 8 o motor gira, pero la lámina no sale",
+        "Dark slide arqueado o brazo de extracción (pick arm) sin agarre",
+        "Lámina de 107 × 88 mm (~0,25 mm de grosor)",
+        "Extraer el cartucho a oscuras, alisar bordes y comprobar el pick arm"
+      ],
+      [
+        "La lámina asoma 5–15 mm y se detiene en la ranura",
+        "Rodillos sucios con pasta seca o lengüeta frontal obstruida",
+        "Limpieza con alcohol isopropílico al 70 %; película ISO 640",
+        "Retirar a oscuras, limpiar rodillos metálicos y despejar el film shield"
+      ],
+      [
+        "Falla en exteriores fríos aunque tenía carga previa",
+        "Caída de tensión por frío (análogo a pilas NiMH 1,2 V frente a AA 1,5 V)",
+        "Rango operativo óptimo: 13 °C a 28 °C (revelado 10–15 min)",
+        "Atemperar cámara y cartucho cerrado 60 min a unos 20 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara principal i-Type y 600 con carga USB-C"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Modelo con control manual vía app Bluetooth"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película nativa ISO 640 (pack doble de 16 fotos)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se velan las fotos si saco el cartucho de mi Polaroid Now cuando no expulsa la lámina negra?",
+      "a": "No necesariamente, siempre que no abras la compuerta con luz ambiental. Si la lámina negra no llegó a salir y haces la extracción en una habitación completamente a oscuras o dentro de una bolsa cambiadora, las 8 exposiciones ISO 640 permanecerán intactas bajo el protector."
+    },
+    {
+      "q": "¿Por qué no funciona mi Polaroid Now con película 600 si el cartucho trae su propia batería?",
+      "a": "Aunque los cartuchos Polaroid 600 incorporan una pila plana de 6 V en su base, las cámaras Polaroid Now y Now+ no utilizan esos contactos eléctricos. Toda la mecánica de arrastre, el flash y la electrónica dependen exclusivamente de su batería recargable Li-ion interna de 3,7 V."
+    },
+    {
+      "q": "¿Qué hago si la lámina negra ya salió manualmente en el cuarto oscuro antes de volver a meter el pack?",
+      "a": "Tienes dos opciones en oscuridad total: volver a deslizar con cuidado la lámina negra sobre la primera fotografía por la ranura superior del cartucho antes de recargarlo, o cargar el pack directamente sin lámina y realizar un primer disparo con la tapa o la mano pegada al objetivo para arrastrar la primera hoja."
+    },
+    {
+      "q": "¿Sirve cualquier cargador USB-C del móvil para recargar la Polaroid Now Gen 2 o Now+ Gen 2?",
+      "a": "No todos los cargadores rápidos USB-C Power Delivery (como los de portátiles) negocian correctamente la línea de 5 V que requieren las Polaroid Now Gen 2 y Now+ Gen 2. Si el LED no enciende en naranja al conectarla, utiliza un cable USB-A a USB-C conectado a un adaptador clásico de 5 V y 1–2 A."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-mecanismo-de-expulsion-del-dark-slide-en-polaro",
+      "text": "Cómo funciona el mecanismo de expulsión del dark slide en Polaroid Now y Now+"
+    },
+    {
+      "id": "diagnostico-por-codigos-led-contador-y-voltaje-de-alimentacion",
+      "text": "Diagnóstico por códigos LED, contador y voltaje de alimentación"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-expulsar-el-dark-slide-atascado",
+      "text": "Solución paso a paso para expulsar el dark slide atascado"
+    },
+    {
+      "id": "que-hacer-si-la-lamina-asomo-a-medias-y-errores-comunes-al-carga",
+      "text": "Qué hacer si la lámina asomó a medias y errores comunes al cargar película"
+    },
+    {
+      "id": "cuando-el-problema-es-mecanico-y-toca-acudir-al-soporte-tecnico",
+      "text": "Cuándo el problema es mecánico y toca acudir al soporte técnico"
+    }
+  ],
+  "html": "<p>Cuando introduces un cartucho nuevo en una <strong>Polaroid Now</strong> o <strong>Polaroid Now+</strong> (Gen 1 o Gen 2) y cierras la compuerta frontal, la cámara debe expulsar automáticamente la lámina negra protectora (dark slide) en menos de dos segundos. Si el motor no arranca o emite un clic seco sin sacar la tarjeta, te enfrentas a un bloqueo eléctrico, mecánico o de puerta que puedes resolver sin velar las 8 fotos de película ISO 640.</p><h2 id=\"como-funciona-el-mecanismo-de-expulsion-del-dark-slide-en-polaro\">Cómo funciona el mecanismo de expulsión del dark slide en Polaroid Now y Now+</h2><p>Al deslizar un cartucho i-Type o 600 (112 × 90 × 23 mm) y cerrar la puerta inferior, una leva presiona el microinterruptor interno de detección. La placa base comprueba entonces la tensión de la batería recargable Li-ion integrada (3,7 V nominales y 750 mAh) y activa el motor DC de arrastre.</p><p>El tren de engranajes desplaza el brazo de extracción metálico (pick arm) en la esquina trasera izquierda. Este gancho empuja hacia delante la lámina negra de 107 × 88 mm (unos 0,25 mm de grosor) hasta atraparla entre los rodillos de acero inoxidable y expulsarla bajo la lengüeta protectora frontal. Si falla el interruptor, el voltaje o el agarre del brazo, el cartucho no expulsa la lámina negra en Polaroid Now.</p><blockquote><strong>Regla de oro antes de abrir:</strong> nunca abras la compuerta a plena luz si la lámina intentó moverse. Un desplazamiento de apenas 3 o 4 mm permite que entre luz lateral y vele el primer fotograma.</blockquote><h2 id=\"diagnostico-por-codigos-led-contador-y-voltaje-de-alimentacion\">Diagnóstico por códigos LED, contador y voltaje de alimentación</h2><p>Observa los indicadores luminosos tras cerrar la puerta para acotar el fallo:</p><ul><li><strong>LED de batería rojo fijo o parpadeante:</strong> la celda Li-ion cayó por debajo de ~3,4 V; la electrónica corta el motor para evitar bloqueos a mitad del recorrido.</li><li><strong>LED naranja o ámbar:</strong> carga media o baja (15–50 %). Por debajo de 13 °C puede no entregar corriente suficiente para el arranque.</li><li><strong>Contador LED apagado o mostrando un guion (-):</strong> la puerta frontal no accionó el microinterruptor de cierre o no detecta cartucho.</li><li><strong>Contador marcando 8 con la lámina dentro:</strong> el motor completó el giro, pero el pick arm resbaló sobre la lámina sin engancharla.</li><li><strong>Botón + parpadeando en Polaroid Now+:</strong> la cámara quedó en pausa por emparejamiento Bluetooth o disparo remoto; apágala y reiníciala antes de recargar.</li></ul><h3>Cartuchos 600 de 6 V frente a batería interna (y el paralelo AA 1,5 V vs NiMH 1,2 V)</h3><p>Es frecuente creer que un cartucho Polaroid 600 (con pila plana de 6 V integrada) alimentará la cámara si está descargada, a diferencia del i-Type sin batería (ambos ISO 640, con área de imagen de 79 × 79 mm). Sin embargo, en Polaroid Now y Now+ los contactos inferiores del pack 600 no alimentan la placa: toda la mecánica depende de la batería Li-ion recargable mediante puerto USB de 5 V.</p><p>Esta sensibilidad a la tensión recuerda a las cámaras instantáneas de pilas AA: cuatro alcalinas de 1,5 V suman 6,0 V, mientras cuatro recargables NiMH de 1,2 V entregan 4,8 V, una caída del 20 % que deja sin fuerza el motor de arrastre. Una Li-ion agotada o fría sufre exactamente esa pérdida de par.</p><h2 id=\"solucion-paso-a-paso-para-expulsar-el-dark-slide-atascado\">Solución paso a paso para expulsar el dark slide atascado</h2><h3>Paso 1: Asegura el clic mecánico y carga al 100 %</h3><p>Presiona la esquina inferior derecha de la compuerta frontal hasta oír un clic firme del pestillo. Si la puerta encaja bien y persiste el LED rojo o naranja, conecta la cámara a un cargador USB de 5 V y 1–2 A durante 60 a 90 minutos hasta obtener LED verde. En modelos Gen 2 con USB-C, utiliza un cable USB-A a USB-C estándar si tu cargador rápido de portátil no inicia la carga.</p><h3>Paso 2: Extrae el cartucho en oscuridad total y revisa la lámina</h3><p>Si con batería llena el motor gira sin resultado, entra en una habitación completamente a oscuras (sin pantallas ni pilotos luminosos) o usa una bolsa cambiadora. Abre el pestillo lateral, desliza el cartucho sujetándolo solo por sus cantos laterales rígidos y palpa la lámina negra: si está arqueada hacia abajo o doblada en la esquina trasera izquierda, alísala suavemente sin presionar el centro del paquete.</p><h3>Paso 3: Limpia los rodillos de compresión e inspecciona el pick arm</h3><p>Con el cartucho protegido en un estuche opaco, examina el interior a la luz. Limpia los rodillos de acero inoxidable con un paño de microfibra humedecido en agua destilada o alcohol isopropílico al 70 %, girándolos para eliminar restos secos de reactivo alcalino que frenan una lámina de 0,25 mm. Si has padecido fugas químicas previas, revisa nuestra guía sobre <a href=\"/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-polaroid-600-vintage/\">Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Polaroid 600 Vintage: Solución Paso a Paso</a>. Verifica también que la lengüeta negra enrollable de salida (film shield) esté despejada y que el pick arm trasero no esté doblado.</p><h2 id=\"que-hacer-si-la-lamina-asomo-a-medias-y-errores-comunes-al-carga\">Qué hacer si la lámina asomó a medias y errores comunes al cargar película</h2><p>Si el dark slide sobresale entre 5 y 15 mm por la ranura de salida, nunca tires de él con fuerza ni uses alicates, ya que podrías desalinear el eje de los rodillos. Apaga la cámara, carga la batería por completo y vuelve a encenderla; si no responde, retira el cartucho a oscuras para recolocar la lámina. Cuando recuperes la operatividad, recuerda que las copias i-Type y 600 tardan de 10 a 15 minutos en revelar boca abajo entre 13 °C y 28 °C; para digitalizarlas con fidelidad tonal, revisa nuestra comparativa de <a href=\"/guias-y-soluciones/mejores-cajas-de-luz-para-escanear-fotos-polaroid/\">Mejores Cajas de Luz Difusa para Fotografiar y Digitalizar Polaroids</a>.</p><h3>Errores habituales que provocan nuevos bloqueos</h3><ul><li><strong>Sujetar el cartucho por las caras planas:</strong> hunde el resorte interno y despega el borde trasero de la lámina respecto al brazo de arrastre.</li><li><strong>Cargar película fría recién salida de la nevera:</strong> atempera el paquete cerrado durante al menos 60 minutos a unos 20 °C. Al igual que detallamos en <a href=\"/trucos/como-tomar-instax-mini-en-exteriores/\">Cómo Tomar Fotos Impresionantes con tu Instax Mini en Exteriores: Guía Completa</a>, disparar con bajas temperaturas reduce la entrega eléctrica y endurece las capas de la película.</li><li><strong>Obstruir la lengüeta de salida con fundas ajustadas:</strong> cualquier presión externa sobre el film shield frena la lámina negra al salir de los rodillos.</li></ul><h2 id=\"cuando-el-problema-es-mecanico-y-toca-acudir-al-soporte-tecnico\">Cuándo el problema es mecánico y toca acudir al soporte técnico</h2><p>Si tras cargar al 100 %, limpiar rodillos y probar un segundo cartucho nuevo el motor emite un zumbido agudo continuo sin mover el brazo, suele existir un piñón fisurado o el pick arm desoldado. Igualmente, si la batería cae de LED verde a rojo en segundos tras desconectar el cable, la celda Li-ion está degradada y requiere sustitución en servicio técnico oficial o trámite de garantía.</p>",
+  "words": 1660,
+  "image": null
+}

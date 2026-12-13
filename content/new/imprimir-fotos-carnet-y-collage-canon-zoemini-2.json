@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/imprimir-fotos-carnet-y-collage-canon-zoemini-2/",
+  "slug": "imprimir-fotos-carnet-y-collage-canon-zoemini-2",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "datePublished": "2027-03-05",
+  "dateModified": "2027-03-05",
+  "title": "Cómo Imprimir Collages, Marcos Polaroid y Fotos Carnet en Canon Zoemini 2",
+  "seoTitle": "Collages, Marcos Polaroid y Carnet en Canon Zoemini 2",
+  "metaDescription": "Guía técnica para imprimir collages, marcos Polaroid y fotos carnet en Canon Zoemini 2: medidas ZINK en mm, app Mini Print y códigos LED reales.",
+  "primaryKeyword": "imprimir collage marco polaroid canon zoemini 2",
+  "requiresImage": false,
+  "quickAnswer": "Para imprimir collages, marcos Polaroid y fotos carnet en la Canon Zoemini 2, abre la app Canon Mini Print sobre papel ZINK de 50x76 mm. Elige Collage para combinar hasta ocho imágenes, añade bordes blancos asimétricos desde Marcos o agrupa dos retratos de 26x32 mm dentro de un lienzo apaisado 3:2 para recortarlos con precisión.",
+  "keyPoints": [
+    "Resolución nativa de 313 × 500 dpi sobre papel adhesivo Canon ZINK de 50 × 76 mm, con tiempo de impresión térmica de ~50 segundos a 25 °C.",
+    "La calibración previa con la tarjeta azul Smart Sheet (código de barras hacia abajo) y compensar un +8 % de brillo evita tonos verdosos o sombras empastadas en collages.",
+    "Para simular un marco Polaroid en 50 × 76 mm conviene diseñar un lienzo 2:3 con bordes de 3 mm laterales/superior (más 1,5 mm de overscan) y faldón inferior de 11-13 mm.",
+    "Agrupar dos fotos DNI (26 × 32 mm) o pasaporte (35 × 45 mm) en un lienzo horizontal 3:2 a 300 dpi con captura ISO 100-400 garantiza escala exacta al recortar.",
+    "Trabajar entre 15 °C y 32 °C con cargador USB-C de 5 V / 2,4 A previene pausas térmicas (LED cian) y fallos de carga (LED trasero rojo/verde)."
+  ],
+  "comparison": {
+    "columns": [
+      "Modo o formato",
+      "Medidas útiles (mm)",
+      "Lienzo / Resolución",
+      "Margen recomendado",
+      "Detalle clave en Canon Mini Print"
+    ],
+    "rows": [
+      [
+        "Collage múltiple (2 a 8 fotos)",
+        "50 × 76 mm total (~23 × 36 mm en 2×2)",
+        "626 × 1000 px (mín. 800 px/celda)",
+        "1,5 a 2 mm entre celdas",
+        "Sube brillo +8 % y contraste +5 % antes de imprimir"
+      ],
+      [
+        "Marco estilo Polaroid",
+        "Ventana ~44 × 59 mm en hoja 50 × 76 mm",
+        "1000 × 1500 px (relación 2:3)",
+        "3 mm sup./lat. y 11-13 mm inferior",
+        "Desactiva el reencuadre automático si el marco ya va en el archivo"
+      ],
+      [
+        "Foto carnet DNI España (×2)",
+        "26 × 32 mm por copia (2 por hoja)",
+        "898 × 591 px a 300 dpi (3:2)",
+        "10 mm lat., 9 mm vert. y 4 mm centro",
+        "Dispara a ISO 100-400 con fondo neutro para evitar ruido magenta"
+      ],
+      [
+        "Foto pasaporte UE (×2)",
+        "35 × 45 mm por copia (2 por hoja)",
+        "898 × 591 px a 300 dpi (3:2)",
+        "3 mm lat., 2,5 mm vert. y 0-1 mm centro",
+        "Añade guías de corte de 0,5 px y mide la primera copia con regla"
+      ],
+      [
+        "Mosaico / Póster (2×2 o 3×3)",
+        "100 × 152 mm (4 hojas) o 150 × 228 mm (9)",
+        "Mínimo 1250 × 2000 px (2×2)",
+        "Sin margen o corte manual del overscan",
+        "Deja enfriar 25 s cada 3 hojas para mantener color uniforme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora portátil ZINK protagonista"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa fotoquímica Instax Mini"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa Canon por sublimación"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirven las fotos carnet impresas en Canon Zoemini 2 para trámites oficiales?",
+      "a": "Sí, en la mayoría de trámites escolares, tarjetas de transporte, carnets de gimnasio, currículums y varios visados. No obstante, algunas comisarías en España para DNI o pasaporte exigen papel fotográfico mate no adhesivo; en ese caso conviene imprimir en sublimación (como Canon SELPHY) o en estudio."
+    },
+    {
+      "q": "¿Por qué la Canon Zoemini 2 recorta los bordes de mis marcos Polaroid o collages?",
+      "a": "La impresora aplica un overscan o recorte perimetral automático de entre 1,5 y 2 mm para imprimir sin bordes. Para evitarlo, crea el marco blanco o la plantilla en un lienzo exacto de relación 2:3 (1000 × 1500 px) con un margen extra de compensación y desactiva el zoom automático en Canon Mini Print."
+    },
+    {
+      "q": "¿Qué significa el LED cian parpadeante o fijo en la Canon Zoemini 2?",
+      "a": "Indica que el cabezal térmico está enfriándose tras varias impresiones seguidas (respiración) o que la temperatura ambiente es inferior a 5 °C (fijo). Espera 25 a 30 segundos en un entorno entre 15 °C y 32 °C hasta que el LED vuelva a blanco fijo."
+    },
+    {
+      "q": "¿Es obligatorio pasar la tarjeta azul Smart Sheet con cada paquete de papel ZINK?",
+      "a": "No es obligatorio, pero sí muy recomendable usar siempre la Smart Sheet azul incluida al inicio de cada paquete nuevo de 10 hojas ZP-2030. Limpia el cabezal térmico y calibra el balance cromático de ese lote concreto; si usas una tarjeta de otro paquete puede aparecer un LED azul parpadeante o dominantes de color."
+    }
+  ],
+  "toc": [
+    {
+      "id": "especificaciones-de-la-canon-zoemini-2-y-calibracion-zink",
+      "text": "Especificaciones de la Canon Zoemini 2 y calibración ZINK"
+    },
+    {
+      "id": "como-imprimir-collages-en-canon-zoemini-2-sin-perder-nitidez",
+      "text": "Cómo imprimir collages en Canon Zoemini 2 sin perder nitidez"
+    },
+    {
+      "id": "crear-marcos-estilo-polaroid-con-proporciones-reales",
+      "text": "Crear marcos estilo Polaroid con proporciones reales"
+    },
+    {
+      "id": "imprimir-fotos-carnet-dni-y-pasaporte-a-escala-milimetrica",
+      "text": "Imprimir fotos carnet (DNI y pasaporte) a escala milimétrica"
+    },
+    {
+      "id": "autonomia-voltajes-temperaturas-y-codigos-led",
+      "text": "Autonomía, voltajes, temperaturas y códigos LED"
+    }
+  ],
+  "html": "<p>Sacar partido técnico a la <strong>Canon Zoemini 2</strong> exige ir más allá de enviar fotos sueltas desde el carrete. Su cabezal térmico ZINK sobre papel adhesivo de 50 × 76 mm aplica un recorte perimetral automático (overscan) de entre 1,5 y 2 mm y comprime tonos medios si el archivo no está calibrado. Para <strong>imprimir un collage, un marco Polaroid o fotos carnet en la Canon Zoemini 2</strong> sin cabezas cortadas ni colores lavados, conviene ajustar resolución, proporción y temperatura antes de pulsar imprimir.</p> <h2 id=\"especificaciones-de-la-canon-zoemini-2-y-calibracion-zink\">Especificaciones de la Canon Zoemini 2 y calibración ZINK</h2>\n<p>Con 120 × 84 × 21,5 mm y 177 gramos, la Canon Zoemini 2 imprime a <strong>313 × 500 dpi</strong> sobre hojas Canon ZP-2030 de 50 × 76 mm (2 × 3 pulgadas). Frente a emulsiones de haluro de plata —como Fujifilm Instax ISO 800, con unos 90 segundos de revelado químico, o Polaroid i-Type ISO 640, que tarda 10 a 15 minutos en estabilizarse—, el papel ZINK activa cristales cian, magenta y amarillo por calor y entrega la copia seca en unos <strong>50 segundos</strong> a 25 °C.</p>\n<p>La bandeja admite hasta 10 hojas ZINK con la cara brillante arriba y la tarjeta azul <strong>Smart Sheet</strong> abajo con el código de barras boca abajo. Esta lámina limpia el cabezal y calibra el lote térmico: omitirla o mezclarla con otro paquete provoca tintes verdosos o rojizos en los márgenes blancos.</p> <h2 id=\"como-imprimir-collages-en-canon-zoemini-2-sin-perder-nitidez\">Cómo imprimir collages en Canon Zoemini 2 sin perder nitidez</h2>\n<h3>Plantillas múltiples y modo mosaico en Canon Mini Print</h3>\n<p>La app Canon Mini Print (iOS y Android) permite combinar de dos a ocho fotos en una hoja de 50 × 76 mm desde <strong>Collage</strong>, o dividir una imagen en cuatro o nueve láminas con <strong>Mosaico</strong> (100 × 152 mm o 150 × 228 mm). Para mantener nitidez en celdas pequeñas, aplica estos ajustes:</p>\n<ul>\n<li><strong>Resolución mínima:</strong> el área de 50 × 76 mm a 313 × 500 dpi equivale a unos 626 × 1000 píxeles. Usa fotos de al menos 800 píxeles en el lado corto para evitar suavizado por reescalado.</li>\n<li><strong>Separación interna:</strong> fija un borde interior blanco de 1,5 a 2 mm en cuadrículas 2×2 (celdas de ~23 × 36 mm) para que las sombras de copias contiguas no se fundan.</li>\n<li><strong>Ajuste tonal previo:</strong> sube el brillo entre +8 % y +10 % y el contraste un +5 %, compensando la tendencia del ZINK a empastar negros en composiciones densas.</li>\n</ul> <h2 id=\"crear-marcos-estilo-polaroid-con-proporciones-reales\">Crear marcos estilo Polaroid con proporciones reales</h2>\n<h3>Medidas exactas del borde blanco y flujo paso a paso</h3>\n<p>El marco instantáneo clásico destaca por su faldón inferior ancho para anotaciones. La herramienta <strong>Marcos</strong> de Canon Mini Print incluye bordes decorativos, pero si buscas proporciones sobrias sobre papel de 50 × 76 mm conviene generar una plantilla limpia en relación 2:3 (1000 × 1500 píxeles) en blanco puro (#FFFFFF):</p>\n<ul>\n<li><strong>Márgenes superior y laterales:</strong> 3 mm visibles por lado (añade 1,5 mm extra en el lienzo digital para absorber el overscan de alimentación).</li>\n<li><strong>Faldón inferior:</strong> de 11 a 13 mm, dejando una ventana útil de ~44 × 59 mm muy próxima a los 46 × 62 mm reales de una Instax Mini.</li>\n<li><strong>Carga sin zoom:</strong> importa la imagen ya enmarcada en Mini Print sin pellizcar ni activar el reencuadre automático.</li>\n</ul>\n<p>Si buscas comparar este acabado térmico frente a película fotoquímica con bordes físicos reales, revisa <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-instax-square-link/\">Instax Mini Link 3 vs Instax Square Link: Comparativa de Calidad de Color y Costo por Copia</a>. Y cuando captures escenas nocturnas o celebraciones antes de enmarcarlas, aplica las pautas de iluminación de <a href=\"/trucos/como-tomar-polaroid-en-navidad/\">Cómo Tomar Polaroid en Navidad: Captura Recuerdos Inolvidables con Consejos Únicos</a>.</p> <h2 id=\"imprimir-fotos-carnet-dni-y-pasaporte-a-escala-milimetrica\">Imprimir fotos carnet (DNI y pasaporte) a escala milimétrica</h2>\n<h3>Conversión de 26 × 32 mm y 35 × 45 mm en lienzo 2:3</h3>\n<p>Aunque las comisarías más estrictas exigen papel fotográfico mate, la Zoemini 2 resuelve al instante carnets escolares, tarjetas de transporte, currículums o visados que admiten acabado brillante. Nunca imprimas una foto carnet suelta directamente: la app la ampliará a 50 × 76 mm.</p>\n<p>Prepara un lienzo horizontal de <strong>76 × 50 mm a 300 dpi</strong> (898 × 591 píxeles o múltiplo 3:2 exacto):</p>\n<ul>\n<li><strong>DNI España (26 × 32 mm):</strong> coloca dos copias en paralelo con 4 mm de separación central, 10 mm a izquierda y derecha y 9 mm arriba y abajo. Ese margen neutraliza el recorte perimetral.</li>\n<li><strong>Pasaporte / UE (35 × 45 mm):</strong> dos copias juntas ocupan 70 × 45 mm y dejan apenas 3 mm laterales y 2,5 mm verticales. Añade guías de corte de 0,5 px y mide la primera hoja con regla antes de recortar.</li>\n<li><strong>Captura limpia:</strong> dispara con luz frontal difusa y sensibilidad baja (<strong>ISO 100 a 400</strong>); el ruido cromático de ISO alto produce manchas magentas sobre fondos blancos ZINK.</li>\n</ul> <h2 id=\"autonomia-voltajes-temperaturas-y-codigos-led\">Autonomía, voltajes, temperaturas y códigos LED</h2>\n<p>La Zoemini 2 monta una batería Li-Po de <strong>500 mAh y 7,4 V</strong> (~20 copias por carga) que se recarga por USB-C en 50 minutos con adaptadores de <strong>5 V / 2,4 A</strong>, QC o PD. Esta alimentación regulada evita la caída de tensión típica de cámaras instantáneas antiguas que comparan pilas <strong>AA alcalinas de 1,5 V frente a recargables NiMH de 1,2 V</strong>, donde ese 0,3 V menor por celda frena motores de expulsión o provoca falsos cortes por batería baja. Para sesiones largas sin enchufe, consulta <a href=\"/impresoras-portatiles/bateria-autonomia-impresiones-instax-mini-link-3/\">Cuántas Fotos Imprime por Carga la Instax Mini Link 3 y Cómo Cuidar la Batería</a>.</p>\n<blockquote>Consejo de taller: trabaja entre 15 °C y 32 °C (rango operativo total de 5 °C a 40 °C) y deja reposar el cabezal 25 segundos cada tres copias para evitar bandas térmicas y caídas de saturación en frío.</blockquote>\n<p>Si aparece un aviso luminoso, revisa estos códigos LED:</p>\n<ul>\n<li><strong>Blanco fijo o parpadeante:</strong> lista para imprimir (fijo) o iniciando / esperando Bluetooth (parpadeante).</li>\n<li><strong>Respiración blanca o bucle amarillo, magenta, cian y blanco:</strong> preparando datos, calibrando Smart Sheet o imprimiendo.</li>\n<li><strong>Rojo parpadeante:</strong> tapa abierta, falta papel o atasco (retira la hoja sin tirones bruscos).</li>\n<li><strong>Bucle rojo y blanco:</strong> batería por debajo del 20 %.</li>\n<li><strong>Cian fijo o respiración cian:</strong> ambiente inferior a 5 °C (fijo) o cabezal enfriándose (respiración).</li>\n<li><strong>Rojo fijo o azul parpadeante:</strong> sobrecalentamiento superior a 40 °C (rojo) o Smart Sheet no original (azul).</li>\n<li><strong>LED trasero rojo/verde alterno:</strong> fallo de carga por cable dañado o puerto de bajo amperaje (0,5 A).</li>\n</ul>",
+  "words": 1574,
+  "image": null
+}

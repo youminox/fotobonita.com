@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/luz-parpadea-lento-y-no-dispara-en-kodak-mini-shot-4pass/",
+  "slug": "luz-parpadea-lento-y-no-dispara-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "datePublished": "2027-03-20",
+  "dateModified": "2027-03-20",
+  "title": "Qué Hacer si la Luz Parpadea Lento y el Obturador No Dispara en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Kodak Mini Shot 4PASS: luz parpadea lento y no dispara",
+  "metaDescription": "¿Tu Kodak Mini Shot 4PASS parpadea lento y no dispara? Diagnostica los códigos LED, revisa el cartucho, la carga 5V y ejecuta el reset paso a paso.",
+  "primaryKeyword": "luz parpadea lento y no dispara kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Cuando la luz parpadea lento y el obturador no dispara en tu Kodak Mini Shot 4PASS, la cámara suele estar bloqueada por pausa térmica del cabezal, fallo de lectura del cartucho o batería baja. Comprueba la compuerta lateral, deja enfriar cinco minutos entre 15 °C y 35 °C, carga a 5 V y pulsa el orificio Reset con un clip.",
+  "keyPoints": [
+    "El parpadeo blanco lento superior a 90 segundos indica pausa térmica (>40 °C) o bloqueo del búfer; requiere reposo de 5 a 10 minutos entre 15 °C y 35 °C.",
+    "Una holgura mínima (<0,5 mm) en la compuerta lateral o cinta floja en el cartucho 4PASS (53 × 86 mm o 76 × 76 mm) desactiva el microinterruptor del obturador.",
+    "La batería interna Li-Po (620 mAh en C210R y 1250 mAh en C300R) exige carga estable a 5 V / 1,0 A; por debajo del 15 % impide disparar flash y motor.",
+    "El orificio Reset de 0,9 mm libera bloqueos de firmware o colas Bluetooth colgadas sin riesgo, siempre que no esté parpadeando en rosa."
+  ],
+  "comparison": {
+    "columns": [
+      "Señal LED / Estado",
+      "Causa técnica probable",
+      "Estado del obturador",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Blanco parpadeante lento (>90 s)",
+        "Sobrecalentamiento (>40 °C) o búfer bloqueado",
+        "Bloqueado por firmware",
+        "Apagar, enfriar 5–10 min (15–35 °C) y pulsar Reset"
+      ],
+      [
+        "Blanco parpadeante normal (50–60 s)",
+        "Impresión 4PASS activa (YMC + laminado)",
+        "Deshabilitado en ciclo",
+        "No pulsar ni tirar del papel; esperar LED blanco fijo"
+      ],
+      [
+        "Rojo parpadeante",
+        "Cartucho vacío, cinta floja o tapa con holgura (>0,5 mm)",
+        "Bloqueado por microinterruptor",
+        "Extraer cartucho, tensar cinta y cerrar hasta oír clic"
+      ],
+      [
+        "Rosa parpadeante",
+        "Actualización de firmware en curso",
+        "Bloqueado por seguridad",
+        "No apagar; esperar reinicio automático a blanco fijo"
+      ],
+      [
+        "Apagado / fallo tras disparo",
+        "Batería Li-Po <15 % o cargador incompatible (no 5 V / 1 A)",
+        "Sin respuesta o retardo",
+        "Cargar 90 min a 5 V / 1 A hasta LED verde fijo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4PASS 3×3\""
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 4PASS (60 fotos)"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4PASS de sobremesa"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué parpadea lento la luz blanca y no dispara mi Kodak Mini Shot 4PASS?",
+      "a": "El parpadeo blanco lento aparece durante el ciclo normal de impresión 4PASS (50 a 60 segundos), pero si la cámara no expulsa papel y bloquea el disparador indica que el cabezal térmico ha superado los 40 °C o que el búfer interno está saturado tras varias capturas seguidas. Apágala de 5 a 10 minutos para que baje a 15–35 °C antes de volver a intentarlo."
+    },
+    {
+      "q": "¿Cómo hago un reset físico en la Kodak Mini Shot 2 o 3 Retro?",
+      "a": "Localiza el pequeño orificio Reset (aproximadamente 0,9 mm) junto al puerto USB o en la base del cuerpo. Con la cámara encendida o bloqueada, introduce la punta de un clip estirado y mantén pulsado 3 segundos hasta notar un clic suave; esto reinicia la placa lógica sin borrar tus ajustes básicos."
+    },
+    {
+      "q": "¿Qué cargador necesita para evitar bloqueos por caída de voltaje?",
+      "a": "Debes usar un adaptador de pared estable de 5 V y 1,0 A mediante cable USB-C o Micro-USB según la versión de tu cámara. Evita cargadores rápidos de alta potencia sin regulación fiable de 5 V, y espera unos 90 minutos hasta que el indicador pase de rojo fijo a verde fijo."
+    },
+    {
+      "q": "¿Puedo sacar el papel atascado tirando desde la ranura frontal?",
+      "a": "Nunca tires de la lámina a la fuerza porque dañarás los engranajes paso a paso y el registro de las cuatro pasadas de color. Apaga y vuelve a encender la cámara para que el motor intente expulsarla automáticamente; si no sale, abre la compuerta lateral, retira el cartucho con cuidado y extrae la hoja sin doblar los rodillos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-que-significa-que-la-luz-parpadee-lento-en-kodak-mini-shot-4pa",
+      "text": "1. Qué significa que la luz parpadee lento en Kodak Mini Shot 4PASS"
+    },
+    {
+      "id": "2-alimentacion-electrica-baterias-li-po-de-5-v-frente-a-pilas-aa",
+      "text": "2. Alimentación eléctrica: baterías Li-Po de 5 V frente a pilas AA"
+    },
+    {
+      "id": "3-solucion-paso-a-paso-para-desbloquear-el-obturador",
+      "text": "3. Solución paso a paso para desbloquear el obturador"
+    },
+    {
+      "id": "4-papel-termico-4pass-frente-a-pelicula-quimica",
+      "text": "4. Papel térmico 4PASS frente a película química"
+    },
+    {
+      "id": "5-errores-frecuentes-y-cuando-acudir-a-soporte-tecnico",
+      "text": "5. Errores frecuentes y cuándo acudir a soporte técnico"
+    }
+  ],
+  "html": "<p>Cuando la <strong>luz parpadea lento y no dispara tu Kodak Mini Shot 4PASS</strong>, la cámara híbrida está ejecutando una protección preventiva de firmware o hardware. Tanto la Kodak Mini Shot 2 Retro (C210R, cuerpo de 132,4 × 78,2 × 25,8 mm) como la Mini Shot 3 Retro (C300R, de 134,0 × 104,0 × 30,0 mm) combinan un sensor CMOS de 13 MP con un motor de sublimación térmica que bloquea el obturador si detecta un parámetro fuera de rango.</p> <h2 id=\"1-que-significa-que-la-luz-parpadee-lento-en-kodak-mini-shot-4pa\">1. Qué significa que la luz parpadee lento en Kodak Mini Shot 4PASS</h2>\n<p>En estas cámaras híbridas, una misma placa lógica gestiona el disparo digital y la impresión. Mientras procesa una foto en memoria interna, estabiliza el cabezal térmico o lee el cartucho, el disparador se inhabilita y el LED entra en parpadeo pausado.</p>\n<ul>\n<li><strong>Blanco fijo:</strong> cámara en reposo, lista para disparar o imprimir por Bluetooth.</li>\n<li><strong>Blanco parpadeante lento:</strong> ciclo activo de impresión 4PASS (amarillo, magenta, cian y laminado), de 50 a 60 segundos por copia. Si dura más de 90 segundos sin movimiento mecánico, el búfer está bloqueado.</li>\n<li><strong>Rojo parpadeante:</strong> ausencia de cartucho, compuerta abierta o atasco de papel.</li>\n<li><strong>Rosa parpadeante:</strong> actualización de firmware en curso; nunca apagues el equipo en este punto.</li>\n<li><strong>Azul o verde parpadeante:</strong> emparejamiento Bluetooth; pasa a verde fijo al conectar y, en carga por cable, cambia de rojo fijo a verde fijo al llegar al 100 %.</li>\n</ul> <h3>Microinterruptores de seguridad en la compuerta</h3>\n<p>La tapa lateral del cartucho presiona un microinterruptor interno. Una holgura inferior a 0,5 mm hace que la placa detecte la compuerta abierta y anule el obturador. Si la pantalla LCD de 1,7 pulgadas muestra aviso de cartucho vacío o sobrecalentamiento, tampoco permitirá capturar imágenes nuevas.</p> <h2 id=\"2-alimentacion-electrica-baterias-li-po-de-5-v-frente-a-pilas-aa\">2. Alimentación eléctrica: baterías Li-Po de 5 V frente a pilas AA</h2>\n<p>Otra causa habitual de parpadeo lento y obturador muerto es la caída de voltaje bajo carga. En cámaras instantáneas clásicas que usan pilas AA, montar recargables NiMH de 1,2 V en lugar de alcalinas de 1,5 V provoca bloqueos por bajo umbral de tensión al cargar el flash.</p>\n<p>La serie Kodak Mini Shot 4PASS sustituye las pilas AA por una batería interna Li-Po: 620 mAh (7,4 V) en la Mini Shot 2 Retro y 1250 mAh en la Mini Shot 3 Retro, con autonomía de 15 a 25 impresiones y recarga completa en 90 minutos. Por debajo del 15 % de carga, la batería no puede alimentar a la vez sensor, flash y cabezal térmico, bloqueando el disparo.</p>\n<p>La entrada eléctrica trabaja a <strong>5 V y 1,0 A</strong> (Micro-USB o USB-C según revisión). Los cargadores rápidos de alta potencia sin negociación estable a 5 V pueden activar protecciones internas. Para elegir una fuente segura, consulta nuestra comparativa de <a href=\"/guias-y-soluciones/mejores-cables-y-cargadores-usb-c-seguros-polaroid-instax/\">Mejores Cargadores USB-C Seguros (5V) para Polaroid Now, Go e Instax Evo</a>.</p> <h2 id=\"3-solucion-paso-a-paso-para-desbloquear-el-obturador\">3. Solución paso a paso para desbloquear el obturador</h2>\n<p>Aplica estas comprobaciones en orden antes de dar el equipo por averiado:</p> <h3>Paso 1: Enfriamiento del cabezal entre 15 °C y 35 °C</h3>\n<p>El sistema 4PASS transfiere tintes mediante calor. Encadenar cuatro o cinco copias seguidas eleva el cabezal por encima de los 40 °C y activa una pausa térmica automática con parpadeo lento. Apaga la cámara y déjala reposar de 5 a 10 minutos entre 15 °C y 35 °C.</p>\n<p>A diferencia de la película química integral, donde el frío alarga el revelado por encima de 120 segundos y altera el color, en 4PASS el riesgo principal es el exceso de temperatura interna. Si combinas ambos sistemas, revisa <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-soft-lavender/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Soft Lavender</a>.</p> <h3>Paso 2: Reajuste del cartucho y cinta de tinta</h3>\n<p>Apaga el dispositivo, abre la compuerta lateral y extrae el cartucho por su asa sin tocar la superficie brillante del papel:</p>\n<ul>\n<li><strong>Tensión de la cinta:</strong> si la banda transparente de color está floja, gira suavemente la rueda dentada del casete en el sentido de la flecha hasta tensarla.</li>\n<li><strong>Formato y alineación:</strong> comprueba que no exista ninguna hoja doblada en la ranura, ya sea en formato rectangular de 53 × 86 mm (Mini Shot 2) o cuadrado de 76 × 76 mm (Mini Shot 3).</li>\n<li><strong>Encaje firme:</strong> empuja el cartucho hasta oír el clic de bloqueo y cierra la tapa completamente enrasada.</li>\n</ul> <h3>Paso 3: Botón Reset y limpieza de cola Bluetooth</h3>\n<p>Si el LED persiste en parpadeo lento, localiza el orificio <strong>Reset</strong> (0,9 mm junto al puerto USB o en la base), introduce un clip estirado y pulsa suavemente tres segundos hasta notar el clic. Después, desvincula la cámara del Bluetooth del móvil, cierra la app Kodak Photo Printer y enciéndela para probar un disparo autónomo.</p> <h2 id=\"4-papel-termico-4pass-frente-a-pelicula-quimica\">4. Papel térmico 4PASS frente a película química</h2>\n<p>En una cámara instantánea química ISO 800, la hoja atraviesa los rodillos reveladores una sola vez. En cambio, cada lámina 4PASS entra y sale cuatro veces del mecanismo para aplicar amarillo, magenta, cian y laminado protector. Un desfase milimétrico en cualquiera de las pasadas congela el motor y bloquea el obturador.</p>\n<p>Conocer cómo responde cada soporte evita errores de carga con papel húmedo o doblado; amplía esta información en la <a href=\"/curiosidades/como-se-llama-el-papel-para-camara-instantanea/\">Guía Completa: ¿Cómo se llama el papel para cámara instantánea?</a>.</p> <blockquote><strong>Consejo técnico:</strong> en escenas oscuras, el sensor de 13 MP sube el ISO automático y tarda unas décimas extra en medir la luz y cargar el flash. Espera a que el LED blanco esté totalmente fijo antes de volver a pulsar para no saturar el búfer.</blockquote> <h2 id=\"5-errores-frecuentes-y-cuando-acudir-a-soporte-tecnico\">5. Errores frecuentes y cuándo acudir a soporte técnico</h2>\n<p>Evita estas prácticas que agravan un bloqueo simple:</p>\n<ul>\n<li><strong>Tirar de una foto atascada por la ranura frontal:</strong> daña los engranajes paso a paso; apaga y enciende la cámara para intentar la expulsión automática.</li>\n<li><strong>Disparar durante el parpadeo blanco o rosa:</strong> en impresión activa o actualización de firmware el obturador permanece bloqueado por diseño.</li>\n<li><strong>Almacenar cartuchos en ambientes húmedos:</strong> las hojas pegadas frenan el rodillo de arrastre.</li>\n</ul>\n<p>Si tras cargar por completo a 5 V / 1 A hasta ver el LED verde fijo, ejecutar el Reset físico y probar un cartucho nuevo la cámara sigue sin disparar, existe un fallo en el microinterruptor de la tapa o en la placa térmica que requiere servicio técnico oficial.</p>",
+  "words": 1493,
+  "image": null
+}

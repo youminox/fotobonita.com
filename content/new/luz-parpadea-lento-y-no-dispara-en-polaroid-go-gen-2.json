@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/luz-parpadea-lento-y-no-dispara-en-polaroid-go-gen-2/",
+  "slug": "luz-parpadea-lento-y-no-dispara-en-polaroid-go-gen-2",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "datePublished": "2027-03-14",
+  "dateModified": "2027-03-14",
+  "title": "Qué Hacer si la Luz Parpadea Lento y el Obturador No Dispara en Polaroid Go Gen 2: Solución Paso a Paso",
+  "seoTitle": "Polaroid Go Gen 2 no dispara y luz parpadea lento: guía",
+  "metaDescription": "¿Tu Polaroid Go Gen 2 no dispara y la luz parpadea lento? Descubre los códigos LED, voltajes, resets y cómo desbloquear el obturador paso a paso.",
+  "primaryKeyword": "luz parpadea lento y no dispara polaroid go",
+  "requiresImage": false,
+  "quickAnswer": "Si la luz parpadea lento y no dispara tu Polaroid Go Gen 2, identifica qué indicador falla: el LED naranja frontal señala la cuenta atrás de 9 segundos del autodisparador, el punto del contador muestra carga del flash y el LED rojo avisa batería baja. Recárgala vía USB-C a 5V/1A, aléjate mínimo 45 cm y reiníciala manteniendo encendido y disparador pulsados.",
+  "keyPoints": [
+    "Distingue los 3 avisos principales: LED naranja frontal (autodisparador de 9 s), punto (○) del visor (carga del flash) y LED USB-C rojo/verde (estado de la batería Li-ion de 750 mAh).",
+    "Recarga exclusivamente con adaptador de pared USB-C de 5 V / 1 A hasta que el LED verde se apague; evita puertos USB de ordenador de 0,5 A.",
+    "Realiza un reinicio forzado manteniendo pulsados los botones ON/OFF y obturador durante 3 a 5 segundos con la cámara apagada.",
+    "Respeta la distancia mínima de enfoque de 45 cm (450 mm) y opera entre 13 °C y 28 °C para evitar caídas de voltaje en la celda de 3,7 V.",
+    "No abras la compuerta con luz ambiente ni fuerces el disparo si aparece «door» o «0» en el contador de 8 exposiciones (66,6 × 53,9 mm)."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador / Código LED",
+      "Ubicación en cámara",
+      "Causa técnica exacta",
+      "Acción de solución"
+    ],
+    "rows": [
+      [
+        "LED naranja parpadeo lento",
+        "Frontal (bajo el flash)",
+        "Autodisparador activo en cuenta atrás de 9 segundos (pulsación superior a 2 s)",
+        "Esperar los 9 segundos al disparo o cancelar pulsando el botón del temporizador"
+      ],
+      [
+        "Punto (○) parpadeando",
+        "Visor trasero junto al contador",
+        "Condensador del flash recargando energía o tensión insuficiente en la celda",
+        "Esperar 3-5 segundos; si supera 10 segundos, recargar batería por USB-C a 5 V / 1 A"
+      ],
+      [
+        "LED trasero parpadeando en rojo",
+        "Sobre el puerto USB-C",
+        "Batería Li-ion 750 mAh (3,7 V) por debajo del umbral mínimo de disparo",
+        "Conectar a cargador de pared 5 V / 1 A hasta que el LED verde se apague por completo"
+      ],
+      [
+        "LED trasero parpadeando en verde",
+        "Sobre el puerto USB-C",
+        "Carga USB-C activa en curso (no conviene disparar si partía de descarga total)",
+        "Mantener conectada hasta completar el ciclo; evitar puertos USB de portátil de 0,5 A"
+      ],
+      [
+        "«1» o «2» parpadeando",
+        "Contador trasero de exposiciones",
+        "Modo de doble exposición activo esperando primera o segunda toma",
+        "Completar las dos exposiciones sobre el mismo fotograma o apagar para cancelar"
+      ],
+      [
+        "«door» o «0» parpadeando",
+        "Contador trasero de exposiciones",
+        "Puerta mal cerrada o cartucho de 8 fotos Go (66,6 × 53,9 mm) agotado",
+        "Presionar la compuerta hasta el clic o insertar un paquete nuevo ISO 640"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara ultracompacta analizada"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa Polaroid i-Type con batería Li-ion"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa instantánea con pilas AA 1,5 V"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué la luz de mi Polaroid Go Gen 2 parpadea lento y no saca la foto?",
+      "a": "No siempre indica avería. Si parpadea lento el LED naranja situado bajo el flash, activaste el autodisparador de 9 segundos. Si lo que parpadea es el punto (○) junto al contador o el LED trasero en rojo, el condensador del flash o la batería de 750 mAh no alcanzan el voltaje necesario para liberar el obturador."
+    },
+    {
+      "q": "¿Cómo se hace un reinicio forzado (hard reset) en la Polaroid Go Gen 2?",
+      "a": "Apaga la cámara y mantén pulsados simultáneamente el botón de encendido (ON/OFF) y el botón rojo del disparador durante 3 a 5 segundos hasta que el contador se reinicie. Después, cárgala con un adaptador de pared USB-C de 5 V / 1 A hasta que el LED verde se apague."
+    },
+    {
+      "q": "¿Lleva pilas AA de 1,5 V o NiMH de 1,2 V la Polaroid Go Gen 2?",
+      "a": "No. La Polaroid Go Gen 2 utiliza una batería interna recargable de iones de litio de 750 mAh (3,7 V) vía USB-C, con autonomía aproximada para 15 cartuchos. Son otros modelos, como la Instax Mini 12, los que usan pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V."
+    },
+    {
+      "q": "¿Puede el frío impedir que dispare aunque tenga batería cargada?",
+      "a": "Por debajo de 13 °C aumenta la resistencia interna de la batería de litio y cae el voltaje al pulsar el disparador, bloqueando el flash aunque el LED mostrara carga en interior. Guarda la cámara en un bolsillo templado antes de disparar y deja revelar la copia boca abajo entre 10 y 15 minutos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "diagnostico-de-codigos-led-que-significa-cada-parpadeo-lento",
+      "text": "Diagnóstico de códigos LED: qué significa cada parpadeo lento"
+    },
+    {
+      "id": "alimentacion-y-voltajes-bateria-li-ion-de-750-mah-frente-a-pilas",
+      "text": "Alimentación y voltajes: batería Li-ion de 750 mAh frente a pilas AA"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-desbloquear-el-obturador",
+      "text": "Solución paso a paso para desbloquear el obturador"
+    },
+    {
+      "id": "temperatura-humedad-y-entorno-cuando-el-clima-detiene-el-disparo",
+      "text": "Temperatura, humedad y entorno: cuándo el clima detiene el disparo"
+    },
+    {
+      "id": "errores-frecuentes-que-debes-evitar",
+      "text": "Errores frecuentes que debes evitar"
+    }
+  ],
+  "html": "<p>Cuando presionas el botón rojo y notas que la <strong>luz parpadea lento y no dispara Polaroid Go</strong> Gen 2, la cámara no está necesariamente averiada: su microcontrolador bloquea de forma intencionada el obturador (1/300 a 1 s, con aperturas f/9 y f/42) para evitar desperdiciar película instantánea. Este cuerpo ultracompacto de 105 × 84 × 62 mm y 239 gramos gestiona exposición, carga del condensador de flash y sensores de compuerta mediante enclavamientos electrónicos estrictos. Identificar qué diodo LED está parpadeando y por qué cae la tensión interna te permitirá recuperar el disparo en pocos minutos sin velar el cartucho.</p> <h2 id=\"diagnostico-de-codigos-led-que-significa-cada-parpadeo-lento\">Diagnóstico de códigos LED: qué significa cada parpadeo lento</h2>\n<p>La Polaroid Go Gen 2 comunica su estado a través de tres zonas luminosas distintas. Confundir el testigo frontal con el indicador del visor trasero es el motivo más habitual de diagnósticos erróneos.</p>\n<h3>LED naranja frontal (bajo el flash) y punto del visor</h3>\n<ul>\n<li><strong>LED naranja delantero parpadeando lento:</strong> has activado el autodisparador manteniendo pulsado su botón durante más de 2 segundos. La luz pasa de fija a un parpadeo rítmico que marca la cuenta atrás de <strong>9 segundos</strong> antes de accionar el obturador.</li>\n<li><strong>Punto (○) parpadeando en el contador trasero:</strong> el condensador del flash está reciclando energía. Mientras ese círculo no quede fijo, el obturador permanecerá bloqueado. Si el parpadeo supera los 8 o 10 segundos sin estabilizarse, la batería no entrega corriente suficiente.</li>\n<li><strong>LED de batería sobre el puerto USB-C:</strong> fijo en verde indica carga completa; naranja señala nivel medio; rojo intermitente advierte tensión crítica por debajo del umbral de disparo; y <strong>verde parpadeando lento</strong> mientras está conectada confirma carga activa.</li>\n</ul>\n<h3>Mensajes en la pantalla del contador trasero</h3>\n<p>Si además del parpadeo el visor digital muestra un carácter intermitente, el bloqueo responde al cartucho o al modo creativo:</p>\n<ul>\n<li><strong>«door» parpadeando:</strong> el microinterruptor de la compuerta trasera detecta que la tapa no ha encajado hasta el clic.</li>\n<li><strong>«0» parpadeando:</strong> el paquete de película está agotado o mal asentado. Si dudas de la capacidad exacta de cada formato, consulta <a href=\"/curiosidades/cuantas-fotos-tiene-un-cartucho-de-polaroid/\">Descubre Cuántas Fotos Puedes Tomar con un Cartucho de Polaroid</a>.</li>\n<li><strong>«1» o «2» parpadeando:</strong> está activo el modo de doble exposición esperando la primera o la segunda toma de la secuencia.</li>\n</ul> <h2 id=\"alimentacion-y-voltajes-bateria-li-ion-de-750-mah-frente-a-pilas\">Alimentación y voltajes: batería Li-ion de 750 mAh frente a pilas AA</h2>\n<p>Gran parte de la confusión técnica en fotografía instantánea viene de mezclar arquitecturas eléctricas. Modelos como la Instax Mini 12 utilizan dos <strong>pilas alcalinas AA de 1,5 V</strong> (3,0 V nominales en serie): cuando un usuario instala <strong>baterías recargables NiMH de 1,2 V</strong> (apenas 2,4 V conjuntos), la caída de voltaje impide cargar el flash y bloquea el motor de expulsión, haciendo parpadear el LED de aviso.</p>\n<p>La Polaroid Go Gen 2 prescinde de pilas extraíbles e integra una <strong>batería recargable de iones de litio de 750 mAh (3,7 V nominales)</strong> con autonomía estimada para unos 15 cartuchos (alrededor de 120 fotografías). Sin embargo, sufre un fenómeno equivalente cuando la celda cae por debajo de ~3,3 V bajo carga: el circuito elevador del flash no alcanza el voltaje de disparo y el punto del contador queda en parpadeo continuo.</p>\n<p>El error más común al recargarla es usar un puerto USB de ordenador limitado a 0,5 A o cables deteriorados. Conecta la cámara mediante USB-C a un <strong>adaptador de pared estable de 5 V / 1 A</strong> y déjala conectada hasta que el LED verde deje de parpadear y se apague por completo.</p> <h2 id=\"solucion-paso-a-paso-para-desbloquear-el-obturador\">Solución paso a paso para desbloquear el obturador</h2>\n<p>Sigue este protocolo técnico en orden para descartar bloqueos lógicos, ópticos o mecánicos antes de asumir una avería de hardware:</p>\n<ol>\n<li><strong>Verifica la distancia mínima de enfoque (45 cm):</strong> el objetivo fijo de resina de policarbonato necesita al menos <strong>450 mm</strong> respecto al sujeto. Si estás demasiado cerca o la escena confunde la medición, aléjate medio metro y vuelve a pulsar suavemente.</li>\n<li><strong>Cancela modos secundarios y recarga a 5 V / 1 A:</strong> asegúrate de no tener activado el autodisparador de 9 segundos ni la doble exposición («1»/«2»). Carga la cámara 45 minutos en enchufe de pared.</li>\n<li><strong>Fuerza un reinicio del sistema (hard reset):</strong> con la cámara apagada, mantén pulsados a la vez el <strong>botón de encendido (ON/OFF) y el botón rojo del disparador durante 3 a 5 segundos</strong>. Este comando limpia bloqueos del firmware tras una interrupción de ciclo.</li>\n<li><strong>Revisa el cartucho Go y los rodillos metálicos:</strong> cada paquete contiene 8 hojas de <strong>66,6 × 53,9 mm</strong> (área de imagen de <strong>47 × 46 mm</strong>) con sensibilidad <strong>ISO 640</strong>. Si sospechas un atasco de la lámina protectora oscura (darkslide), abre la puerta únicamente en oscuridad absoluta, comprueba que los dos rodillos de acero estén libres de restos químicos secos y cierra con firmeza hasta oír el clic.</li>\n</ol>\n<p>Una vez disparada la foto, recuerda colocarla boca abajo al abrigo de la luz durante los <strong>10 a 15 minutos</strong> que dura el revelado completo de la emulsión Polaroid Go.</p> <h2 id=\"temperatura-humedad-y-entorno-cuando-el-clima-detiene-el-disparo\">Temperatura, humedad y entorno: cuándo el clima detiene el disparo</h2>\n<p>Tanto la celda de litio de 750 mAh como la química ISO 640 están calibradas para trabajar entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C, la resistencia interna de la batería aumenta de forma drástica: aunque el indicador marcara nivel naranja o verde en casa, al pulsar el obturador en exteriores fríos el voltaje se hunde momentáneamente, el flash no recicla y el disparo queda bloqueado. Lleva la cámara en un bolsillo interior pegada al cuerpo hasta el instante de encuadrar.</p>\n<p>El frío extremo también ralentiza la pasta reveladora; si tras recuperar el disparo obtienes dominantes anómalas, revisa esta guía sobre <a href=\"/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-polaroid-go-gen-2/\">Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Polaroid Go Gen 2: Solución Paso a Paso</a>. Por encima de 28 °C o en ambientes salinos, la condensación puede afectar tanto al puerto USB-C como al sensor de la compuerta; en salidas costeras conviene resguardar el equipo dentro de <a href=\"/guias-y-soluciones/mejores-fundas-impermeables-para-llevar-instax-playa/\">Mejores Bolsas Estancas para Proteger tu Instax en la Playa y Barco</a>.</p> <h2 id=\"errores-frecuentes-que-debes-evitar\">Errores frecuentes que debes evitar</h2>\n<ul>\n<li><strong>Insistir sobre el disparador con el punto parpadeando:</strong> pulsar repetidamente mientras el condensador recarga fuerza el circuito de control sin acelerar la toma.</li>\n<li><strong>Abrir la compuerta trasera a plena luz para contar fotos:</strong> interrumpir el sellado vela de inmediato las copias restantes del cartucho ISO 640 y reinicia mal el contador.</li>\n<li><strong>Almacenar la cámara descargada durante meses:</strong> dejar la batería Li-ion al 0 % provoca sobredescarga profunda, impidiendo que acepte carga normal incluso con adaptadores de 5 V / 1 A.</li>\n</ul>",
+  "words": 1628,
+  "image": null
+}

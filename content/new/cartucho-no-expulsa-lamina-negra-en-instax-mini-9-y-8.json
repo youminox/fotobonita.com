@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-instax-mini-9-y-8/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-instax-mini-9-y-8",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "datePublished": "2027-03-27",
+  "dateModified": "2027-03-27",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Instax Mini 9 y 8: Solución Paso a Paso",
+  "seoTitle": "Instax Mini 9 y 8: No Expulsa Lámina Negra (Solución)",
+  "metaDescription": "¿Tu Instax Mini 9 u 8 no expulsa la lámina negra protectora? Aprende a diagnosticar pilas AA, rodillos y uña extractora sin velar tu cartucho.",
+  "primaryKeyword": "cartucho no expulsa lamina negra instax mini 9 8",
+  "requiresImage": false,
+  "quickAnswer": "Si tu Instax Mini 9 u 8 no expulsa la lámina negra protectora, la causa habitual son pilas AA agotadas o recargables NiMH de 1,2 V sin corriente suficiente para el motor. Instala dos pilas alcalinas nuevas de 1,5 V, despliega totalmente el objetivo y comprueba a oscuras que la pestaña amarilla del cartucho coincida con la marca del compartimento.",
+  "keyPoints": [
+    "La causa principal del bloqueo son pilas NiMH de 1,2 V (2,4 V totales) o alcalinas gastadas incapaces de sostener picos > 1,5 A al disparar.",
+    "Si todos los LEDs del dial parpadean simultáneamente, el sistema reporta caída de tensión o freno mecánico en el motor de expulsión.",
+    "Con el contador en S, revisa la pestaña amarilla y la lámina negra únicamente en oscuridad total sujetando el cartucho por los bordes.",
+    "Limpia los rodillos superiores con microfibra y agua destilada si hay pasta seca, y reinicia la uña extractora disparando en vacío con pilas nuevas de 1,5 V."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o Variable Técnica",
+      "Causa o Especificación Exacta",
+      "Acción Correctiva",
+      "Riesgo de Velado"
+    ],
+    "rows": [
+      [
+        "Todos los LEDs del dial parpadean a la vez",
+        "Caída de tensión bajo carga (< 2,3 V) con pilas NiMH 1,2 V o alcalinas gastadas; posible atasco de motor",
+        "Instalar 2 pilas alcalinas LR6 de 1,5 V nuevas o AA de litio 1,5 V",
+        "Nulo si la tapa sigue cerrada"
+      ],
+      [
+        "Luz roja del visor parpadea más de 8 s",
+        "Condensador del flash sin carga suficiente (rango normal: 0,2 a 6 s)",
+        "Sustituir ambas pilas por juego nuevo del mismo lote sin mezclar marcas",
+        "Nulo"
+      ],
+      [
+        "Motor zumba pero el contador sigue en \"S\"",
+        "Cartucho fuera de marca amarilla o lámina de 0,3 mm doblada en la ranura de 1,0 mm",
+        "Extraer y realinear el cartucho en oscuridad total sujetándolo solo por bordes",
+        "Alto si se abre con luz"
+      ],
+      [
+        "Lámina atascada asomando 10-15 mm",
+        "Rodillos sucios con pasta reveladora seca o uña extractora desincronizada",
+        "No tirar con luz; retirar en cuarto oscuro y limpiar rodillos con microfibra húmeda",
+        "Muy alto en la 1.ª foto"
+      ],
+      [
+        "Uso por debajo de 5 °C o sobre 40 °C",
+        "Aumento de viscosidad del reactivo químico y pérdida de corriente en pilas alcalinas",
+        "Templar cámara y pilas en bolsillo interior; revelar a 20–25 °C (~90 s)",
+        "Bajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película oficial compatible (40 hojas)"
+    },
+    {
+      "id": "instax-mini-film-20",
+      "role": "Pack doble de repuesto (20 hojas)"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Sucesora con expulsión y exposición mejoradas"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se echan a perder las 10 fotos si abro la cámara para revisar el cartucho?",
+      "a": "Mientras el contador mecánico marque la letra S y la lámina negra protectora no haya salido, las diez fotografías ISO 800 siguen cubiertas. No obstante, debes abrir la tapa trasera exclusivamente en oscuridad total (cuarto sin luz o bolsa cambiadora opaca) para evitar filtraciones laterales si el dark slide quedó ligeramente desplazado o curvado."
+    },
+    {
+      "q": "¿Por qué las pilas recargables NiMH fallan en la Instax Mini 9 y 8 si están recién cargadas?",
+      "a": "Las baterías recargables NiMH entregan 1,2 V nominales por celda (2,4 V en serie) frente a los 1,5 V de las alcalinas LR6 (3,0 V totales). Durante el disparo, la recarga del flash y el motor superan 1,5 A de pico y provocan una caída de tensión por debajo del umbral de arranque del motor, bloqueando la expulsión de la lámina negra."
+    },
+    {
+      "q": "¿Qué hago si la lámina negra salió solo unos milímetros y quedó atascada?",
+      "a": "No tires de ella con la cámara encendida bajo luz diurna, porque dejarás entrar claridad hacia la primera hoja sensible y puedes dañar la alineación de los rodillos. Entra en una habitación completamente oscura, abre la puerta trasera, retira el cartucho entero por los bordes, libera la lámina y limpia los rodillos superiores con un paño humedecido en agua destilada."
+    },
+    {
+      "q": "¿Cómo regreso la uña extractora a su sitio si se quedó trabada arriba?",
+      "a": "Si tras colocar dos pilas alcalinas nuevas de 1,5 V la uña metálica inferior izquierda sigue levantada, cierra la puerta trasera sin cartucho, despliega por completo el objetivo y pulsa el disparador una vez. El motor completará el ciclo de engranajes y devolverá la uña extractora a su posición de reposo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-la-expulsion-del-dark-slide-en-instax-mini-9-y-8",
+      "text": "Cómo funciona la expulsión del dark slide en Instax Mini 9 y 8"
+    },
+    {
+      "id": "pilas-aa-de-1-5-v-frente-a-nimh-de-1-2-v-y-codigos-led",
+      "text": "Pilas AA de 1,5 V frente a NiMH de 1,2 V y códigos LED"
+    },
+    {
+      "id": "solucion-paso-a-paso-sin-velar-el-cartucho",
+      "text": "Solución paso a paso sin velar el cartucho"
+    },
+    {
+      "id": "errores-comunes-y-limites-de-temperatura-que-traban-la-lamina",
+      "text": "Errores comunes y límites de temperatura que traban la lámina"
+    },
+    {
+      "id": "cuando-hay-una-averia-interna-del-motor-o-engranajes",
+      "text": "Cuándo hay una avería interna del motor o engranajes"
+    }
+  ],
+  "html": "<p>Cargar un cartucho nuevo, cerrar la tapa trasera, pulsar el obturador y escuchar solo un leve zumbido mientras el contador sigue clavado en la letra <strong>S</strong> es un fallo clásico en las Fujifilm Instax Mini 8 y Mini 9. Cuando el <strong>cartucho no expulsa la lámina negra protectora (dark slide)</strong>, el problema casi nunca está en la película, sino en una caída de voltaje bajo carga, un mal asiento del chasis o un bloqueo mecánico en el brazo extractor.</p> <h2 id=\"como-funciona-la-expulsion-del-dark-slide-en-instax-mini-9-y-8\">Cómo funciona la expulsión del dark slide en Instax Mini 9 y 8</h2>\n<p>Para resolver el atasco sin velar las diez exposiciones ISO 800 del paquete, conviene conocer la secuencia interna del disparo. Cada cartucho compatible —tanto el clásico de bordes blancos como las variantes analizadas en <a href=\"/peliculas-y-papel/instax-mini-clasica-vs-instax-mini-monochrome-b-n/\">Instax Mini Clásica vs Instax Mini Monochrome B&N: Diferencias en Color, Medidas y Costo por Foto</a>— mide unos 91 × 61 × 20 mm y aloja diez hojas de 86 × 54 mm (área de imagen de 62 × 46 mm) cubiertas por una lámina rígida de polipropileno negro de 0,3 mm de grosor.</p>\n<p>Al cerrar la puerta trasera, una pestaña lateral acciona un microinterruptor y habilita la rueda del contador. Cuando despliegas el barril del objetivo unos 20 mm hasta su tope de encendido y presionas el disparador, la placa recarga el condensador del flash y alimenta un micromotor de corriente continua. Ese motor mueve una uña metálica extractora (pick arm) que sube por la ranura inferior del cartucho, engancha el borde de la lámina negra y la empuja hacia la abertura superior de 1,0 mm de holgura, donde dos rodillos de tracción la expulsan.</p> <h2 id=\"pilas-aa-de-1-5-v-frente-a-nimh-de-1-2-v-y-codigos-led\">Pilas AA de 1,5 V frente a NiMH de 1,2 V y códigos LED</h2>\n<p>Las Instax Mini 8 y 9 funcionan con dos pilas AA en serie que entregan 3,0 V nominales. Aunque parezca suficiente, en el instante del disparo la recarga del flash y el arranque del motor generan picos superiores a 1,5 A.</p>\n<p>Ahí falla la mayoría de las pilas recargables NiMH: cada celda entrega 1,2 V nominales (2,4 V totales). Bajo carga, una NiMH o una alcalina desgastada cae por debajo de 2,3 V y el motor pierde par para elevar la uña extractora. Frente a cámaras con batería interna de litio —como detallamos al analizar <a href=\"/curiosidades/cuanto-dura-la-bateria-de-la-instax-mini-evo/\">¿Cuánto Dura la Batería de la Instax Mini Evo? - Duración y Consejos de Carga</a>—, estas analógicas son muy sensibles a la caída instantánea de tensión.</p>\n<ul>\n<li><strong>Todos los LEDs del dial parpadean a la vez:</strong> voltaje insuficiente bajo carga o bloqueo físico que frena el tren de engranajes.</li>\n<li><strong>Luz roja fija o parpadeando más de 8 segundos junto al visor:</strong> el condensador del flash tarda en cargar por pilas débiles; mientras parpadea (normal: 0,2 a 6 segundos), el obturador queda bloqueado.</li>\n<li><strong>Un LED fijo en el dial y luz del visor apagada:</strong> cámara lista; si aun así no expulsa, la causa es mecánica.</li>\n</ul>\n<p>Si también manejas otras instantáneas con bloqueos de disparo por señal luminosa, puedes comparar síntomas en nuestra guía sobre <a href=\"/guias-y-soluciones/luz-parpadea-lento-y-no-dispara-en-polaroid-go-gen-2/\">Qué Hacer si la Luz Parpadea Lento y el Obturador No Dispara en Polaroid Go Gen 2: Solución Paso a Paso</a>.</p> <h2 id=\"solucion-paso-a-paso-sin-velar-el-cartucho\">Solución paso a paso sin velar el cartucho</h2>\n<p>Mientras el contador marque <strong>S</strong>, el dark slide sigue protegiendo las diez hojas sensibles. Ejecuta estos pasos en orden estricto.</p> <h3>Paso 1: Instala pilas alcalinas LR6 de 1,5 V nuevas</h3>\n<p>Extrae las pilas actuales y revisa los bornes metálicos; si detectas sulfatación, limpia con un bastoncillo apenas humedecido en alcohol isopropílico y espera dos minutos. Coloca dos pilas alcalinas LR6 de 1,5 V nuevas de marca fiable (o AA de litio no recargables de 1,5 V en climas fríos). Evita mezclar pilas usadas o usar celdas de zinc-carbón.</p> <h3>Paso 2: Comprueba el objetivo y el cierre de la puerta</h3>\n<p>Pulsa el botón lateral del objetivo y confirma que el barril salga por completo hasta hacer clic. Presiona la tapa trasera para verificar que el pestillo encaja al ras, sin holguras de 1 o 2 mm que desactiven el microinterruptor. Enciende la cámara, espera a que se apague el LED rojo del visor y dispara.</p> <h3>Paso 3: Revisa la alineación del cartucho en oscuridad total</h3>\n<p>Si el fallo persiste, apaga la cámara y entra en un cuarto totalmente oscuro o usa una bolsa cambiadora opaca. Abre la tapa y palpa la esquina superior derecha: la pestaña amarilla del cartucho debe coincidir con la marca amarilla de la cámara. Retira el cartucho sujetándolo solo por los bordes rígidos —nunca presiones el centro— y comprueba al tacto que la lámina negra esté plana y no sobresalga.</p> <h3>Paso 4: Limpia los rodillos y desbloquea la uña extractora</h3>\n<p>Guarda el cartucho en un cajón cerrado a salvo de la luz y revisa el interior de la cámara con buena iluminación. Gira suavemente los dos rodillos superiores y limpia cualquier resto de pasta reveladora seca con microfibra humedecida en agua destilada. Inspecciona la ranura inferior izquierda: la uña metálica debe moverse libre de residuos.</p> <blockquote><strong>Consejo técnico de taller:</strong> si la uña extractora quedó trabada arriba tras un corte de batería, pon pilas alcalinas nuevas de 1,5 V, cierra la puerta vacía, extiende el objetivo y dispara una vez para que el motor complete el ciclo de retorno antes de recargar el cartucho en oscuridad.</blockquote> <h2 id=\"errores-comunes-y-limites-de-temperatura-que-traban-la-lamina\">Errores comunes y límites de temperatura que traban la lámina</h2>\n<ul>\n<li><strong>Apretar el centro del cartucho:</strong> presionar la ventana trasera (\"Do not press\") hunde la carcasa, curva la lámina negra y aumenta el rozamiento contra el muelle interno.</li>\n<li><strong>Usar la cámara fuera de 5 °C a 40 °C:</strong> por debajo de 5 °C las pilas alcalinas pierden entrega de corriente y el reactivo químico se vuelve viscoso; por encima de 40 °C el plástico dilata y roza las guías. A 20–25 °C, el revelado tarda unos 90 segundos tras pasar por los rodillos.</li>\n<li><strong>Tirar a la fuerza de una lámina atascada a medias:</strong> si el dark slide asomó 10 o 15 mm por la ranura de salida, jalarlo bajo la luz velará la primera foto y puede desajustar los rodillos.</li>\n</ul> <h2 id=\"cuando-hay-una-averia-interna-del-motor-o-engranajes\">Cuándo hay una avería interna del motor o engranajes</h2>\n<p>Si tras instalar pilas alcalinas de 1,5 V nuevas, limpiar los rodillos y alinear el cartucho en oscuridad escuchas un zumbido agudo continuo sin expulsión —o no enciende ningún LED con 3,0 V reales—, existe un daño interno. Suele deberse a un diente roto en el piñón plástico del motor, una uña extractora doblada o fallo del interruptor de tapa.</p>\n<p>Cuando el presupuesto de reparación supera el precio de una cámara nueva, conviene valorar modelos modernos o impresoras portátiles conectadas al móvil; si utilizas estas últimas, consulta también <a href=\"/guias-y-soluciones/luz-naranja-parpadea-rapido-en-impresoras-instax-link-y-zink/\">Qué Significa el Parpadeo Rápido de Luz Naranja o Roja en Impresoras Instax Link y ZINK: Solución Paso a Paso</a>. En la gran mayoría de los casos, no obstante, sustituir las NiMH o pilas gastadas por alcalinas LR6 nuevas devuelve la expulsión al instante.</p>",
+  "words": 1701,
+  "image": null
+}

@@ -1,0 +1,123 @@
+{
+  "path": "/peliculas-y-papel/viajar-avion-rayos-x-instax-wide-brushed-metallics/",
+  "slug": "viajar-avion-rayos-x-instax-wide-brushed-metallics",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "datePublished": "2027-04-10",
+  "dateModified": "2027-04-10",
+  "title": "Cómo Proteger Instax Wide Brushed Metallics de los Escáneres de Rayos X y CT en Aeropuertos",
+  "seoTitle": "Proteger Instax Wide Brushed Metallics de Rayos X y CT",
+  "metaDescription": "Guía técnica para proteger Instax Wide Brushed Metallics (ISO 800) de rayos X y escáneres CT en aeropuertos: inspección manual, voltaje AA y errores.",
+  "primaryKeyword": "rayos x aeropuerto instax wide brushed metallics",
+  "requiresImage": false,
+  "quickAnswer": "Lleva siempre tus cartuchos Instax Wide Brushed Metallics (ISO 800) en el equipaje de mano, nunca facturados. En aeropuertos con escáneres CT 3D, solicita inspección manual presentando los paquetes precintados en una bolsa transparente. Si el control usa rayos X convencionales 2D, toleran una o dos pasadas, pero las fotos ya reveladas son completamente inmunes.",
+  "keyPoints": [
+    "La película Instax Wide Brushed Metallics (108 × 86 mm) tiene sensibilidad ISO 800 y su marco oscuro cepillado no bloquea rayos X ni radiación CT.",
+    "Los escáneres CT 3D de cabina y los sistemas EDS de bodega (> 150 kV) velan el cartucho en una sola pasada; pide siempre inspección manual (hand check).",
+    "Evita bolsas plomadas frente a escáneres CT porque fuerzan al algoritmo o al operador a subir la potencia del haz.",
+    "En la Instax Wide 400 utiliza pilas alcalinas AA de 1,5 V (6,0 V) en lugar de NiMH de 1,2 V (4,8 V) para evitar bloqueos del LED y atascos en frío.",
+    "Respeta el rango térmico de 5 °C a 40 °C durante el vuelo y protege las copias los primeros 90 segundos; una vez reveladas, son inmunes a cualquier escáner."
+  ],
+  "comparison": {
+    "columns": [
+      "Escáner o situación en aeropuerto",
+      "Riesgo para ISO 800",
+      "Efecto en Instax Wide Brushed Metallics",
+      "Protocolo técnico recomendado"
+    ],
+    "rows": [
+      [
+        "Rayos X 2D de cabina (< 1 µSv)",
+        "Bajo (1-2 pasadas) / Medio (acumulativo)",
+        "Pérdida ligera de Dmax tras varias escalas",
+        "Equipaje de mano; pedir revisión manual si hay múltiples vuelos"
+      ],
+      [
+        "Escáner CT 3D de cabina",
+        "Muy alto (crítico en 1 pasada)",
+        "Velo grisáceo, bandas diagonales y sombras lavadas",
+        "Exigir inspección manual (hand check) con bolsa zip transparente"
+      ],
+      [
+        "Escáner EDS de bodega (> 150 kV)",
+        "Extremo (destrucción inmediata)",
+        "Velado total de los 10 fotogramas de 108 × 86 mm",
+        "Nunca facturar película sin revelar ni cámaras cargadas"
+      ],
+      [
+        "Bolsa plomada dentro de escáner CT",
+        "Muy alto (agrava la dosis)",
+        "Aumento automático de potencia del haz y doble barrido",
+        "No usar bolsas plomadas ante túneles CT; presentar packs a la vista"
+      ],
+      [
+        "Fotos ya reveladas (> 5 min)",
+        "Nulo (0 %)",
+        "Sin alteración cromática ni pérdida de contraste",
+        "Transportar en álbum o funda rígida en cabina o bodega"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-film-20",
+      "role": "Pack doble Instax Wide estándar para reponer en destino"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Cámara panorámica compatible con Brushed Metallics"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil Instax Wide para imprimir tras el vuelo"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El marco oscuro de Instax Wide Brushed Metallics protege frente a los rayos X?",
+      "a": "No. El acabado oscuro cepillado en tonos acero, bronce y grafito es únicamente un recubrimiento pigmentado sobre el marco de poliéster (108 × 86 mm). La radiación X y los haces de los tomógrafos CT atraviesan la caja y el envoltorio de aluminio exactamente igual que en la película blanca estándar, velando la emulsión ISO 800."
+    },
+    {
+      "q": "¿Puedo pasar la cámara cargada con un cartucho a medias por el control de seguridad?",
+      "a": "Sí, pero requiere precaución. Si el aeropuerto utiliza rayos X 2D tradicionales, suele resistir una o dos pasadas sin velo apreciable. Sin embargo, si el control dispone de escáneres CT 3D modernos, una sola pasada puede velar la película; en ese caso debes pedir inspección manual y, si la deniegan, evitar abrir la cámara durante el control para no perder más hojas por exposición a la luz."
+    },
+    {
+      "q": "¿Qué ocurre si paso fotos Instax Wide ya reveladas por un escáner CT?",
+      "a": "Las copias ya reveladas y estabilizadas químicamente (pasados unos 5 minutos desde su expulsión tras el revelado inicial de 90 segundos) son completamente inmunes tanto a los rayos X convencionales como a los escáneres CT 3D. Puedes viajar de vuelta con ellas en tu mochila o maleta sin ningún riesgo."
+    },
+    {
+      "q": "¿Conviene usar pilas AA alcalinas de 1,5 V o NiMH de 1,2 V al viajar con cámara Instax Wide?",
+      "a": "En modelos como la Instax Wide 400 se recomiendan pilas alcalinas AA de 1,5 V (6,0 V en serie), ya que las recargables NiMH de 1,2 V (4,8 V) sufren caídas de tensión con el frío de las terminales aéreas, provocando parpadeo rápido del LED en rojo o naranja y posibles atascos en los rodillos de expulsión."
+    }
+  ],
+  "toc": [
+    {
+      "id": "sensibilidad-iso-800-y-anatomia-de-instax-wide-brushed-metallics",
+      "text": "Sensibilidad ISO 800 y anatomía de Instax Wide Brushed Metallics"
+    },
+    {
+      "id": "rayos-x-2d-tomografos-ct-3d-y-bodega-facturada",
+      "text": "Rayos X 2D, tomógrafos CT 3D y bodega facturada"
+    },
+    {
+      "id": "protocolo-paso-a-paso-en-el-control-de-seguridad",
+      "text": "Protocolo paso a paso en el control de seguridad"
+    },
+    {
+      "id": "voltaje-aa-1-5-v-frente-a-nimh-1-2-v-codigos-led-y-temperaturas",
+      "text": "Voltaje AA 1,5 V frente a NiMH 1,2 V, códigos LED y temperaturas"
+    },
+    {
+      "id": "fotos-ya-reveladas-y-errores-comunes-que-debes-evitar",
+      "text": "Fotos ya reveladas y errores comunes que debes evitar"
+    }
+  ],
+  "html": "<h2 id=\"sensibilidad-iso-800-y-anatomia-de-instax-wide-brushed-metallics\">Sensibilidad ISO 800 y anatomía de Instax Wide Brushed Metallics</h2>\n<p>La película instantánea <strong>Instax Wide Brushed Metallics</strong> utiliza una emulsión integral de haluros de plata de alta sensibilidad (<strong>ISO 800</strong>) en cartuchos de 10 exposiciones, con unas dimensiones totales de <strong>108 × 86 mm</strong> y un área de imagen útil de <strong>99 × 62 mm</strong>. A diferencia del papel térmico Zink o de sublimación, estas sales de plata reaccionan tanto a la luz visible como a la radiación ionizante empleada en los controles de seguridad de los aeropuertos.</p>\n<p>Un error técnico habitual es creer que el acabado metálico oscuro del marco aporta algún blindaje frente a los <strong>rayos X en aeropuerto sobre Instax Wide Brushed Metallics</strong>. Ese degradado cepillado en tonos acero, bronce y grafito es simplemente un recubrimiento pigmentado en la mascarilla de poliéster: los haces de radiación atraviesan la caja, el envoltorio termosellado de aluminio y la emulsión con total facilidad. Cuando la dosis acumulada supera el umbral de la película, aparece un velado químico (fogging) irreversible que eleva el nivel de negro, aplana el contraste máximo (Dmax) y tiñe las sombras de gris lechoso o violáceo.</p> <h2 id=\"rayos-x-2d-tomografos-ct-3d-y-bodega-facturada\">Rayos X 2D, tomógrafos CT 3D y bodega facturada</h2>\n<p>No todos los escáneres aeroportuarios emiten la misma carga radiológica. Identificar la máquina que vas a cruzar te permite decidir si pasas la bolsa por la cinta o si debes pedir inspección manual.</p>\n<h3>Escáneres convencionales 2D frente a tomógrafos CT 3D</h3>\n<p>Los arcos de rayos X convencionales para equipaje de mano (dosis inferior a <strong>1 microsievert</strong> por inspección) proyectan un haz único de baja potencia. Según las tolerancias oficiales para película ISO 800, un cartucho sin abrir soporta una o dos pasadas puntuales sin velo visible a simple vista. No obstante, el daño es acumulativo: cuatro o cinco escalas suman suficiente radiación para degradar los negros y apagar la saturación cromática.</p>\n<p>El riesgo crítico reside en los <strong>escáneres de tomografía computarizada (CT) 3D</strong>, reconocibles por su túnel ancho cilíndrico donde no hace falta sacar portátiles ni líquidos. Estos equipos realizan barridos rotatorios de alta potencia que velan una emulsión ISO 800 en <strong>una sola pasada</strong>, dejando bandas diagonales oscuras o pérdida severa de detalle.</p>\n<h3>Por qué evitar la bodega facturada y las bolsas plomadas</h3>\n<p>El equipaje facturado atraviesa sistemas automatizados de detección de explosivos (EDS) con tensiones superiores a 150 kV y reescaneos automáticos: facturar cartuchos sin revelar los inutiliza al instante.</p>\n<blockquote><p><strong>Advertencia técnica:</strong> introducir los packs en bolsas plomadas resulta contraproducente ante un escáner CT. Al detectar una zona opaca que bloquea la lectura de densidad, el software o el operador aumenta la potencia del haz o repite el barrido a dosis máxima.</p></blockquote> <h2 id=\"protocolo-paso-a-paso-en-el-control-de-seguridad\">Protocolo paso a paso en el control de seguridad</h2>\n<p>Seguir una rutina ordenada evita retrasos en la fila y protege la química de tus cartuchos. El procedimiento coincide con nuestra <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-rainbow/\">guía para proteger Instax Mini Rainbow de los escáneres de rayos X y CT en aeropuertos</a> y con las pautas sobre <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-macaron/\">cómo resguardar Instax Mini Macaron frente a rayos X</a>, adaptadas al mayor tamaño del formato Wide.</p>\n<ul>\n<li><strong>Transporta todo en equipaje de mano:</strong> lleva los cartuchos dentro de su bolsa metálica sellada de fábrica y no los abras hasta superar el último control del viaje de ida.</li>\n<li><strong>Prepara una bolsa transparente con cierre:</strong> agrupa los paquetes en una bolsa zip en el bolsillo superior de la mochila para entregarlos en segundos antes de la cinta.</li>\n<li><strong>Pide inspección manual (hand check):</strong> ante un escáner CT o vuelos con varias escalas, solicita amablemente revisión manual por tratarse de película fotográfica ISO 800. El agente pasará un hisopo detector de trazas (ETD) por los envoltorios cerrados.</li>\n<li><strong>Lleva la cámara descargada:</strong> agota las 10 fotos del cartucho activo antes de volar. Si el personal exige abrir una cámara cargada para comprobar su interior, la luz velará al menos dos hojas.</li>\n<li><strong>Compra cartuchos en destino en rutas largas:</strong> si enlazas tres o más controles estrictos sin revisión manual garantizada, viaja solo con la cámara vacía y adquiere película al llegar.</li>\n</ul> <h2 id=\"voltaje-aa-1-5-v-frente-a-nimh-1-2-v-codigos-led-y-temperaturas\">Voltaje AA 1,5 V frente a NiMH 1,2 V, códigos LED y temperaturas</h2>\n<p>La fiabilidad de disparo durante un viaje también depende de la alimentación eléctrica y del control térmico de tus dispositivos, ya sea la cámara analógica <strong>Instax Wide 400</strong> o la impresora <strong>Instax Wide Link</strong>.</p>\n<h3>Pilas alcalinas de 1,5 V vs NiMH de 1,2 V y avisos LED</h3>\n<p>La Instax Wide 400 funciona con cuatro pilas alcalinas AA de <strong>1,5 V</strong> (<strong>6,0 V</strong> nominales en serie). Usar recargables NiMH de <strong>1,2 V</strong> (<strong>4,8 V</strong> totales) suele provocar caídas de tensión en terminales frías al cargar el condensador del flash. Cuando el voltaje cae bajo carga, el <strong>LED de estado</strong> parpadea rápidamente en rojo o naranja bloqueando el disparo, o el motor de expulsión se detiene a mitad de recorrido dejando la hoja atascada en los rodillos. Viaja siempre con alcalinas AA nuevas de 1,5 V y un juego de repuesto.</p>\n<p>Si prefieres imprimir desde el móvil con la Instax Wide Link, lleva su batería interna de litio obligatoriamente en cabina y comprueba que el LED frontal no parpadee en rojo (indica batería baja, tapa abierta o error de cartucho) antes de embarcar.</p>\n<h3>Rango operativo de 5 °C a 40 °C y revelado a bordo</h3>\n<p>Fujifilm establece un margen térmico de uso entre <strong>5 °C y 40 °C</strong>, con óptimo entre <strong>20 °C y 25 °C</strong> y un tiempo de revelado completo de unos <strong>90 segundos</strong>. En cabinas oscuras o salas de espera nocturnas, repasa nuestros consejos sobre <a href=\"/trucos/como-tomar-polaroid-con-poca-luz/\">cómo tomar fotografía instantánea con poca luz sin subexponer</a> para compensar la escena sin forzar el flash con baterías frías. Por debajo de 10 °C junto a la ventanilla del avión, la pasta reveladora se espesa, se reparte mal y genera dominantes verdosas; por encima de 35 °C aparecen tonos magénticos y velo térmico. En clima frío, guarda la copia recién expulsada en un bolsillo interior durante los primeros 90 segundos.</p> <h2 id=\"fotos-ya-reveladas-y-errores-comunes-que-debes-evitar\">Fotos ya reveladas y errores comunes que debes evitar</h2>\n<p>Las copias ya reveladas y estabilizadas (pasados 5 minutos desde la expulsión) tienen la imagen metálica fijada químicamente y son <strong>100 % inmunes a los rayos X y a los escáneres CT</strong>. Puedes traerlas de vuelta en un álbum o funda rígida dentro de cualquier maleta sin riesgo.</p>\n<p>Para terminar, evita estos errores frecuentes en aeropuerto:</p>\n<ul>\n<li><strong>Abrir la tapa trasera con el cartucho a medias:</strong> una vez expulsado el protector negro (dark slide), abrir la compuerta vela la lámina superior y reinicia el contador mecánico.</li>\n<li><strong>Dejar un pack olvidado en un bolsillo exterior facturado:</strong> revisa toda la maleta antes de entregarla en mostrador.</li>\n<li><strong>Doblar o agitar la foto de 108 × 86 mm al salir:</strong> la bolsa química contiene álcalis cáusticos; doblarla antes de los 90 segundos provoca manchas blancas permanentes.</li>\n<li><strong>Exponer la copia recién salida al sol directo en pista:</strong> protégela boca abajo durante el primer minuto para conservar la densidad de los negros sobre el marco Brushed Metallics.</li>\n</ul>",
+  "words": 1660,
+  "image": null
+}

@@ -1,0 +1,126 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-polaroid-flip/",
+  "slug": "bateria-carga-autonomia-polaroid-flip",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "datePublished": "2027-04-07",
+  "dateModified": "2027-04-07",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Polaroid Flip",
+  "seoTitle": "Batería y autonomía de la Polaroid Flip: carga USB-C",
+  "metaDescription": "Guía técnica sobre batería y autonomía de la Polaroid Flip: carga USB-C, lectura LED del 1 al 9, rendimiento de 15 carretes y cuidado Li-Po.",
+  "primaryKeyword": "bateria autonomia polaroid flip",
+  "requiresImage": false,
+  "quickAnswer": "La Polaroid Flip integra una batería recargable de polímero de litio de 3,7 V (950 mAh) con carga USB-C de unas 2 horas mediante adaptador de 5 V/1 A. Ofrece autonomía para hasta 15 paquetes de película i-Type o 600 (120 fotos). Para consultar el nivel exacto del 1 al 9, mantén pulsado el botón del flash al abrir la tapa.",
+  "keyPoints": [
+    "Batería interna Li-Po de 3,7 V y 950 mAh (3,515 Wh) con autonomía de hasta 15 paquetes de película (120 fotos).",
+    "Carga completa en unas 2 horas por puerto USB-C usando un adaptador de pared de mínimo 5 V / 1 A (cable no incluido en la caja).",
+    "Lectura numérica del 1 al 9 manteniendo pulsado el botón del flash al abrir la tapa abatible.",
+    "Rango operativo de 4 °C a 38 °C y almacenamiento óptimo entre el 40 % y el 60 % de carga en lugar seco.",
+    "Celda reemplazable por el usuario con repuestos oficiales y compatibilidad con película i-Type y 600 (ISO 640)."
+  ],
+  "comparison": {
+    "columns": [
+      "Sistema de alimentación",
+      "Tensión nominal y química",
+      "Autonomía típica",
+      "Carga / Suministro",
+      "Estabilidad en flash y frío"
+    ],
+    "rows": [
+      [
+        "Polaroid Flip (integrada)",
+        "3,7 V Li-Po (950 mAh / 3,515 Wh), reemplazable",
+        "Hasta 15 paquetes (120 fotos)",
+        "USB-C (5 V / 1 A mínimo, ~2 h)",
+        "Alta estabilidad para flash de 4,5 m; cae bajo 10 °C"
+      ],
+      [
+        "Polaroid Now Gen 2 / I-2",
+        "Li-Ion interna recargable",
+        "Hasta 15 paquetes (120 fotos)",
+        "USB-C (adaptador de pared 5 V)",
+        "Muy estable; requiere abrigo bajo 13 °C"
+      ],
+      [
+        "Cartucho Polaroid 600 clásico",
+        "Batería plana 6 V integrada en el paquete",
+        "8 exposiciones por cartucho",
+        "Desechable en cada paquete (ignorada por la Flip)",
+        "Depende de la fecha de fabricación del carrete"
+      ],
+      [
+        "Cámaras con 2 pilas AA",
+        "Alcalinas 1,5 V o NiMH recargables 1,2 V",
+        "10 a 15 paquetes según uso de flash",
+        "Sustitución o cargador externo AA",
+        "Las NiMH de 1,2 V tardan más en recargar el condensador del flash"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película óptima sin batería integrada para aprovechar la carga USB-C de la Flip"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Cartucho compatible ISO 640 (107 × 88 mm) si ya cuentas con stock 600"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa Polaroid recargable por USB-C con la misma autonomía de 15 carretes"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Polaroid Flip incluye cable USB-C o cargador en la caja?",
+      "a": "No. La caja de la Polaroid Flip no incluye cable USB-C ni adaptador de corriente. Debes usar un cable USB-C certificado y un cargador de pared con salida mínima de 5 V / 1 A; la carga completa tarda alrededor de 2 horas."
+    },
+    {
+      "q": "¿Cómo puedo ver el porcentaje exacto de batería en la Polaroid Flip?",
+      "a": "Con la tapa cerrada, mantén pulsado el botón del flash mientras abres la tapa frontal. El contador LED mostrará un dígito del 1 (batería agotada) al 9 (90 % o más de carga). Al soltar el botón vuelve a mostrar las fotos restantes."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid 600 si la batería de la Flip está descargada?",
+      "a": "Sí. La Flip acepta tanto película i-Type como 600 (ambas de formato 107 × 88 mm e ISO 640). Sin embargo, al usar película 600 ignora la batería de 6 V del cartucho y sigue funcionando con su propia celda Li-Po interna, por lo que conviene comprar i-Type por precio."
+    },
+    {
+      "q": "¿Se puede reemplazar la batería de la Polaroid Flip cuando pierda capacidad?",
+      "a": "Sí. A diferencia de otras cámaras instantáneas selladas, la Flip utiliza una celda Li-Po de 3,7 V y 950 mAh pensada para ser sustituida por el usuario mediante repuestos oficiales distribuidos con soporte de iFixit."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-energetica-de-la-polaroid-flip-y-autonomia-real",
+      "text": "Arquitectura energética de la Polaroid Flip y autonomía real"
+    },
+    {
+      "id": "carga-por-usb-c-tiempos-adaptadores-recomendados-y-precauciones",
+      "text": "Carga por USB-C: tiempos, adaptadores recomendados y precauciones"
+    },
+    {
+      "id": "lectura-de-codigos-led-e-indicador-exacto-del-nivel-de-bateria",
+      "text": "Lectura de códigos LED e indicador exacto del nivel de batería"
+    },
+    {
+      "id": "peliculas-i-type-vs-600-temperatura-y-tiempos-de-revelado",
+      "text": "Películas i-Type vs 600, temperatura y tiempos de revelado"
+    },
+    {
+      "id": "cuidado-a-largo-plazo-almacenamiento-y-reemplazo-del-modulo",
+      "text": "Cuidado a largo plazo, almacenamiento y reemplazo del módulo"
+    },
+    {
+      "id": "errores-comunes-que-acortan-la-autonomia-y-como-evitarlos",
+      "text": "Errores comunes que acortan la autonomía y cómo evitarlos"
+    }
+  ],
+  "html": "<h2 id=\"arquitectura-energetica-de-la-polaroid-flip-y-autonomia-real\">Arquitectura energética de la Polaroid Flip y autonomía real</h2>\n<p>La Polaroid Flip prescinde de pilas desechables y de cartuchos con batería integrada para incorporar una celda interna recargable de polímero de litio (Li-Po) en formato bolsa blanda de <strong>3,7 V y 950 mAh (3,515 Wh)</strong>. En condiciones mixtas de disparo, ofrece una autonomía aproximada de <strong>15 paquetes de película</strong>, es decir, unas 120 fotografías instantáneas por ciclo completo.</p>\n<p>Frente a cámaras instantáneas alimentadas por pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V, la celda Li-Po de 3,7 V evita la caída brusca de tensión bajo demanda alta. Mientras las NiMH de 1,2 V alargan la recarga del condensador tras varios disparos seguidos, la Polaroid Flip recarga con rapidez su tubo estroboscópico de alto alcance (hasta <strong>4,5 metros</strong> a f/8).</p>\n<p>Cada disparo consume energía en cuatro procesos: el autoenfoque por sonar ultrasónico (operativo entre 0,4 m y 4 m incluso sin luz), la rotación del conjunto óptico de 4 lentes PMMA (con planos óptimos en 0,65 m, 0,85 m, 1,2 m y 2,5 m), el destello del flash y el motor que expulsa copias de <strong>107 × 88 mm</strong> (área útil de 79 × 77 mm a ISO 640). Con flash desactivado en exteriores puedes alcanzar los 15 carretes; en interiores nocturnos la cifra ronda los 10 a 12 paquetes. Si buscas comparar otros cuerpos recargables de la marca, revisa <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-polaroid-i-2/\">Polaroid Now Gen 2 vs Polaroid I-2: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"carga-por-usb-c-tiempos-adaptadores-recomendados-y-precauciones\">Carga por USB-C: tiempos, adaptadores recomendados y precauciones</h2>\n<p>La cámara integra un puerto lateral <strong>USB Tipo-C</strong> para recargar la celda Li-Po sin desmontar nada. Conviene saber antes de estrenarla que la caja oficial <strong>no incluye cable USB-C ni cargador de pared</strong>, por lo que necesitarás un cable certificado en buen estado.</p>\n<ul> <li><strong>Adaptador recomendado:</strong> fuente de pared con salida mínima de <strong>5 V / 1 A</strong> (5 W).</li> <li><strong>Tiempo de carga completa:</strong> aproximadamente <strong>2 horas</strong> desde batería agotada hasta el 100 %.</li> <li><strong>Evita puertos USB de portátil:</strong> suelen limitarse a 500 mA o entrar en suspensión, duplicando el tiempo de espera y generando microcortes.</li>\n</ul>\n<p>Incluso si conectas un cargador rápido USB Power Delivery, la Flip negocia solo 5 V estándar para proteger el electrolito frente a sobrecalentamientos. Tampoco uses cables deteriorados con holgura en el conector, ya que los falsos contactos interrumpen la fase de corriente constante.</p> <h2 id=\"lectura-de-codigos-led-e-indicador-exacto-del-nivel-de-bateria\">Lectura de códigos LED e indicador exacto del nivel de batería</h2>\n<p>El icono de batería situado junto al contador LED de fotos no funciona como una barra de porcentaje continua mientras disparas. Su papel es informar el estado de carga y las alertas de voltaje crítico, aunque existe un atajo oculto para ver la carga real antes de salir de sesión o cargar un paquete nuevo de 8 exposiciones.</p> <h3>Cómo consultar el nivel exacto del 1 al 9</h3>\n<ul> <li><strong>Paso 1:</strong> cierra la tapa abatible frontal para asegurarte de que la cámara esté apagada.</li> <li><strong>Paso 2:</strong> mantén pulsado el <strong>botón del flash</strong> mientras abres la tapa para encenderla.</li> <li><strong>Paso 3:</strong> lee el número del contador LED: <strong>1</strong> equivale a batería agotada, <strong>2</strong> al 20 %, <strong>3</strong> al 30 %, y así hasta <strong>9</strong> (90 % o superior).</li> <li><strong>Paso 4:</strong> suelta el botón del flash para volver al conteo normal de exposiciones restantes.</li>\n</ul> <h3>Significado de parpadeos y alertas durante la carga o el disparo</h3>\n<ul> <li><strong>Icono parpadeando con cable conectado:</strong> la carga USB-C está activa y transfiriendo energía.</li> <li><strong>Icono apagado con cable conectado:</strong> carga completada al 100 % y corte automático de corriente.</li> <li><strong>Parpadeo rojo al disparar:</strong> tensión insuficiente para accionar los rodillos o expulsar la cartulina protectora.</li> <li><strong>LED de advertencia en el visor:</strong> no indica fallo eléctrico; alerta sobre riesgo de sobreexposición o subexposición en la escena.</li>\n</ul> <h2 id=\"peliculas-i-type-vs-600-temperatura-y-tiempos-de-revelado\">Películas i-Type vs 600, temperatura y tiempos de revelado</h2>\n<p>La Polaroid Flip admite cartuchos <strong>Polaroid i-Type</strong> (sin batería) y <strong>Polaroid 600</strong> (con batería interna de 6 V). Al usar película 600, la cámara ignora la pila del cartucho y trabaja solo con su batería Li-Po. Por precio por foto conviene priorizar i-Type; puedes comparar tamaños y formatos en nuestra <a href=\"/peliculas-y-papel/guia-compra-pelicula-fotos-cuadradas-square/\">Guía de Compra de Papel Fotográfico para Fotos Cuadradas: Todo lo que Necesitas Saber</a>.</p>\n<p>La electrónica y la emulsión ISO 640 comparten rango térmico de operación entre <strong>4 °C y 38 °C</strong> (humedad del 5 % al 90 %), aunque la zona ideal de revelado —que tarda de <strong>10 a 15 minutos</strong>— va de <strong>13 °C a 28 °C</strong>. Por debajo de 10 °C aumenta la resistencia interna del litio, cae la autonomía efectiva y las copias viran a tonos azulados; por encima de 30 °C aparecen dominantes rojizas y se acelera la fatiga térmica de la celda. Para dominar el flash sin castigar la batería en salas oscuras, revisa <a href=\"/trucos/como-tomar-polaroid-en-interiores/\">Cómo Tomar Polaroid en Interiores: Consejos y Trucos para Fotos Perfectas</a>.</p> <h2 id=\"cuidado-a-largo-plazo-almacenamiento-y-reemplazo-del-modulo\">Cuidado a largo plazo, almacenamiento y reemplazo del módulo</h2>\n<p>Con medidas de <strong>163,5 × 117,2 × 89,7 mm</strong> cerrada (121,6 mm abierta) y <strong>648 g</strong> de peso, la Flip está pensada para viajar. Si vas a guardarla más de tres semanas, evita dejarla en nivel 1 o al 100 % en ambientes cálidos, y limpia el polvo de los contactos del puerto USB-C antes de almacenarla.</p>\n<blockquote>La carga ideal de almacenamiento se sitúa entre el 40 % y el 60 % (niveles 4 a 6 en la lectura LED), en un espacio seco entre 15 °C y 22 °C.</blockquote>\n<p>Además, su batería Li-Po de 3,7 V y 950 mAh es <strong>reemplazable por el usuario</strong> mediante repuestos oficiales a través de iFixit cuando, tras cientos de ciclos, notes caídas bruscas de autonomía.</p> <h2 id=\"errores-comunes-que-acortan-la-autonomia-y-como-evitarlos\">Errores comunes que acortan la autonomía y cómo evitarlos</h2>\n<ul> <li><strong>Dejar la tapa entreabierta en la mochila:</strong> mantiene activos sensores y pantalla drenando energía; comprueba el cierre total antes de guardarla.</li> <li><strong>Cargar desde portátiles en reposo:</strong> interrumpe el suministro de 5 V; utiliza siempre un adaptador de pared de al menos 5 V / 1 A.</li> <li><strong>Exponer la cámara al frío intenso:</strong> llévala bajo el abrigo hasta disparar para conservar la celda por encima de 13 °C.</li> <li><strong>Insistir tras un aviso de batería baja:</strong> recarga al menos 30 minutos antes de volver a disparar para impedir atascos de película en los rodillos.</li> <li><strong>Insertar un carrete nuevo en nivel 1 o 2:</strong> verifica siempre el nivel antes de cargar película para que no se detenga la expulsión de la cartulina negra.</li>\n</ul>",
+  "words": 1482,
+  "image": null
+}

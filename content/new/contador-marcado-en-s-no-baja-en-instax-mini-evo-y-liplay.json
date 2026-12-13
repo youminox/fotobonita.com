@@ -1,0 +1,116 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-instax-mini-evo-y-liplay/",
+  "slug": "contador-marcado-en-s-no-baja-en-instax-mini-evo-y-liplay",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "datePublished": "2027-04-22",
+  "dateModified": "2027-04-22",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Instax Mini Evo y LiPlay: Solución Paso a Paso",
+  "seoTitle": "Contador en S en Instax Mini Evo y LiPlay: Solución",
+  "metaDescription": "¿El contador de tu Instax Mini Evo o LiPlay se queda en S y no baja? Descubre cómo desbloquearlo paso a paso sin velar el cartucho ni dañar los rodillos.",
+  "primaryKeyword": "contador marcado en s no baja instax mini evo liplay",
+  "requiresImage": false,
+  "quickAnswer": "Si el contador de tu Instax Mini Evo o LiPlay se queda en «S», significa que la cámara aún no ha expulsado ni detectado la lámina protectora negra del cartucho. Carga la batería interna de 3,7 V al 100 %, presiona la puerta trasera hasta oír el clic, pulsa RESET y limpia los rodillos en penumbra sin forzar la ranura.",
+  "keyPoints": [
+    "La «S» indica que la cámara espera expulsar y detectar la lámina protectora negra antes de pasar al contador del 10 al 0 sobre película Instax Mini ISO 800 (86 × 54 mm).",
+    "Aunque Mini Evo y LiPlay usan batería interna Li-Ion de 3,7 V y no pilas AA (1,5 V vs. NiMH 1,2 V), una carga inferior al 20 % o temperaturas bajo 5 °C cortan el par del motor de arrastre.",
+    "Cargar 90 minutos a 5 V / 1 A, pulsar el botón empotrado RESET durante 3 segundos y retirar una microSD conflictiva resuelve los bloqueos electrónicos sin perder copias.",
+    "Limpiar los rodillos de presión con alcohol isopropílico en penumbra elimina restos de pasta reveladora que frenan el paso por la ranura de 4 mm."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma / Código LED",
+      "Causa probable en Mini Evo / LiPlay",
+      "Umbral técnico de referencia",
+      "Solución inmediata recomendada"
+    ],
+    "rows": [
+      [
+        "«S» fija y sin ruido de motor al cerrar tapa",
+        "Puerta trasera sin enclavar o microinterruptor bloqueado",
+        "Cartucho 86 × 54 mm (ISO 800) sin detectar",
+        "Presionar centro de la compuerta hasta el clic o revisar pin superior izquierdo en penumbra"
+      ],
+      [
+        "«S» fija + parpadeo rápido LED naranja o rojo",
+        "Caída de voltaje bajo carga inicial del motor de arrastre",
+        "Batería 3,7 V Li-Ion (<3,4 V) vs. referencia AA 1,5 V / NiMH 1,2 V",
+        "Cargar 90 min a 5 V / 1 A; operar entre 5 °C y 40 °C"
+      ],
+      [
+        "Lámina negra atascada parcialmente en ranura superior",
+        "Rodillos con pasta reveladora seca o película caducada",
+        "Holgura de salida ~4 mm; revelado normal 90 s a 20–25 °C",
+        "Apagar equipo, extraer cartucho en penumbra y limpiar rodillos con alcohol isopropílico"
+      ],
+      [
+        "«S» congelada en pantalla con menú bloqueado",
+        "Bloqueo de búfer OLED o tarjeta microSD con errores",
+        "Cabezal OLED 318 ppp / puerto USB 5 V",
+        "Pulsar botón RESET 3 segundos con un clip y probar sin microSD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida principal"
+    },
+    {
+      "id": "instax-mini-liplay",
+      "role": "Alternativa híbrida compacta"
+    },
+    {
+      "id": "instax-mini-film-20",
+      "role": "Película Instax Mini compatible"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo abrir la puerta trasera si el contador sigue en «S» para sacar el cartucho?",
+      "a": "No la abras si ya escuchaste salir la lámina protectora negra, porque velarás las dos primeras hojas ISO 800. Solo si estás seguro de que la lámina negra nunca salió, trasládate a una habitación casi a oscuras para comprobar la marca amarilla del cartucho y volver a cerrar hasta oír el clic."
+    },
+    {
+      "q": "¿Influyen las pilas NiMH de 1,2 V frente a las alcalinas de 1,5 V en la Mini Evo y LiPlay?",
+      "a": "Las Mini Evo y LiPlay llevan batería interna de ion-litio de 3,7 V, no pilas AA. Sin embargo, si vienes de modelos analógicos donde las pilas recargables NiMH de 1,2 V bloquean el motor en «S» por bajo voltaje frente a las alcalinas de 1,5 V, en las híbridas ocurre lo mismo cuando la celda de 3,7 V está por debajo del 20 % o por debajo de 5 °C."
+    },
+    {
+      "q": "¿Una tarjeta microSD defectuosa puede hacer que el contador no baje de «S»?",
+      "a": "Sí. Una tarjeta microSD dañada o con formato incompatible puede colgar la inicialización de la controladora híbrida entre el sensor digital y el módulo impresor OLED. Extraer la microSD y pulsar el botón RESET durante 3 segundos permite comprobar al instante si el bloqueo en «S» es de almacenamiento o mecánico."
+    },
+    {
+      "q": "¿Cuánto tarda en pasar de «S» a «10» y revelarse una foto tras desbloquearla?",
+      "a": "Después de limpiar los rodillos de presión y verificar el cierre a temperatura ambiente (20–25 °C), al insertar un cartucho nuevo la lámina negra debe expulsarse en unos 3 segundos y el contador pasará de «S» a «10». Luego, cada copia impresa tardará alrededor de 90 segundos en revelarse por completo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparece-la-s-y-como-funciona-el-sensor-en-mini-evo-y-lip",
+      "text": "Por qué aparece la «S» y cómo funciona el sensor en Mini Evo y LiPlay"
+    },
+    {
+      "id": "diagnostico-electrico-y-led-bateria-de-3-7-v-frente-a-pilas-aa",
+      "text": "Diagnóstico eléctrico y LED: batería de 3,7 V frente a pilas AA"
+    },
+    {
+      "id": "solucion-paso-a-paso-cuando-el-contador-se-queda-en-s",
+      "text": "Solución paso a paso cuando el contador se queda en «S»"
+    },
+    {
+      "id": "errores-comunes-que-bloquean-el-contador-en-s",
+      "text": "Errores comunes que bloquean el contador en «S»"
+    },
+    {
+      "id": "cuando-actualizar-el-firmware-o-acudir-al-servicio-tecnico",
+      "text": "Cuándo actualizar el firmware o acudir al servicio técnico"
+    }
+  ],
+  "html": "<p>Ver la letra <strong>«S»</strong> congelada en la pantalla de tu <strong>Fujifilm Instax Mini Evo</strong> o <strong>Instax Mini LiPlay</strong> al cargar un cartucho nuevo suele hacer pensar en una avería grave del motor. Sin embargo, en ambas cámaras híbridas la «S» (de <em>Start</em> o <em>Slide</em>) solo indica que el sistema aún espera completar la expulsión de la lámina protectora negra antes de iniciar la cuenta regresiva del <strong>10 al 0</strong>. Si ese ciclo se corta por caída de voltaje, suciedad en los rodillos o un cierre impreciso de la puerta, el contador no bajará al pulsar el botón ni al accionar la palanca.</p> <h2 id=\"por-que-aparece-la-s-y-como-funciona-el-sensor-en-mini-evo-y-lip\">Por qué aparece la «S» y cómo funciona el sensor en Mini Evo y LiPlay</h2> <p>A diferencia de las cámaras instantáneas ópticas, la Instax Mini Evo y la Instax Mini LiPlay capturan mediante un sensor CMOS de 1/5 de pulgada y exponen la película <strong>Instax Mini ISO 800</strong> (hojas de <strong>86 × 54 mm</strong> con imagen de <strong>62 × 46 mm</strong>) gracias a un cabezal OLED interno a 318 ppp. La película permanece a oscuras hasta que ordenas la impresión con la palanca lateral en la Mini Evo o el botón Print en la LiPlay.</p> <p>Al insertar un cartucho de 10 fotos y cerrar la puerta trasera, el sistema ejecuta tres pasos encadenados:</p> <ul> <li><strong>Detección de cierre:</strong> un microinterruptor en la bisagra y un palpador lateral confirman que el cartucho está alineado y la tapa sellada.</li> <li><strong>Empuje del brazo de arrastre:</strong> el motor DC desplaza la tapa protectora negra superior hacia los dos rodillos de acero.</li> <li><strong>Lectura de salida:</strong> al cruzar la ranura superior (~<strong>4 mm</strong> de paso) y liberar el sensor óptico, el contador cambia de <strong>«S»</strong> a <strong>«10»</strong>.</li>\n</ul> <p>Si alguno de estos tres puntos falla, la pantalla seguirá mostrando «S». Para entender mejor cómo responde la cámara al imprimir, puedes consultar la <a href=\"/curiosidades/como-hacer-fotos-de-camara-instantanea/\">Guía Definitiva: ¿Cómo Hacer Fotos de Cámara Instantánea Perfectas?</a>.</p> <h2 id=\"diagnostico-electrico-y-led-bateria-de-3-7-v-frente-a-pilas-aa\">Diagnóstico eléctrico y LED: batería de 3,7 V frente a pilas AA</h2> <p>La causa más habitual de una «S» bloqueada es una caída brusca de tensión cuando el motor intenta vencer la fricción inicial de la lámina negra. En modelos analógicos clásicos (como Mini 12 o Mini 40) que usan <strong>dos pilas AA alcalinas de 1,5 V</strong> (3,0 V), montar <strong>pilas recargables NiMH de 1,2 V</strong> (2,4 V en serie) provoca justo este fallo: el motor no alcanza par suficiente y el contador se queda en «S».</p> <p>Aunque la <strong>Instax Mini Evo y la LiPlay</strong> integran una <strong>batería interna de ion-litio de 3,7 V</strong> recargable por USB a 5 V, sufren el mismo cuello de botella eléctrico en tres escenarios:</p> <ul> <li><strong>Carga por debajo del 20 % o celda envejecida:</strong> si el voltaje cae de ~3,4 V durante el pico de arranque, la placa corta el suministro al motor.</li> <li><strong>Frío fuera de rango (5 °C a 40 °C):</strong> por debajo de <strong>5 °C</strong> sube la resistencia interna de la batería y se espesa el reactivo químico del cartucho.</li> <li><strong>Códigos LED de estado:</strong> el LED naranja o rojo fijo señala carga en curso y se apaga al completarse; un <strong>parpadeo rápido naranja o rojo</strong> avisa de batería insuficiente, bloqueo de expulsión o compuerta mal cerrada.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-cuando-el-contador-se-queda-en-s\">Solución paso a paso cuando el contador se queda en «S»</h2> <p>Aplica estos cuatro pasos en orden antes de abrir el compartimento trasero para no velar película útil.</p> <h3>Paso 1: Carga completa y reinicio por hardware (RESET)</h3> <p>Conecta la cámara durante <strong>90 minutos</strong> a un cargador USB de <strong>5 V / 1 A</strong> estable, evitando puertos de ordenador de baja corriente (&lt;500 mA). Enciéndela para comprobar si expulsa la lámina negra automáticamente. Si el contador continúa congelado en «S», abre la tapa de puertos y pulsa el botón empotrado <strong>RESET</strong> con un clip durante <strong>3 segundos</strong>; este reinicio desbloquea la controladora sin borrar tus fotos internas.</p> <h3>Paso 2: Retira la tarjeta microSD para descartar bloqueos</h3> <p>Una microSD con sectores defectuosos o formato incorrecto puede congelar la comunicación entre el sistema digital y el módulo impresor antes de arrancar el motor. Apaga la cámara, extrae la tarjeta y enciende usando solo la memoria interna. Comprueba las especificaciones recomendadas en nuestra guía de <a href=\"/guias-y-soluciones/mejores-tarjetas-microsd-para-instax-mini-evo-y-liplay/\">Mejores Tarjetas microSD Compatibles con Instax Mini Evo, LiPlay y Kodak</a>.</p> <h3>Paso 3: Revisa la puerta y el palpador en penumbra</h3> <p>Inspecciona la ranura superior de salida: si la lámina negra <strong>no llegó a salir</strong>, las 10 copias ISO 800 siguen protegidas bajo ella. Aun así, entra en una habitación casi a oscuras antes de abrir la tapa. Verifica que la marca amarilla del cartucho coincida con la guía amarilla del cuerpo y retira cualquier resto de envoltorio junto al pin interruptor superior izquierdo. Cierra presionando en el centro del pestillo hasta oír un clic firme.</p> <h3>Paso 4: Limpia los rodillos de revelado y verifica el revelado</h3> <p>Restos secos de pasta reveladora de paquetes previos en los dos rodillos frenan la lámina protectora. Sin cartucho dentro y con la cámara apagada, limpia ambos rodillos con un bastoncillo sin pelusa apenas humedecido en alcohol isopropílico y deja secar <strong>5 minutos</strong>. Tras reinsertar el cartucho, la lámina saldrá en unos 3 segundos; al imprimir después, cada copia tarda unos <strong>90 segundos</strong> en revelarse a 20–25 °C sin agitarla. Si una apertura accidental veló la primera hoja, revisa <a href=\"/guias-y-soluciones/fotos-salen-totalmente-blancas-en-instax-mini-evo-y-liplay/\">Por Qué las Fotos Salen Totalmente Blancas en Instax Mini Evo y LiPlay: Solución Paso a Paso</a>.</p> <h2 id=\"errores-comunes-que-bloquean-el-contador-en-s\">Errores comunes que bloquean el contador en «S»</h2> <blockquote>No tires con pinzas de una lámina atascada mientras el motor está activo: podrías doblar el brazo de arrastre interno y provocar un fallo permanente.</blockquote> <ul> <li><strong>Reinsertar cartuchos ya empezados:</strong> sin la tapa protectora original, la cámara intentará expulsar la primera foto útil como si fuera la lámina negra o marcará error.</li> <li><strong>Abrir la compuerta a plena luz tras expulsar la tapa:</strong> vela las hojas superiores ISO 800 y desajusta el conteo real respecto a la pantalla.</li> <li><strong>Usar película caducada o almacenada a más de 40 °C:</strong> el sobre inferior de reactivo se endurece y bloquea los rodillos en la base de 54 mm.</li> <li><strong>Accionar repetidamente la palanca de impresión:</strong> satura la cola de órdenes de la Mini Evo y puede disparar la protección térmica del cabezal OLED.</li>\n</ul> <h2 id=\"cuando-actualizar-el-firmware-o-acudir-al-servicio-tecnico\">Cuándo actualizar el firmware o acudir al servicio técnico</h2> <p>Si el fallo persiste con un cartucho nuevo sellado a <strong>20 °C</strong> y batería al 100 %, conecta la cámara a la app oficial de Fujifilm para instalar actualizaciones de firmware pendientes. Por el contrario, si al cerrar la puerta oyes un chasquido rítmico de engranajes sin avance seguido de un parpadeo rojo continuo, el brazo selector o el sensor de salida requieren revisión en servicio técnico autorizado.</p>",
+  "words": 1626,
+  "image": null
+}

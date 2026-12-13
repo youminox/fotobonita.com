@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-infantiles-y-eventos/como-cambiar-rollo-y-configurar-dylanto-camara-infantil-termica/",
+  "slug": "como-cambiar-rollo-y-configurar-dylanto-camara-infantil-termica",
+  "category": "camaras-infantiles-y-eventos",
+  "cluster": "camaras-infantiles-y-eventos",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "datePublished": "2027-03-14",
+  "dateModified": "2027-03-14",
+  "title": "Cómo Cambiar el Rollo Térmico y Ajustar Densidad en Dylanto Cámara Infantil Térmica",
+  "seoTitle": "Cambiar rollo y densidad en cámara Dylanto térmica",
+  "metaDescription": "Aprende a cambiar rollo Dylanto cámara infantil térmica paso a paso, calibrar la densidad de impresión, orientar el papel de 57 mm y evitar atascos.",
+  "primaryKeyword": "cambiar rollo dylanto cámara infantil térmica",
+  "requiresImage": false,
+  "quickAnswer": "Para cambiar el rollo en una Dylanto cámara infantil térmica, apaga el equipo, abre la tapa trasera e introduce un rollo libre de BPA de 57 x 25-30 mm con el papel saliendo desde abajo hacia arriba y unos 30 mm fuera. Después entra en Ajustes, sube la densidad a Alta y selecciona matriz de puntos para lograr mayor contraste.",
+  "keyPoints": [
+    "Usa exclusivamente rollos térmicos libres de BPA de 57 mm de ancho y 25-30 mm de diámetro exterior (50-55 tiras de 55-65 g/m²).",
+    "Verifica la cara reactiva con la prueba de fricción con la uña y deja entre 25 y 30 mm de papel fuera antes de cerrar la tapa.",
+    "Ajusta la densidad a Alta y el modo a Matriz de puntos en interiores o baja luz para evitar tiras pálidas por subida de ISO.",
+    "Mantén la batería Li-ion (3,7 V / 2.000 mAh) por encima del 25 % y descansa 15 segundos cada 6-8 fotos seguidas para proteger el cabezal térmico.",
+    "Almacena las copias impresas por debajo de 25 °C y fuera de fundas de PVC para evitar que el tinte leuco se oscurezca o degrade."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Ajuste",
+      "Valor o Especificación Técnica",
+      "Comportamiento en Impresión",
+      "Recomendación de Uso"
+    ],
+    "rows": [
+      [
+        "Medidas del rollo compatible",
+        "57 mm ancho × 25-30 mm diámetro (núcleo 12-13 mm, 4-6 m)",
+        "Aprox. 50-55 tiras por bobina sin roce en tapa",
+        "Verificar certificación BPA Free y gramaje de 55-65 g/m²"
+      ],
+      [
+        "Saliente inicial al cargar",
+        "25 a 30 mm sobre la sierra de corte",
+        "Garantiza mordida recta del rodillo de arrastre",
+        "Evitar cerrar con menos de 20 mm para prevenir atascos"
+      ],
+      [
+        "Densidad Baja / Media / Alta",
+        "Pulsos térmicos de ~65 °C a 85 °C en cabezal de 200 ppp",
+        "Regula oscuridad de negros y consumo eléctrico",
+        "Media en exterior (ISO 100-200); Alta en interior o papel poco sensible"
+      ],
+      [
+        "Modo Gris vs Matriz de puntos",
+        "Modulación tonal vs tramado de semitonos discretos",
+        "Matriz reduce empastamiento por grano a ISO 800-1600",
+        "Matriz de puntos para retratos infantiles, dibujos y texto"
+      ],
+      [
+        "Alimentación y LED de carga",
+        "Li-ion 2.000 mAh (3,7 V); carga USB-C 5 V / 1 A (~2,5-3 h)",
+        "Por debajo de ~3,4 V baja la intensidad térmica",
+        "LED rojo fijo = cargando; apagado/verde = lista (como pilas 1,5 V vs NiMH 1,2 V)"
+      ],
+      [
+        "Ventana térmica y revelado",
+        "Trabajo 5-35 °C; salida seca en 3-5 s; archivo <25 °C",
+        "Sin espera química (frente a 90 s-15 min en ISO 640-800)",
+        "Pausar 15 s cada 6-8 copias; evitar >40 °C y fundas de PVC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "camara-infantil-termica",
+      "role": "Cámara infantil térmica de referencia"
+    },
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Alternativa portátil ZINK a color"
+    },
+    {
+      "id": "kit-pinzas-luces-led",
+      "role": "Guirnalda LED para exponer tiras"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirve cualquier rollo de papel térmico de supermercado o datáfono en la cámara Dylanto?",
+      "a": "No. Aunque comparten el ancho de 57 mm (o 58 mm en algunos TPV), los rollos estándar de datáfono suelen tener un diámetro exterior de 38 a 40 mm y contienen Bisfenol A (BPA). La bahía de la cámara Dylanto admite un diámetro máximo de 25 a 30 mm y requiere papel libre de BPA apto para contacto infantil."
+    },
+    {
+      "q": "¿Por qué la cámara Dylanto imprime la tira completamente en blanco después de cambiar el rollo?",
+      "a": "La causa más habitual es haber colocado el rollo al revés: el papel térmico solo reacciona al calor por una cara. Abre el compartimento, haz la prueba de fricción con la uña para identificar el lado que se oscurece y vuelve a montarlo con esa cara mirando hacia la barra metálica del cabezal térmico."
+    },
+    {
+      "q": "¿Qué combinación de densidad y modo ofrece fotos más nítidas en Dylanto?",
+      "a": "Para exteriores soleados conviene usar Densidad Media y modo Escala de grises o Matriz de puntos según prefieras degradado o definición. En interiores o con luz suave, sube a Densidad Alta y activa Matriz de puntos para evitar que el ruido digital de ISO alto empaste las sombras."
+    },
+    {
+      "q": "¿Por qué las copias salen claras o grises aunque tenga la densidad en Alta?",
+      "a": "Cuando la batería de 3,7 V y 2.000 mAh cae por debajo del 20-25 %, la tensión bajo carga desciende hacia 3,4 V y el cabezal térmico no alcanza los ~70 °C necesarios para activar por completo el tinte leuco. Cárgalo por USB-C (5 V) hasta que el LED rojo se apague o pase a verde antes de imprimir tandas largas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "especificaciones-del-rollo-termico-compatible-con-dylanto",
+      "text": "Especificaciones del rollo térmico compatible con Dylanto"
+    },
+    {
+      "id": "paso-a-paso-para-cambiar-el-rollo-en-dylanto-camara-infantil-ter",
+      "text": "Paso a paso para cambiar el rollo en Dylanto cámara infantil térmica"
+    },
+    {
+      "id": "como-ajustar-la-densidad-de-impresion-y-elegir-el-modo-de-tramad",
+      "text": "Cómo ajustar la densidad de impresión y elegir el modo de tramado"
+    },
+    {
+      "id": "energia-temperaturas-codigos-led-y-luz-de-apoyo",
+      "text": "Energía, temperaturas, códigos LED y luz de apoyo"
+    },
+    {
+      "id": "errores-comunes-y-diagnostico-rapido-de-atascos",
+      "text": "Errores comunes y diagnóstico rápido de atascos"
+    }
+  ],
+  "html": "<p>Dominar cómo <strong>cambiar rollo dylanto cámara infantil térmica</strong> y calibrar su cabezal térmico marca la diferencia entre tiras pálidas ilegibles y copias monocromas con buen contraste. A diferencia de la fotografía instantánea química o la sublimación, la Dylanto (habitualmente basada en el chasis BLL2) emplea impresión térmica directa sin tinta: una barra de resistencias de unos 200 ppp (8 puntos/mm) aplica pulsos de calor sobre papel recubierto con tinte leuco. Si el rollo entra invertido, supera el diámetro máximo o la batería cae por debajo de su voltaje útil, la imagen pierde nitidez al instante.</p> <h2 id=\"especificaciones-del-rollo-termico-compatible-con-dylanto\">Especificaciones del rollo térmico compatible con Dylanto</h2>\n<p>Antes de cargar consumibles nuevos, conviene verificar la tolerancia mecánica del compartimento interno. Un diámetro excesivo frena el rodillo de arrastre y provoca bandas horizontales comprimidas.</p>\n<ul> <li><strong>Ancho nominal:</strong> 57 mm (tolerancia máxima de 58 mm; el ancho imprimible útil ronda los 48 mm).</li> <li><strong>Diámetro exterior:</strong> entre 25 mm y 30 mm para girar libremente; los rollos comerciales de 40 mm para datáfonos no caben.</li> <li><strong>Núcleo y longitud:</strong> mandril interior de 12-13 mm o sin núcleo, con 4 a 6 metros de longitud (50 a 55 fotos por bobina).</li> <li><strong>Gramaje y seguridad:</strong> papel de 55 a 65 g/m² (unos 0,06 mm de espesor), libre de Bisfenol A (BPA Free) y sensible al calor en una sola cara.</li>\n</ul>\n<p>Si necesitas repuestos probados y fundas protectoras para uso escolar, puedes consultar esta guía de <a href=\"/camaras-infantiles-y-eventos/rollos-y-accesorios-para-hyleton-camara-termica/\">Rollos Térmicos y Fundas Compatibles con Hyleton Cámara Térmica</a>, compatible con el mismo estándar de 57 mm.</p> <h2 id=\"paso-a-paso-para-cambiar-el-rollo-en-dylanto-camara-infantil-ter\">Paso a paso para cambiar el rollo en Dylanto cámara infantil térmica</h2>\n<p>El reemplazo completo toma menos de un minuto, pero exige comprobar la cara activa y dejar un margen de salida suficiente para que el rodillo de tracción atrape la tira sin sesgarla.</p>\n<ul> <li><strong>1. Apaga la cámara y revisa la carga:</strong> mantén pulsado el botón de encendido hasta apagar la pantalla. Si el LED de carga luce en rojo o queda menos del 25 %, recarga primero por USB-C (5 V / 1 A).</li> <li><strong>2. Abre la bahía trasera:</strong> presiona la pestaña de bloqueo sin forzar las bisagras de plástico ABS y retira el tubo vacío.</li> <li><strong>3. Comprueba la cara térmica activa:</strong> pasa rápidamente la uña por ambas caras del extremo del papel; la cara recubierta se marcará con una línea gris por fricción.</li> <li><strong>4. Coloca el rollo orientado hacia el cabezal:</strong> sitúa la bobina en la cuna de forma que el papel salga desde la parte inferior hacia arriba, con la cara reactiva mirando hacia la barra metálica del cabezal térmico y nunca hacia el rodillo de goma de la puerta.</li> <li><strong>5. Deja entre 25 y 30 mm fuera:</strong> saca unos 3 cm de tira por encima de la sierra metálica y cierra la tapa hasta escuchar ambos clics laterales.</li> <li><strong>6. Haz una impresión de control:</strong> enciende la cámara, dispara una escena contrastada y comprueba en 3-5 segundos que el avance sea recto.</li>\n</ul>\n<blockquote>Consejo técnico: si la tira sale totalmente blanca después de cambiar la bobina, no repitas la impresión en vacío; abre la tapa e invierte el rollo porque el papel térmico solo tiene emulsión reactiva por una cara.</blockquote> <h2 id=\"como-ajustar-la-densidad-de-impresion-y-elegir-el-modo-de-tramad\">Cómo ajustar la densidad de impresión y elegir el modo de tramado</h2>\n<p>Ajustar la densidad en la Dylanto no altera la exposición óptica del sensor: modifica la duración del pulso eléctrico sobre el cabezal térmico, elevando la temperatura de trabajo entre 65 °C y 85 °C en el contacto con el papel.</p> <h3>Niveles de densidad: Baja, Media y Alta</h3>\n<p>Entra en el menú de <strong>Ajustes</strong> (icono de engranaje) y busca <strong>Densidad de impresión</strong> (Print Density):</p>\n<ul> <li><strong>Baja (Low):</strong> pulsos cortos para rollos muy sensibles o retratos con exceso de contraste donde las sombras tienden a cerrarse.</li> <li><strong>Media (Middle):</strong> ajuste equilibrado para exterior con sol, cuando el sensor CMOS opera cerca de ISO 100-200 con bajo ruido digital.</li> <li><strong>Alta (High):</strong> recomendada en interiores, días nublados o si las tiras salen grises. Profundiza los negros, aunque consume más batería y exige pausas térmicas.</li>\n</ul> <h3>Escala de grises frente a matriz de puntos</h3>\n<p>Junto a la densidad suele aparecer la selección entre <strong>Escala de grises</strong> (Grayscale) y <strong>Matriz de puntos</strong> (Dot Print). La escala de grises intenta suavizar degradados, pero en interiores donde el auto-ISO sube a 800-1600 el grano digital empasta la copia. La matriz de puntos distribuye semitonos discretos con mayor nitidez aparente, perfecta para textos, bocetos y tiras infantiles. Mientras la película química instantánea de ISO 640-800 tarda entre 90 segundos y 15 minutos en revelar a 15-25 °C, la impresión térmica entrega la foto seca en 3 a 5 segundos. Puedes comparar esa experiencia con la fotografía instantánea tradicional en nuestra <a href=\"/peliculas-y-papel/guia-compra-pelicula-fotos-cuadradas-square/\">Guía de Compra de Papel Fotográfico para Fotos Cuadradas: Todo lo que Necesitas Saber</a>.</p> <h2 id=\"energia-temperaturas-codigos-led-y-luz-de-apoyo\">Energía, temperaturas, códigos LED y luz de apoyo</h2>\n<p>Muchos problemas atribuidos al papel tienen causa eléctrica. La Dylanto incorpora una batería interna de ion-litio de <strong>2.000 mAh</strong> (3,7 V nominales). Cuando la tensión cae bajo carga hacia 3,4 V, el cabezal no supera con estabilidad los ~70 °C que necesita el tinte leuco y las fotos salen desvaídas incluso en densidad Alta.</p>\n<p>Esta caída de rendimiento recuerda a las cámaras instantáneas de pilas AA: las alcalinas entregan 1,5 V por celda frente a los 1,2 V nominales de las recargables NiMH, lo que dispara avisos tempranos de batería baja en circuitos calibrados para 1,5 V. En la Dylanto, el LED de estado permanece rojo fijo durante la carga USB-C (5 V) y se apaga o pasa a verde tras unas 2,5-3 horas; si el indicador de batería parpadea en pantalla, recarga antes de imprimir.</p>\n<p>El LED frontal de relleno rinde hasta 1-1,5 metros; más allá, conviene mejorar la luz ambiente siguiendo pautas como las de <a href=\"/camaras-infantiles-y-eventos/iluminacion-y-flash-fotos-comuniones-en-jardin/\">Cómo Iluminar el Photocall de comuniones en jardín para Fotos Instantáneas Nítidas</a>. Trabaja entre 5 °C y 35 °C, descansa 15 segundos cada 6-8 copias seguidas para enfriar el cabezal y guarda las tiras por debajo de 25 °C, lejos de coches a más de 40 °C o fundas de PVC.</p> <h2 id=\"errores-comunes-y-diagnostico-rapido-de-atascos\">Errores comunes y diagnóstico rápido de atascos</h2>\n<p>Si el papel avanza totalmente en blanco, el rollo está colocado al revés: gíralo para enfrentar la cara reactiva al cabezal. Si surgen líneas blancas fijas longitudinales, apaga la cámara y limpia el cabezal térmico con un bastoncillo sin pelusa y alcohol isopropílico al 99 %, dejando evaporar dos minutos antes de imprimir.</p>\n<p>Por último, nunca cierres la compuerta con menos de 20 mm de papel asomando ni fuerces rollos mayores de 30 mm, ya que el eje se bloquea y pliega la tira dentro del mecanismo. Si te interesa conocer el origen de la fotografía económica de un solo uso frente a estos sistemas térmicos infantiles, lee <a href=\"/curiosidades/por-que-se-llama-camara-desechable/\">¿Por qué se llama cámara desechable? Descubre el Origen y Evolución</a>.</p>",
+  "words": 1665,
+  "image": null
+}

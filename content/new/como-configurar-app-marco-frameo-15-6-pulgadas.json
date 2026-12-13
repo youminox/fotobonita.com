@@ -1,0 +1,123 @@
+{
+  "path": "/albumes-y-accesorios/como-configurar-app-marco-frameo-15-6-pulgadas/",
+  "slug": "como-configurar-app-marco-frameo-15-6-pulgadas",
+  "category": "albumes-y-accesorios",
+  "cluster": "albumes-y-accesorios",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "datePublished": "2027-03-24",
+  "dateModified": "2027-03-24",
+  "title": "Cómo Configurar y Enviar Fotos desde el Móvil al Marco Frameo 15.6 pulgadas",
+  "seoTitle": "Configurar marco digital Frameo 15.6 pulgadas paso a paso",
+  "metaDescription": "Aprende a configurar tu marco digital Frameo 15.6 pulgadas, conectarlo al Wi-Fi de 2,4 GHz y enviar fotos desde el móvil sin recortes ni fallos.",
+  "primaryKeyword": "configurar marco digital frameo 15.6 pulgadas",
+  "requiresImage": false,
+  "quickAnswer": "Para configurar un marco digital Frameo de 15,6 pulgadas, enchúfalo con su adaptador original, elige idioma y zona horaria y conéctalo a una red Wi-Fi de 2,4 GHz. Después instala la app Frameo en tu móvil, pulsa el icono de añadir amigo en el marco para obtener el código temporal e introdúcelo en el teléfono para enviar lotes de hasta diez fotos.",
+  "keyPoints": [
+    "Panel IPS Full HD de 15,6\" (1920 × 1080 px, relación 16:9) que exige encuadre manual previo en fotos verticales o cuadradas para evitar recortes.",
+    "Conectividad optimizada para redes Wi-Fi de 2,4 GHz (canales 1-11, WPA2) y envío cifrado desde la app móvil en lotes de hasta 10 fotos o vídeos MP4 de 15 s.",
+    "Emparejamiento mediante código único de 12 horas de validez desde el menú Añadir amigo, sin necesidad de cuentas compartidas en la nube.",
+    "Importación masiva mediante tarjeta microSD formateada en FAT32 para cargar cientos de archivos o copias digitalizadas de Instax y Polaroid.",
+    "Modo reposo programable y sensor de rotación automática para alternar montaje horizontal o vertical con soporte VESA 75 × 75 mm."
+  ],
+  "comparison": {
+    "columns": [
+      "Tipo de imagen o archivo",
+      "Proporción nativa",
+      "Comportamiento en Frameo 15,6\" (16:9)",
+      "Ajuste recomendado en app o marco"
+    ],
+    "rows": [
+      [
+        "Foto móvil estándar (Android / iPhone)",
+        "4:3 o 16:9",
+        "En 16:9 llena toda la pantalla; en 4:3 recorta un 25 % vertical si se rellena",
+        "Marcar punto focal en la app antes de enviar"
+      ],
+      [
+        "Cámara réflex o mirrorless",
+        "3:2",
+        "Recorte ligero arriba y abajo (~15 %) al ajustar a 1920 × 1080 px",
+        "Exportar en JPEG sRGB a máx. 2500 px de ancho"
+      ],
+      [
+        "Instax Mini digitalizada / híbrida",
+        "4:3 (62 × 46 mm)",
+        "Muestra bandas laterales desenfocadas o recorta mucho en modo Rellenar",
+        "Activar «Ajustar al marco» para ver el encuadre completo"
+      ],
+      [
+        "Polaroid i-Type / Instax Square",
+        "1:1 (79 × 79 / 62 × 62 mm)",
+        "En modo Rellenar recorta hasta un 43 % de altura de la escena",
+        "Usar «Ajustar al marco» y escanear a 300-600 DPI"
+      ],
+      [
+        "Vídeo corto desde el móvil",
+        "MP4 (H.264) ≤ 15 s",
+        "Reproducción fluida a 1080p si el adaptador DC mantiene 12 V / 1,5 A",
+        "Comprimir clips > 50 MB y evitar códec HEVC si da tirones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "marco-digital-wifi-frameo",
+      "role": "Marco digital Wi-Fi con sistema Frameo"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida para guardar JPEG y enviar al marco"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Álbum físico para archivar copias tras digitalizarlas"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo configurar el marco digital Frameo 15,6 pulgadas con Wi-Fi de 5 GHz?",
+      "a": "La mayoría de módulos Wi-Fi integrados en marcos Frameo de 15,6 pulgadas trabajan exclusivamente en la banda de 2,4 GHz (802.11 b/g/n). Si tu router unifica ambas frecuencias bajo un mismo nombre, separa temporalmente la red de 2,4 GHz durante el primer enlace para evitar errores de conexión."
+    },
+    {
+      "q": "¿Cuántas fotos caben en la memoria interna de un Frameo de 15,6 pulgadas?",
+      "a": "Depende del almacenamiento de tu versión (16 GB o 32 GB eMMC). Tras descontar el sistema operativo, quedan entre 12 GB y 27 GB libres. Como la app Frameo optimiza cada imagen a la resolución del panel (aproximadamente 500 KB–1,2 MB por JPEG), un modelo de 32 GB almacena más de 20.000 fotografías."
+    },
+    {
+      "q": "¿Cómo envío más de 10 fotos a la vez al marco Frameo desde el móvil?",
+      "a": "Por seguridad y estabilidad del servidor, la app limita cada envío Wi-Fi a 10 fotografías simultáneas, aunque puedes repetir la operación sin límite diario. Si necesitas cargar varios cientos de golpe, copia los archivos a una tarjeta microSD formateada en FAT32 e impórtalos directamente desde el menú del marco."
+    },
+    {
+      "q": "¿Qué hago si mis fotos escaneadas de Polaroid o Instax salen cortadas en el marco?",
+      "a": "Al pasar de un formato cuadrado (1:1) o casi cuadrado (4:3) a una pantalla panorámica 16:9 de 15,6 pulgadas, el modo «Rellenar marco» recorta los extremos superior e inferior. Mantén pulsada la foto en el marco y desactiva esa opción para mostrar la imagen íntegra con fondo difuminado."
+    }
+  ],
+  "toc": [
+    {
+      "id": "preparacion-electrica-ubicacion-y-requisitos-de-red",
+      "text": "Preparación eléctrica, ubicación y requisitos de red"
+    },
+    {
+      "id": "como-configurar-el-marco-digital-frameo-15-6-pulgadas-paso-a-pas",
+      "text": "Cómo configurar el marco digital Frameo 15,6 pulgadas paso a paso"
+    },
+    {
+      "id": "enviar-fotos-y-videos-desde-el-movil-con-la-app-frameo",
+      "text": "Enviar fotos y vídeos desde el móvil con la app Frameo"
+    },
+    {
+      "id": "carga-masiva-por-microsd-y-ajustes-de-reproduccion",
+      "text": "Carga masiva por microSD y ajustes de reproducción"
+    },
+    {
+      "id": "errores-frecuentes-al-configurar-un-frameo-15-6-y-soluciones",
+      "text": "Errores frecuentes al configurar un Frameo 15,6\" y soluciones"
+    }
+  ],
+  "html": "<p>Dar el salto a un panel IPS de gran formato cambia por completo la visualización de tus archivos fotográficos. A diferencia de los modelos compactos de 10,1 pulgadas, al <strong>configurar un marco digital Frameo 15.6 pulgadas</strong> trabajas sobre un área útil de unos 344 × 194 mm con resolución Full HD (1920 × 1080 píxeles, 141 PPI y formato 16:9). En una diagonal tan amplia, cualquier compresión agresiva, un recorte descentrado o un perfil de color erróneo se notan de inmediato.</p> <p>En esta guía técnica repasamos la puesta en marcha eléctrica y de red, el emparejamiento paso a paso con iOS y Android, la gestión de proporciones —incluidas copias instantáneas digitalizadas— y la carga masiva por tarjeta microSD.</p> <h2 id=\"preparacion-electrica-ubicacion-y-requisitos-de-red\">Preparación eléctrica, ubicación y requisitos de red</h2> <p>Antes del primer encendido, conviene revisar tres parámetros físicos que evitan reinicios inesperados y caídas de conexión en marcos de 15,6 pulgadas:</p> <ul>\n<li><strong>Alimentación dedicada:</strong> Un panel LED de esta diagonal consume entre 10 W y 14 W a brillo medio. Usa siempre el adaptador original (habitualmente DC 12 V / 1,5 A o 5 V / 2 A según placa). Un cargador USB genérico de 5 V / 1 A provoca microcortes al activar la antena Wi-Fi.</li>\n<li><strong>Temperatura y luz ambiental:</strong> El rango operativo seguro va de 0 °C a 40 °C. Con un brillo típico de 250 a 300 cd/m², evita colocarlo frente a ventanas con sol directo para impedir reflejos y calentamiento interno.</li>\n<li><strong>Montaje y orientación:</strong> Admite soporte de sobremesa o anclaje VESA 75 × 75 mm en pared, con acelerómetro para rotar entre horizontal y vertical. Si quieres combinarlo con copias impresas alrededor sin dañar el muro, consulta estas <a href=\"/albumes-y-accesorios/como-colgar-sin-perforar-instax-mini-12-y-11/\">Ideas para Exhibir Fotos de Instax Mini 12 y 11 en Pared sin Perforar el Papel</a>.</li>\n</ul> <blockquote><p><strong>Nota de red:</strong> Los módulos Wi-Fi de la mayoría de marcos Frameo operan en banda de 2,4 GHz (IEEE 802.11 b/g/n, canales 1-11, cifrado WPA2-PSK). Si tu router unifica 2,4 GHz y 5 GHz bajo un solo nombre, separa temporalmente la red de 2,4 GHz durante el primer enlace.</p></blockquote> <h2 id=\"como-configurar-el-marco-digital-frameo-15-6-pulgadas-paso-a-pas\">Cómo configurar el marco digital Frameo 15,6 pulgadas paso a paso</h2> <p>Con el alimentador conectado y el marco en su emplazamiento, completa el asistente inicial siguiendo este orden para que el reloj interno y los certificados de cifrado sincronicen sin errores:</p> <ul>\n<li><strong>Paso 1. Idioma y Wi-Fi:</strong> Selecciona español y conéctate a tu red de 2,4 GHz. Si empleas nodos mesh, comprueba que el aislamiento de clientes esté desactivado para permitir actualizaciones.</li>\n<li><strong>Paso 2. Zona horaria y firmware OTA:</strong> Ajusta tu huso horario exacto; Frameo lo necesita para validar tokens TLS de seguridad y ejecutar el apagado nocturno. Cuando detecte red, acepta la actualización de sistema disponible.</li>\n<li><strong>Paso 3. Nombre y ubicación:</strong> Asigna un nombre claro, como «Salón Casa». Aparecerá en el móvil de cada familiar autorizado para evitar envíos al marco equivocado.</li>\n<li><strong>Paso 4. Código de emparejamiento:</strong> En la pantalla principal, pulsa el icono <strong>Añadir amigo</strong> («+»). El marco mostrará un código único con una validez exacta de <strong>12 horas</strong>.</li>\n</ul> <p>Cada remitente se vincula de forma independiente en el menú <strong>Gestionar amigos</strong>, sin necesidad de compartir contraseñas ni subir tu galería a un álbum público. Desde ahí puedes revocar permisos o borrar envíos concretos en segundos.</p> <h2 id=\"enviar-fotos-y-videos-desde-el-movil-con-la-app-frameo\">Enviar fotos y vídeos desde el móvil con la app Frameo</h2> <p>Descarga la app Frameo en Google Play o App Store, introduce tu nombre y pulsa el icono de añadir marco para escribir el código temporal de 12 horas. El enlace queda activo al instante. Cada transferencia permite enviar hasta <strong>10 fotografías por lote</strong> o vídeos MP4 de un máximo de <strong>15 segundos</strong>. A diferencia de las apps de mensajería que degradan la nitidez, Frameo optimiza cada JPEG al tamaño del panel 1080p en espacio sRGB, logrando archivos ágiles de entre 400 KB y 1,8 MB.</p> <h3>Encuadre, proporciones y fotos instantáneas digitalizadas</h3> <p>Al trabajar en formato panorámico <strong>16:9 (1,78:1)</strong>, las fotos de móvil en <strong>4:3 (1,33:1)</strong> o cámara réflex en <strong>3:2 (1,5:1)</strong> requieren revisar el recorte. Antes de pulsar «Enviar», arrastra el círculo de enfoque en la app sobre los rostros principales para impedir cortes en la parte superior.</p> <p>Este ajuste cobra especial sentido al subir archivos de cámaras híbridas o copias instantáneas escaneadas. Una Instax Mini mide 86 × 54 mm (imagen útil de 62 × 46 mm), mientras que una Polaroid i-Type (ISO 640, revelado químico de 10 a 15 minutos entre 13 °C y 28 °C) ofrece un cuadro de 79 × 79 mm (1:1). Si activas «Rellenar marco» sobre una toma cuadrada en pantalla 16:9, recortarás hasta un 43 % vertical; usa «Ajustar al marco» para conservar el encuadre íntegro.</p> <p>Para lograr escenas nítidas tanto en pantalla como en copia física, aplica estas técnicas sobre <a href=\"/trucos/como-tomar-instax-mini-con-ninos/\">10 Consejos Infalibles sobre Cómo Tomar Instax Mini con Niños para Capturar Momentos Mágicos</a>. Tras escanear tus impresiones a 300 o 600 DPI para el Frameo, resguarda los originales en fundas libres de ácido como las recomendadas en <a href=\"/albumes-y-accesorios/mejores-albumes-de-64-bolsillos-para-polaroid-now-y-now-plus/\">Mejores álbumes de 64 bolsillos para Polaroid Now y Now+: Ajuste Exacto y Calidad</a>.</p> <h2 id=\"carga-masiva-por-microsd-y-ajustes-de-reproduccion\">Carga masiva por microSD y ajustes de reproducción</h2> <p>Si deseas cargar 500 o 1.000 recuerdos de golpe sin limitarte a lotes de diez por Wi-Fi, recurre a la ranura <strong>microSD</strong> trasera. Formatea la tarjeta en <strong>FAT32</strong> (máximo 32 GB en la mayoría de placas base estándar; exFAT y NTFS suelen dar error de lectura). Entra en <strong>Ajustes &gt; Gestionar fotos &gt; Importar fotos</strong> para copiarlas a la memoria interna eMMC (16 GB o 32 GB, con 12 a 27 GB útiles) en lugar de reproducirlas directo desde la tarjeta.</p> <ul>\n<li><strong>Brillo interior:</strong> Fíjalo entre el 60 % y el 75 % para conservar detalle en altas luces sin deslumbrar por la noche.</li>\n<li><strong>Temporizador de diapositivas:</strong> Selecciona intervalos de 30 segundos a 1 minuto; cambios de 5 segundos resultan cansados en 15,6 pulgadas.</li>\n<li><strong>Modo reposo:</strong> Programa el apagado nocturno (por ejemplo, 23:30 a 07:30) para bajar el consumo por debajo de 1 W.</li>\n</ul> <h2 id=\"errores-frecuentes-al-configurar-un-frameo-15-6-y-soluciones\">Errores frecuentes al configurar un Frameo 15,6\" y soluciones</h2> <ul>\n<li><strong>Código caducado o marco sin conexión:</strong> El código caduca a las 12 horas; genera otro nuevo y confirma que la red Wi-Fi sea de 2,4 GHz y la hora del marco sea correcta.</li>\n<li><strong>Fotos rotadas 90° o 180°:</strong> Sucede con archivos bajados de redes sociales sin etiqueta EXIF de orientación; gíralas y guárdalas en la galería móvil antes de reenviarlas.</li>\n<li><strong>Tarjeta microSD no detectada:</strong> Comprueba que no exceda 32 GB y esté formateada en FAT32, nunca en exFAT o APFS.</li>\n<li><strong>Vídeos en negro o reinicios:</strong> Usa MP4 con códec H.264 por debajo de 1080p y verifica que el adaptador entregue el amperaje nominal de la etiqueta trasera.</li>\n</ul>",
+  "words": 1593,
+  "image": null
+}

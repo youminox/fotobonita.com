@@ -1,0 +1,135 @@
+{
+  "path": "/camaras-instax/cargar-pelicula-y-contador-instax-square-sq1/",
+  "slug": "cargar-pelicula-y-contador-instax-square-sq1",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "datePublished": "2027-04-13",
+  "dateModified": "2027-04-13",
+  "title": "Cómo Cargar el Cartucho y Leer el Contador de la Instax Square SQ1",
+  "seoTitle": "Cargar cartucho y leer el contador de Instax Square SQ1",
+  "metaDescription": "Aprende a cargar el cartucho y leer el contador de tu Instax Square SQ1 paso a paso. Evita velar la película y soluciona parpadeos del LED.",
+  "primaryKeyword": "cargar cartucho contador instax square sq1",
+  "requiresImage": false,
+  "quickAnswer": "Para cargar la Instax Square SQ1, alinea la marca amarilla del cartucho con la pestaña amarilla del compartimento sin presionar la parte trasera flexible y cierra la tapa. Enciende el objetivo, espera a que el LED naranja quede fijo y pulsa el disparador para expulsar la lámina protectora negra. El contador pasará de S a 10 y descenderá hasta 0.",
+  "keyPoints": [
+    "La Instax Square SQ1 utiliza exclusivamente película Instax SQUARE ISO 800 de 86 × 72 mm (imagen de 62 × 62 mm) y dos pilas de litio CR2 de 3 V.",
+    "Alinea siempre la marca amarilla del cartucho con la pestaña amarilla interna sin presionar la parte trasera blanda del chasis.",
+    "El contador mecánico muestra «S» hasta expulsar la lámina protectora negra, baja de «10» a «1» por disparo y solo permite abrir la tapa en «0».",
+    "El LED naranja fijo autoriza el disparo; el parpadeo lento indica carga del flash (hasta 7,5 s) y el parpadeo rápido avisa de error en pilas CR2 o atasco.",
+    "El revelado tarda unos 90 segundos a 20–25 °C dentro de un margen seguro de 5 °C a 40 °C; nunca agites la foto recién expulsada."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador / Parámetro SQ1",
+      "Valor o estado técnico",
+      "Significado real",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Contador en «S»",
+        "Inicio (Start)",
+        "Cámara vacía o protector negro sin expulsar",
+        "Encender objetivo y pulsar disparador una vez"
+      ],
+      [
+        "Contador de «10» a «1»",
+        "Cuenta regresiva mecánica",
+        "Disparos útiles restantes en el cartucho",
+        "No abrir la tapa trasera bajo ningún concepto"
+      ],
+      [
+        "Contador en «0»",
+        "Fin de carga",
+        "Las 10 hojas han sido expuestas",
+        "Abrir tapa trasera y retirar el cartucho vacío"
+      ],
+      [
+        "LED naranja parpadeo lento",
+        "Reciclado ≤ 7,5 s",
+        "Flash cargándose; disparador bloqueado",
+        "Esperar hasta que la luz quede fija"
+      ],
+      [
+        "LED naranja fijo",
+        "Carga completa",
+        "Listo para disparar (LV 5,0–15,5 / ISO 800)",
+        "Encuadrar a 0,3 m o más y pulsar disparador"
+      ],
+      [
+        "LED naranja parpadeo rápido",
+        "Error de energía o atasco",
+        "Pilas CR2 bajas, objetivo trabado o película atascada",
+        "Cambiar ambas CR2 (3 V) o reiniciar con el objetivo en ON"
+      ],
+      [
+        "Alimentación y rango térmico",
+        "2 × CR2 3 V | 5 °C–40 °C",
+        "Autonomía ~30 cartuchos; revelado ~90 s a 20–25 °C",
+        "Usar CR2 nuevas de litio y evitar frío o calor extremos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq1",
+      "role": "Cámara protagonista"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Cartucho compatible (20 fotos)"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Álbum formato 86 × 72 mm"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo abrir la tapa de la Instax Square SQ1 si el contador marca todavía fotos disponibles?",
+      "a": "No. Si el contador marca entre 10 y 1, abrir la compuerta trasera expondrá las hojas restantes a la luz ambiente y las velará por completo. Además, el mecanismo de la puerta reiniciará el dial a «S», perdiendo la referencia real de cuántas fotos quedan. Espera siempre a llegar a «0»."
+    },
+    {
+      "q": "¿Por qué el contador sigue marcando «S» después de cargar el cartucho nuevo?",
+      "a": "Cuando introduces un paquete nuevo, la lámina plástica negra protectora permanece delante de la primera hoja sensible. Al girar el objetivo a ON, esperar a que el LED naranja quede fijo y pulsar el disparador una vez, la cámara expulsa ese protector y el contador avanza de «S» a «10». Si no ocurre, revisa la carga de las dos pilas CR2 de 3 V."
+    },
+    {
+      "q": "¿Qué significa que la luz naranja junto al visor parpadee rápido sin dejar disparar?",
+      "a": "El parpadeo rápido del LED junto al visor indica un error activo, casi siempre provocado por pilas CR2 agotadas o de baja entrega de corriente, aunque también puede deberse a un barrilete mal extendido o un atasco en la ranura. Deja el objetivo en ON, extrae ambas pilas CR2 durante 20 segundos, coloca un par nuevo de 3 V y comprueba si el LED vuelve a quedar fijo."
+    },
+    {
+      "q": "¿Sirven los cartuchos Instax Mini o Instax Wide en la Instax Square SQ1?",
+      "a": "No. La Instax Square SQ1 utiliza película Instax SQUARE de 86 × 72 mm exteriores con área de imagen de 62 × 62 mm. Los cartuchos Instax Mini (86 × 54 mm) e Instax Wide (86 × 108 mm) tienen dimensiones físicas y puntos de arrastre incompatibles con el compartimento de la SQ1."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-anatomia-del-cartucho-instax-square-y-medidas-clave",
+      "text": "1. Anatomía del cartucho Instax SQUARE y medidas clave"
+    },
+    {
+      "id": "2-como-cargar-el-cartucho-en-la-instax-square-sq1-paso-a-paso",
+      "text": "2. Cómo cargar el cartucho en la Instax Square SQ1 paso a paso"
+    },
+    {
+      "id": "3-como-leer-el-contador-mecanico-de-la-instax-square-sq1",
+      "text": "3. Cómo leer el contador mecánico de la Instax Square SQ1"
+    },
+    {
+      "id": "4-codigos-del-led-naranja-revelado-y-rango-termico",
+      "text": "4. Códigos del LED naranja, revelado y rango térmico"
+    },
+    {
+      "id": "5-errores-frecuentes-al-cargar-pelicula-y-como-evitarlos",
+      "text": "5. Errores frecuentes al cargar película y cómo evitarlos"
+    }
+  ],
+  "html": "<p>La <strong>Fujifilm Instax Square SQ1</strong> combina una carga mecánica directa con exposición automática calibrada para película <strong>ISO 800</strong>. Con unas dimensiones de <strong>130,7 × 118,6 × 57,5 mm</strong> y un peso de <strong>390 gramos</strong> en vacío, ofrece un manejo robusto, pero cualquier error al manipular el chasis o interpretar el dial trasero puede velar diez disparos completos. Conocer la secuencia de inserción, el avance del contador y los códigos del LED naranja evita atascos y pérdidas de material.</p> <h2 id=\"1-anatomia-del-cartucho-instax-square-y-medidas-clave\">1. Anatomía del cartucho Instax SQUARE y medidas clave</h2>\n<p>Antes de abrir el envoltorio metalizado, verifica la compatibilidad física del consumible. Cada hoja Instax SQUARE mide <strong>86 × 72 mm</strong> en exterior y ofrece un área útil de imagen de <strong>62 × 62 mm</strong>. Al ser más ancha que la película Mini (86 × 54 mm), no encaja en cámaras compactas Mini ni en híbridas como la <a href=\"/camaras-instax/fujifilm-instax-mini-evo-analisis-y-comparativa/\">Fujifilm Instax Mini Evo a Fondo: Análisis, Lentes, Filtros y Alternativas</a>. Para comprobar diferencias entre formatos, consulta nuestras <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-mini-contact-sheet/\">Medidas Exactas en mm y Cámaras Compatibles con Instax Mini Contact Sheet</a>.</p>\n<p>El cartucho rígido aloja diez hojas bajo una lámina plástica negra protectora (<em>dark slide</em>). En su cara posterior incluye dos ventanillas flexibles cubiertas por una lámina opaca: <strong>nunca presiones esa zona</strong> con los pulgares, ya que las bolsas de reactivo químico en la base de cada foto podrían aplastarse y causar manchas o fallos de arrastre.</p> <h2 id=\"2-como-cargar-el-cartucho-en-la-instax-square-sq1-paso-a-paso\">2. Cómo cargar el cartucho en la Instax Square SQ1 paso a paso</h2>\n<h3>Comprobación eléctrica: pilas CR2 de 3 V frente a pilas AA</h3>\n<p>Antes de cargar película, revisa las baterías en la empuñadura. Mientras cámaras como la Mini 11 —analizada en <a href=\"/camaras-instax/precio-instax-mini-11-vale-la-pena/\">Precios Actualizados: ¿Cuánto Valen las Cámaras Instax Mini 11?</a>— usan pilas <strong>AA alcalinas de 1,5 V</strong> y pierden rendimiento con recargables <strong>NiMH de 1,2 V</strong>, la Instax Square SQ1 emplea <strong>dos pilas de litio CR2 de 3 V</strong> con autonomía para unos <strong>30 cartuchos (300 fotos)</strong>.</p>\n<p>Aunque cambia el formato de pila, la exigencia eléctrica es similar: usar CR2 recargables de menor entrega pico o pilas gastadas impide que el motor expulse la lámina protectora y bloquea el reciclado del flash.</p> <h3>Inserción del cartucho y expulsión del protector negro</h3>\n<ul> <li><strong>Paso 1:</strong> Abre el pestillo lateral de la tapa trasera y comprueba que los rodillos metálicos superiores estén limpios.</li> <li><strong>Paso 2:</strong> Saca el cartucho sujetándolo solo por los bordes laterales rígidos.</li> <li><strong>Paso 3:</strong> Haz coincidir la <strong>línea amarilla</strong> del cartucho con la <strong>pestaña amarilla</strong> de la esquina superior derecha del alojamiento interno.</li> <li><strong>Paso 4:</strong> Cierra la compuerta presionando de forma uniforme hasta oír el clic de bloqueo.</li> <li><strong>Paso 5:</strong> Gira el objetivo (<strong>f = 65,75 mm, 1:12,6</strong>) a <strong>ON</strong> (o <strong>Selfie</strong> para enfocar entre 0,3 y 0,5 m), espera a que el LED naranja quede fijo y pulsa el disparador una vez para expulsar la lámina protectora negra por la ranura superior.</li>\n</ul> <h2 id=\"3-como-leer-el-contador-mecanico-de-la-instax-square-sq1\">3. Cómo leer el contador mecánico de la Instax Square SQ1</h2>\n<p>En la esquina inferior derecha de la puerta trasera se sitúan la mirilla del contador mecánico y una pequeña ventanilla vertical de confirmación. El contador funciona mediante una rueda accionada por el cierre y el arrastre:</p>\n<ul> <li><strong>Letra «S» (Start):</strong> Indica cámara vacía o cartucho nuevo recién cargado con la lámina protectora negra aún dentro.</li> <li><strong>Números del «10» al «1»:</strong> Tras expulsar el protector negro, el dial marca <strong>10</strong> y desciende una posición con cada disparo real para señalar cuántas hojas útiles quedan.</li> <li><strong>Número «0»:</strong> Confirma que se han consumido las diez fotos y el chasis está vacío; solo entonces es seguro abrir la puerta trasera.</li>\n</ul>\n<blockquote><strong>Regla crítica de seguridad:</strong> Si distingues la marca amarilla del chasis en la ventanilla de confirmación y el contador está entre 10 y 1, <strong>no abras la tapa trasera</strong>. La luz velará las hojas restantes (saldrán blancas) y el muelle de la puerta reiniciará el dial a «S», desincronizando la lectura real.</blockquote> <h2 id=\"4-codigos-del-led-naranja-revelado-y-rango-termico\">4. Códigos del LED naranja, revelado y rango térmico</h2>\n<h3>Lectura del testigo luminoso junto al visor</h3>\n<p>Junto al visor galileano (0,4× con punto de encuadre) está el LED naranja de estado del flash y diagnóstico:</p>\n<ul> <li><strong>Apagado:</strong> Cámara desconectada o en reposo por autoapagado tras <strong>5 minutos</strong> de inactividad.</li> <li><strong>Parpadeo lento:</strong> Flash cargando (reciclado máximo de <strong>7,5 segundos</strong> con CR2 nuevas; alcance de <strong>0,3 a 2,2 metros</strong>). El disparador permanece bloqueado hasta completar la carga.</li> <li><strong>Luz fija encendida:</strong> Cámara lista para disparar con exposición automática (<strong>LV 5,0 a 15,5</strong> y obturador de <strong>1/2 a 1/400 s</strong>).</li> <li><strong>Parpadeo rápido continuo:</strong> Código de error por pilas CR2 agotadas, caída de voltaje, barrilete bloqueado o atasco de película en la ranura.</li>\n</ul>\n<p>Si el parpadeo rápido continúa con pilas nuevas, realiza un reinicio seguro: con el objetivo en <strong>ON</strong>, abre la tapa inferior, retira ambas CR2 durante 20 segundos y vuelve a colocarlas respetando la polaridad.</p> <h3>Tiempos de revelado y temperatura de trabajo</h3>\n<p>La emulsión tarda unos <strong>90 segundos</strong> en revelar a temperatura templada (20–25 °C) dentro de un rango operativo de <strong>5 °C a 40 °C</strong>. Por debajo de 5 °C el reactivo espesa, supera los 3 minutos y vira hacia tonos azulados; por encima de 40 °C acelera demasiado y genera dominantes cálidas o magenta.</p> <h2 id=\"5-errores-frecuentes-al-cargar-pelicula-y-como-evitarlos\">5. Errores frecuentes al cargar película y cómo evitarlos</h2>\n<ul> <li><strong>Agitar la copia recién expulsada:</strong> No acelera el revelado químico; puede separar capas internas y dejar manchas blancas en las esquinas.</li> <li><strong>Tirar de una hoja atascada:</strong> Si la película se detiene a medio salir, cambia primero las CR2 con la cámara en ON para que el motor termine el ciclo sin dañar los engranajes.</li> <li><strong>Mezclar pilas CR2 nuevas y usadas:</strong> Provoca caídas de corriente bajo carga del flash y dispara errores de parpadeo rápido a mitad del cartucho.</li> <li><strong>Almacenar cartuchos a temperaturas extremas:</strong> Guarda los paquetes cerrados en un lugar seco por debajo de 25 °C y evita congelarlos para conservar estable la emulsión ISO 800.</li>\n</ul>",
+  "words": 1502,
+  "image": null
+}

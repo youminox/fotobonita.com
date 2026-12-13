@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-instax-square-sq1-y-sq40/",
+  "slug": "contador-marcado-en-s-no-baja-en-instax-square-sq1-y-sq40",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "datePublished": "2027-04-24",
+  "dateModified": "2027-04-24",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Instax Square SQ1 y SQ40: Solución Paso a Paso",
+  "seoTitle": "Contador en S No Baja en Instax SQ1 y SQ40: Solución",
+  "metaDescription": "¿El contador marcado en S no baja en tu Instax Square SQ1 o SQ40? Aprende a reiniciar el microordenador, revisar las pilas CR2 y liberar la lámina.",
+  "primaryKeyword": "contador marcado en s no baja instax square sq1 sq40",
+  "requiresImage": false,
+  "quickAnswer": "Cuando el contador marcado en S no baja a 10 en tu Instax Square SQ1 o SQ40 tras cargar película, el fallo suele deberse a pilas CR2 agotadas bajo carga o a un bloqueo del microordenador. Enciende la cámara, retira ambas pilas CR2 durante 60 segundos, coloca un par nuevo de litio (3,0 V) y dispara para expulsar la lámina.",
+  "keyPoints": [
+    "La letra S (Start) solo cambia a 10 cuando la cámara completa el ciclo de expulsión de la lámina protectora negra del cartucho de 86 × 72 mm.",
+    "Las Instax Square SQ1 y SQ40 requieren dos pilas CR2 de litio de 3,0 V (6,0 V totales); las CR2 antiguas o recargables RCR2 caen bajo carga y bloquean el motor.",
+    "Un reinicio en caliente de 60 segundos con el objetivo extendido en ON vacía los condensadores y desbloquea el microcontrolador.",
+    "El parpadeo rápido del LED naranja advierte fallo de voltaje, barrilete mal encajado o bloqueo térmico por debajo de +5 °C.",
+    "Nunca abras la tapa trasera con película ISO 800 dentro fuera de un cuarto totalmente oscuro ni tires con fuerza de una lámina atascada."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma en cámara o contador",
+      "Comportamiento del LED",
+      "Causa técnica probable",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Contador en S tras cargar cartucho nuevo sin disparar",
+        "Parpadeo lento y luego naranja fijo",
+        "Estado normal (Start): la lámina protectora negra aún está dentro",
+        "Pulsar el disparador una vez para expulsar la cubierta negra y pasar a 10"
+      ],
+      [
+        "Contador en S al disparar sin ruido de motor",
+        "Parpadeo rápido intermitente",
+        "Pilas CR2 (3,0 V) sin potencia bajo carga o barrilete mal encajado",
+        "Girar el objetivo hasta el clic de ON y cambiar por 2 pilas CR2 nuevas de litio"
+      ],
+      [
+        "Contador en S con zumbido de motor pero sin expulsión",
+        "Fijo o parpadeo rápido tras intento",
+        "Cartucho mal alineado o lámina negra trabada en la ranura de 72 mm",
+        "Hacer reset de 60 s con cámara encendida y revisar la marca amarilla a oscuras"
+      ],
+      [
+        "El contador vuelve a S a mitad de un cartucho usado",
+        "Naranja fijo al cerrar la compuerta",
+        "Apertura accidental de la puerta trasera que liberó el resorte del disco",
+        "No volver a abrir la tapa; las fotos superiores pueden velarse y la cuenta queda desfasada"
+      ],
+      [
+        "Disparo bloqueado en ambiente frío (< +5 °C)",
+        "Parpadeo rápido tras varios segundos",
+        "Caída de tensión de las pilas CR2 y aumento de viscosidad en el cartucho",
+        "Templar la cámara y las baterías entre 15 °C y 25 °C antes de pulsar el obturador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq1",
+      "role": "Cámara instantánea cuadrada SQ1"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Cámara instantánea retro SQ40"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Película Instax SQUARE (20 fotos)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es normal que el contador marque S nada más poner un cartucho nuevo?",
+      "a": "Sí. La letra S (Start) aparece siempre cuando la cámara está vacía o justo después de cargar un cartucho nuevo. Solo baja al número 10 tras pulsar el disparador por primera vez para expulsar la lámina protectora de plástico negro."
+    },
+    {
+      "q": "¿Puedo usar pilas AA o baterías CR2 recargables en la Instax Square SQ1 y SQ40?",
+      "a": "No. Ambos modelos utilizan exclusivamente dos pilas de litio CR2 de 3,0 V en serie (6,0 V). Tampoco conviene usar baterías recargables RCR2, ya que sus circuitos de protección y curva de descarga provocan caídas de tensión bajo carga y disparan el parpadeo rápido de error."
+    },
+    {
+      "q": "¿Qué ocurre si abro la tapa trasera por error cuando aún quedan fotos?",
+      "a": "El pasador mecánico de la puerta libera el resorte del contador y lo devuelve automáticamente a S, desincronizando la cuenta real. Además, la luz ambiental velará las hojas superiores del cartucho ISO 800. Mantén la tapa cerrada hasta consumir las 10 exposiciones."
+    },
+    {
+      "q": "¿Por qué parpadea rápido la luz naranja junto al visor y no avanza el contador?",
+      "a": "Indica un error activo que impide el disparo y la expulsión de la lámina. En la SQ1 y SQ40 suele deberse a pilas CR2 con poca carga real, un giro incompleto del anillo del objetivo antes del clic de ON o temperaturas inferiores a +5 °C."
+    }
+  ],
+  "toc": [
+    {
+      "id": "que-significa-la-letra-s-y-como-funciona-el-contador-mecanico",
+      "text": "Qué significa la letra S y cómo funciona el contador mecánico"
+    },
+    {
+      "id": "diagnostico-segun-el-led-naranja-y-el-sonido-del-motor",
+      "text": "Diagnóstico según el LED naranja y el sonido del motor"
+    },
+    {
+      "id": "solucion-paso-a-paso-cuando-el-contador-se-queda-en-s",
+      "text": "Solución paso a paso cuando el contador se queda en S"
+    },
+    {
+      "id": "temperatura-revelado-y-errores-frecuentes-que-debes-evitar",
+      "text": "Temperatura, revelado y errores frecuentes que debes evitar"
+    },
+    {
+      "id": "cuando-acudir-al-servicio-tecnico-de-fujifilm",
+      "text": "Cuándo acudir al servicio técnico de Fujifilm"
+    }
+  ],
+  "html": "<p>Ver la letra <strong>S</strong> fija en la ventanilla trasera tras cargar un cartucho nuevo de película cuadrada frustra cualquier sesión, especialmente cuando pulsas el obturador y nada responde. Si el <strong>contador marcado en S no baja en tu Instax Square SQ1 o SQ40</strong>, tu cámara rara vez tiene una avería grave: casi siempre responde a una caída de tensión en las pilas de litio, un giro incompleto del objetivo o un bloqueo temporal del microcontrolador.</p> <blockquote><p>La letra <strong>S</strong> (Start) indica que el contador mecánico está en posición de inicio, bien porque la cámara está vacía o porque aún no ha expulsado la lámina protectora negra.</p></blockquote> <h2 id=\"que-significa-la-letra-s-y-como-funciona-el-contador-mecanico\">Qué significa la letra S y cómo funciona el contador mecánico</h2>\n<p>Tanto la Fujifilm Instax Square SQ1 (130,7 × 118,6 × 57,5 mm y 390 g) como la SQ40 (134,2 × 120,2 × 60,5 mm y 453 g) comparten el mismo chasis de arrastre. Ambas emplean cartuchos Instax SQUARE de 10 fotos <strong>ISO 800</strong>, con láminas de <strong>86 × 72 mm</strong> e imagen útil de <strong>62 × 62 mm</strong>.</p>\n<p>Al abrir la puerta trasera, un pasador libera el resorte de la rueda numérica y la devuelve a <strong>S</strong>. Tras insertar el paquete nuevo y cerrar la tapa, el indicador permanece en S hasta el primer disparo. Al pulsar el botón, el motor acciona la uña extractora, empuja la cubierta plástica negra entre los rodillos y una leva interna hace bajar el disco de <strong>S</strong> a <strong>10</strong>.</p>\n<p>Conviene distinguir esta retención previa al primer disparo de los fallos de impresión o subexposición sobre papel ya revelado, un escenario distinto al que analizamos en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-kodak-mini-shot-4pass/\">Por Qué las Fotos Salen Completamente Negras en Kodak Mini Shot 4PASS: Solución Paso a Paso</a>.</p> <h2 id=\"diagnostico-segun-el-led-naranja-y-el-sonido-del-motor\">Diagnóstico según el LED naranja y el sonido del motor</h2>\n<p>Antes de manipular el cartucho, observa el LED situado junto al visor. Su patrón luminoso revela con precisión el origen del bloqueo:</p>\n<ul> <li><strong>LED naranja fijo:</strong> condensador cargado (reciclado de 0,2 a 7,5 segundos) y exposímetro automático listo (Lv 5,0 a 15,5).</li> <li><strong>Parpadeo lento (aprox. 1 Hz):</strong> carga normal del flash. Si supera los 10 segundos sin estabilizarse, las pilas están próximas a agotarse.</li> <li><strong>Parpadeo rápido:</strong> error crítico por caída de voltaje al activar el motor, bloqueo del condensador o giro incompleto del barrilete del objetivo.</li> <li><strong>LED apagado con objetivo extendido:</strong> baterías agotadas, polaridad invertida o contactos inferiores sulfatados.</li>\n</ul>\n<p>Un fallo habitual ocurre al girar el anillo frontal sin alcanzar el tope de encendido o detenerlo antes del clic del modo Selfie (enfocado entre 30 y 50 cm con su espejo frontal, cuyo uso detallamos en <a href=\"/guias-y-soluciones/camaras-instantaneas-con-espejo-selfie-real/\">Mejores Cámaras Instantáneas con Espejo Selfie y Corrección de Paralaje</a>). Sin ese clic final, el circuito inhibe el disparo y el contador queda en S.</p> <h2 id=\"solucion-paso-a-paso-cuando-el-contador-se-queda-en-s\">Solución paso a paso cuando el contador se queda en S</h2>\n<p>Ejecuta estos tres pasos en orden para restablecer la cámara sin arriesgar las 10 exposiciones del paquete.</p> <h3>Paso 1: Reinicio eléctrico del microordenador</h3>\n<p>Un golpe leve o una descarga estática puede congelar la placa que gestiona flash y motor. Para vaciar los condensadores:</p>\n<ul> <li>Gira el anillo del objetivo a la posición <strong>ON</strong> hasta extender el barrilete por completo.</li> <li>Con la cámara encendida, abre la tapa inferior de las baterías.</li> <li>Retira ambas pilas y espera <strong>60 segundos</strong> para descargar la electrónica interna.</li> <li>Limpia las pletinas metálicas con un bastoncillo seco si aprecias suciedad o sulfato.</li>\n</ul> <h3>Paso 2: Cambio a pilas CR2 de litio de 3,0 V reales</h3>\n<p>Esta medida soluciona la gran mayoría de bloqueos. Mientras otras cámaras compactas utilizan pilas AA (donde pasar de alcalinas de <strong>1,5 V</strong> a recargables NiMH de <strong>1,2 V</strong> baja la tensión de 3,0 V a 2,4 V y frena el motor), las Instax Square SQ1 y SQ40 requieren exactamente <strong>dos pilas de litio CR2 de 3,0 V</strong> en serie (<strong>6,0 V</strong> totales).</p>\n<p>Las CR2 incluidas de serie o almacenadas mucho tiempo suelen mostrar voltaje suficiente en reposo para encender el LED, pero se desploman bajo el pico de corriente simultáneo del flash y del motor de eyección. Evita también las RCR2 recargables (LiFePO4 de 3,2 V o Li-ion de 3,7 V con limitadores de corriente), ya que disparan el parpadeo rápido de error. Inserta dos CR2 primarias nuevas de marca fiable, cierra la tapa con la cámara encendida y dispara para expulsar la lámina negra.</p> <h3>Paso 3: Revisión del cartucho en oscuridad absoluta</h3>\n<p>Si tras renovar las pilas oyes el zumbido del motor pero la cubierta negra no sale por la ranura de 72 mm, la uña está atascada. No abras la compuerta con luz o velarás la película ISO 800. Entra en un cuarto totalmente oscuro, abre la tapa trasera y verifica al tacto que la pestaña amarilla del cartucho coincida con la marca amarilla del chasis y que la lámina no esté doblada bajo el rodillo superior. Cierra hasta escuchar el clic firme del pestillo.</p> <h2 id=\"temperatura-revelado-y-errores-frecuentes-que-debes-evitar\">Temperatura, revelado y errores frecuentes que debes evitar</h2>\n<p>El rango térmico oficial de las SQ1 y SQ40 abarca de <strong>+5 °C a +40 °C</strong>. Por debajo de 5 °C sube la resistencia interna de las pilas CR2 y se espesa la pasta reveladora del cartucho, frenando los rodillos y extendiendo el revelado muy por encima de los <strong>90 segundos</strong> estándar a 20 °C. En climas fríos, lleva la cámara y un juego extra de pilas en un bolsillo interior templado.</p>\n<p>Evita además estas prácticas que provocan atascos o lecturas erróneas:</p>\n<ul> <li><strong>Tirar de la lámina atascada con fuerza o pinzas:</strong> puedes romper los dientes plásticos del engranaje interno.</li> <li><strong>Presionar el dorso flexible del cartucho:</strong> sujeta siempre el paquete por sus bordes rígidos para no doblar la lámina protectora.</li> <li><strong>Abrir la puerta trasera con fotos pendientes:</strong> el pasador reiniciará el contador a <strong>S</strong>, perderás la cuenta real y velarás las hojas superiores.</li> <li><strong>Ir a celebraciones sin pilas CR2 de repuesto:</strong> contar con baterías selladas y cartuchos protegidos, como explicamos en <a href=\"/trucos/como-tomar-instax-mini-en-bodas/\">Guía Completa: Cómo Tomar Fotos con Instax Mini en Bodas para Capturar Momentos Únicos</a>, evita bloqueos en momentos clave.</li>\n</ul> <h2 id=\"cuando-acudir-al-servicio-tecnico-de-fujifilm\">Cuándo acudir al servicio técnico de Fujifilm</h2>\n<p>Si después de aplicar el reinicio de 60 segundos con dos pilas CR2 nuevas de 3,0 V, verificar el clic de encendido en el barrilete y comprobar la alineación amarilla en oscuridad total, la cámara mantiene el parpadeo rápido o emite un chasquido seco sin mover los rodillos, el fallo es mecánico. En ese caso, el tren de engranajes o la leva del contador probablemente hayan sufrido daños tras un impacto y requieren reparación en el servicio técnico de Fujifilm.</p>",
+  "words": 1595,
+  "image": null
+}

@@ -1,0 +1,118 @@
+{
+  "path": "/camaras-polaroid/limpieza-rodillos-cuidado-polaroid-sx-70/",
+  "slug": "limpieza-rodillos-cuidado-polaroid-sx-70",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "datePublished": "2027-03-26",
+  "dateModified": "2027-03-26",
+  "title": "Cómo Limpiar los Rodillos y Proteger el Objetivo de la Polaroid SX-70",
+  "seoTitle": "Cómo Limpiar Rodillos y Proteger Objetivo Polaroid SX-70",
+  "metaDescription": "Guía técnica para limpiar los rodillos de tu Polaroid SX-70 sin dañar engranajes y proteger su objetivo de 116 mm f/8, con tiempos y temperaturas.",
+  "primaryKeyword": "limpiar rodillos polaroid sx-70",
+  "requiresImage": false,
+  "quickAnswer": "Para limpiar los rodillos de la Polaroid SX-70, agota el cartucho de 8 fotos, abre la puerta frontal y frota ambos cilindros metálicos con un paño sin pelusa humedecido en agua destilada tibia mientras giras el engranaje lateral. Seca por completo antes de recargar. Protege el objetivo de 116 mm f/8 usando pera de aire y microfibra seca.",
+  "keyPoints": [
+    "Limpia los rodillos con agua destilada tibia tras cada cartucho de 8 fotos.",
+    "Una costra de 0,2 mm crea manchas cada 22 a 25 mm en copias de 79 × 79 mm.",
+    "Usa pera de aire y microfibra en el objetivo de 116 mm f/8 sin líquido directo.",
+    "Revela entre 13 °C y 28 °C durante 10 a 15 minutos y verifica los 6 V del cartucho."
+  ],
+  "comparison": {
+    "columns": [
+      "Componente o Parámetro",
+      "Especificación Técnica SX-70",
+      "Síntoma de Fallo o Suciedad",
+      "Acción Correctiva Segura"
+    ],
+    "rows": [
+      [
+        "Rodillos de revelado",
+        "Acero inoxidable (~7,5 mm Ø, luz ~0,15 mm)",
+        "Bandas o puntos cada 22–25 mm en copia de 79 × 79 mm",
+        "Paño sin pelusa con agua destilada tibia girando engranaje lateral"
+      ],
+      [
+        "Objetivo de toma",
+        "Vidrio 116 mm f/8 (4 elementos, enfoque 26 cm–∞)",
+        "Halo difuso, pérdida de contraste o reflejos parásitos",
+        "Pera de aire manual + 1 gota de líquido óptico en microfibra"
+      ],
+      [
+        "Fotodiodo CdS (exposímetro)",
+        "Ventana frontal junto al objetivo (ISO 160 nativo)",
+        "Fotos sistemáticamente subexpuestas o sobreexpuestas",
+        "Limpiar ventana con bastoncillo seco; usar filtro ND 0.6 con ISO 640"
+      ],
+      [
+        "Alimentación y voltaje",
+        "Batería de 6 V en cartucho (vs AA 1,5 V / NiMH 1,2 V en flashes)",
+        "Motor detenido (<5,4 V) o recarga lenta y alerta LED en flash externo",
+        "Confirmar ≥5,6 V en cartucho; usar AA alcalinas 1,5 V en barras externas"
+      ],
+      [
+        "Revelado y temperatura",
+        "10–15 min (Color) / 5–10 min (B&N) entre 13 °C y 28 °C",
+        "Dominante cian en frío o magenta y fugas alcalinas en calor",
+        "Proteger con lengüeta negra 60–90 s y estabilizar a 18–22 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película compatible usando filtro ND 0.6"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Alternativa moderna con óptica avanzada"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Polaroid moderna con kit de filtros"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cada cuánto limpiar los rodillos de la Polaroid SX-70?",
+      "a": "Pasa un paño seco tras cada cartucho de 8 fotos y limpia con agua destilada tibia en cuanto veas restos blancos o marcas cada 22 a 25 mm."
+    },
+    {
+      "q": "¿Sirve el alcohol isopropílico para los rodillos?",
+      "a": "Solo de forma puntual y mínima sobre el acero ante costras rebeldes; el agua destilada tibia es más segura y no reseca engranajes plásticos ni piel."
+    },
+    {
+      "q": "¿Por qué falla el revelado si los rodillos están limpios?",
+      "a": "Suele deberse a temperaturas bajo 13 °C, película caducada o una batería de cartucho por debajo de 5,4 V que frena el arrastre."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-los-rodillos-de-la-polaroid-sx-70-arruinan-tus-fotos",
+      "text": "Por qué los rodillos de la Polaroid SX-70 arruinan tus fotos"
+    },
+    {
+      "id": "como-limpiar-los-rodillos-de-la-polaroid-sx-70-paso-a-paso",
+      "text": "Cómo limpiar los rodillos de la Polaroid SX-70 paso a paso"
+    },
+    {
+      "id": "cuidado-y-proteccion-del-objetivo-de-116-mm-f-8",
+      "text": "Cuidado y protección del objetivo de 116 mm f/8"
+    },
+    {
+      "id": "voltajes-6-v-frente-a-aa-1-5-v-nimh-1-2-v-y-codigos-led",
+      "text": "Voltajes (6 V frente a AA 1,5 V / NiMH 1,2 V) y códigos LED"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-y-humedad",
+      "text": "Tiempos de revelado, temperatura y humedad"
+    }
+  ],
+  "html": "<h2 id=\"por-que-los-rodillos-de-la-polaroid-sx-70-arruinan-tus-fotos\">Por qué los rodillos de la Polaroid SX-70 arruinan tus fotos</h2>\n<p>En la Polaroid SX-70, el revelado empieza al expulsar la hoja de <strong>88 × 107 mm</strong> entre dos rodillos de acero inoxidable calibrados con una luz de apenas <strong>0,15 mm</strong> bajo tensión de resorte. Esa compresión rompe la cápsula inferior del marco y extiende la pasta alcalina de hidróxido potásico de manera homogénea sobre el área de imagen de <strong>79 × 79 mm</strong>.</p>\n<p>Cuando una cápsula vieja o sobrecalentada revienta antes de tiempo, el reactivo cristaliza sobre el acero pulido formando un relieve de <strong>0,2 mm</strong>. El defecto visual resulta inconfundible: manchas repetitivas o líneas de puntos separadas entre <strong>22 y 25 mm</strong> de arriba abajo, exactamente el perímetro de una vuelta completa del rodillo.</p>\n<blockquote>Tres marcas idénticas alineadas cada 22 a 25 mm en tu copia casi siempre delatan suciedad endurecida en los rodillos, no un defecto de fábrica del cartucho nuevo.</blockquote>\n<p>La ventaja del chasis clásico es el acceso directo mediante su puerta abatible frontal, mucho más práctico que en cámaras selladas, como explicamos en <a href=\"/camaras-polaroid/polaroid-i-2-vs-polaroid-600-vintage/\">Polaroid I-2 vs Polaroid 600 Vintage: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"como-limpiar-los-rodillos-de-la-polaroid-sx-70-paso-a-paso\">Cómo limpiar los rodillos de la Polaroid SX-70 paso a paso</h2>\n<p>Nunca abras la puerta frontal mientras queden fotos sin disparar en el cartucho, ya que la luz ambiental velaría la película restante. Agota las 8 exposiciones y sigue esta secuencia:</p>\n<ul>\n<li><strong>Retira el cartucho vacío:</strong> extrae la carcasa plástica tirando con suavidad de su pestaña frontal.</li>\n<li><strong>Despliega la puerta de acceso:</strong> presiona el pestillo lateral derecho para bajar el conjunto metálico que sostiene ambos rodillos.</li>\n<li><strong>Humedece sin empapar:</strong> utiliza un paño de microfibra o bastoncillo sin pelusa con <strong>agua destilada tibia (30–35 °C)</strong>; al ser alcalina, la pasta seca se disuelve sin recurrir a disolventes agresivos.</li>\n<li><strong>Gira el engranaje lateral:</strong> rota poco a poco la rueda dentada con la yema del dedo para limpiar los <strong>360 grados</strong> de los dos cilindros, revisando también las esquinas y las finas láminas limpiadoras laterales.</li>\n<li><strong>Seca y comprueba la tensión:</strong> pasa una tela limpia y seca, verifica que ambos rodillos giren sin holguras y espera <strong>5 minutos</strong> antes de recargar película nueva.</li>\n</ul> <h3>Errores comunes en la limpieza del arrastre</h3>\n<p>Si una costra resiste la primera pasada, ablanda durante 30 segundos con un segundo paño húmedo en agua destilada tibia. Evita tres errores habituales:</p>\n<ul>\n<li><strong>Raspar con cuchillas o estropajos abrasivos:</strong> rayan el cromado del acero y provocan que el reactivo futuro se adhiera con mayor rapidez.</li>\n<li><strong>Aplicar alcohol isopropílico sobre plásticos o piel:</strong> reserva una gota al 70 % solo para metal muy incrustado, manteniéndola lejos de los engranajes plásticos y del revestimiento exterior.</li>\n<li><strong>Usar agua del grifo:</strong> las sales minerales dejan cercos secos sobre los cilindros y aceleran la oxidación en los muelles internos.</li>\n</ul> <h2 id=\"cuidado-y-proteccion-del-objetivo-de-116-mm-f-8\">Cuidado y protección del objetivo de 116 mm f/8</h2>\n<p>A diferencia de modelos económicos con lentes plásticas sencillas, la SX-70 incorpora un objetivo réflex de vidrio de <strong>4 elementos, 116 mm f/8</strong> y distancia mínima de enfoque de <strong>26 cm</strong>. Plegar la cámara resguarda la óptica durante el transporte, pero abierta queda expuesta a polvo, grasa y humedad ambiental.</p>\n<ul>\n<li><strong>Sopla primero con pera de aire:</strong> retira partículas minerales antes de tocar el cristal. Descarta botes de aire comprimido porque pueden proyectar propelente líquido helado sobre el recubrimiento antirreflejos.</li>\n<li><strong>Aplica líquido al paño, nunca al cristal:</strong> pon una o dos gotas de limpiador óptico en microfibra limpia para impedir filtraciones hacia las láminas del obturador o la ventana del <strong>fotodiodo CdS</strong> del exposímetro.</li>\n<li><strong>Protege el fuelle y el espejo réflex:</strong> al cerrar la cámara, nunca fuerces los brazos laterales si no ceden con suavidad, y jamás toques el espejo de Fresnel interior, pues cualquier roce deja marcas permanentes.</li>\n</ul> <h3>Filtros protectores e ISO 160 frente a ISO 640</h3>\n<p>Para blindar la lente frontal en exteriores, acopla un adaptador a presión de <strong>rosca de 37 mm</strong> con filtro UV transparente frente a polvo o salpicaduras, o monta un <strong>filtro ND 0.6 (2 pasos)</strong> si disparas película Polaroid 600 de <strong>ISO 640</strong> en una SX-70 calibrada para <strong>ISO 160</strong>. Consulta qué formato acepta cada modelo en <a href=\"/camaras-polaroid/compatibilidad-pelicula-polaroid-onestep-plus/\">Qué Película Exacta Funciona en la Polaroid OneStep+ y Cuál Evitar</a>.</p> <h2 id=\"voltajes-6-v-frente-a-aa-1-5-v-nimh-1-2-v-y-codigos-led\">Voltajes (6 V frente a AA 1,5 V / NiMH 1,2 V) y códigos LED</h2>\n<p>Conviene no confundir un fallo eléctrico con rodillos sucios. La SX-70 clásica carece de pilas internas y de códigos <strong>LED</strong> de diagnóstico en el chasis: motor, obturador y solenoide funcionan gracias a la batería plana de <strong>6 V</strong> integrada en cada cartucho SX-70 o 600. Si su voltaje cae por debajo de <strong>5,4 V</strong> (frente a ≥ 5,6 V en buen estado), la expulsión pierde fuerza, la pasta se reparte de forma irregular y el espejo puede quedar bloqueado.</p>\n<p>En cambio, si usas barras de flash electrónicas o alternas la SX-70 con cámaras modernas que muestran avisos <strong>LED</strong> (parpadeo rojo o ámbar en el contador), recuerda la diferencia entre pilas <strong>AA alcalinas de 1,5 V</strong> y recargables <strong>NiMH de 1,2 V</strong>: cuatro alcalinas entregan <strong>6,0 V</strong> frente a los <strong>4,8 V</strong> de cuatro NiMH, una caída que ralentiza el condensador del flash y activa alertas tempranas de batería baja.</p> <h2 id=\"tiempos-de-revelado-temperatura-y-humedad\">Tiempos de revelado, temperatura y humedad</h2>\n<p>La película SX-70 actual necesita <strong>10 a 15 minutos</strong> de revelado en color (y <strong>5 a 10 minutos</strong> en blanco y negro) entre <strong>13 °C y 28 °C</strong>, con rendimiento óptimo entre 18 °C y 22 °C. Protege cada copia los primeros <strong>60 a 90 segundos</strong> bajo la lengüeta negra para evitar velos azulados. Por debajo de 13 °C la pasta se espesa y vira al cian; por encima de 28 °C vira al magenta y puede fugar sobre los rodillos. Amplía estos efectos térmicos en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-clasica/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Clásica</a>.</p>\n<p>Al terminar la sesión, guarda la SX-70 plegada en una funda semirrígida con gel de sílice en zonas húmedas; la condensación perjudica tanto al metal como a la emulsión, como detallamos en <a href=\"/curiosidades/que-pasa-si-se-moja-un-rollo-fotografico/\">Consecuencias de Mojar un Rollo Fotográfico: Todo lo Que Necesitas Saber</a>.</p>",
+  "words": 1355,
+  "image": null
+}

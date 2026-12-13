@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-polaroid/doble-exposicion-y-temporizador-polaroid-flip/",
+  "slug": "doble-exposicion-y-temporizador-polaroid-flip",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "datePublished": "2027-03-31",
+  "dateModified": "2027-03-31",
+  "title": "Cómo Hacer Doble Exposición y Usar el Temporizador en la Polaroid Flip",
+  "seoTitle": "Doble Exposición y Temporizador en Polaroid Flip: Guía",
+  "metaDescription": "Aprende cómo hacer doble exposición y usar el temporizador en la Polaroid Flip: pasos, códigos LED, ajuste EV, película ISO 640 y errores clave.",
+  "primaryKeyword": "doble exposicion polaroid flip",
+  "requiresImage": false,
+  "quickAnswer": "Para hacer doble exposición en la Polaroid Flip, abre la tapa protectora y pulsa dos veces seguidas el botón MODE hasta que la pantalla LED parpadee con el número 1; dispara la primera toma, espera al número 2 y dispara la segunda. Para el temporizador, pulsa MODE una sola vez, encuadra en trípode y espera la cuenta atrás antes del disparo.",
+  "keyPoints": [
+    "Doble pulsación en el botón MODE activa la doble exposición (dígitos parpadeantes 1 y 2 en la pantalla LED) sobre película ISO 640 de 79 × 79 mm.",
+    "Una pulsación corta en MODE habilita el temporizador de 9 a 10 segundos, combinable con trípode 1/4\"-20, flash de 4,5 m y app Bluetooth.",
+    "El sistema sonar (0,4–4 m) alterna entre cuatro lentes PMMA (94,17 mm, 97,75 mm, 101,4 mm y 106,99 mm) y aberturas de f/8,5 a f/66,6.",
+    "La pulsación larga en MODE ajusta la compensación (+0,5 EV, 0 EV y -0,5 EV), clave para evitar altas luces quemadas en superposiciones.",
+    "La batería interna Li-Ion por USB-C evita las caídas de tensión típicas de pilas AA NiMH de 1,2 V y permite usar cartuchos i-Type o 600."
+  ],
+  "comparison": {
+    "columns": [
+      "Función / Parámetro",
+      "Activación en cámara",
+      "Indicador LED / Pantalla",
+      "Especificación técnica"
+    ],
+    "rows": [
+      [
+        "Doble exposición",
+        "2 pulsaciones rápidas en MODE",
+        "Icono superpuesto + parpadeo 1 / 2",
+        "2 disparos en 1 hoja ISO 640 (79 × 79 mm)"
+      ],
+      [
+        "Temporizador",
+        "1 pulsación corta en MODE",
+        "Icono de reloj + LED frontal intermitente",
+        "Cuenta atrás de 9 a 10 s; rosca 1/4\"-20"
+      ],
+      [
+        "Compensación EV",
+        "Pulsación larga en MODE",
+        "Barra de nivel + / 0 / - en display",
+        "Ajuste entre +0,5 EV, 0 EV y -0,5 EV"
+      ],
+      [
+        "Torreta hiperfocal",
+        "Automática por sonar (0,4–4 m)",
+        "Aviso rojo en visor si falta o sobra luz",
+        "4 lentes PMMA: 94,17 / 97,75 / 101,4 / 106,99 mm"
+      ],
+      [
+        "Alimentación y película",
+        "Carga USB-C / cartucho frontal",
+        "Icono de batería y contador 8 a 0",
+        "Li-Ion interna; compatible i-Type y 600 (6 V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película principal sin batería (16 fotos)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película compatible con pila 6V"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Alternativa Polaroid con control manual"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede combinar el temporizador con la doble exposición en la Polaroid Flip?",
+      "a": "Sí. Primero pulsa dos veces MODE para activar la doble exposición (el contador parpadeará con el 1) y después pulsa MODE una sola vez para añadir la cuenta atrás del temporizador en esa primera toma. Tras disparar y ver el 2 parpadeante, puedes volver a pulsar MODE una vez para temporizar también la segunda capa o usar la app por Bluetooth."
+    },
+    {
+      "q": "¿Cómo se cancela una doble exposición si solo he disparado la primera toma?",
+      "a": "Pulsa dos veces seguidas el botón MODE mientras parpadea el número 2 en la pantalla LED, o cierra directamente la tapa abatible. La cámara saldrá del modo creativo sin expulsar la fotografía ni desperdiciar la hoja actual."
+    },
+    {
+      "q": "¿Es mejor usar película i-Type o 600 para hacer dobles exposiciones en la Polaroid Flip?",
+      "a": "Para la Polaroid Flip conviene comprar película i-Type, ya que es más económica y la cámara alimenta su motor y flash de 4,5 m mediante su batería interna recargable por USB-C. No obstante, también acepta cartuchos Polaroid 600 (ambas películas comparten formato 107 × 88 mm e ISO 640)."
+    },
+    {
+      "q": "¿Por qué a veces sale desenfocado el autorretrato con el temporizador de la Polaroid Flip?",
+      "a": "Al disparar sin tocar la cámara mediante el temporizador en interiores, asegúrate de que el sujeto permanezca dentro del rango útil del sonar y del flash (0,65 a 4,5 m) y sin obstáculos frente al sensor ultrasónico. Si el centro del encuadre queda vacío al terminar la cuenta atrás, la torreta fijará la lente de fondo (106,99 mm) en lugar de la focal de retrato."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-de-la-polaroid-flip-optica-hiperfocal-sonar-y-panta",
+      "text": "Arquitectura de la Polaroid Flip: óptica hiperfocal, sonar y pantalla LED"
+    },
+    {
+      "id": "como-hacer-doble-exposicion-en-la-polaroid-flip-paso-a-paso",
+      "text": "Cómo hacer doble exposición en la Polaroid Flip paso a paso"
+    },
+    {
+      "id": "uso-del-temporizador-y-disparo-remoto-por-bluetooth",
+      "text": "Uso del temporizador y disparo remoto por Bluetooth"
+    },
+    {
+      "id": "gestion-energetica-pelicula-iso-640-y-revelado-termico",
+      "text": "Gestión energética, película ISO 640 y revelado térmico"
+    },
+    {
+      "id": "errores-frecuentes-codigos-led-y-solucion-de-problemas",
+      "text": "Errores frecuentes, códigos LED y solución de problemas"
+    }
+  ],
+  "html": "<h2 id=\"arquitectura-de-la-polaroid-flip-optica-hiperfocal-sonar-y-panta\">Arquitectura de la Polaroid Flip: óptica hiperfocal, sonar y pantalla LED</h2>\n<p>La Polaroid Flip recupera el cuerpo abatible clásico con 648 g de peso y medidas de 163,5 × 117,2 × 89,7 mm cerrada (121,6 mm de fondo al abrir la tapa). Al desplegarla se activa el sistema óptico hiperfocal automático de cuatro lentes PMMA guiado por telémetro sonar (0,4 a 4 m de alcance).</p>\n<p>Según la lectura ultrasónica, la torreta conmuta automáticamente entre cuatro focales: 94,17 mm para primeros planos (0,40–0,77 m; óptimo 0,65 m), 97,75 mm en campo cercano (0,77–1,03 m; óptimo 0,85 m), 101,4 mm en plano medio (1,03–1,68 m; óptimo 1,20 m) y 106,99 mm desde 1,68 m hasta infinito (óptimo 2,50 m). Su abertura abarca de f/8,5 a f/66,6 y el obturador opera entre 1/200 s y 30 segundos, ampliables a modo Bulb de hasta 99 horas desde la app Bluetooth.</p>\n<p>El manejo directo recae en el botón <strong>MODE</strong>, el disparador, el interruptor del flash de descarga al vacío (4,5 m de alcance) y la pantalla LED. Allí aparecen las fotos restantes (8 a 0), la carga de batería, el ajuste EV y los iconos de modo, junto a un LED rojo en el visor que avisa si la luz excede los límites seguros. Para contrastar esta automatización con cámaras de control manual, consulta <a href=\"/camaras-polaroid/polaroid-i-2-vs-lomo-instant-automat/\">Polaroid I-2 vs Lomo'Instant Automat: Comparativa de Óptica, Película y Costo por Foto</a>.</p>\n<h2 id=\"como-hacer-doble-exposicion-en-la-polaroid-flip-paso-a-paso\">Cómo hacer doble exposición en la Polaroid Flip paso a paso</h2>\n<p>La doble exposición en la Polaroid Flip superpone dos tomas consecutivas sobre un mismo fotograma integral ISO 640 (107 × 88 mm totales; área útil de 79 × 79 mm) antes de activar los rodillos. Como la emulsión suma la luz de ambos disparos, el orden de captura y el contraste deciden el equilibrio final.</p>\n<h3>Secuencia de disparo en cámara</h3>\n<ul>\n<li><strong>Verifica carga y película:</strong> abre la tapa y confirma en el LED que queda al menos un cartucho disponible y batería suficiente para completar el arrastre tras la segunda foto.</li>\n<li><strong>Activa la doble exposición:</strong> pulsa dos veces seguidas el botón <strong>MODE</strong>. El icono de dos marcos se iluminará y el contador parpadeará con el número <strong>1</strong>.</li>\n<li><strong>Ajusta la compensación EV:</strong> mantén pulsado <strong>MODE</strong> para alternar entre +0,5 EV, 0 EV y -0,5 EV. Bajo sol intenso conviene fijar -0,5 EV para evitar altas luces quemadas.</li>\n<li><strong>Primera toma (silueta o base oscura):</strong> encuadra un sujeto a contraluz o sobre fondo en sombra y dispara. El obturador actuará sin expulsar la hoja y el display pasará a parpadear en <strong>2</strong>.</li>\n<li><strong>Segunda toma (textura o luces):</strong> apunta hacia follaje, cielo o arquitectura luminosa. El sonar seleccionará la lente idónea entre 94,17 mm y 106,99 mm antes de expulsar la copia definitiva.</li>\n</ul>\n<p>Para cancelar antes del segundo disparo, pulsa dos veces seguidas <strong>MODE</strong> o cierra la tapa protectora.</p>\n<blockquote>Regla de exposición acumulada: la segunda imagen solo destaca sobre las áreas oscuras de la primera captura. Si disparas primero contra un cielo brillante, la emulsión quedará saturada y la segunda capa apenas se percibirá.</blockquote>\n<h2 id=\"uso-del-temporizador-y-disparo-remoto-por-bluetooth\">Uso del temporizador y disparo remoto por Bluetooth</h2>\n<p>El temporizador integrado facilita autorretratos, retratos grupales y tomas nocturnas sin trepidación. Fija la cámara sobre un trípode estándar de 1/4\"-20, teniendo en cuenta que sus 648 g y 121,6 mm de profundidad abierta desplazan el centro de gravedad hacia delante.</p>\n<h3>Activación directa y disparo desde el móvil</h3>\n<ul>\n<li><strong>Pulsa MODE una vez:</strong> un toque corto activa el icono del reloj en la pantalla LED.</li>\n<li><strong>Inicia la cuenta atrás:</strong> al pulsar el disparador rojo comienza una espera de entre 9 y 10 segundos con parpadeo del LED frontal, que acelera justo antes de abrir el obturador.</li>\n<li><strong>Controla el rango del sonar y flash:</strong> sitúa a los sujetos entre 0,65 y 4,5 m si usas flash y evita obstáculos frente al emisor ultrasónico al concluir el conteo.</li>\n</ul>\n<p>Si prefieres modificar retardos o disparar sin tocar el cuerpo, vincula la Polaroid Flip por Bluetooth con la app oficial, donde también dispones de modo Bulb remoto. Para resolver encuadres rápidos en escenas dinámicas familiares, revisa <a href=\"/trucos/como-tomar-instax-mini-con-ninos/\">10 Consejos Infalibles sobre Cómo Tomar Instax Mini con Niños para Capturar Momentos Mágicos</a>.</p>\n<h2 id=\"gestion-energetica-pelicula-iso-640-y-revelado-termico\">Gestión energética, película ISO 640 y revelado térmico</h2>\n<p>Frente a cámaras instantáneas alimentadas con pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V —donde la menor tensión nominal de las NiMH de 1,2 V ralentiza el reciclado del condensador del flash o provoca cortes bajo carga—, la Polaroid Flip incorpora una batería Li-Ion interna recargable por USB-C. Al aceptar película <strong>i-Type</strong> (sin pila integrada) y <strong>600</strong> (con batería interna de 6 V), mantiene ciclos constantes entre disparos consecutivos.</p>\n<p>Tras expulsar la copia bajo la lengüeta negra, la química ISO 640 requiere de 10 a 15 minutos en color y de 5 a 10 minutos en blanco y negro, siempre boca abajo y lejos de la luz solar. Su rango térmico óptimo va de 13 °C a 28 °C: por debajo de 13 °C la pasta revela lento con dominantes verdosas o cian, y sobre 28 °C vira hacia tonos magentas y menor contraste. Puedes comparar el coste de esta emulsión integral frente a sistemas híbridos en <a href=\"/camaras-polaroid/polaroid-i-2-vs-kodak-mini-shot-2-retro/\">Polaroid I-2 vs Kodak Mini Shot 2 Retro: Comparativa de Óptica, Película y Costo por Foto</a>.</p>\n<h2 id=\"errores-frecuentes-codigos-led-y-solucion-de-problemas\">Errores frecuentes, códigos LED y solución de problemas</h2>\n<p>Interpretar las señales de la Polaroid Flip evita desperdiciar fotogramas costosos durante sesiones creativas:</p>\n<ul>\n<li><strong>LED rojo en el visor:</strong> indica exceso o falta de luz. Activa el flash en interiores o selecciona -0,5 EV bajo sol directo.</li>\n<li><strong>Doble exposición quemada:</strong> sucede al usar el flash de 4,5 m en dos capas a menos de 0,77 m o sin compensar. Apaga el flash en la segunda toma o aplica -0,5 EV.</li>\n<li><strong>Enfoque erróneo con temporizador:</strong> si el centro del encuadre está vacío al terminar la cuenta atrás, el sonar fijará la lente de fondo (106,99 mm) en vez de la de retrato cercano (97,75 mm o 101,4 mm). Usa una referencia visual o disparo Bluetooth.</li>\n<li><strong>Fotos movidas sin flash:</strong> en interiores oscuros el obturador puede alargarse hasta 30 s; utiliza trípode obligatorio.</li>\n<li><strong>Bloqueo por batería baja:</strong> recarga vía USB-C si el icono parpadea para evitar cortes entre la toma 1 y la toma 2.</li>\n</ul>",
+  "words": 1490,
+  "image": null
+}

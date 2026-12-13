@@ -1,0 +1,128 @@
+{
+  "path": "/albumes-y-accesorios/como-configurar-app-marco-aura-mason/",
+  "slug": "como-configurar-app-marco-aura-mason",
+  "category": "albumes-y-accesorios",
+  "cluster": "albumes-y-accesorios",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "datePublished": "2027-03-30",
+  "dateModified": "2027-03-30",
+  "title": "Cómo Configurar y Enviar Fotos desde el Móvil al Marco Aura Mason",
+  "seoTitle": "Cómo Configurar Marco Digital Aura Mason Paso a Paso",
+  "metaDescription": "Aprende a configurar tu marco digital Aura Mason por Wi-Fi 2,4 GHz y Bluetooth, enviar fotos y vídeos desde el móvil y evitar fallos de conexión.",
+  "primaryKeyword": "configurar marco digital aura mason",
+  "requiresImage": false,
+  "quickAnswer": "Para configurar el marco digital Aura Mason, enchúfalo con su adaptador de 5 V y 3 A, instala la app Aura Frames en iOS o Android y activa el Bluetooth. La aplicación leerá el código de 4 dígitos mostrado en pantalla para enlazarlo con tu red Wi-Fi de 2,4 GHz. Desde ese momento enviarás fotos y vídeos de hasta 30 segundos.",
+  "keyPoints": [
+    "Pantalla IPS de 9 pulgadas (228,6 mm) con resolución 1600 x 1200 píxeles (224 PPP) en formato 4:3 y orientación dual automática.",
+    "Requiere adaptador de 5 V CC / 3 A (15 W), red Wi-Fi exclusiva de 2,4 GHz y Bluetooth Low Energy solo durante el emparejamiento inicial.",
+    "Almacenamiento ilimitado en la nube sin cuotas para fotos JPEG/HEIC/PNG, Live Photos y vídeos recortados a un máximo de 30 segundos.",
+    "Incluye configuración previa mediante código QR de regalo en la caja para precargar dedicatorias y álbumes antes de entregarlo."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Especificación Aura Mason",
+      "Impacto en uso real",
+      "Recomendación de ajuste"
+    ],
+    "rows": [
+      [
+        "Pantalla y resolución",
+        "9 pulgadas (228,6 mm), 1600 x 1200 px, 224 PPP",
+        "Panel IPS mate con relación nativa 4:3 sin bordes en fotos estándar",
+        "Sube originales en 4:3 y reencuadra tomas 16:9 desde la app"
+      ],
+      [
+        "Dimensiones y peso",
+        "246 x 193 x 48 mm / ~1 kg",
+        "Chasis autoportante con acelerómetro de giro automático",
+        "Coloca sobre base firme en orientación horizontal o vertical"
+      ],
+      [
+        "Alimentación eléctrica",
+        "100–240 V CA a 5 V CC / 3 A (15 W)",
+        "Estabilidad térmica y potencia para altavoz y brillo máximo",
+        "Usa solo el adaptador original sin alargadores USB de terceros"
+      ],
+      [
+        "Conectividad inalámbrica",
+        "Wi-Fi 2,4 GHz (802.11b/g/n) + BLE inicial",
+        "Rechaza redes de 5 GHz puras y portales cautivos web",
+        "Usa SSID exclusivo en 2,4 GHz o desactiva Band Steering al enlazar"
+      ],
+      [
+        "Formatos y vídeo",
+        "JPEG, HEIC, PNG, Live Photos; MP4/MOV",
+        "Clips de vídeo limitados a 30 s con reproducción sin audio por defecto",
+        "Elige el tramo de 30 s en la app y toca la barra para activar sonido"
+      ],
+      [
+        "Control y sensores",
+        "Barra táctil capacitiva y sensor de luz ambiental",
+        "Atenuación progresiva y apagado completo en habitación oscura",
+        "Deja activo el sensor nocturno o fija un horario en Ajustes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "marco-digital-wifi-frameo",
+      "role": "Alternativa Wi-Fi"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Impresora de sobremesa"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida instantánea"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El marco digital Aura Mason funciona sin conexión Wi-Fi?",
+      "a": "No de forma habitual. Aunque guarda temporalmente en caché las últimas fotos mostradas para seguir rotándolas ante un corte breve de red, necesita una conexión Wi-Fi de 2,4 GHz activa para sincronizar nuevos envíos, reproducir vídeos en la nube y descargar cambios de la app."
+    },
+    {
+      "q": "¿Cuántas personas pueden enviar fotos al mismo marco Aura Mason?",
+      "a": "No existe un límite práctico estricto para invitados familiares: desde la aplicación Aura Frames puedes invitar por correo electrónico a tantos colaboradores como quieras, y cada uno subirá fotos y vídeos de hasta 30 segundos sin tener que acceder a tu cuenta principal."
+    },
+    {
+      "q": "¿Se pueden pasar fotos al Aura Mason por cable USB o tarjeta SD?",
+      "a": "No. El Aura Mason prescinde por completo de ranuras SD y puertos USB de transferencia de datos. Todas las imágenes y clips deben cargarse a través de la app móvil en iOS o Android o mediante la función web asociada a tu cuenta de Aura."
+    },
+    {
+      "q": "¿Cómo cambio la red Wi-Fi de un Aura Mason si me mudo de casa?",
+      "a": "Abre la app Aura Frames en tu móvil estando cerca del marco encendido, entra en los ajustes del dispositivo correspondiente, selecciona la opción de red Wi-Fi y sigue el asistente Bluetooth para introducir la nueva contraseña de la red de 2,4 GHz."
+    }
+  ],
+  "toc": [
+    {
+      "id": "requisitos-tecnicos-y-preparacion-antes-de-configurar-el-aura-ma",
+      "text": "Requisitos técnicos y preparación antes de configurar el Aura Mason"
+    },
+    {
+      "id": "como-configurar-el-marco-digital-aura-mason-paso-a-paso",
+      "text": "Cómo configurar el marco digital Aura Mason paso a paso"
+    },
+    {
+      "id": "enviar-fotos-y-videos-desde-el-movil-y-cuidar-la-proporcion-4-3",
+      "text": "Enviar fotos y vídeos desde el móvil y cuidar la proporción 4:3"
+    },
+    {
+      "id": "control-tactil-sensor-ambiental-e-invitacion-a-familiares",
+      "text": "Control táctil, sensor ambiental e invitación a familiares"
+    },
+    {
+      "id": "errores-comunes-al-configurar-el-aura-mason-y-como-solucionarlos",
+      "text": "Errores comunes al configurar el Aura Mason y cómo solucionarlos"
+    }
+  ],
+  "html": "<p>Aprender a <strong>configurar el marco digital Aura Mason</strong> correctamente marca la diferencia entre una pantalla sincronizada en cinco minutos y una tarde entera peleando con redes Wi-Fi incompatibles. Este modelo de 9 pulgadas apuesta por un funcionamiento cien por cien en la nube sin ranuras SD ni memoria interna accesible por cable, de modo que toda la gestión recae en su aplicación móvil, el enlace Bluetooth inicial y una conexión estable en 2,4 GHz.</p> <h2 id=\"requisitos-tecnicos-y-preparacion-antes-de-configurar-el-aura-ma\">Requisitos técnicos y preparación antes de configurar el Aura Mason</h2>\n<p>Antes de sacar el marco de la caja conviene revisar sus especificaciones eléctricas y de red para evitar reinicios inesperados o bloqueos durante el alta. El Aura Mason mide <strong>246 x 193 x 48 mm</strong>, pesa cerca de <strong>1 kg</strong> y emplea un chasis macizo autoportante que prescinde de patillas traseras. Su panel IPS antirreflejos de 228,6 mm en diagonal ofrece <strong>1600 x 1200 píxeles</strong> (224 PPP) en formato nativo 4:3.</p>\n<ul>\n<li><strong>Alimentación regulada:</strong> incluye un transformador de 100–240 V CA (50/60 Hz) con salida de <strong>5 V CC a 3 A (15 W)</strong>. Nunca utilices cargadores de móvil antiguos de 5 V y 1 A; al encender el altavoz o subir el brillo el consumo aumenta y la placa puede reiniciarse.</li>\n<li><strong>Red Wi-Fi exclusiva en 2,4 GHz:</strong> el módulo inalámbrico no admite redes de 5 GHz ni portales cautivos que exijan validación en navegador.</li>\n<li><strong>Teléfono compatible:</strong> necesitas la app gratuita Aura Frames en iOS 13 o posterior, o bien Android 5.0 o superior, con Bluetooth activado.</li>\n<li><strong>Ubicación y temperatura:</strong> colócalo entre 10 °C y 35 °C, lejos de radiadores o luz solar directa que falseen la lectura del sensor ambiental.</li>\n</ul> <h2 id=\"como-configurar-el-marco-digital-aura-mason-paso-a-paso\">Cómo configurar el marco digital Aura Mason paso a paso</h2>\n<h3>1. Encendido inicial y emparejamiento por Bluetooth</h3>\n<p>Conecta el cable trenzado al puerto trasero del marco y enchufa el adaptador a la toma de pared. Tras unos 20 segundos de arranque, la pantalla mostrará un <strong>código de 4 dígitos</strong> junto al aviso de espera de conexión. Abre la app Aura Frames en tu smartphone, crea una cuenta con tu correo electrónico y pulsa en configurar un marco nuevo para ti. Si utilizas Android, concede permiso de Bluetooth y ubicación aproximada: el sistema lo exige para escanear dispositivos Bluetooth Low Energy (BLE) cercanos.</p> <h3>2. Vinculación a tu red Wi-Fi de 2,4 GHz</h3>\n<p>Cuando el teléfono detecte el código de 4 dígitos, selecciónalo en pantalla y elige tu red Wi-Fi doméstica. El Bluetooth solo sirve para transferir las credenciales de red de forma cifrada; en cuanto el marco autentica la contraseña, descarga automáticamente la última actualización de firmware en uno o dos minutos. A continuación, asigna un nombre identificativo al dispositivo y gira el chasis a posición horizontal o vertical: su acelerómetro interno reorienta la interfaz en menos de dos segundos.</p> <h3>3. Precarga anticipada con el código QR de regalo</h3>\n<p>Si vas a regalar el Aura Mason, no necesitas desembalarlo para empezar a subir recuerdos. Levanta la pestaña adhesiva situada en la caja exterior para escanear el <strong>código QR de configuración de regalo</strong> desde la app eligiendo la opción para otra persona. Así podrás cargar una dedicatoria, invitar a familiares y añadir álbumes completos; cuando el destinatario lo enchufe y conecte a su Wi-Fi, todo aparecerá al instante.</p> <h2 id=\"enviar-fotos-y-videos-desde-el-movil-y-cuidar-la-proporcion-4-3\">Enviar fotos y vídeos desde el móvil y cuidar la proporción 4:3</h2>\n<p>Una vez vinculado el marco, puedes añadir imágenes desde el carrete del teléfono, iCloud o Google Fotos sin límite de almacenamiento en la nube y sin suscripciones. El sistema admite archivos <strong>JPEG, HEIC, PNG, Live Photos</strong> y clips de vídeo en formato <strong>MP4 o MOV</strong>. Ten presente que los vídeos se recortan a un máximo de <strong>30 segundos</strong>: si subes una grabación más larga, la herramienta de edición integrada permite elegir exactamente el tramo de medio minuto que quieres conservar.</p>\n<p>El punto técnico más importante para lograr buena nitidez es respetar la relación de aspecto <strong>4:3</strong> de los 1600 x 1200 píxeles de la pantalla. Las fotografías disparadas con el sensor principal del móvil en 4:3 llenan el panel sin pérdidas, mientras que las tomas en 16:9 sufren recorte lateral en modo automático. Toca cualquier imagen dentro de la aplicación y pulsa en reencuadrar para desplazar el punto de interés antes de enviarla.</p>\n<p>Si combinas este marco digital en una estantería con copias instantáneas físicas digitalizadas mediante escáner, conviene cuidar la compatibilidad de formatos. Las copias cuadradas 1:1 requieren un soporte dedicado como los <a href=\"/albumes-y-accesorios/mejores-marcos-acrilicos-magneticos-de-sobremesa-para-instax-square-sq1-y/\">Mejores marcos acrílicos magnéticos de sobremesa para Instax Square SQ1 y SQ40: Ajuste Exacto y Calidad</a>, mientras que para archivar y comparar tiras de 62 x 46 mm antes de fotografiarlas te ayudará revisar nuestra guía <a href=\"/peliculas-y-papel/instax-mini-clasica-vs-instax-mini-contact-sheet/\">Instax Mini Clásica vs Instax Mini Contact Sheet: Diferencias en Color, Medidas y Costo por Foto</a>. Además, si escribes anotaciones en el margen inferior antes de digitalizarlas, evita borrones consultando <a href=\"/albumes-y-accesorios/que-rotuladores-no-manchan-polaroid-now-y-now-plus/\">Qué Rotuladores Permanentes Usar en el Marco Blanco de Polaroid Now y Now+</a>.</p> <h2 id=\"control-tactil-sensor-ambiental-e-invitacion-a-familiares\">Control táctil, sensor ambiental e invitación a familiares</h2>\n<p>El Aura Mason carece de botones físicos convencionales; en su lugar integra una <strong>barra táctil capacitiva</strong> en el canto superior (y en el lateral si lo giras en vertical). Deslizando el dedo avanzas o retrocedes entre instantáneas; con un toque corto visualizas quién subió la foto, la fecha o activas el audio de un vídeo, ya que por defecto se reproducen en silencio. Un doble toque envía una reacción de corazón al autor original.</p>\n<p>En la parte frontal incorpora un <strong>sensor de luz ambiental</strong> que ajusta la luminancia al entorno y apaga el panel por completo cuando la estancia queda a oscuras, reduciendo el consumo y evitando resplandores nocturnos. Desde el apartado de ajustes en la app puedes fijar un horario de apagado manual, regular la cadencia de transición desde 15 segundos hasta 24 horas e invitar por correo a otros miembros de la familia para que suban fotos a distancia sin compartir tu contraseña principal.</p> <h2 id=\"errores-comunes-al-configurar-el-aura-mason-y-como-solucionarlos\">Errores comunes al configurar el Aura Mason y cómo solucionarlos</h2>\n<ul>\n<li><strong>La app no encuentra el código de 4 dígitos:</strong> desenchufa el marco durante 10 segundos para reiniciar la radio BLE, apaga y enciende el Bluetooth del móvil y aléjalo de otros accesorios inalámbricos activos que saturen la banda.</li>\n<li><strong>Fallo tras introducir la clave Wi-Fi:</strong> si tu router combina 2,4 GHz y 5 GHz bajo un mismo nombre (Band Steering), habilita temporalmente una red de invitados exclusiva en 2,4 GHz y desactiva el filtrado por dirección MAC.</li>\n<li><strong>Fotografías con aspecto pixelado:</strong> evita reenviar imágenes comprimidas por aplicaciones de mensajería; súbelas directamente desde la biblioteca original del teléfono para conservar los 1600 x 1200 píxeles efectivos del panel.</li>\n</ul>\n<blockquote><strong>Consejo técnico de taller:</strong> si el marco muestra un aviso de desconexión intermitente pese a estar cerca del router, verifica primero el adaptador de 5 V / 3 A y evita usar alargadores USB de terceros: una caída de tensión de apenas 0,4 V basta para provocar microcortes en la tarjeta Wi-Fi integrada.</blockquote>",
+  "words": 1633,
+  "image": null
+}

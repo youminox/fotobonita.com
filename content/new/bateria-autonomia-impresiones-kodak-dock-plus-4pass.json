@@ -1,0 +1,127 @@
+{
+  "path": "/impresoras-portatiles/bateria-autonomia-impresiones-kodak-dock-plus-4pass/",
+  "slug": "bateria-autonomia-impresiones-kodak-dock-plus-4pass",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "datePublished": "2027-04-07",
+  "dateModified": "2027-04-07",
+  "title": "Cuántas Fotos Imprime por Carga la Kodak Dock Plus 4PASS y Cómo Cuidar la Batería",
+  "seoTitle": "Batería Kodak Dock Plus 4PASS: Autonomía y Cuidados",
+  "metaDescription": "Descubre cuántas fotos imprime la Kodak Dock Plus 4PASS con batería o corriente 24V, códigos LED, consumo real y consejos para alargar su vida útil.",
+  "primaryKeyword": "bateria cuantas fotos imprime kodak dock plus 4pass",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Dock Plus 4PASS (PD460) no lleva batería interna, así que en enchufe de 24 V DC imprime sin límite de carga (~50 segundos por copia de 100 × 148 mm). Con una estación portátil de 256 Wh lograrás 180 a 220 fotos, frente a las 15-25 copias de la Mini Shot 3 Retro.",
+  "keyPoints": [
+    "La Kodak Dock Plus 4PASS (PD460) no lleva batería interna: funciona con adaptador AC de 24 V DC / 2,5 A e imprime copias de 100 × 148 mm en ~50 s sin límite por carga.",
+    "Con una estación de energía portátil de 256 Wh (onda sinusoidal pura) ofrece entre 180 y 220 impresiones reales gracias a su bajo gasto de ~0,7-0,85 Wh por foto.",
+    "Modelos 4PASS con batería integrada como Kodak Mini 2/3 Retro (620 mAh) o Mini Shot 3 Retro (1.250 mAh) rinden entre 15 y 25 copias por carga.",
+    "Evita superar los 40 °C operativos, desacopla el móvil al alcanzar el 85 % de carga y almacena baterías de litio entre el 40 % y el 60 %.",
+    "Un LED rojo intermitente durante 10 s avisa falta de papel o cartucho; si el parpadeo rojo es continuo indica actualización de firmware y no debe desenchufarse."
+  ],
+  "comparison": {
+    "columns": [
+      "Modelo",
+      "Alimentación / Batería",
+      "Fotos por carga",
+      "Tamaño de copia (mm)",
+      "Tiempo por copia",
+      "Temperatura máx. operativa"
+    ],
+    "rows": [
+      [
+        "Kodak Dock Plus 4PASS (PD460)",
+        "Red AC 24 V DC / 2,5 A (sin batería interna)",
+        "Continuo en enchufe (180-220 con estación 256 Wh)",
+        "100 × 148 mm (4×6\")",
+        "~50 segundos",
+        "40 °C"
+      ],
+      [
+        "Kodak Mini Shot 3 Retro (4PASS)",
+        "Batería Li-Po integrada 1.250 mAh",
+        "15 a 25 fotos",
+        "76 × 76 mm (3×3\")",
+        "~50 segundos",
+        "40 °C"
+      ],
+      [
+        "Canon SELPHY CP1500",
+        "AC 24 V o batería opcional NB-CP2LI (21,6 V / 1.900 mAh)",
+        "Hasta 72 copias con NB-CP2LI",
+        "100 × 148 mm (postal)",
+        "~41 segundos",
+        "40 °C"
+      ],
+      [
+        "Canon Zoemini 2 (ZINK)",
+        "Batería Li-Po integrada 500 mAh (USB-C)",
+        "Unas 20 fotos",
+        "50 × 76 mm (2×3\")",
+        "~50 segundos",
+        "40 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora principal 4PASS 10x15 cm"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Pack oficial de papel y cinta 4PASS"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Alternativa 4PASS con batería integrada"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Kodak Dock Plus 4PASS funciona sin cable o tiene batería interna?",
+      "a": "No. La Kodak Dock Plus 4PASS (PD460) funciona únicamente conectada a la corriente mediante su adaptador de 24 V DC y 2,5 A. El puerto USB-C/Lightning superior sirve para cargar tu móvil, no para recargar la impresora. Si necesitas batería integrada en tecnología 4PASS, debes optar por la Kodak Mini 2/3 Retro (620 mAh) o la Mini Shot 3 Retro (1.250 mAh)."
+    },
+    {
+      "q": "¿Puedo conectarla a un power bank normal o necesito una estación portátil?",
+      "a": "Un cargador USB-C de móvil de 5 V a 20 V no entrega los 24 V DC continuos que exige el cabezal térmico y provoca apagones. Para usarla en exteriores necesitas una estación de energía portátil (power station) con salida AC de onda pura; con una unidad de 256 Wh puedes imprimir entre 180 y 220 copias de 100 × 148 mm."
+    },
+    {
+      "q": "¿Qué significa cuando el LED de la Kodak Dock Plus parpadea en rojo?",
+      "a": "El parpadeo rojo durante 10 segundos antes de volver a blanco fijo señala que falta el cartucho, la cinta está mal encajada, se ha retirado el casete de papel, no quedan hojas en la bandeja o existe un atasco. Si el rojo parpadea de forma continua sin parar, está actualizando el firmware y no debes desenchufarla."
+    },
+    {
+      "q": "¿Es malo dejar el móvil conectado en el dock durante toda la sesión de impresión?",
+      "a": "En sesiones largas el calor del chasis de la impresora se suma al generado por la carga USB-C del dock. Para cuidar la batería de tu smartphone, desacopla el teléfono cuando alcance el 85 %, imprime vía Bluetooth si superas las 20 copias seguidas y evita trabajar por encima de 35-40 °C ambiente."
+    }
+  ],
+  "toc": [
+    {
+      "id": "tiene-bateria-la-kodak-dock-plus-4pass-y-cuantas-fotos-imprime-p",
+      "text": "¿Tiene batería la Kodak Dock Plus 4PASS y cuántas fotos imprime por carga?"
+    },
+    {
+      "id": "como-usar-la-kodak-dock-plus-4pass-con-bateria-externa-en-evento",
+      "text": "Cómo usar la Kodak Dock Plus 4PASS con batería externa en eventos"
+    },
+    {
+      "id": "gestion-energetica-frente-a-otras-impresoras-y-camaras-instantan",
+      "text": "Gestión energética frente a otras impresoras y cámaras instantáneas"
+    },
+    {
+      "id": "como-cuidar-la-bateria-externa-el-movil-y-la-fuente-de-24-v",
+      "text": "Cómo cuidar la batería externa, el móvil y la fuente de 24 V"
+    },
+    {
+      "id": "diagnostico-por-codigos-led-y-errores-comunes-al-imprimir",
+      "text": "Diagnóstico por códigos LED y errores comunes al imprimir"
+    }
+  ],
+  "html": "<h2 id=\"tiene-bateria-la-kodak-dock-plus-4pass-y-cuantas-fotos-imprime-p\">¿Tiene batería la Kodak Dock Plus 4PASS y cuántas fotos imprime por carga?</h2>\n<p>La consulta sobre cuántas fotos imprime por carga la Kodak Dock Plus 4PASS parte de una confusión muy extendida. El modelo <strong>Kodak Dock Plus (PD460)</strong>, con un chasis de <strong>168 × 111 × 70 mm</strong> y 760 g de peso, <strong>no integra batería recargable interna</strong>. Funciona exclusivamente conectada a la red eléctrica mediante su adaptador externo regulado de <strong>24 V DC y 2,5 A</strong> (entrada universal 100-240 V).</p>\n<p>Al trabajar enchufada, no existe límite de impresiones por ciclo: imprime de forma continua copias de <strong>100 × 148 mm (4×6 pulgadas)</strong> en unos <strong>50 segundos por foto</strong> hasta agotar el cartucho 4PASS (packs de 40, 80 o 120 unidades). El único límite físico por recarga es la bandeja de entrada, que admite hasta <strong>20 hojas</strong> simultáneas.</p>\n<h3>Por qué muchos usuarios creen que lleva batería</h3>\n<p>El puerto superior (USB-C o Lightning con adaptador) carga el smartphone mientras está acoplado, lo que hace pensar que el dock almacena energía. Además, otras impresoras 4PASS de la marca sí montan celdas de litio internas: la <strong>Kodak Mini 2 Retro</strong> y la <strong>Mini 3 Retro</strong> llevan una batería de <strong>620 mAh</strong> (20 a 25 fotos por carga), y la <strong>Kodak Mini Shot 3 Retro</strong> integra <strong>1.250 mAh</strong> para rendir entre 15 y 25 copias de 76 × 76 mm.</p> <h2 id=\"como-usar-la-kodak-dock-plus-4pass-con-bateria-externa-en-evento\">Cómo usar la Kodak Dock Plus 4PASS con batería externa en eventos</h2>\n<p>Para llevar la PD460 a bodas o celebraciones sin toma eléctrica cercana —un escenario habitual que complementa lo explicado en <a href=\"/trucos/como-tomar-polaroid-en-eventos/\">Cómo Tomar Fotos Polaroid En Eventos: Consejos y Trucos para Capturar Momentos Inolvidables</a>—, necesitas una <strong>estación de energía portátil (power station)</strong> con inversor AC de onda sinusoidal pura.</p>\n<p>En espera, el equipo consume alrededor de <strong>2,45 W</strong>, pero durante las cuatro pasadas térmicas de sublimación (amarillo, magenta, cian y laminado protector) demanda picos de 45 a 60 W durante ~50 segundos, es decir, unos 0,7 a 0,85 Wh netos por fotografía:</p>\n<ul>\n<li><strong>Estación portátil de 256 Wh (LiFePO4):</strong> descontando un 15 % de pérdidas de conversión, rinde entre <strong>180 y 220 copias reales</strong> de 100 × 148 mm por carga.</li>\n<li><strong>Power bank USB-C estándar:</strong> no es válido. Los cables elevadores económicos desde 5 V o 12 V sufren caídas de tensión al calentar el cabezal y provocan reinicios.</li>\n<li><strong>Móvil conectado en el dock:</strong> si carga durante la sesión, resta entre 10 y 15 Wh de la estación por cada recarga completa del teléfono.</li>\n</ul> <h2 id=\"gestion-energetica-frente-a-otras-impresoras-y-camaras-instantan\">Gestión energética frente a otras impresoras y cámaras instantáneas</h2>\n<h3>Sublimación 4PASS y ZINK frente a película química</h3>\n<p>El tiempo de revelado y el gasto energético varían según el sistema. La tecnología 4PASS entrega cada copia seca y laminada en <strong>50 segundos</strong>. En cambio, las impresoras sin tinta detalladas en <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-canon-zoemini-2/\">Tecnología de Impresión de la Canon Zoemini 2: Durabilidad Frente a Humedad y Luz</a> operan con baterías pequeñas de 500-700 mAh porque el papel ZINK solo activa microcristales térmicos.</p>\n<p>Frente a la película instantánea analógica, el contraste es aún mayor: Fujifilm Instax (<strong>ISO 800</strong>) revela en unos <strong>90 segundos</strong> y Polaroid i-Type/600 (<strong>ISO 640</strong>) tarda entre <strong>10 y 15 minutos</strong>. En 4PASS el papel carece de sensibilidad ISO porque parte de archivos digitales, aunque disparar a ISO muy alto con poca luz empeora las sombras tras el procesado térmico. Si buscas autonomía integrada en 100 × 148 mm, la Canon SELPHY CP1500 admite la batería opcional NB-CP2LI (21,6 V / 1.900 mAh, hasta 72 copias), mientras que para otros formatos portátiles conviene revisar <a href=\"/impresoras-portatiles/instax-link-wide-vs-hp-sprocket-panorama/\">Instax Link Wide vs HP Sprocket Panorama: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h3>Voltajes críticos: pilas AA de 1,5 V frente a NiMH de 1,2 V</h3>\n<p>En cámaras instantáneas con motor y flash (como las Instax Mini de dos pilas AA), dos alcalinas de <strong>1,5 V</strong> suman 3,0 V nominales, frente a los 2,4 V de dos recargables <strong>NiMH de 1,2 V</strong>. Esa caída de 0,6 V bloquea el objetivo o enciende alertas de batería baja antes de tiempo. Para evitar caídas de voltaje en tandas rápidas de sublimación, Kodak descartó pilas AA y alimentó la Dock Plus mediante un raíl estable de <strong>24 V DC</strong>.</p> <h2 id=\"como-cuidar-la-bateria-externa-el-movil-y-la-fuente-de-24-v\">Cómo cuidar la batería externa, el móvil y la fuente de 24 V</h2>\n<p>Mantener en buen estado tanto la estación portátil (o una 4PASS de bolsillo) como el smartphone acoplado y el adaptador eléctrico evita fallos prematuros:</p>\n<ul>\n<li><strong>Respeta los 40 °C máximos:</strong> el manual oficial prohíbe usar o guardar la PD460 por encima de <strong>40 °C</strong>. El rango óptimo de impresión y carga de baterías de litio está entre <strong>15 °C y 25 °C</strong>.</li>\n<li><strong>Almacena baterías entre el 40 % y el 60 %:</strong> nunca guardes una power station ni una Kodak Mini Shot 3 Retro al 0 % o al 100 % durante semanas.</li>\n<li><strong>Desacopla el teléfono al llegar al 85 %:</strong> en tandas largas el calor del chasis se suma al de la carga USB-C y estresa la celda del móvil.</li>\n<li><strong>Descansa cada 20 copias:</strong> al vaciar la bandeja, deja enfriar la impresora 2 minutos con 5 cm libres detrás de las rejillas.</li>\n<li><strong>Cuida el adaptador de 24 V:</strong> evita doblar el cable junto a la clavija y usa regleta con protección contra sobretensiones en generadores.</li>\n</ul>\n<blockquote><strong>Consejo práctico:</strong> por debajo de 10 °C, guarda la batería externa y los cartuchos 4PASS en una funda térmica antes de imprimir; el frío reduce hasta un 25 % la capacidad útil del litio y exige más potencia al cabezal.</blockquote> <h2 id=\"diagnostico-por-codigos-led-y-errores-comunes-al-imprimir\">Diagnóstico por códigos LED y errores comunes al imprimir</h2>\n<p>El LED frontal único de la Kodak Dock Plus 4PASS indica con precisión su estado eléctrico y mecánico:</p>\n<ul>\n<li><strong>Blanco fijo:</strong> encendida y lista, o en enfriamiento automático breve del cabezal tras sesiones intensas.</li>\n<li><strong>Blanco parpadeante:</strong> transferencia e impresión en curso (~50 segundos).</li>\n<li><strong>Apagado:</strong> equipo apagado tras mantener el botón 2 segundos.</li>\n<li><strong>Rojo parpadeante continuo:</strong> actualización de firmware activa; nunca desconectes los 24 V en este punto.</li>\n<li><strong>Rojo parpadeante 10 segundos y cambio a blanco fijo:</strong> falta cartucho, casete retirado, bandeja sin papel o atasco.</li>\n</ul>\n<p>Evita estos <strong>errores habituales</strong>: meter más de 20 hojas en el casete (genera doble arrastre y rompe la cinta), tocar la cara brillante del papel con los dedos y conectar transformadores genéricos de distinto voltaje o polaridad invertida.</p>",
+  "words": 1504,
+  "image": null
+}

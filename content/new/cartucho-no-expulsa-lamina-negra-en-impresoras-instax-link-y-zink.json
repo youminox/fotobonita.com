@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-impresoras-instax-link-y-zink/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-impresoras-instax-link-y-zink",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "datePublished": "2027-04-15",
+  "dateModified": "2027-04-15",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Impresoras Instax Link y ZINK: Solución Paso a Paso",
+  "seoTitle": "Cartucho no expulsa lámina negra en Instax Link y ZINK",
+  "metaDescription": "¿El cartucho no expulsa la lámina negra en tu Instax Link o ZINK? Solución paso a paso con voltajes, códigos LED, medidas y rescate sin velar fotos.",
+  "primaryKeyword": "cartucho no expulsa lamina negra impresora instax link zink",
+  "requiresImage": false,
+  "quickAnswer": "Si tu Instax Link no expulsa la lámina negra protectora, recarga la batería 30 minutos a 5 V, alinea las marcas amarillas en un cuarto oscuro y presiona la tapa hasta oír clic. En impresoras ZINK no existe lámina negra: la SmartSheet azul solo sale al enviar la primera impresión y debe colocarse con el código de barras hacia abajo.",
+  "keyPoints": [
+    "Instax Link usa película ISO 800 con lámina negra opaca (0,40–0,48 mm) que debe salir al cerrar la tapa; ZINK usa una SmartSheet azul que solo sale al imprimir la primera foto.",
+    "Una caída de voltaje bajo carga (< 3,3 V en Li-ion o < 1,1 V en pilas NiMH de 1,2 V) bloquea el par motor inicial antes de mover el dark slide.",
+    "En Instax Link nunca abras la compuerta con luz ambiental ni presiones el centro del cartucho (54×86, 72×86 o 108×86 mm); alinea la marca amarilla en cuarto oscuro.",
+    "En ZINK (50×76 mm) coloca la SmartSheet debajo del todo con el código de barras boca abajo y no superes 10 hojas (~2,88 mm de altura total).",
+    "La limpieza de rodillos con alcohol isopropílico al 99 % y operar entre 15 °C y 25 °C resuelve la mayoría de atascos sin dañar los engranajes."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Instax Link (Mini / Square / Wide)",
+      "ZINK (Zoemini 2 / Xiaomi Pocket)",
+      "Cámara Instax a pilas AA (Mini 12)"
+    ],
+    "rows": [
+      [
+        "Lámina inicial del paquete",
+        "Lámina negra rígida opaca (dark slide, 0,40–0,48 mm)",
+        "SmartSheet azul con código de barras (~0,28 mm)",
+        "Lámina negra rígida opaca (dark slide, 0,40–0,48 mm)"
+      ],
+      [
+        "Momento de expulsión",
+        "Automática al cerrar la tapa (10–15 s)",
+        "Justo antes de la 1.ª impresión (10–15 s + 45 s foto)",
+        "Al pulsar el disparador tras cerrar la tapa"
+      ],
+      [
+        "Dimensiones del soporte",
+        "Mini 54×86 mm / Square 72×86 mm / Wide 108×86 mm",
+        "50 × 76 mm (2 × 3 pulgadas), máx. 10 hojas + 1 SmartSheet",
+        "54 × 86 mm (área de imagen 46 × 62 mm, ISO 800)"
+      ],
+      [
+        "Alimentación crítica bajo carga",
+        "Li-ion 3,6–3,7 V (falla si cae < 3,3 V); carga 5 V / ≥ 1 A",
+        "Li-ion 7,4 V o 5 V USB-C; requiere > 15 % de carga",
+        "2× AA alcalinas 1,5 V (3,0 V) mejor que NiMH 1,2 V (< 1,1 V falla)"
+      ],
+      [
+        "Señal LED de bloqueo o atasco",
+        "Parpadeo rápido naranja o rojo en barra/LED frontales",
+        "Parpadeo rojo o ámbar (sensor óptico o sobrecalentamiento > 45 °C)",
+        "LED naranja parpadeante rápido junto al visor"
+      ],
+      [
+        "Rango térmico operativo",
+        "5 °C a 40 °C (óptimo 15–25 °C; revelado en 90 s)",
+        "15 °C a 32 °C y < 70 % humedad relativa (cabezal 100–200 °C)",
+        "5 °C a 40 °C (por debajo de 10 °C el revelado sube a 180 s)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora Instax recomendada"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora ZINK sin tinta"
+    },
+    {
+      "id": "instax-mini-film-20",
+      "role": "Pack de película Instax Mini"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se velan las fotos si abro la impresora Instax Link porque no salió la lámina negra?",
+      "a": "Si la lámina negra permanece completamente pegada a la ventana frontal del cartucho, protege las 10 hojas inferiores de la luz. Sin embargo, si se desplazó más de 1 o 2 mm al intentar salir, la claridad lateral velará la primera fotografía o todo el borde. Abre la tapa siempre en oscuridad total por seguridad."
+    },
+    {
+      "q": "¿Por qué mi impresora ZINK no expulsa la tarjeta azul SmartSheet al cerrar la tapa?",
+      "a": "Porque las impresoras ZINK no expulsan la SmartSheet azul al cerrar la bandeja. El papel ZINK no es fotosensible y carece de dark slide; la impresora retiene la tarjeta azul con el código de barras boca abajo y la pasa por el cabezal térmico únicamente cuando envías la primera foto desde la app."
+    },
+    {
+      "q": "¿Puedo quitar manualmente la lámina negra atascada y volver a meter el cartucho?",
+      "a": "Sí, siempre que lo hagas en un cuarto completamente oscuro. Extrae el cartucho, retira la lámina negra atascada sin tocar la superficie de la primera foto ni presionar el centro de la ventana, y vuelve a insertar el cartucho alineando las marcas amarillas. Al cerrar, la impresora expulsará la primera hoja como prueba o podrás imprimir directamente."
+    },
+    {
+      "q": "¿Influye el frío o usar pilas recargables NiMH en la expulsión del dark slide?",
+      "a": "Sí, de forma directa. Por debajo de 5 °C la resistencia interna de las baterías Li-ion aumenta y el par motor necesario para vencer el grosor de 0,40–0,48 mm del dark slide cae. En cámaras que usan pilas AA, las recargables NiMH de 1,2 V caen antes por debajo del umbral de voltaje que las alcalinas de 1,5 V."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-no-sale-la-lamina-protectora-diferencias-reales-entre-in",
+      "text": "Por qué no sale la lámina protectora: diferencias reales entre Instax Link y ZINK"
+    },
+    {
+      "id": "diagnostico-paso-a-paso-en-impresoras-fujifilm-instax-link",
+      "text": "Diagnóstico paso a paso en impresoras Fujifilm Instax Link"
+    },
+    {
+      "id": "que-hacer-cuando-una-impresora-zink-no-expulsa-la-smartsheet-azu",
+      "text": "Qué hacer cuando una impresora ZINK no expulsa la SmartSheet azul"
+    },
+    {
+      "id": "errores-comunes-que-danan-el-mecanismo-o-velan-las-copias",
+      "text": "Errores comunes que dañan el mecanismo o velan las copias"
+    },
+    {
+      "id": "cuando-falla-el-cartucho-y-prevencion-basica",
+      "text": "Cuándo falla el cartucho y prevención básica"
+    }
+  ],
+  "html": "<h2 id=\"por-que-no-sale-la-lamina-protectora-diferencias-reales-entre-in\">Por qué no sale la lámina protectora: diferencias reales entre Instax Link y ZINK</h2>\n<p>Cuando un cartucho no expulsa la lámina negra protectora en una impresora Instax Link o ZINK, el primer error es aplicar el mismo diagnóstico a dos tecnologías opuestas. Las Fujifilm Instax Link (Mini, Square y Wide) emplean película química integral ISO 800. Cada cartucho de 10 fotos incluye una <strong>lámina negra rígida (dark slide)</strong> de 0,40 a 0,48 mm de grosor que protege la ventana frontal de la luz. Al cerrar la compuerta trasera, un microinterruptor activa el motor y el brazo selector expulsa esa cubierta en 10 a 15 segundos.</p>\n<p>En contraste, las impresoras ZINK (Zero Ink) como Canon Zoemini 2 o Xiaomi Pocket Photo Printer utilizan papel térmico de 50 × 76 mm (2 × 3 pulgadas) con cristales cian, amarillo y magenta activados por calor. Este soporte no es fotosensible y <strong>no lleva lámina negra</strong>, sino una tarjeta azul de calibración (SmartSheet) con código de barras. Una impresora ZINK nunca expulsa la SmartSheet al cerrar la tapa: la retiene en la bandeja hasta que envías la primera foto desde el móvil. Si valoras cambiar de sistema según el gasto por copia, consulta <a href=\"/guias-y-soluciones/impresoras-portatiles-con-menor-costo-por-foto/\">Impresoras Portátiles con Menor Costo por Foto: Ranking Real</a>.</p> <h2 id=\"diagnostico-paso-a-paso-en-impresoras-fujifilm-instax-link\">Diagnóstico paso a paso en impresoras Fujifilm Instax Link</h2>\n<p>Si tu Instax Mini Link 3, Square Link o Wide Link recibe un cartucho nuevo y la lámina negra no asoma por la ranura, detente antes de forzar la compuerta para no doblar el brazo metálico de arrastre ni velar las hojas fotosensibles.</p> <h3>1. Carga eléctrica, caída de voltaje y códigos LED</h3>\n<p>Expulsar el dark slide exige el mayor par motor del ciclo porque su plástico casi duplica el grosor de una foto Instax (~0,25 mm). Las Instax Link integran una batería Li-ion de 3,6 V a 3,7 V nominales; por debajo del 20 % de carga o a menos de 5 °C, su resistencia interna provoca caídas bajo carga inferiores a 3,3 V y detiene el motor. Conéctala por USB-C a un cargador de 5 V y mínimo 1 A durante 35 a 45 minutos (evita puertos de 500 mA).</p>\n<p>Si alternas con cámaras analógicas a pilas, ocurre algo similar entre pilas alcalinas AA de 1,5 V (3,0 V en serie) y recargables NiMH de 1,2 V (2,4 V nominales): al caer una celda NiMH cerca de 1,1 V bajo carga, el mecanismo se bloquea igual. En las Instax Link, un <strong>parpadeo rápido naranja o rojo</strong> en los LED frontales indica batería insuficiente, tapa mal cerrada o atasco del cartucho.</p> <h3>2. Reinstalación en oscuridad total y microinterruptor</h3>\n<p>Con la batería por encima del 50 %, si el protector sigue dentro, abre la tapa únicamente en un cuarto completamente oscuro; basta un desplazamiento de 2 mm para que entre luz lateral y vele la primera copia.</p>\n<ul>\n<li><strong>Alineación amarilla:</strong> Enfrenta la pestaña amarilla del cartucho con la marca amarilla del chasis. Un desfase de 1 mm impide accionar el microinterruptor de puerta.</li>\n<li><strong>Marco rígido, nunca el centro:</strong> No presiones la ventana flexible central. Si hundes la pila de películas, la lámina negra queda por debajo de la uña extractora y patina en vacío.</li>\n<li><strong>Cierre firme:</strong> Presiona los bordes perimetrales hasta escuchar el clic del pestillo. En viajes aéreos, revisa <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-macaron/\">Cómo Proteger Instax Mini Macaron de los Escáneres de Rayos X y CT en Aeropuertos</a> para evitar velados previos.</li>\n</ul> <h3>3. Brazo selector y limpieza de rodillos</h3>\n<p>Si un cartucho anterior derramó pasta reveladora alcalina sobre los rodillos de acero, el residuo seco frena la nueva lámina negra. En oscuridad, guarda el cartucho en una bolsa opaca y limpia ambos rodillos con un bastoncillo y alcohol isopropílico al 99 %, dejando secar 5 minutos. Opera siempre entre 5 °C y 40 °C; entre 15 °C y 25 °C el avance es estable y cada copia revela en unos 90 segundos (hasta 180 segundos cerca de 8 °C).</p> <h2 id=\"que-hacer-cuando-una-impresora-zink-no-expulsa-la-smartsheet-azu\">Qué hacer cuando una impresora ZINK no expulsa la SmartSheet azul</h2>\n<p>Cuando una Canon Zoemini 2 o Xiaomi Pocket Photo Printer parpadea en rojo o ámbar y no saca la SmartSheet azul al lanzar una impresión, el fallo suele ser de lectura óptica o fricción en la bandeja.</p> <h3>Orientación del código de barras y límite de pila</h3>\n<p>Abre la bandeja y comprueba el paquete de 50 × 76 mm: la SmartSheet azul debe ir <strong>abajo del todo con el código de barras boca abajo</strong> frente al sensor óptico, y las 10 hojas encima con el lado brillante hacia arriba. No mezcles restos de otro sobre: 10 hojas (~0,26 mm cada una) más la SmartSheet (~0,28 mm) suman 2,88 mm; superar los 3,2 mm frena el muelle inferior. Al imprimir, la SmartSheet sale en 10 a 15 segundos mientras calibra pulsos térmicos de 100 °C a 200 °C, y la foto tarda unos 45 segundos más. Si sufres copias negras en otros sistemas portátiles, revisa <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-kodak-mini-shot-4pass/\">Por Qué las Fotos Salen Completamente Negras en Kodak Mini Shot 4PASS: Solución Paso a Paso</a>.</p> <h3>Limpieza del rodillo de tracción y protección térmica</h3>\n<p>Con más del 70 % de humedad relativa, el papel ZINK se curva y hace patinar el rodillo de goma sobre la SmartSheet. Límpialo con un paño sin pelusa apenas humedecido y deja enfriar el equipo si el cabezal supera los 45 °C tras varias copias continuas (aviso LED blanco/ámbar). Usa siempre la SmartSheet de esa misma caja.</p> <h2 id=\"errores-comunes-que-danan-el-mecanismo-o-velan-las-copias\">Errores comunes que dañan el mecanismo o velan las copias</h2>\n<p>Forzar un cartucho atascado suele convertir un fallo simple en una avería permanente de engranajes.</p>\n<blockquote>Regla esencial: jamás abras una Instax Link con luz ambiental si el contador no marca cero, ni tires de una lámina negra atrapada mientras el motor siga girando.</blockquote>\n<ul>\n<li><strong>Tirar con pinzas desde la ranura:</strong> Extraer a la fuerza un dark slide que asoma 3 mm puede saltar los dientes del reductor plástico.</li>\n<li><strong>Apretar el centro del chasis Instax:</strong> Las carcasas de 54 × 86 mm (Mini), 72 × 86 mm (Square) y 108 × 86 mm (Wide) solo soportan presión en el marco lateral.</li>\n<li><strong>Exceder las 10 hojas en ZINK:</strong> Meter 12 o más hojas atasca el paso bajo el cabezal térmico.</li>\n<li><strong>Exponer cartuchos a más de 35 °C:</strong> El calor deforma el plástico e impide deslizar la cubierta protectora.</li>\n</ul> <h2 id=\"cuando-falla-el-cartucho-y-prevencion-basica\">Cuándo falla el cartucho y prevención básica</h2>\n<p>Si otro paquete de distinto lote expulsa su lámina al instante con más del 60 % de batería a 20 °C, el cartucho inicial tenía la carcasa alabeada de fábrica. En ese caso, en oscuridad total puedes retirar a mano el dark slide trabado y reintroducir el cartucho directamente en la impresora para aprovechar las 10 hojas (sacrificando como prueba solo si alguna se desplazó). Almacenar los paquetes sellados entre 5 °C y 20 °C previene la mayoría de bloqueos. Si quieres comparar esta mecánica con chasis clásicos instantáneos, visita <a href=\"/curiosidades/como-son-las-fotos-polaroid/\">Todo Sobre las Fotos Polaroid: Características y Encanto Único</a>.</p>",
+  "words": 1700,
+  "image": null
+}

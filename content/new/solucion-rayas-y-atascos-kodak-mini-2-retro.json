@@ -1,0 +1,132 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-kodak-mini-2-retro/",
+  "slug": "solucion-rayas-y-atascos-kodak-mini-2-retro",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "datePublished": "2027-04-21",
+  "dateModified": "2027-04-21",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Kodak Mini 2 Retro",
+  "seoTitle": "Cómo Solucionar Rayas y Atascos en Kodak Mini 2 Retro",
+  "metaDescription": "Guía técnica para solucionar rayas, limpiar el cabezal térmico y liberar atascos en tu Kodak Mini 2 Retro 4PASS con pasos seguros y códigos LED.",
+  "primaryKeyword": "solucionar rayas atascos kodak mini 2 retro",
+  "requiresImage": false,
+  "quickAnswer": "Para solucionar rayas y atascos en la Kodak Mini 2 Retro, apaga la impresora, abre la compuerta lateral y retira el cartucho 4PASS sin tirar con fuerza del papel atrapado. Limpia los rodillos y el cabezal térmico con alcohol isopropílico al 99%, espera cinco minutos a que evapore, pulsa el botón Reset con un clip y recarga la batería por completo.",
+  "keyPoints": [
+    "La Kodak Mini 2 Retro usa sublimación térmica 4PASS (53 x 86 mm a 300 dpi) y no admite cartuchos húmedos de limpieza automática.",
+    "Las rayas blancas longitudinales se eliminan limpiando la barra cerámica del cabezal térmico con alcohol isopropílico al 99 % y esperando 5 minutos de secado.",
+    "Ante un LED rojo parpadeante, nunca tires con fuerza del papel atrapado: extrae el cartucho recto y usa el orificio Reset junto al puerto USB de 5 V.",
+    "Imprimir por debajo de 10 °C, por encima de 35 °C o con menos del 20 % de batería (620 mAh / 3,7 V) provoca bandas horizontales y atascos mecánicos."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o código LED",
+      "Causa técnica probable",
+      "Parámetro o tolerancia clave",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Raya blanca recta longitudinal (86 mm)",
+        "Polvo, pelusa o residuo de tinte adherido al cabezal térmico",
+        "Resolución de 300 dpi sobre barra cerámica de 53 mm",
+        "Limpiar cabezal con alcohol isopropílico al 99 % y secar 5 minutos"
+      ],
+      [
+        "Bandas horizontales o color desalineado",
+        "Patina el rodillo de arrastre o hay caída de tensión eléctrica",
+        "Batería 3,7 V / 620 mAh por debajo del 20 % de carga",
+        "Limpiar rodillos de caucho y cargar al 100 % por USB de 5 V"
+      ],
+      [
+        "LED rojo parpadeante tras imprimir",
+        "Atasco mecánico de papel o lámina de poliéster bloqueada",
+        "4 pasadas D2T2 sobre hoja de 53 x 86 mm",
+        "Apagar, extraer el cartucho recto sin tirar fuerte y pulsar Reset"
+      ],
+      [
+        "LED blanco fijo con pausa inesperada",
+        "Protección térmica activada tras varias copias continuas",
+        "Rango operativo: 0 °C a 40 °C (óptimo: 15 °C a 30 °C)",
+        "Esperar 10 minutos a que disipe el calor sin apagar bruscamente"
+      ],
+      [
+        "LED rosa parpadeante",
+        "Actualización de firmware en curso desde la app móvil",
+        "Estabilidad Bluetooth y carga mínima recomendada > 30 %",
+        "No apagar ni desconectar hasta que el LED vuelva a blanco fijo"
+      ],
+      [
+        "Raya idéntica tras 2 limpiezas y cartucho nuevo",
+        "Microelemento resistivo fundido en el cabezal térmico",
+        "Fallo permanente en la misma coordenada transversal de 53 mm",
+        "Tramitar garantía oficial o sustituir la unidad de impresión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho 4PASS original (60 copias)"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Alternativa híbrida 4PASS Retro"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4PASS de sobremesa"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo limpiar el cabezal de la Kodak Mini 2 Retro con alcohol de farmacia al 70 %?",
+      "a": "No. El alcohol sanitario al 70 % contiene agua purificada y aditivos que no se evaporan rápido y dejan residuos sobre las resistencias del cabezal térmico. Utiliza únicamente alcohol isopropílico al 99 % aplicado con un bastoncillo sin pelusa y espera cinco minutos antes de encender la impresora."
+    },
+    {
+      "q": "¿Necesito comprar un cartucho especial de limpieza para la Kodak Mini 2 Retro?",
+      "a": "No existen cartuchos húmedos de limpieza para el sistema Kodak 4PASS. La limpieza del cabezal y los rodillos se realiza de forma manual con alcohol isopropílico al 99 % y, si necesitas arrastrar polvo suelto del canal de salida, basta con imprimir una fotografía de prueba con tonos claros."
+    },
+    {
+      "q": "¿Cómo sé si el cabezal está solo sucio o si se ha quemado de forma irreversible?",
+      "a": "Una raya blanca que aparece siempre en el mismo punto tras dos limpiezas y un cartucho nuevo suele indicar un microelemento térmico quemado. Si las rayas cambian de posición o son bandas horizontales tenues, el problema se debe a rodillos sucios, cinta destensada o batería por debajo del 20 %."
+    },
+    {
+      "q": "¿Qué hago si el LED parpadea en rojo y la hoja queda atrapada a mitad de impresión?",
+      "a": "Pulsa el botón de encendido para intentar la expulsión automática. Si el papel no sale, apaga la impresora, abre la compuerta lateral, retira el cartucho sin tirones bruscos, guía la hoja en el sentido del rodillo, enciende el equipo y presiona el botón Reset junto al puerto USB durante 2 segundos con un clip."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-rayas-y-atascos-en-la-tecnologia-4pass",
+      "text": "Por qué aparecen rayas y atascos en la tecnología 4PASS"
+    },
+    {
+      "id": "como-limpiar-el-cabezal-termico-y-los-rodillos-paso-a-paso",
+      "text": "Cómo limpiar el cabezal térmico y los rodillos paso a paso"
+    },
+    {
+      "id": "protocolo-seguro-para-liberar-un-atasco-de-papel-o-cinta",
+      "text": "Protocolo seguro para liberar un atasco de papel o cinta"
+    },
+    {
+      "id": "temperatura-bateria-y-alimentacion-causas-ocultas",
+      "text": "Temperatura, batería y alimentación: causas ocultas"
+    },
+    {
+      "id": "errores-frecuentes-al-manipular-cartuchos-4pass",
+      "text": "Errores frecuentes al manipular cartuchos 4PASS"
+    },
+    {
+      "id": "cuando-el-cabezal-tiene-dano-irreversible",
+      "text": "Cuándo el cabezal tiene daño irreversible"
+    }
+  ],
+  "html": "<p>La <strong>Kodak Mini 2 Retro (P210R)</strong> compacta un sistema de sublimación térmica <strong>4PASS (D2T2)</strong> a 300 dpi en un chasis de 132,4 x 78,2 x 25,8 mm y 255 g. A diferencia del papel térmico ZINK o de la película instantánea química, realiza cuatro pasadas mecánicas sobre cada hoja de 53 x 86 mm: amarillo, magenta, cian y laminado protector. Esa precisión hace que una mota de polvo, un residuo de cinta o una caída de batería basten para generar rayas o bloqueos.</p> <h2 id=\"por-que-aparecen-rayas-y-atascos-en-la-tecnologia-4pass\">Por qué aparecen rayas y atascos en la tecnología 4PASS</h2>\n<p>En la sublimación D2T2, una barra lineal de microelementos resistivos vaporiza el tinte sólido desde la cinta de poliéster hacia el papel en unos 50 a 60 segundos por copia. Si valoras alternativas adhesivas frente a la sublimación, nuestra comparativa <a href=\"/impresoras-portatiles/polaroid-hi-print-vs-xiaomi-pocket-vs-hp-sprocket/\">Polaroid Hi-Print vs Xiaomi Pocket vs HP Sprocket: Impresoras Adhesivas Comparadas</a> detalla por qué la transferencia con cinta logra mejor gradación tonal que el papel térmico directo, aunque exige mayor limpieza del recorrido.</p> <h3>Rayas longitudinales blancas frente a bandas horizontales</h3>\n<p>Identificar la orientación del fallo acelera la reparación:</p>\n<ul>\n<li><strong>Línea blanca continua a lo largo de los 86 mm:</strong> indica polvo, pelusa o tinte carbonizado adherido a un microelemento del cabezal térmico, que impide transferir calor en ese punto.</li>\n<li><strong>Bandas horizontales o desalineación de color (eje de 53 mm):</strong> apuntan a rodillos de goma sucios que patinan entre pasadas, cinta destensada o batería baja incapaz de sostener la potencia térmica.</li>\n<li><strong>Manchas irregulares en bordes:</strong> ocurren al tocar la cara satinada del papel; la grasa de los dedos bloquea el tinte y se adhiere al cabezal.</li>\n</ul> <h3>Diagnóstico mediante los códigos LED del chasis</h3>\n<p>Observa el indicador principal junto al botón de encendido antes de desmontar el cartucho:</p>\n<ul>\n<li><strong>Blanco fijo:</strong> equipo en espera o en pausa térmica de enfriamiento tras varias copias seguidas.</li>\n<li><strong>Blanco parpadeante:</strong> impresión 4PASS en curso; nunca abras la compuerta ni tires del papel.</li>\n<li><strong>Rojo fijo / Verde fijo (en USB 5 V):</strong> batería cargando en rojo; carga al 100 % en verde.</li>\n<li><strong>Verde parpadeante:</strong> búsqueda o emparejamiento Bluetooth con la app KODAK Photo Printer.</li>\n<li><strong>Rojo parpadeante:</strong> error por atasco de papel, falta de cartucho o cinta bloqueada.</li>\n<li><strong>Rosa parpadeante:</strong> actualización de firmware; apagar la impresora aquí puede dañar la placa.</li>\n</ul> <h2 id=\"como-limpiar-el-cabezal-termico-y-los-rodillos-paso-a-paso\">Cómo limpiar el cabezal térmico y los rodillos paso a paso</h2>\n<p>La Kodak Mini 2 Retro no utiliza cartuchos húmedos de limpieza automática. El mantenimiento se realiza de forma manual con bastoncillos sin pelusa (espuma o microfibra) y <strong>alcohol isopropílico al 99 %</strong>. Evita el alcohol sanitario al 70 %, ya que contiene agua y aditivos que dejan residuos sobre las resistencias.</p> <h3>Procedimiento seguro de limpieza interna</h3>\n<ul>\n<li><strong>1. Apagado y enfriamiento:</strong> mantén pulsado el botón de encendido 2 segundos hasta apagar el LED, desconecta el cable USB de 5 V y espera 10 minutos si acabas de imprimir.</li>\n<li><strong>2. Extracción del cartucho:</strong> abre la compuerta lateral y saca el cartucho todo en uno (series PHC o MC) en línea recta, sin forzar las pestañas.</li>\n<li><strong>3. Localización de componentes:</strong> ilumina la ranura de salida para ubicar la barra cerámica del cabezal (perpendicular al ancho de 53 mm) y los rodillos de arrastre de caucho.</li>\n<li><strong>4. Limpieza del cabezal:</strong> humedece un bastoncillo con alcohol isopropílico al 99 % —escurriendo el sobrante para evitar goteos— y pásalo suavemente de extremo a extremo en una sola dirección.</li>\n<li><strong>5. Limpieza de rodillos:</strong> pasa un segundo bastoncillo limpio sobre los rodillos mientras los giras despacio para retirar polvo de papel.</li>\n<li><strong>6. Secado completo:</strong> deja la tapa abierta <strong>5 minutos</strong> hasta la evaporación total del alcohol antes de reintroducir el cartucho.</li>\n</ul> <blockquote><p><strong>Nota técnica:</strong> tras el secado, imprime una copia de prueba con tonos claros. El paso limpio de la hoja y su capa laminada terminan de arrastrar microfibras sueltas del canal de salida.</p></blockquote> <h2 id=\"protocolo-seguro-para-liberar-un-atasco-de-papel-o-cinta\">Protocolo seguro para liberar un atasco de papel o cinta</h2>\n<p>Cuando el LED parpadea en rojo y una hoja sobresale por la ranura frontal, tirar de ella con fuerza puede desalinear los engranajes del motor paso a paso o rasgar la cinta de poliéster dentro del cartucho.</p> <h3>Extracción y reinicio con el botón Reset</h3>\n<p>Apaga y vuelve a encender la impresora: en atascos leves, la rutina inicial invierte los rodillos y expulsa la hoja por sí sola. Si permanece bloqueada, apaga el equipo, abre la compuerta lateral y revisa con una linterna si la lámina de color se ha pegado al papel. Retira el cartucho despacio y guía la hoja siguiendo el sentido natural del rodillo sin doblarla.</p>\n<p>Si el LED rojo persiste tras despejar el canal, localiza el orificio <strong>Reset</strong> junto al puerto USB. Con la impresora encendida, presiona suavemente durante 2 segundos con la punta de un clip hasta reiniciar la placa. Antes de reinstalar el cartucho, comprueba que la cinta no tenga holgura; si está floja, gira el carrete dentado una o dos vueltas cortas en sentido de recogida. Esa copia parcial quedará perdida y el siguiente ciclo avanzará al próximo panel amarillo limpio.</p> <h2 id=\"temperatura-bateria-y-alimentacion-causas-ocultas\">Temperatura, batería y alimentación: causas ocultas</h2>\n<p>El rango operativo oficial abarca de <strong>0 °C a 40 °C</strong>, aunque la sublimación estable exige entre <strong>15 °C y 30 °C</strong> con humedad del 20 % al 70 %. Bajo 10 °C, el papel se vuelve rígido y patina al entrar; sobre 35 °C tras cinco copias seguidas, el sensor detiene el equipo con LED blanco fijo para enfriar el cabezal.</p>\n<p>La batería interna de iones de litio de <strong>620 mAh (3,7 V)</strong> carga a 5 V en unos 90 minutos y rinde cerca de 20 copias. Imprimir por debajo del 20 % provoca caídas de tensión bajo carga térmica, originando bandas tenues o paradas en plena pasada; un efecto análogo ocurre en cámaras analógicas cuando pilas AA alcalinas de 1,5 V se sustituyen por NiMH de 1,2 V (bajando de 3,0 V a 2,4 V en serie) y el motor pierde fuerza. Para tiradas largas en escritorio con mayor estabilidad térmica, revisa <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-canon-selphy-cp1500/\">Instax Mini Link 3 vs Canon SELPHY CP1500: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"errores-frecuentes-al-manipular-cartuchos-4pass\">Errores frecuentes al manipular cartuchos 4PASS</h2>\n<p>Muchos fallos provienen de aplicar hábitos de otros formatos. Cada tecnología requiere cuidados específicos, como explicamos en la <a href=\"/peliculas-y-papel/guia-compra-pelicula-instax-mini/\">Guía de Compra de Papel Fotográfico para Instax Mini: Todo lo que Necesitas Saber</a>, cuya película ISO 800 se revela químicamente en 90 segundos sin cabezal térmico. En la Mini 2 Retro evita siempre:</p>\n<ul>\n<li><strong>Reintroducir copias impresas:</strong> el laminado sellado se funde al tocar de nuevo el cabezal caliente.</li>\n<li><strong>Doblar cartuchos o abanicar hojas:</strong> cualquier curvatura en el borde de 53 mm provoca atascos en la primera pasada.</li>\n<li><strong>Usar acetona o herramientas metálicas:</strong> destruyen el recubrimiento vítreo protector de las micro-resistencias.</li>\n<li><strong>Cerrar la app durante el envío:</strong> espera al 100 % de transferencia Bluetooth antes de bloquear el móvil.</li>\n</ul> <h2 id=\"cuando-el-cabezal-tiene-dano-irreversible\">Cuándo el cabezal tiene daño irreversible</h2>\n<p>Si tras dos limpiezas con alcohol isopropílico al 99 %, reinicio por Reset y prueba con un cartucho nuevo persiste una raya blanca milimétrica en la misma coordenada exacta de los 53 mm, una resistencia del cabezal está fundida. En ese caso conviene tramitar garantía o considerar alternativas del mismo ecosistema 4PASS como la Kodak Mini Shot 3 Retro o la Kodak Dock Plus de sobremesa.</p>",
+  "words": 1748,
+  "image": null
+}

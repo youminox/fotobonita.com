@@ -1,0 +1,123 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-kodak-mini-2-retro/",
+  "slug": "calibracion-color-y-brillo-kodak-mini-2-retro",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "datePublished": "2027-04-16",
+  "dateModified": "2027-04-16",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Kodak Mini 2 Retro",
+  "seoTitle": "Ajustar Color en App Kodak Mini 2 Retro: Calibración",
+  "metaDescription": "Aprende a ajustar color en la app de Kodak Mini 2 Retro: calibra brillo, contraste y bordes en 54x86 mm para evitar impresiones oscuras en 4PASS.",
+  "primaryKeyword": "ajustar color app kodak mini 2 retro",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color en la app Kodak Mini 2 Retro sin sombras empastadas, abre KODAK Photo Printer, ajusta la pantalla del móvil al 60% de brillo y sube Brillo entre +10 y +15 con +5 de Contraste. Selecciona impresión con borde blanco o sin borde en formato 54×86 mm y evita filtros saturados en retratos para que la sublimación 4PASS conserve detalle.",
+  "keyPoints": [
+    "Reduce el brillo de tu móvil al 60 % y desactiva True Tone antes de calibrar en KODAK Photo Printer para igualar la luminancia del papel 4PASS.",
+    "Compensa la pérdida en sombras subiendo Brillo entre +10 y +15, Contraste +4 y Saturación -3 en retratos para evitar pieles rojizas.",
+    "El modo sin borde recorta entre 1,5 y 2 mm por lado en el papel de 54 × 86 mm; el modo con borde reduce el área útil a ~48 × 62 mm.",
+    "Respeta el rango térmico de 0 °C a 40 °C y pausa 45 segundos cada cuatro impresiones para que el cabezal no empaste los negros.",
+    "La batería interna de 7,4 V (620 mAh) rinde unas 20 copias por carga USB-C; evita imprimir por debajo del 15 % para prevenir errores de arrastre."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de impresión",
+      "Ajuste en KODAK Photo Printer",
+      "Comportamiento térmico 4PASS",
+      "Resultado en papel (54 × 86 mm)"
+    ],
+    "rows": [
+      [
+        "Retrato en interior (LED 3000 K)",
+        "Brillo +12, Contraste +4, Saturación -3, AI desactivado",
+        "Contiene el paso magenta sobre pieles y abre sombras medias",
+        "Piel natural sin dominante rojiza y detalle en cabello oscuro"
+      ],
+      [
+        "Día nublado o sombra abierta",
+        "Brillo +8, Contraste +8, Saturación +5",
+        "Aumenta densidad en tonos medios sin quemar nubes",
+        "Verdes vivos y separación clara en el cielo"
+      ],
+      [
+        "Concierto o escena nocturna",
+        "Brillo +18, Contraste -5, Sin borde",
+        "Evita que el cabezal funda negros por debajo del 15 %",
+        "Fondos oscuros con textura y sin empaste térmico"
+      ],
+      [
+        "Foto para álbum con fecha escrita",
+        "Modo Con borde clásico, reencuadre 1:1,59",
+        "Reduce el área térmica a ~48 × 62 mm con margen blanco limpio",
+        "Faldón inferior ancho apto para rotulador permanente tras enfriar"
+      ],
+      [
+        "Tirada continua (> 5 copias)",
+        "Pausa de 45–60 s cada 4 fotos; batería > 15 %",
+        "Estabiliza la temperatura del cabezal entre 0 °C y 40 °C",
+        "Densidad constante sin bandas ni cortes en la tercera pasada cian"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Consumible 4PASS oficial"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Alternativa 4PASS con cámara"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Competidora directa Instax"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos salen más oscuras impresas en la Kodak Mini 2 Retro que en la pantalla del móvil?",
+      "a": "Ocurre por la diferencia entre la luminancia de una pantalla OLED (800 a 1.200 nits) y el papel reflectante 4PASS. Para evitarlo, baja el brillo del teléfono al 60 % al editar, desactiva True Tone y sube el Brillo en la app KODAK Photo Printer entre +10 y +15 antes de imprimir."
+    },
+    {
+      "q": "¿Puedo ajustar la temperatura de color exacta (cálido o frío) en la app de Kodak Mini 2 Retro?",
+      "a": "La app no muestra un deslizador numérico de grados Kelvin, pero puedes compensar dominantes cálidas de interiores reduciendo la Saturación entre -2 y -4 puntos y evitando filtros vintage amarillentos, o activando filtros fríos suaves antes de confirmar la copia."
+    },
+    {
+      "q": "¿Qué diferencia hay entre imprimir con borde y sin borde en las láminas de 54 × 86 mm?",
+      "a": "Con borde blanco, el margen protege los bordes y deja una base inferior ancha estilo instantánea, reduciendo la imagen útil a unos 48 × 62 mm. Sin borde aprovecha los 54 × 86 mm completos, aunque el arrastre mecánico recorta entre 1,5 y 2 mm por lado."
+    },
+    {
+      "q": "¿Qué significa cuando el LED de la Kodak Mini 2 Retro parpadea en rojo?",
+      "a": "Un LED rojo intermitente indica cartucho agotado, atasco en la alimentación del papel, compuerta del cartucho mal encajada o pérdida de enlace Bluetooth. Apaga el equipo, comprueba que la lámina no esté doblada y verifica el nivel de batería por encima del 15 %."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-tus-fotos-se-imprimen-mas-oscuras-en-la-kodak-mini-2-ret",
+      "text": "Por qué tus fotos se imprimen más oscuras en la Kodak Mini 2 Retro"
+    },
+    {
+      "id": "como-ajustar-color-en-la-app-kodak-mini-2-retro-paso-a-paso",
+      "text": "Cómo ajustar color en la app Kodak Mini 2 Retro paso a paso"
+    },
+    {
+      "id": "configuracion-de-bordes-blancos-formato-sin-borde-y-relacion-de-",
+      "text": "Configuración de bordes blancos, formato sin borde y relación de aspecto"
+    },
+    {
+      "id": "temperatura-operativa-bateria-y-lectura-de-codigos-led",
+      "text": "Temperatura operativa, batería y lectura de códigos LED"
+    },
+    {
+      "id": "errores-frecuentes-al-calibrar-y-como-evitarlos",
+      "text": "Errores frecuentes al calibrar y cómo evitarlos"
+    }
+  ],
+  "html": "<h2 id=\"por-que-tus-fotos-se-imprimen-mas-oscuras-en-la-kodak-mini-2-ret\">Por qué tus fotos se imprimen más oscuras en la Kodak Mini 2 Retro</h2>\n<p>El principal motivo por el que una copia física sale apagada frente a lo que ves en el móvil no es un defecto del equipo, sino la diferencia entre luz emitida y reflejada. Una pantalla OLED actual alcanza entre 800 y 1.200 nits, mientras que el papel térmico 4PASS de la <strong>Kodak Mini 2 Retro (modelo P210R)</strong> depende de la luz ambiente.</p>\n<p>Frente a la película química instantánea —como los carretes Instax ISO 800 de 90 segundos de revelado o los Polaroid ISO 640 de 10 a 15 minutos—, la sublimación térmica 4PASS transfiere capas de amarillo, magenta, cian y laminado protector a <strong>291 × 300 dpi</strong> sobre láminas de <strong>54 × 86 mm</strong> (2,1 × 3,4 pulgadas). El proceso tarda unos <strong>55 segundos</strong> y resiste agua y huellas, pero comprime sombras por debajo del 15 % de luminancia si no compensas el archivo antes. Para comparar esta tecnología frente a ZINK o sistemas químicos, revisa nuestra guía de <a href=\"/impresoras-portatiles/mejores-impresoras-fotograficas-portatiles-para-celular/\">Mejores Impresoras Fotográficas Portátiles para Celular: Comparativa Real</a>.</p> <h2 id=\"como-ajustar-color-en-la-app-kodak-mini-2-retro-paso-a-paso\">Cómo ajustar color en la app Kodak Mini 2 Retro paso a paso</h2>\n<p>Para <strong>ajustar color app kodak mini 2 retro</strong> con precisión y sin malgastar cartuchos, trabaja en la app oficial <strong>KODAK Photo Printer</strong> con una referencia visual neutra:</p>\n<ul>\n<li><strong>Prepara pantalla y archivo:</strong> baja el brillo del móvil al 60 %, desactiva True Tone o Filtro de Luz Azul y verifica una resolución mínima de 1.280 × 2.448 píxeles para evitar pixelado en 54 × 86 mm.</li>\n<li><strong>Conecta por Bluetooth o NFC:</strong> enciende la impresora y vincula usando la dirección MAC situada dentro de la compuerta del cartucho (en Android basta acercar el teléfono al sensor NFC superior).</li>\n<li><strong>Reserva el modo automático:</strong> la función <em>AI Photo Enhancement</em> levanta sombras rápido, pero suele cargar el canal magenta en retratos; úsala solo en paisajes subexpuestos.</li>\n</ul> <h3>Valores recomendados en el menú Ajustar según la escena</h3>\n<p>Dentro de <strong>Ajustar</strong>, parte de estos parámetros según la toma:</p>\n<ul>\n<li><strong>Retratos en interiores o luz mixta:</strong> Brillo +10 a +15, Contraste +4 y Saturación -3 para conservar tonos de piel naturales sin dominante rojiza.</li>\n<li><strong>Paisajes nublados o sombras abiertas:</strong> Brillo +8, Contraste +8 y Saturación +5 para separar verdes y cielos grises.</li>\n<li><strong>Escenas nocturnas o conciertos:</strong> Brillo +18 y Contraste -5; reducir contraste impide que el cabezal funda las zonas oscuras.</li>\n</ul>\n<p>Si vienes del entorno Fujifilm y quieres comparar los perfiles <em>Instax-Rich</em> e <em>Instax-Natural</em> frente a los deslizadores de Kodak, consulta <a href=\"/impresoras-portatiles/calibracion-color-y-brillo-instax-mini-link-3/\">Cómo Ajustar Color, Contraste y Bordes en la App de Instax Mini Link 3</a>.</p> <h3>Calibración de tono cálido vs. frío y filtros integrados</h3>\n<p>Aunque la app no incluye un deslizador Kelvin numérico, puedes corregir dominantes de luz artificial combinando <strong>Saturación</strong> con los filtros suaves de la galería de edición. En interiores iluminados con bombillas LED cálidas de 2.700 K a 3.000 K, evita los filtros vintage amarillentos y baja la saturación entre -2 y -4 puntos; bajo tubos fluorescentes verdosos, añade un toque de calidez suave antes de imprimir para equilibrar los neutros sobre el papel blanco.</p> <h2 id=\"configuracion-de-bordes-blancos-formato-sin-borde-y-relacion-de-\">Configuración de bordes blancos, formato sin borde y relación de aspecto</h2>\n<p>Elegir marco en la Kodak Mini 2 Retro modifica el encuadre real. El papel 4PASS mide 54 × 86 mm (proporción aproximada <strong>1:1,59</strong>), más alargado que el sensor 4:3 del móvil y más corto que el formato 16:9.</p>\n<ul>\n<li><strong>Sin borde (Borderless):</strong> la imagen cubre toda la lámina, pero el arrastre en cuatro pasadas recorta entre 1,5 y 2 mm por lado. Mantén rostros y textos a más de 4 mm del límite.</li>\n<li><strong>Con borde clásico (Bordered):</strong> añade un margen blanco con base inferior ancha estilo instantánea, ideal para anotar fechas con rotulador permanente tras enfriarse el laminado. El área impresa baja a unos 48 × 62 mm, así que reencuadra con dos dedos antes de confirmar.</li>\n</ul>\n<p>Si haces fotos al aire libre pensando en este formato, cuidar la medición inicial ahorra edición posterior; en <a href=\"/trucos/como-tomar-polaroid-en-exteriores/\">Cómo Tomar Polaroid en Exteriores: Guía Completa para Capturar Momentos Perfectos</a> explicamos cómo controlar luces altas en exteriores.</p> <h2 id=\"temperatura-operativa-bateria-y-lectura-de-codigos-led\">Temperatura operativa, batería y lectura de códigos LED</h2>\n<p>La estabilidad cromática también depende del estado térmico y eléctrico. La Kodak Mini 2 Retro (132,4 × 78,2 × 25,8 mm y unos 250 g) trabaja entre <strong>0 °C y 40 °C</strong>. Por debajo de 10 °C, el cabezal térmico tarda más en sublimar la tinta y las copias pierden densidad; por encima de 32 °C, encadenar más de cinco fotos seguidas acumula calor y empasta negros, así que conviene pausar 45 segundos cada cuatro impresiones.</p>\n<p>Frente a cámaras instantáneas alimentadas por pilas AA alcalinas de 1,5 V o NiMH de 1,2 V —donde la caída de tensión frena el motor—, esta impresora integra una batería de ion-litio de <strong>7,4 V y 620 mAh</strong>. Carga por USB-C en unos 90 minutos y ofrece alrededor de <strong>20 fotos por carga</strong>, aunque conviene no imprimir bajo el 15 % para evitar fallos de tracción.</p>\n<ul>\n<li><strong>LED blanco o azul fijo:</strong> equipo listo en espera por Bluetooth.</li>\n<li><strong>LED blanco o azul parpadeante:</strong> sublimación 4PASS activa (cuatro pasadas durante 55 segundos).</li>\n<li><strong>LED rojo o naranja fijo al cargar:</strong> carga en curso; cambia o se apaga al llegar al 100 %.</li>\n<li><strong>LED rojo intermitente:</strong> cartucho vacío, atasco de papel, tapa mal cerrada o caída Bluetooth.</li>\n</ul> <h2 id=\"errores-frecuentes-al-calibrar-y-como-evitarlos\">Errores frecuentes al calibrar y cómo evitarlos</h2>\n<p>Evitar estos fallos comunes protege tus cartuchos de 20, 30 o 60 impresiones:</p>\n<ul>\n<li><strong>Doble edición agresiva:</strong> aplicar un filtro contrastado en otra app y añadir otro en KODAK Photo Printer genera bandas en cielos y sombras empastadas.</li>\n<li><strong>Imprimir archivos de mensajería:</strong> las fotos recibidas por WhatsApp bajan de 1.000 píxeles y muestran artefactos de compresión al escalarse a 300 dpi.</li>\n<li><strong>Tocar el papel en movimiento:</strong> tirar del papel antes de completarse la cuarta pasada desalinea las capas amarilla, magenta y cian, dejando halos fantasma.</li>\n<li><strong>Almacenar cartuchos en zonas húmedas o calurosas:</strong> el calor superior a 30 °C pega la cinta de tinta al revestimiento del rodillo; guarda los recambios sellados entre 15 °C y 25 °C hasta el momento de cargarlos.</li>\n</ul>\n<blockquote><strong>Consejo de calibración rápida:</strong> guarda un retrato de referencia en tu galería y anota en el nombre el perfil que mejor rindió (por ejemplo, <em>B+12 C+4 S-3</em>) para repetir resultados sin nuevas pruebas.</blockquote>",
+  "words": 1528,
+  "image": null
+}

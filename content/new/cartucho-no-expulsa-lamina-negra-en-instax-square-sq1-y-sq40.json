@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-instax-square-sq1-y-sq40/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-instax-square-sq1-y-sq40",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "datePublished": "2027-04-02",
+  "dateModified": "2027-04-02",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Instax Square SQ1 y SQ40: Solución Paso a Paso",
+  "seoTitle": "Instax Square SQ1 y SQ40 No Expulsan Lámina Negra: Solución",
+  "metaDescription": "¿Tu Instax Square SQ1 o SQ40 no expulsa la lámina negra (dark slide)? Revisa voltaje CR2, códigos LED, alineación amarilla y el reseteo paso a paso.",
+  "primaryKeyword": "cartucho no expulsa lamina negra instax square sq1 sq40",
+  "requiresImage": false,
+  "quickAnswer": "Si tu Instax Square SQ1 o SQ40 muestra una \"S\" y no expulsa la lámina negra protectora, primero gira el objetivo para encenderla y pulsa el disparador una vez con el LED fijo. Si el LED parpadea rápido, sustituye las dos pilas CR2 de 3 V por litio nuevas y haz un reinicio retirando las baterías con la cámara encendida.",
+  "keyPoints": [
+    "A diferencia de Polaroid, las Instax Square SQ1 y SQ40 muestran «S» al cerrar la tapa y exigen encender el objetivo y pulsar el disparador una vez para expulsar la lámina negra.",
+    "Ambas cámaras funcionan con 2 pilas de litio CR2 de 3,0 V (6,0 V en serie), no con AA de 1,5 V ni NiMH de 1,2 V; cualquier caída de tensión bloquea el brazo extractor.",
+    "Un LED en parpadeo lento indica carga normal del flash (≤ 7,5 s), mientras que el parpadeo rápido señala batería débil bajo carga o atasco mecánico.",
+    "El reinicio en caliente —retirar las CR2 con el objetivo extendido durante 60 segundos y colocar pilas nuevas— libera la mayoría de bloqueos sin abrir la puerta trasera.",
+    "Nunca abras el compartimento con luz ambiente ni tires por la fuerza de un dark slide atascado para no velar la película ISO 800 ni partir los engranajes."
+  ],
+  "comparison": {
+    "columns": [
+      "Señal / Síntoma",
+      "Contador mecánico",
+      "Causa técnica más probable",
+      "Referencia / Parámetro",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "LED fijo tras encender",
+        "Letra «S»",
+        "Funcionamiento normal previo al primer disparo",
+        "Película ISO 800 (86 × 72 mm)",
+        "Pulsar el disparador una vez con el objetivo en ON"
+      ],
+      [
+        "LED parpadeo lento",
+        "Letra «S»",
+        "Carga normal del condensador del flash",
+        "Recarga ≤ 7,5 s con CR2 nuevas",
+        "Esperar a que la luz quede fija antes de disparar"
+      ],
+      [
+        "LED parpadeo rápido",
+        "Letra «S» o número",
+        "Voltaje insuficiente bajo carga o frío",
+        "2 × CR2 litio 3,0 V (5 °C a 40 °C)",
+        "Instalar CR2 nuevas y hacer hard reset de 60 s"
+      ],
+      [
+        "Motor zumba sin expulsión",
+        "Letra «S»",
+        "Cartucho presionado o marca amarilla desalineada",
+        "Imagen 62 × 62 mm / brazo selector",
+        "Reacomodar casete solo en cuarto oscuro absoluto"
+      ],
+      [
+        "Fallo tras usar recargables",
+        "Letra «S» o bloqueo",
+        "Sobretensión RCR2 (3,7 V) o pilas gastadas",
+        "Límite nominal 6,0 V en serie",
+        "Sustituir por CR2 primarias de litio de 3,0 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq1",
+      "role": "Cámara Instax Square SQ1"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Cámara Instax Square SQ40"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Película Instax Square (pack doble)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es normal que mi Instax Square SQ1 o SQ40 muestre una «S» y no saque la lámina negra al cerrar la tapa?",
+      "a": "Sí. A diferencia de Polaroid, las Instax Square SQ1 y SQ40 no expulsan el protector automáticamente al cerrar la compuerta. La «S» (Start) indica que debes girar el objetivo para encender la cámara, esperar a que el LED quede fijo y pulsar el disparador una vez para extraer la lámina negra."
+    },
+    {
+      "q": "¿Puedo usar pilas recargables CR2 (RCR2 de 3,7 V) o pilas AA en la Instax Square SQ1 y SQ40?",
+      "a": "No. Ambas cámaras requieren exclusivamente dos pilas primarias de litio CR2 de 3,0 V (6,0 V totales). Las pilas AA de 1,5 V o NiMH de 1,2 V no caben físicamente (son propias de modelos como la Instax Mini 12) y las recargables RCR2 de 3,7 V superan los 7,4 V nominales, lo que provoca errores electrónicos."
+    },
+    {
+      "q": "¿Puedo abrir la tapa trasera para sacar el cartucho atascado sin perder las fotos?",
+      "a": "Nunca a plena luz del día o en una habitación iluminada, ya que la emulsión ISO 800 de las 10 exposiciones se velará al instante. Solo puedes abrir la compuerta trasera en un cuarto oscuro absoluto para comprobar la alineación de la marca amarilla y volver a cerrarla antes de encender la luz."
+    },
+    {
+      "q": "¿Por qué el cartucho falla o tarda mucho en expulsar cuando hace frío?",
+      "a": "Por debajo de 5 °C las pilas de litio CR2 pierden entrega de corriente instantánea y la pasta química reveladora de la hoja de 86 × 72 mm se vuelve más viscosa, dificultando el paso por los rodillos y alargando los 90 segundos habituales de revelado. Temperar la cámara en un bolsillo interior suele evitar el bloqueo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-instax-square-sq1-y-sq40-no-expulsan-la-lamina-negra-",
+      "text": "Por qué la Instax Square SQ1 y SQ40 no expulsan la lámina negra al cerrar la tapa"
+    },
+    {
+      "id": "diagnostico-segun-el-codigo-led-y-el-contador-mecanico",
+      "text": "Diagnóstico según el código LED y el contador mecánico"
+    },
+    {
+      "id": "voltaje-y-baterias-pilas-cr2-de-3-0-v-frente-a-aa-de-1-5-v-y-nim",
+      "text": "Voltaje y baterías: pilas CR2 de 3,0 V frente a AA de 1,5 V y NiMH de 1,2 V"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-expulsar-la-lamina-negra",
+      "text": "Solución paso a paso para expulsar la lámina negra"
+    },
+    {
+      "id": "errores-comunes-al-cargar-cartuchos-instax-square",
+      "text": "Errores comunes al cargar cartuchos Instax Square"
+    }
+  ],
+  "html": "<h2 id=\"por-que-la-instax-square-sq1-y-sq40-no-expulsan-la-lamina-negra-\">Por qué la Instax Square SQ1 y SQ40 no expulsan la lámina negra al cerrar la tapa</h2>\n<p>Un malentendido habitual al estrenar una <strong>Fujifilm Instax Square SQ1</strong> o una <strong>Instax Square SQ40</strong> ocurre justo al cargar el primer cartucho. A diferencia de las cámaras Polaroid, que expulsan la cubierta protectora automáticamente al cerrar la compuerta trasera, el sistema Instax requiere orden directa del usuario.</p>\n<p>Al cerrar la tapa posterior, el contador mecánico muestra la letra <strong>«S» (Start)</strong>. Esta marca no indica avería: confirma que la lámina negra protectora (<em>dark slide</em>) sigue cubriendo las diez hojas de película <strong>ISO 800</strong> en formato cuadrado (<strong>86 × 72 mm</strong> totales y <strong>62 × 62 mm</strong> de imagen útil). Para extraerla, gira el barril del objetivo hasta encender la cámara, espera a que el LED quede fijo y pulsa el disparador una vez.</p>\n<p>Si tras pulsar el obturador el motor zumba sin desplazar la lámina o el indicador luminoso parpadea rápido, el origen suele estar en cuatro causas técnicas: caída de tensión eléctrica, bloqueo del condensador del flash, desalineación del cartucho o traba del brazo selector interior (<em>picker arm</em>).</p> <h2 id=\"diagnostico-segun-el-codigo-led-y-el-contador-mecanico\">Diagnóstico según el código LED y el contador mecánico</h2>\n<p>Tanto la SQ1 (130,7 × 118,6 × 57,5 mm) como la SQ40 (134,2 × 120,2 × 60,5 mm) integran un obturador electrónico de <strong>1/2 a 1/400 segundos</strong> y un flash cuya recarga nominal no supera los <strong>7,5 segundos</strong>. Interpretar el LED junto al visor evita abrir la compuerta antes de tiempo.</p>\n<ul>\n<li><strong>LED en parpadeo lento (aprox. 1 Hz) y contador en «S»:</strong> el flash está cargando el condensador y el disparador permanece bloqueado. Si supera los 9 segundos sin estabilizarse, las baterías tienen poca carga.</li>\n<li><strong>LED en luz fija y contador en «S»:</strong> el equipo está listo. Si al pulsar no dispara, comprueba que el barril del objetivo haya completado el giro hasta la muesca de encendido.</li>\n<li><strong>LED en parpadeo rápido:</strong> señala fallo de voltaje bajo carga o atasco mecánico del brazo extractor. Es un aviso equivalente al analizado en <a href=\"/guias-y-soluciones/luz-naranja-parpadea-rapido-en-impresoras-instax-link-y-zink/\">Qué Significa el Parpadeo Rápido de Luz Naranja o Roja en Impresoras Instax Link y ZINK: Solución Paso a Paso</a>, donde el sistema corta la corriente para proteger los engranajes.</li>\n</ul>\n<blockquote><strong>Precaución imprescindible:</strong> jamás abras la tapa trasera con luz ambiental mientras el contador marque «S» o entre 10 y 1. La emulsión ISO 800 se velará de inmediato al contacto con la luz.</blockquote> <h2 id=\"voltaje-y-baterias-pilas-cr2-de-3-0-v-frente-a-aa-de-1-5-v-y-nim\">Voltaje y baterías: pilas CR2 de 3,0 V frente a AA de 1,5 V y NiMH de 1,2 V</h2>\n<p>La causa principal de que la lámina negra quede atrapada es una caída de tensión en el arranque. El motor que mueve el brazo extractor y los rodillos de revelado exige un pico de corriente elevado inmediatamente después de cargar el flash.</p>\n<p>Conviene evitar una confusión frecuente entre gamas: mientras modelos como la Instax Mini 12 utilizan dos pilas <strong>AA alcalinas de 1,5 V</strong> (3,0 V totales) y suelen fallar con recargables <strong>NiMH de 1,2 V</strong> (apenas 2,4 V totales, insuficientes para mover el arrastre), las <strong>Instax Square SQ1 y SQ40 funcionan exclusivamente con dos pilas de litio CR2 de 3,0 V</strong> en serie (<strong>6,0 V nominales</strong>).</p>\n<h3>Errores de alimentación y temperatura que bloquean la expulsión</h3>\n<ul>\n<li><strong>Pilas CR2 genéricas o parcialmente descargadas:</strong> aunque marquen 2,9 V en reposo, su resistencia interna hunde el voltaje al exigir corriente para el motor, deteniendo el <em>dark slide</em> a mitad de recorrido.</li>\n<li><strong>Baterías recargables RCR2 de 3,7 V:</strong> entregan 7,4 V nominales (más de 8,2 V recién cargadas) y provocan errores electrónicos en la placa de control.</li>\n<li><strong>Frío por debajo de 5 °C:</strong> el rango operativo óptimo de la película va de <strong>5 °C a 40 °C</strong> (con revelado completo en unos <strong>90 segundos</strong> a 20–25 °C). En ambientes fríos las celdas CR2 entregan menos amperaje y la pasta química se espesa al cruzar los rodillos.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-para-expulsar-la-lamina-negra\">Solución paso a paso para expulsar la lámina negra</h2>\n<p>Aplica estos tres pasos en orden antes de dar por averiada la cámara.</p>\n<h3>Paso 1: Verifica el giro del objetivo y pulsa con firmeza</h3>\n<p>Gira el anillo frontal hasta la posición <strong>ON</strong> o <strong>SELFIE</strong> (enfoque cercano de 0,3 a 0,5 m). Aguarda unos 7,5 segundos hasta que el LED quede fijo y mantén pulsado el disparador durante medio segundo completo.</p>\n<h3>Paso 2: Reinicio eléctrico en caliente (Hard Reset)</h3>\n<p>Si el LED parpadea rápido o el motor quedó trabado en medio de un ciclo, vacía el condensador sin apagar el barril:</p>\n<ul>\n<li>Mantén la cámara <strong>encendida</strong> con el objetivo extendido.</li>\n<li>Abre la tapa lateral de las baterías y retira ambas pilas CR2 con el equipo todavía encendido.</li>\n<li>Espera <strong>60 segundos</strong> para disipar la carga residual del condensador y reiniciar el microcontrolador.</li>\n<li>Coloca dos pilas <strong>CR2 de litio nuevas</strong> respetando la polaridad (+ / −) y cierra la compuerta.</li>\n</ul>\n<p>Al restablecer la tensión correcta, la SQ1 y la SQ40 suelen completar automáticamente la carrera del brazo extractor y expulsar la lámina negra sin pulsar el botón.</p>\n<h3>Paso 3: Revisión del cartucho en oscuridad total</h3>\n<p>Si el reinicio falla, entra en un cuarto sin ninguna fuente de luz (tapa luces piloto y rendijas de puerta), abre la tapa trasera y palpa suavemente:</p>\n<ul>\n<li>Comprueba que la <strong>marca amarilla</strong> del casete coincide con la guía amarilla interior del cuerpo.</li>\n<li>Verifica que el cartucho asienta plano sin quedar montado sobre el muelle de presión de la puerta.</li>\n<li>Si el <em>dark slide</em> asoma por la ranura superior, <strong>nunca tires de él con fuerza</strong>: forzarlo rompe los dientes plásticos de sincronización del motor.</li>\n</ul> <h2 id=\"errores-comunes-al-cargar-cartuchos-instax-square\">Errores comunes al cargar cartuchos Instax Square</h2>\n<p>Muchos atascos nacen antes de cerrar la puerta por deformar el casete plástico. Sujeta siempre el cartucho por los bordes rígidos y evita presionar las dos ventanillas posteriores flexibles, pues el plástico doblado frena la lámina contra la guía frontal e impide que el gancho extractor la capture.</p>\n<p>Si alternas entre distintos tamaños de película instantánea, revisa las dimensiones exactas de cada formato en <a href=\"/peliculas-y-papel/instax-square-star-illumination-vs-instax-wide-clasica/\">Instax Square Star Illumination vs Instax Wide Clásica: Diferencias en Color, Medidas y Costo por Foto</a> para no forzar un casete golpeado de película de 86 × 72 mm. Y si comparas este fallo con cámaras que expulsan la lámina nada más cerrar la tapa, consulta <a href=\"/guias-y-soluciones/luz-parpadea-lento-y-no-dispara-en-polaroid-go-gen-2/\">Qué Hacer si la Luz Parpadea Lento y el Obturador No Dispara en Polaroid Go Gen 2: Solución Paso a Paso</a>.</p>\n<p>Cuando después de usar dos CR2 nuevas sobre 15 °C, realizar el reinicio en caliente y alinear el cartucho en oscuridad el LED sigue parpadeando rápido sin movimiento de motor, existe un fallo físico en el brazo extractor o en el sensor de fin de carrera y procede tramitar la garantía oficial de Fujifilm.</p>",
+  "words": 1609,
+  "image": null
+}

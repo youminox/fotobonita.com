@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-polaroid-sx-70/",
+  "slug": "control-exposicion-ev-polaroid-sx-70",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "datePublished": "2027-03-10",
+  "dateModified": "2027-03-10",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid SX-70",
+  "seoTitle": "Cómo Regular la Compensación EV (+/-) en Polaroid SX-70",
+  "metaDescription": "Aprende a regular la compensación de exposición (+/- EV) en la Polaroid SX-70 según luz, temperatura, película ISO 160/640 y voltaje de 6 V.",
+  "primaryKeyword": "compensacion exposicion polaroid sx-70",
+  "requiresImage": false,
+  "quickAnswer": "Para regular la compensación de exposición en la Polaroid SX-70, gira la rueda Claro/Oscuro (L/D) situada junto al objetivo de 116 mm. Gira hacia el icono blanco (+EV, hasta +1,5 pasos) en nieve, playa o contraluces, y hacia el negro (-EV, hasta -1,5 pasos) en sujetos oscuros o fondos en sombra. Devuelve siempre el dial al centro tras la foto.",
+  "keyPoints": [
+    "La rueda L/D de la SX-70 desplaza una cuña óptica sobre el fotómetro y ofrece ±1,5 a ±2 EV en pasos aproximados de 1/2 EV.",
+    "Con película nativa ISO 160, gira hacia el blanco (+EV) en nieve o contraluz y hacia el negro (-EV) ante fondos oscuros.",
+    "La película Polaroid 600 (ISO 640) es 2 EV más rápida que la SX-70 y exige un filtro ND 0,6 (4×) para evitar sobreexposición diurna.",
+    "En adaptadores externos, 4 pilas alcalinas AA de 1,5 V entregan los 6,0 V óptimos frente a los 4,8 V insuficientes de 4 NiMH de 1,2 V.",
+    "El revelado completo tarda de 10 a 15 minutos entre 13 °C y 28 °C; fuera de ese rango térmico debes compensar entre 1/3 y 1 EV."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario o factor",
+      "Ajuste rueda L/D",
+      "Compensación aproximada",
+      "Nota técnica"
+    ],
+    "rows": [
+      [
+        "Nieve, playa o contraluz intenso",
+        "2 a 3 marcas hacia blanco",
+        "+1 a +1,5 EV",
+        "Evita que el exceso de fondo claro subexponga al sujeto"
+      ],
+      [
+        "Sujeto claro sobre fondo oscuro",
+        "1 a 2 marcas hacia negro",
+        "-0,5 a -1 EV",
+        "Protege altas luces de piel frente a entornos nocturnos"
+      ],
+      [
+        "Película Polaroid 600 (ISO 640)",
+        "Requiere filtro ND 0,6 (4×)",
+        "-2 EV ópticos + ajuste fino",
+        "Sin filtro ND sobreexpondrá incluso al tope negro"
+      ],
+      [
+        "Temperatura inferior a 13 °C",
+        "1 a 2 marcas hacia blanco",
+        "+0,5 a +1 EV",
+        "Compensa la lentitud química y evita dominantes cian"
+      ],
+      [
+        "Temperatura superior a 28 °C",
+        "1 marca hacia negro",
+        "-0,33 a -0,66 EV",
+        "Reduce dominantes magenta y altas luces lavadas"
+      ],
+      [
+        "Célula CdS vintage envejecida",
+        "1 marca hacia negro fija",
+        "-0,33 a -0,5 EV",
+        "Nuevo punto cero tras prueba de calibración a plena luz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película ISO 640 compatible con filtro ND"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Alternativa moderna con control manual EV"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Polaroid i-Type con ajuste EV en app"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿A cuántos pasos equivale cada marca de la rueda Claro/Oscuro en la Polaroid SX-70?",
+      "a": "El dial L/D ofrece un recorrido total cercano a ±1,5 o ±2 EV divididos en tres muescas hacia el icono blanco (+EV) y tres hacia el negro (-EV). Cada marca principal equivale aproximadamente a 1/2 paso (entre 0,33 y 0,5 EV), dependiendo del estado del condensador integrador de la cámara."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid 600 girando la rueda EV al tope negro sin filtro ND?",
+      "a": "No es suficiente en exteriores. La película Polaroid 600 tiene sensibilidad ISO 640 frente a los ISO 160 de la SX-70, lo que supone +2 EV completos de diferencia. Para exponerla correctamente en una SX-70 sin modificar electrónicamente debes colocar un filtro de densidad neutra ND 0,6 (factor 4×) sobre el cartucho o el objetivo de 116 mm."
+    },
+    {
+      "q": "¿Por qué mi Polaroid SX-70 sobreexpone las fotos incluso con la rueda en el centro?",
+      "a": "Las primeras SX-70 (1972-1976) emplean una fotorresistencia CdS que se degrada y pierde conductividad con las décadas, provocando lecturas más oscuras de lo real y obligando al obturador a abrir más tiempo. Limpiar la ventana del sensor o fijar la primera muesca negra (-1/3 a -1/2 EV) suele corregirlo; en casos severos conviene recalibrar o sustituir el condensador."
+    },
+    {
+      "q": "¿Qué pilas AA debo usar en un adaptador externo o flash compatible con la SX-70?",
+      "a": "Debes usar 4 pilas alcalinas AA de 1,5 V para alcanzar los 6,0 V nominales de la batería Polapulse original. Las pilas recargables NiMH de 1,2 V solo suman 4,8 V, una caída que ralentiza el motor de expulsión y desestabiliza la lectura del circuito exposímetro."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-la-rueda-l-d-y-el-fotometro-de-la-sx-70",
+      "text": "Cómo funciona la rueda L/D y el fotómetro de la SX-70"
+    },
+    {
+      "id": "ajuste-paso-a-paso-segun-las-condiciones-de-luz",
+      "text": "Ajuste paso a paso según las condiciones de luz"
+    },
+    {
+      "id": "pelicula-iso-160-vs-iso-640-filtros-nd-y-voltajes-6-v",
+      "text": "Película ISO 160 vs ISO 640, filtros ND y voltajes (6 V)"
+    },
+    {
+      "id": "temperatura-tiempos-de-revelado-y-codigos-led",
+      "text": "Temperatura, tiempos de revelado y códigos LED"
+    },
+    {
+      "id": "errores-comunes-al-ajustar-la-rueda-ev",
+      "text": "Errores comunes al ajustar la rueda EV"
+    }
+  ],
+  "html": "<p>Dominar la <strong>compensación de exposición en la Polaroid SX-70</strong> marca la diferencia entre obtener copias instantáneas nítidas de 79 × 79 mm con rango tonal equilibrado o malgastar cartuchos en fotos quemadas o empastadas. Aunque esta réflex plegable con lente de vidrio de 116 mm f/8 incorpora un fotómetro automático preciso, su circuito integrador asume que toda escena refleja un 18 % de gris neutro. Ante nieve, contraluces o interiores contrastados, debes corregir la medición mediante la rueda Claro/Oscuro (<em>Lighten/Darken</em> o L/D).</p> <h2 id=\"como-funciona-la-rueda-l-d-y-el-fotometro-de-la-sx-70\">Cómo funciona la rueda L/D y el fotómetro de la SX-70</h2>\n<p>A diferencia de las cámaras manuales clásicas, el dial L/D situado en el cabezal óptico —junto a la ventana del sensor de luz— no cambia la apertura ni bloquea una velocidad de obturación fija. Al girar la rueda se desplaza una cuña óptica graduada de densidad neutra delante de la célula fotosensible (fotorresistencia CdS en las primeras unidades de 1972 a 1976, o fotodiodo de silicio en las Alpha 1 y Sonar posteriores).</p>\n<p>Al oscurecer la ventana del sensor girando hacia el lado blanco (<strong>+EV</strong>), engañas al circuito integrador electrónico para mantener abierto el obturador más tiempo —desde 1/175 s hasta exposiciones largas de más de 10 segundos— dejando pasar más luz. Al girar hacia el lado negro (<strong>-EV</strong>), despejas el sensor y el obturador corta la exposición antes.</p>\n<ul> <li><strong>Rango total de ajuste:</strong> alrededor de ±1,5 a ±2 pasos de exposición (EV) repartidos en tres divisiones hacia blanco y tres hacia negro desde el centro neutro.</li> <li><strong>Valor por marca:</strong> cada muesca principal equivale aproximadamente a 1/2 EV (entre 0,33 y 0,5 pasos según la calibración del condensador integrador).</li> <li><strong>Enfoque mínimo:</strong> 260 mm (26 cm), distancia a la que conviene encuadrar el motivo principal evitando que un fondo brillante falsee la lectura.</li>\n</ul> <h2 id=\"ajuste-paso-a-paso-segun-las-condiciones-de-luz\">Ajuste paso a paso según las condiciones de luz</h2>\n<p>La regla más fiable con película nativa SX-70 de sensibilidad <strong>ISO 160</strong> consiste en evaluar el brillo del fondo frente al sujeto antes de pulsar el disparador rojo.</p> <h3>Escenas muy luminosas y contraluces (+1/3 a +1,5 EV hacia blanco)</h3>\n<p>Cuando fotografías nieve, arena blanca, cielos nublados muy brillantes o un retrato a contraluz, el fotómetro lee ese exceso de luminosidad y cierra el obturador demasiado pronto, dejando al protagonista oscuro. Gira la rueda una marca (+0,5 EV) en días soleados con sombras duras, o dos a tres marcas (+1 a +1,5 EV) en nieve y contraluces intensos. Para técnicas equivalentes en formatos más pequeños en penumbra, revisa <a href=\"/trucos/como-tomar-instax-mini-con-poca-luz/\">Cómo Tomar Fotos con Instax Mini en Condiciones de Poca Luz: Guía Paso a Paso</a>.</p> <h3>Fondos oscuros y retratos nocturnos (-1/3 a -1 EV hacia negro)</h3>\n<p>Si el sujeto recibe luz puntual o viste tonos claros frente a un fondo negro o en penumbra, el sensor promedia la oscuridad circundante y alarga demasiado la obturación, quemando el rostro. Gira la rueda una o dos marcas hacia el sector negro (-0,5 a -1 EV) para proteger las altas luces.</p> <h3>Calibración por envejecimiento del sensor</h3>\n<p>Muchos cuerpos vintage con célula CdS degradada tienden a sobreexponer entre 1/3 y 2/3 de paso. Haz una prueba a plena luz solar sobre una escena de tono medio: si la posición central entrega copias lavadas, adopta la primera muesca negra (-1/3 o -1/2 EV) como tu nuevo cero habitual.</p> <h2 id=\"pelicula-iso-160-vs-iso-640-filtros-nd-y-voltajes-6-v\">Película ISO 160 vs ISO 640, filtros ND y voltajes (6 V)</h2>\n<p>Un error frecuente en una SX-70 sin modificar es cargar película Polaroid 600 en lugar de SX-70. La emulsión 600 tiene sensibilidad <strong>ISO 640</strong>, exactamente cuatro veces mayor (<strong>+2 EV</strong>) que la SX-70 de <strong>ISO 160</strong>. Incluso con la rueda L/D al tope negro, las fotos saldrán sobreexpuestas a pleno sol salvo que acoples un filtro de densidad neutra ND 0,6 (factor 4×) sobre el cartucho o la lente de 116 mm.</p>\n<p>La alimentación eléctrica también condiciona la exposición y la expulsión del marco de 107 × 88 mm. Cada cartucho SX-70 y 600 incluye una batería Polapulse de 6,0 V. Si usas adaptadores externos de pilas AA para película i-Type o flashes acoplables, cuida el voltaje:</p>\n<ul> <li><strong>4 pilas alcalinas AA de 1,5 V:</strong> suman <strong>6,0 V</strong> nominales, manteniendo estable el motor de eyección y el circuito exposímetro.</li> <li><strong>4 pilas recargables NiMH AA de 1,2 V:</strong> solo entregan <strong>4,8 V</strong> en total. Esa caída de 1,2 V ralentiza el arrastre, provoca atascos o altera los tiempos del obturador.</li>\n</ul>\n<p>Si prefieres sistemas modernos con control de exposición integrado o quieres comparar su coste operativo, consulta <a href=\"/camaras-polaroid/como-usar-polaroid-onestep-plus/\">Cómo Usar la Polaroid OneStep+ por Primera Vez sin Desperdiciar Fotos</a> y nuestra guía <a href=\"/camaras-polaroid/polaroid-go-gen-2-vs-lomo-instant-square-glass/\">Polaroid Go Gen 2 vs Lomo'Instant Square Glass: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"temperatura-tiempos-de-revelado-y-codigos-led\">Temperatura, tiempos de revelado y códigos LED</h2>\n<p>Una exposición exacta requiere cuidar la química tras el disparo. La película SX-70 actual necesita un <strong>tiempo de revelado completo de 10 a 15 minutos</strong> resguardada de la luz, aprovechando el escudo protector (<em>frog tongue</em>) durante los primeros segundos.</p>\n<p>La temperatura óptima oscila entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C los reactivos se frenan, viran a cian y aparentan subexposición: compensa +1/2 a +1 EV hacia blanco y revela la copia en un bolsillo templado. Por encima de 28 °C el revelado se acelera, produce tonos magenta cálidos y pierde detalle claro, exigiendo compensar de -1/3 a -2/3 EV.</p>\n<p>En cuanto a los <strong>códigos LED</strong>, en modelos Alpha 1, Sonar y en flashes como el MiNT Flash Bar 2 debes observar dos avisos: el testigo rojo en el visor alerta de baja luz (obturación inferior a 1/30 s que pide trípode), mientras que en el flash externo un <strong>LED rojo</strong> indica carga del condensador y un <strong>LED verde</strong> confirma disparo listo a media o plena potencia. Disparar antes de ver el LED verde fijo subexpone la toma.</p> <h2 id=\"errores-comunes-al-ajustar-la-rueda-ev\">Errores comunes al ajustar la rueda EV</h2>\n<ul> <li><strong>Olvidar centrar el dial:</strong> dejar la rueda en +1,5 EV tras un contraluz sobreexpondrá el resto del cartucho.</li> <li><strong>Tapar el fotómetro con el dedo:</strong> bloquear parcialmente la ventana frontal del sensor añade un +2 EV accidental.</li> <li><strong>Agitar la foto recién expulsada:</strong> sacudir la copia durante el revelado desprende las capas químicas y genera vetas irreversibles.</li>\n</ul>",
+  "words": 1504,
+  "image": null
+}

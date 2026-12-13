@@ -1,0 +1,122 @@
+{
+  "path": "/camaras-infantiles-y-eventos/como-cambiar-rollo-y-configurar-denver-kpc-1370/",
+  "slug": "como-cambiar-rollo-y-configurar-denver-kpc-1370",
+  "category": "camaras-infantiles-y-eventos",
+  "cluster": "camaras-infantiles-y-eventos",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "datePublished": "2027-04-22",
+  "dateModified": "2027-04-22",
+  "title": "Cómo Cambiar el Rollo Térmico y Ajustar Densidad en Denver KPC-1370",
+  "seoTitle": "Cómo Cambiar Rollo Denver KPC-1370 y Ajustar Densidad",
+  "metaDescription": "Aprende a cambiar el rollo térmico 57×30 mm en la Denver KPC-1370, calibrar la densidad de impresión, interpretar sus LED y evitar atascos de papel.",
+  "primaryKeyword": "cambiar rollo denver kpc-1370",
+  "requiresImage": false,
+  "quickAnswer": "Para cambiar el rollo en la Denver KPC-1370, abre la tapa trasera, coloca una bobina térmica de 57 × 30 mm con la cara termosensible mirando hacia el cabezal y deja sobresalir 15 mm de papel antes de cerrar. Después, entra en el menú de ajustes y selecciona densidad Media para papel estándar o Alta para papel adhesivo.",
+  "keyPoints": [
+    "Solo admite bobinas térmicas de 57 × 30 mm (~7 m y ~50 copias), libres de BPA/BPS; los rollos de 57 × 40 mm de datáfono bloquean la tapa.",
+    "Comprueba la cara termosensible pasando la uña y deja sobresalir 15-20 mm antes de cerrar para evitar impresiones en blanco o atascos iniciales.",
+    "Usa densidad Media para papel estándar de 55-65 g/m², Alta para papel adhesivo (80-95 g/m²) y Dot Print para mayor nitidez con poca luz.",
+    "Mantén la batería de 3,7 V / 800 mAh por encima del 20 % y trabaja entre 15 °C y 30 °C para evitar impresiones pálidas o velado térmico."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Escenario",
+      "Especificación Denver KPC-1370",
+      "Ajuste recomendado",
+      "Síntoma si falla"
+    ],
+    "rows": [
+      [
+        "Dimensiones del rollo térmico",
+        "57 × 30 mm (~7 m / ~50 copias)",
+        "Bobina coreless o mandril de 12-13 mm",
+        "57 × 40 mm impide cerrar la tapa y bloquea el arrastre"
+      ],
+      [
+        "Papel térmico estándar (55-65 g/m²)",
+        "Cara reactiva hacia el cabezal",
+        "Densidad Baja o Media + margen de 15 mm al cerrar",
+        "Tira completamente en blanco si se coloca invertido"
+      ],
+      [
+        "Papel térmico adhesivo (80-95 g/m²)",
+        "Mayor grosor y respaldo siliconado",
+        "Densidad Alta + pausas cada 5-6 copias",
+        "Impresión pálida en Medio o franjas oscuras por calor"
+      ],
+      [
+        "Modo gráfico en interiores oscuros",
+        "Dot Print vs Gray Print sin flash xenón",
+        "Dot Print con luz frontal para bajar ISO digital",
+        "Manchas negras empastadas en sombras con Gray Print"
+      ],
+      [
+        "Alimentación y temperatura operativa",
+        "Li-ion 3,7 V 800 mAh (USB-C 5 V) / 15-30 °C",
+        "Cargar antes de bajar del 20 % (~3,5 V)",
+        "Copias grises débiles o cortes a mitad de impresión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "camara-infantil-termica",
+      "role": "Alternativa térmica 57 mm"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Salto a impresión ZINK a color"
+    },
+    {
+      "id": "kit-pinzas-luces-led",
+      "role": "Exposición para tiras térmicas"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirven los rollos de datáfono o TPV para la Denver KPC-1370?",
+      "a": "No. Aunque los rollos de datáfono comparten el ancho de 57 mm, suelen tener 40 mm o 45 mm de diámetro exterior, por lo que no caben en la bahía de 57 × 30 mm de la Denver KPC-1370. Además, muchos papeles de recibo contienen bisfenol A (BPA), desaconsejado en cámaras infantiles."
+    },
+    {
+      "q": "¿Por qué la cámara hace ruido de impresión pero saca el papel totalmente en blanco?",
+      "a": "Significa casi siempre que la bobina está colocada al revés. Solo una cara del papel lleva el recubrimiento termosensible. Haz la prueba rápida pasando la uña por ambos lados: el lado que se marca en gris oscuro debe quedar mirando hacia el cabezal metálico de impresión."
+    },
+    {
+      "q": "¿Cuántas fotos imprime la Denver KPC-1370 con una carga de batería?",
+      "a": "Con una carga completa de su batería de 800 mAh por USB-C (90 a 120 minutos) y usando densidad Media, puedes imprimir aproximadamente entre un rollo y un rollo y medio (50 a 75 fotografías) antes de notar caída de contraste por debajo del 20 % de carga."
+    },
+    {
+      "q": "¿Cómo evitar que las fotos térmicas de la Denver KPC-1370 se borren con el tiempo?",
+      "a": "Guárdalas lejos de la luz solar directa, radiadores y fundas de plástico PVC con plastificantes, ya que el calor y los químicos borran la imagen térmica en meses. Para conservar copias importantes de forma indefinida, guarda los archivos digitales originales en una microSD de hasta 64 GB."
+    }
+  ],
+  "toc": [
+    {
+      "id": "medidas-y-tipos-de-rollo-compatibles-con-la-denver-kpc-1370",
+      "text": "Medidas y tipos de rollo compatibles con la Denver KPC-1370"
+    },
+    {
+      "id": "como-cambiar-el-rollo-paso-a-paso-sin-atascos",
+      "text": "Cómo cambiar el rollo paso a paso sin atascos"
+    },
+    {
+      "id": "como-ajustar-la-densidad-de-impresion-y-el-modo-grafico",
+      "text": "Cómo ajustar la densidad de impresión y el modo gráfico"
+    },
+    {
+      "id": "bateria-codigos-led-microsd-y-temperatura-de-trabajo",
+      "text": "Batería, códigos LED, microSD y temperatura de trabajo"
+    },
+    {
+      "id": "mantenimiento-del-cabezal-errores-comunes-y-conservacion",
+      "text": "Mantenimiento del cabezal, errores comunes y conservación"
+    }
+  ],
+  "html": "<p>Saber <strong>cambiar el rollo en la Denver KPC-1370</strong> y calibrar su densidad térmica marca la diferencia entre copias nítidas en blanco y negro o tiras grises ilegibles. Esta cámara infantil con pantalla IPS de 2,8 pulgadas y sensor interpolado de hasta 48 MP imprime mediante calor directo sin tinta ni cartuchos. Conocer sus medidas exactas, la orientación del papel y su gestión energética evita los fallos típicos en cumpleaños y excursiones.</p> <h2 id=\"medidas-y-tipos-de-rollo-compatibles-con-la-denver-kpc-1370\">Medidas y tipos de rollo compatibles con la Denver KPC-1370</h2>\n<p>La bahía interna de la Denver KPC-1370 admite únicamente bobinas de <strong>57 mm de ancho por 30 mm de diámetro exterior</strong> (estándar 57 × 30 mm), con un área útil de impresión cercana a los 48 mm de ancho. Cada rollo ofrece unos <strong>7 metros de longitud</strong>, equivalentes a unas <strong>50 fotografías</strong> por bobina, variando ligeramente según el marco decorativo activado.</p>\n<p>Evita forzar rollos comerciales de datáfono de 57 × 40 mm o 57 × 45 mm: esos 10 mm extra impiden cerrar la tapa o frenan el motor de arrastre. Antes de comprar recambios, ten en cuenta estas variantes:</p>\n<ul>\n<li><strong>Papel térmico estándar (55-65 g/m²):</strong> más fino y reactivo; funciona con densidad Baja o Media.</li>\n<li><strong>Papel térmico adhesivo (80-95 g/m²):</strong> su respaldo siliconado absorbe más calor y exige densidad Alta.</li>\n<li><strong>Libre de BPA y BPS:</strong> imprescindible en manos infantiles; suele tener un recubrimiento mate algo menos sensible.</li>\n<li><strong>Mandril interior:</strong> compatible con bobinas sin tubo central (<em>coreless</em>) o canutillo de 12 a 13 mm de diámetro interno.</li>\n</ul> <h2 id=\"como-cambiar-el-rollo-paso-a-paso-sin-atascos\">Cómo cambiar el rollo paso a paso sin atascos</h2>\n<p>Antes de abrir el compartimento, confirma en la pantalla que no queda ninguna impresión pendiente. El sistema une un rodillo de silicona en la tapa y una barra calefactora fija en el chasis; forzarlos desalinea el arrastre.</p>\n<ol>\n<li><strong>Abre la compuerta trasera:</strong> presiona suavemente las pestañas laterales y retira los restos del rollo agotado o el canutillo vacío.</li>\n<li><strong>Identifica la cara termosensible:</strong> pasa la uña con firmeza por ambos lados del extremo. La cara que deja una marca oscura por fricción es la capa química activa; el reverso es solo celulosa base.</li>\n<li><strong>Orienta la bobina:</strong> introduce el rollo de 57 × 30 mm desenrollando desde abajo hacia la ranura superior, con la cara reactiva mirando hacia el cabezal metálico de impresión.</li>\n<li><strong>Deja un margen de 15 a 20 mm:</strong> saca dos centímetros de papel por encima de la sierra de corte antes de cerrar la tapa para evitar dobleces en el primer avance.</li>\n<li><strong>Cierra hasta el clic y haz una prueba:</strong> presiona ambos lados por igual y dispara una foto de prueba de alto contraste para verificar que la tira sale recta.</li>\n</ol>\n<blockquote>Si el motor gira pero el papel sale completamente en blanco, el rollo está al revés. Gira la bobina 180 grados y repite la prueba de la uña.</blockquote> <h2 id=\"como-ajustar-la-densidad-de-impresion-y-el-modo-grafico\">Cómo ajustar la densidad de impresión y el modo gráfico</h2>\n<p>El ajuste de <strong>Densidad de impresión</strong> en el menú del sistema (icono de engranaje) regula los microsegundos de pulso térmico en cada punto resistivo del cabezal. Elegir el nivel correcto para cada lote de papel evita tanto copias desvaídas como bloques negros empastados.</p> <h3>Niveles de densidad: Bajo, Medio y Alto</h3>\n<ul>\n<li><strong>Densidad Baja (Light):</strong> ideal en exteriores luminosos o con papel fino de 55 g/m²; evita negros empastados y ahorra batería.</li>\n<li><strong>Densidad Media (Medium):</strong> ajuste equilibrado para el papel original de 57 × 30 mm en interiores normales.</li>\n<li><strong>Densidad Alta (High):</strong> necesaria para papel adhesivo grueso o bobinas sin BPA menos reactivas; evita más de 6 copias seguidas para no sobrecalentar el cabezal.</li>\n</ul> <h3>Modo Matriz de Puntos, Escala de Grises e ISO</h3>\n<p>En el menú también puedes alternar entre <strong>Dot Print</strong> (tramado de puntos binario, más definido en dibujos, textos y bordes) y <strong>Gray Print</strong> (escala de grises simulada, más suave en retratos con buena luz). Como la Denver KPC-1370 carece de flash de xenón, en escenas oscuras el sensor sube el ISO digital y genera grano que el cabezal imprime como manchas sucias. Para mejorar el contraste previo, aplica principios de luz frontal como en <a href=\"/camaras-infantiles-y-eventos/iluminacion-y-flash-fotos-fiestas-de-40-y-50-anos/\">Cómo Iluminar el Photocall de fiestas de 40 y 50 años para Fotos Instantáneas Nítidas</a>.</p> <h2 id=\"bateria-codigos-led-microsd-y-temperatura-de-trabajo\">Batería, códigos LED, microSD y temperatura de trabajo</h2>\n<p>La nitidez térmica depende del voltaje disponible. La Denver KPC-1370 monta una batería interna de <strong>ion-litio de 3,7 V y 800 mAh</strong> recargable por <strong>USB-C (5 V / 1 A)</strong>. Por debajo del 20 % de carga (~3,5 V bajo carga), el cabezal pierde temperatura punta y las fotos salen pálidas o interrumpidas. Es equivalente a usar pilas recargables <strong>NiMH de 1,2 V</strong> en cámaras instantáneas tradicionales diseñadas para alcalinas de <strong>1,5 V</strong>, donde la menor tensión frena la eyección o subexpone.</p>\n<p>Observa sus <strong>indicadores LED</strong>: luz roja fija durante la carga USB-C (90 a 120 minutos hasta completar) que se apaga o cambia al terminar, y parpadeo rápido de alerta si falta carga o la unidad detecta batería crítica. Inserta además una tarjeta <strong>microSD de hasta 64 GB</strong> (formateada en FAT32) para guardar las fotos en color antes de decidir cuáles imprimir y desactivar la autoimpresión si solo quieres capturar.</p>\n<p>Frente a los <strong>90 segundos a 15 minutos</strong> de revelado químico tradicional, esta cámara imprime en seco en <strong>2 a 3 segundos</strong> y trabaja mejor entre <strong>15 °C y 30 °C</strong>. Bajo 10 °C conviene subir un punto la densidad, y sobre 38 °C el papel puede velarse. Si te interesa ver cómo afecta el clima a la película química, lee <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-monochrome-b-n/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Monochrome B&N</a>.</p> <h2 id=\"mantenimiento-del-cabezal-errores-comunes-y-conservacion\">Mantenimiento del cabezal, errores comunes y conservación</h2>\n<p>Almacenar las bobinas de repuesto en un cajón fresco (por debajo de 25 °C y con humedad relativa moderada) preserva la capa química intacta antes de usarlas. Además, evita estos tres errores para alargar la vida útil del cabezal y tus copias:</p>\n<ul>\n<li><strong>Rascar el cabezal con metal:</strong> limpia restos de adhesivo apagando la cámara y pasando un bastoncillo con alcohol isopropílico al 99 %; espera 3 minutos a que seque.</li>\n<li><strong>Imprimir ráfagas largas en densidad Alta:</strong> el exceso térmico marca franjas verticales oscuras en la tira y desgasta el rodillo.</li>\n<li><strong>Exponer las tiras al calor o PVC:</strong> el papel térmico se borra con sol directo, radiadores o fundas plastificadas. Para recuerdos duraderos de eventos, considera una <a href=\"/camaras-infantiles-y-eventos/mejor-camara-instantanea-para-libro-firmas-boda/\">Mejor Cámara Instantánea para Libro de Firmas de Boda (Mini vs Wide)</a> y guarda las copias en álbumes secos siguiendo <a href=\"/curiosidades/como-cuidar-las-fotos-polaroid/\">10 Consejos Prácticos sobre Cómo Cuidar las Fotos Polaroid | Guía 2026</a>.</li>\n</ul>",
+  "words": 1536,
+  "image": null
+}

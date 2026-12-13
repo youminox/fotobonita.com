@@ -1,0 +1,125 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-instax-wide-300-y-400/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-instax-wide-300-y-400",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "datePublished": "2027-04-04",
+  "dateModified": "2027-04-04",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Instax Wide 300 y 400: Solución Paso a Paso",
+  "seoTitle": "Instax Wide 300/400 No Expulsa Lámina Negra: Solución",
+  "metaDescription": "¿Tu Instax Wide 300 o 400 no expulsa la lámina negra del cartucho? Causas por voltaje AA, rodillos, códigos LED y pasos para salvar tus 10 fotos.",
+  "primaryKeyword": "cartucho no expulsa lamina negra instax wide 300 400",
+  "requiresImage": false,
+  "quickAnswer": "Si tu Instax Wide 300 o 400 no expulsa la lámina negra protectora, suele deberse a una caída de voltaje por pilas recargables NiMH de 1,2 V o alcalinas agotadas. Cambia las cuatro pilas por alcalinas LR6 nuevas de 1,5 V, reinicia la cámara con el objetivo extendido y revisa la marca amarilla antes de retirarla a oscuras.",
+  "keyPoints": [
+    "Las Instax Wide 300 y 400 requieren 4 pilas alcalinas AA LR6 de 1,5 V (6,0 V nominales); las recargables NiMH de 1,2 V (4,8 V) suelen provocar cortes al expulsar la lámina negra.",
+    "En la Wide 300 el icono de batería parpadeante señala bajo voltaje y la «E» indica bloqueo del barrilete de 95 mm o de engranajes; en la Wide 400 el fallo eléctrico se manifiesta mediante parpadeos rápidos del LED junto al visor.",
+    "El reinicio eléctrico consiste en retirar las cuatro pilas con el objetivo extendido y esperar entre 60 y 120 segundos antes de reinsertar pilas alcalinas nuevas.",
+    "Nunca abras la compuerta trasera con luz: para salvar las 10 hojas ISO 800 de 86 × 108 mm, retira únicamente la lámina negra en oscuridad total y recuerda que el siguiente disparo ya será la foto número 1.",
+    "Mantén la cámara dentro del rango operativo de 5 °C a 40 °C y limpia los rodillos metálicos solo con el compartimento vacío si hubo derrame de químicos."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o indicador",
+      "Modelo afectado",
+      "Parámetro técnico clave",
+      "Causa probable",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Icono de batería parpadeando + LED rojo del visor",
+        "Instax Wide 300",
+        "< 5,2 V bajo carga (NiMH 1,2 V o AA agotadas)",
+        "Caída de tensión al arrancar motor y flash",
+        "Instalar 4 alcalinas LR6 de 1,5 V nuevas y reiniciar"
+      ],
+      [
+        "Código «E» parpadeando en pantalla LCD",
+        "Instax Wide 300",
+        "Barrilete retráctil 95 mm f/14 bloqueado",
+        "Encendido accidental en funda o atasco de engranajes",
+        "Retirar pilas 2 min con óptica libre y reiniciar"
+      ],
+      [
+        "Parpadeo rápido del LED de carga junto al visor",
+        "Instax Wide 400",
+        "4 × AA alcalinas LR6 (6,0 V nominales)",
+        "Corriente insuficiente para expulsar el dark slide",
+        "Cambiar las 4 pilas por un juego alcalino idéntico"
+      ],
+      [
+        "Motor suena pero no sale la hoja de 86 × 108 mm",
+        "Instax Wide 300 y 400",
+        "Rango operativo 5 °C – 40 °C / rodillos metálicos",
+        "Chasis desalineado, frío intenso o engranaje barrido",
+        "Atemperar 20 min, revisar marca amarilla o extraer a oscuras"
+      ],
+      [
+        "Lámina negra asoma unos milímetros y se frena",
+        "Instax Wide 300 y 400",
+        "Fricción en rodillos de revelado (90 s)",
+        "Residuos químicos secos o cartucho deformado",
+        "Extraer en oscuridad total y limpiar rodillos en vacío"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-400",
+      "role": "Cámara instantánea formato ancho actual"
+    },
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película Instax Wide ISO 800 (20 fotos)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar pilas recargables AA en la Instax Wide 300 o 400?",
+      "a": "No es recomendable. Las pilas recargables NiMH entregan 1,2 V por celda (4,8 V en total frente a los 6,0 V de cuatro alcalinas LR6 de 1,5 V), provocando caídas de voltaje cuando el motor intenta expulsar la lámina negra protectora."
+    },
+    {
+      "q": "¿Qué hago si la lámina negra asoma solo unos milímetros por la ranura?",
+      "a": "No tires de ella con fuerza ni uses pinzas. Primero realiza un reinicio eléctrico colocando cuatro pilas alcalinas nuevas de 1,5 V con el objetivo extendido; si sigue bloqueada, extráela manualmente dentro de una habitación en oscuridad total."
+    },
+    {
+      "q": "¿Pierdo todo el cartucho si abro la tapa trasera por accidente?",
+      "a": "Si la lámina negra aún cubría el paquete, la pérdida suele limitarse a veladuras en los bordes y quizá al primer fotograma si entró luz lateral. Cierra la compuerta de inmediato para proteger las hojas ISO 800 restantes."
+    },
+    {
+      "q": "¿Qué significa el código E parpadeando en la pantalla de la Instax Wide 300?",
+      "a": "Indica un bloqueo mecánico o electrónico en el barrilete del objetivo o en los engranajes de arrastre. Retira las pilas durante al menos dos minutos con la cámara encendida, comprueba que la óptica de 95 mm esté libre e inserta pilas alcalinas nuevas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-lamina-negra-protectora-exige-mas-par-motor-que-una-f",
+      "text": "Por qué la lámina negra protectora exige más par motor que una foto normal"
+    },
+    {
+      "id": "voltaje-aa-de-1-5-v-frente-a-nimh-de-1-2-v-y-codigos-de-fallo",
+      "text": "Voltaje AA de 1,5 V frente a NiMH de 1,2 V y códigos de fallo"
+    },
+    {
+      "id": "solucion-paso-a-paso-cuando-el-cartucho-no-expulsa-la-lamina-neg",
+      "text": "Solución paso a paso cuando el cartucho no expulsa la lámina negra"
+    },
+    {
+      "id": "cuando-el-atasco-oculta-una-averia-mecanica-en-rodillos-o-engran",
+      "text": "Cuándo el atasco oculta una avería mecánica en rodillos o engranajes"
+    },
+    {
+      "id": "errores-frecuentes-que-danan-el-cartucho-o-el-mecanismo-de-arras",
+      "text": "Errores frecuentes que dañan el cartucho o el mecanismo de arrastre"
+    }
+  ],
+  "html": "<h2 id=\"por-que-la-lamina-negra-protectora-exige-mas-par-motor-que-una-f\">Por qué la lámina negra protectora exige más par motor que una foto normal</h2>\n<p>Cada cartucho Instax Wide aloja diez hojas de <strong>86 × 108 mm</strong> (área de imagen de <strong>62 × 99 mm</strong> y sensibilidad <strong>ISO 800</strong>) cubiertas por una lámina negra protectora de polipropileno opaco llamada <em>dark slide</em>. Aunque parece una hoja más, presenta mayor rigidez estructural y fricción superficial que el papel fotográfico estándar.</p>\n<p>Tanto en la Fujifilm Instax Wide 300 como en la Instax Wide 400, al cerrar la compuerta trasera y disparar por primera vez, el motor debe vencer tres resistencias: el brazo de arrastre que empuja la lámina desde la base del chasis, la presión del muelle interno del cartucho y los dos rodillos metálicos calibrados en la ranura superior. En una fotografía normal, esos rodillos rompen la bolsa de reactivos para iniciar un revelado de unos <strong>90 segundos</strong>; con la lámina negra, solo generan resistencia mecánica pura. Si la alimentación cae en ese pico inicial, el cartucho no expulsa la lámina o la deja trabada a medio recorrido.</p> <h2 id=\"voltaje-aa-de-1-5-v-frente-a-nimh-de-1-2-v-y-codigos-de-fallo\">Voltaje AA de 1,5 V frente a NiMH de 1,2 V y códigos de fallo</h2>\n<p>En la mayoría de los casos el origen es eléctrico, no mecánico. Ambos modelos funcionan con <strong>cuatro pilas AA en serie</strong> y requieren alcalinas LR6 de <strong>1,5 V</strong> para alcanzar <strong>6,0 V nominales</strong>. Al instalar cuatro pilas recargables NiMH de <strong>1,2 V</strong>, la tensión baja a <strong>4,8 V</strong>. Cuando el motor de arrastre arranca mientras el flash carga su condensador, el voltaje efectivo se desploma y la placa corta la expulsión.</p>\n<p>Sucede lo mismo con pilas de manganeso o zinc-carbono, al mezclar celdas viejas y nuevas, o por debajo de <strong>5 °C</strong> (el rango operativo oficial va de <strong>5 °C a 40 °C</strong>), donde el frío reduce la corriente disponible. Si quieres comparar este comportamiento con problemas de alimentación en otros sistemas instantáneos, revisa nuestra guía sobre <a href=\"/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/\">Polaroid No Carga: Causas Comunes y Soluciones Efectivas para tu Cámara</a>.</p> <h3>Lectura de avisos en Instax Wide 300 frente a Instax Wide 400</h3>\n<ul> <li><strong>Instax Wide 300 (pantalla LCD):</strong> El icono de batería parpadeando junto al LED rojo del visor indica caída de voltaje bajo carga. Si aparece una <strong>«E» parpadeando</strong> en el contador, señala un bloqueo del barrilete retráctil de 95 mm (f/14) o de los engranajes internos, frecuente cuando el anillo de encendido gira accidentalmente dentro de una bolsa.</li> <li><strong>Instax Wide 400 (contador mecánico y LED):</strong> Sustituye el LCD por una ventanilla mecánica trasera (10 a 0). Un parpadeo rápido o errático del LED de carga del flash junto al visor avisa de tensión insuficiente; en este modelo, el único parpadeo normal corresponde al LED frontal del autodisparador (4, 6, 8 o 10 segundos).</li>\n</ul>\n<p>Cuando el problema eléctrico solo impide el destello del flash tras expulsar la lámina, las copias salen oscuras por subexposición, un fallo distinto al analizado en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-instax-mini-evo-y-liplay/\">Por Qué las Fotos Salen Completamente Negras en Instax Mini Evo y LiPlay: Solución Paso a Paso</a>.</p> <h2 id=\"solucion-paso-a-paso-cuando-el-cartucho-no-expulsa-la-lamina-neg\">Solución paso a paso cuando el cartucho no expulsa la lámina negra</h2>\n<p>Antes de tocar nada, recuerda la regla clave: <strong>no abras jamás la compuerta trasera con luz natural o artificial</strong>. Una rendija lateral basta para velar los bordes de la película ISO 800 y arruinar la primera toma.</p> <h3>Paso 1: Pilas alcalinas LR6 nuevas y reinicio eléctrico</h3>\n<p>Instala cuatro pilas alcalinas AA de 1,5 V nuevas e idénticas (o litio primario de 1,5 V en climas fríos cercanos a 5 °C). A continuación ejecuta un reinicio eléctrico: enciende la cámara para extender el objetivo de <strong>95 mm</strong>, abre el compartimento de baterías con el equipo encendido y retira las cuatro pilas. Espera entre <strong>60 y 120 segundos</strong> para descargar los condensadores internos, revisa la polaridad (+ y -), coloca las pilas nuevas y pulsa el disparador una vez.</p> <h3>Paso 2: Atemperado térmico y presión ligera en la compuerta</h3>\n<p>Si el motor amaga pero se detiene y vienes del frío, deja reposar cámara y cartucho 20 minutos en interior. Después, presiona con suavidad el lateral del pestillo trasero mientras disparas una sola vez. Nunca oprimas el centro del chasis ni tires con pinzas de una lámina que asoma pocos milímetros.</p> <h3>Paso 3: Extracción manual del dark slide en oscuridad total</h3>\n<p>Si el reinicio con 6,0 V reales no libera la lámina, puedes salvar las diez fotos en una habitación completamente a oscuras (sin pilotos LED) o dentro de una bolsa cambiadora:</p>\n<ul> <li>Abre la compuerta al tacto y comprueba que la pestaña amarilla del cartucho encaja con la marca amarilla del cuerpo; un chasis inclinado bloquea la uña de arrastre.</li> <li>Sin extraer las hojas sensibles ni apretar los sobres químicos inferiores, desliza hacia arriba únicamente la <strong>lámina negra rígida</strong> hasta sacarla entera.</li> <li>Asienta el pack recto, cierra la compuerta hasta oír el clic firme y vuelve a la luz.</li>\n</ul>\n<blockquote><strong>Aviso sobre el contador:</strong> al haber retirado la lámina protectora manualmente, el próximo disparo en tu Instax Wide 300 o 400 expondrá y expulsará directamente la foto real número 1.</blockquote> <h2 id=\"cuando-el-atasco-oculta-una-averia-mecanica-en-rodillos-o-engran\">Cuándo el atasco oculta una avería mecánica en rodillos o engranajes</h2>\n<p>Si con alcalinas nuevas y tras retirar el dark slide a oscuras el primer fotograma tampoco sale, escucha el motor. Un giro agudo y continuo sin avance del papel delata un <strong>engranaje plástico barrido</strong> o un brazo de arrastre doblado que no engancha la muesca del cartucho.</p>\n<p>Revisa también los rodillos metálicos cuando la cámara quede vacía. Si un pack anterior derramó reactivo seco en la ranura de salida, ese residuo frena las hojas de 86 × 108 mm. Límpialos sin cartucho usando un paño de microfibra apenas humedecido con agua destilada y seca completamente antes de recargar.</p> <h2 id=\"errores-frecuentes-que-danan-el-cartucho-o-el-mecanismo-de-arras\">Errores frecuentes que dañan el cartucho o el mecanismo de arrastre</h2>\n<ul> <li><strong>Transportar la Instax Wide 300 sin protección:</strong> su anillo de encendido cede con facilidad en mochilas apretadas y fuerza el barrilete del objetivo hasta disparar el código «E».</li> <li><strong>Presionar el centro del cartucho al cargarlo:</strong> sujeta siempre el chasis por los bordes rígidos para evitar que el marco presione la lámina negra o dañe las bolsas químicas.</li> <li><strong>Usar packs expuestos a calor o humedad:</strong> temperaturas superiores a 40 °C o condensación deforman el plástico ABS del cartucho. Protege tus repuestos siguiendo nuestra comparativa de <a href=\"/guias-y-soluciones/mejores-cajas-estancas-y-desecantes-para-peliculas/\">Mejores Cajas Herméticas y Sobres de Gel de Sílice para Película Fotográfica</a>.</li>\n</ul>",
+  "words": 1517,
+  "image": null
+}

@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-polaroid-go-gen-2/",
+  "slug": "cartucho-no-expulsa-lamina-negra-en-polaroid-go-gen-2",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "datePublished": "2027-04-08",
+  "dateModified": "2027-04-08",
+  "title": "El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Polaroid Go Gen 2: Solución Paso a Paso",
+  "seoTitle": "Polaroid Go Gen 2 no expulsa lámina negra: solución",
+  "metaDescription": "¿Tu cartucho no expulsa la lámina negra en Polaroid Go Gen 2? Guía técnica con códigos LED, batería USB-C, ajuste de puerta y limpieza de rodillos.",
+  "primaryKeyword": "cartucho no expulsa lamina negra polaroid go",
+  "requiresImage": false,
+  "quickAnswer": "Si el cartucho no expulsa la lámina negra en la Polaroid Go Gen 2, recarga la batería interna por completo, enciende la cámara y reasienta el cartucho hasta el fondo. Cierra la compuerta hasta oír el clic firme, comprueba que el contador LED no marque puerta abierta y limpia los rodillos si patinan, sin tirar jamás a la fuerza.",
+  "keyPoints": [
+    "Los cartuchos Polaroid Go (66,6 × 53,9 mm, ISO 640) no traen batería; la expulsión depende al 100 % de la batería interna Li-Ion de 750 mAh y 3,7 V de la cámara.",
+    "El código «d» o «door» en el contador LED indica compuerta mal cerrada o lengüeta atrapada en la junta, bloqueando el motor por seguridad.",
+    "Nunca tires a la fuerza si asoma la lámina negra: podrías doblar el brazo extractor (pick arm) o dañar los engranajes.",
+    "Reasentar el cartucho en oscuridad total y limpiar los rodillos solo con agua destilada resuelve más del 80 % de los bloqueos sin perder fotos.",
+    "Conserva las cargas entre 4 °C y 18 °C, dispara entre 13 °C y 28 °C y mantén cada copia templada durante los 10 a 15 minutos de revelado."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o código LED",
+      "Causa técnica probable",
+      "Dato de referencia",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Contador muestra «d» o «door»",
+        "Compuerta inferior mal cerrada o lengüeta pellizcada",
+        "Tolerancia de cierre: 0 mm en pestillo",
+        "Abrir en oscuridad, plegar lengüeta bajo el cartucho y cerrar hasta oír clic"
+      ],
+      [
+        "LED lateral rojo parpadeante sin giro de motor",
+        "Batería interna Li-Ion sin tensión de arranque suficiente",
+        "750 mAh / 3,7 V nominales (carga USB-C 5 V)",
+        "Cargar 60–90 minutos hasta que el LED lateral se apague por completo"
+      ],
+      [
+        "Zumbido de motor pero la lámina no sale",
+        "Rodillos sucios con reactivo seco o cartucho elevado 1–2 mm",
+        "Película Go: 66,6 × 53,9 mm (ISO 640)",
+        "Limpiar rodillos con microfibra y agua destilada y reasentar en cuarto oscuro"
+      ],
+      [
+        "Contador en «8» con la lámina negra aún dentro",
+        "Desincronización tras cierre o patinaje en el primer intento",
+        "Brazo extractor (pick arm) en esquina frontal",
+        "Disparar una vez en habitación oscura tapando el objetivo para forzar barrido"
+      ],
+      [
+        "Guiones en movimiento o «0» parpadeante",
+        "Atasco mecánico o temperatura fuera del rango operativo",
+        "Uso óptimo: 13 °C a 28 °C (revelado 10–15 min)",
+        "Atemperar 60 minutos, revisar estado plano de la cartulina y probar otro paquete"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara instantánea analizada"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa USB-C formato i-Type"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa con pilas AA 1,5V"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El cartucho de Polaroid Go incluye batería interna como los Polaroid 600?",
+      "a": "No. A diferencia de los cartuchos Polaroid 600 que integran una batería de 6 V, el cartucho Polaroid Go (66,6 × 53,9 mm) es pasivo. Toda la energía para expulsar la lámina negra procede de la batería interna de litio de la Polaroid Go Gen 2 (750 mAh, 3,7 V), recargable por USB-C."
+    },
+    {
+      "q": "¿Se pierde la primera foto si abro la compuerta para reasentar el cartucho?",
+      "a": "Si la lámina protectora negra no se movió ni un milímetro de su sitio, sigue bloqueando la luz sobre la primera foto ISO 640. Sin embargo, como pudo haberse desplazado 3 o 4 mm en un intento fallido, abre y reasienta el cartucho siempre en una habitación completamente a oscuras."
+    },
+    {
+      "q": "¿Qué hago si el contador marca «8» pero la lámina negra protectora sigue dentro?",
+      "a": "Cuando el contador descuenta el ciclo preparatorio pero la cartulina sigue dentro, no tires nunca de ella a mano. Entra en un cuarto oscuro, tapa la lente y pulsa el disparador una vez: la cámara activará el brazo extractor y expulsará únicamente la lámina negra sin estropear tus fotos."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid i-Type o 600 si no encuentro cartuchos Polaroid Go?",
+      "a": "No, son físicamente incompatibles. La Polaroid Go Gen 2 mide 105 × 84 × 62 mm y admite únicamente película Polaroid Go (66,6 × 53,9 mm). Los cartuchos i-Type y 600 miden 107 × 88 mm y están diseñados para cámaras de tamaño completo como la Polaroid Now Gen 2."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-falla-la-expulsion-de-la-lamina-negra-en-polaroid-go-gen",
+      "text": "Por qué falla la expulsión de la lámina negra en Polaroid Go Gen 2"
+    },
+    {
+      "id": "codigos-led-del-contador-trasero-y-del-puerto-usb-c",
+      "text": "Códigos LED del contador trasero y del puerto USB-C"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-expulsar-el-dark-slide-sin-velar-fotos",
+      "text": "Solución paso a paso para expulsar el dark slide sin velar fotos"
+    },
+    {
+      "id": "errores-graves-que-rompen-el-brazo-extractor-o-velan-las-fotos",
+      "text": "Errores graves que rompen el brazo extractor o velan las fotos"
+    },
+    {
+      "id": "temperatura-de-conservacion-y-cuando-tramitar-garantia",
+      "text": "Temperatura de conservación y cuándo tramitar garantía"
+    }
+  ],
+  "html": "<p>Al cargar un paquete nuevo en tu <strong>Polaroid Go Gen 2</strong> (105 × 84 × 62 mm) y cerrar la compuerta inferior, la cámara debe activar el motor al instante para expulsar la cartulina negra protectora bajo el escudo frontal. Si el <strong>cartucho no expulsa la lámina negra en la Polaroid Go</strong>, el origen suele ser una caída de voltaje, un cierre incompleto de la tapa o una desalineación del brazo extractor.</p>\n<p>Conviene recordar una diferencia técnica clave frente a otros modelos: los cartuchos Polaroid 600 clásicos incluyen una batería desechable de 6 V en cada paquete, pero la película Polaroid Go (66,6 × 53,9 mm, imagen de 47 × 46 mm, ISO 640) es totalmente pasiva. Toda la potencia para empujar la lámina entre los rodillos procede de la batería interna de litio de la cámara, de 750 mAh y 3,7 V nominales (2,7 Wh), recargable por USB-C.</p> <h2 id=\"por-que-falla-la-expulsion-de-la-lamina-negra-en-polaroid-go-gen\">Por qué falla la expulsión de la lámina negra en Polaroid Go Gen 2</h2>\n<p>Para solucionar el bloqueo sin desperdiciar las 8 exposiciones del carrete, primero identifica qué interrumpió el ciclo. La eyección depende de un microinterruptor en la puerta, un motor de corriente continua y un brazo metálico (pick arm) que engancha la lámina por la esquina frontal.</p>\n<ul> <li><strong>Voltaje insuficiente en la batería interna:</strong> Aunque el visor trasero encienda sus dígitos, el pico de arranque del motor exige tensión estable. Es un síntoma similar al de cámaras con pilas AA cuando se montan celdas NiMH de 1,2 V (2,4 V en serie) en lugar de alcalinas de 1,5 V (3,0 V), explicado en nuestra guía sobre <a href=\"/guias-y-soluciones/camaras-instantaneas-sin-pilas-recargables/\">Mejores Cámaras Instantáneas Recargables sin Pilas AA</a>.</li> <li><strong>Compuerta inferior mal enclavada:</strong> Si la lengüeta plástica del cartucho queda atrapada en la junta, la tapa cierra aparentemente pero no pulsa el microinterruptor de seguridad.</li> <li><strong>Cartucho desalineado:</strong> Basta con que el paquete quede levantado 1 o 2 mm en la parte trasera para que el brazo extractor pase por debajo sin enganchar la lámina.</li> <li><strong>Rodillos sucios por reactivo seco:</strong> Restos de pasta reveladora endurecida sobre los ejes metálicos frenan el avance de la cartulina en la ranura de salida.</li>\n</ul> <h2 id=\"codigos-led-del-contador-trasero-y-del-puerto-usb-c\">Códigos LED del contador trasero y del puerto USB-C</h2>\n<p>Antes de abrir la cámara, revisa el contador LED trasero y el indicador luminoso junto al puerto USB-C. Ambos revelan de inmediato si el bloqueo es eléctrico, de cierre mecánico o de desincronización del contador.</p> <h3>Significado del contador LED trasero</h3>\n<ul> <li><strong>«d» o «door»:</strong> La compuerta inferior está abierta o mal cerrada; mientras persista este aviso, el motor permanece bloqueado por seguridad.</li> <li><strong>«8» fijo sin lámina expulsada:</strong> La cámara descontó el ciclo inicial al cerrarse la tapa, pero los rodillos patinaron o el brazo extractor no atrapó la cartulina.</li> <li><strong>«0» parpadeante o guiones animados:</strong> Cartucho no detectado o ciclo detenido a medio camino por caída de tensión o atasco mecánico.</li>\n</ul> <h3>LED de carga junto al USB-C</h3>\n<p>Con el cargador de 5 V conectado, un LED rojo parpadeante al disparar delata batería crítica sin fuerza de arrastre. El color naranja indica carga baja-media, el verde muestra carga casi completa y el apagado total del diodo confirma que la batería alcanzó el 100 %.</p> <h2 id=\"solucion-paso-a-paso-para-expulsar-el-dark-slide-sin-velar-fotos\">Solución paso a paso para expulsar el dark slide sin velar fotos</h2>\n<p>Aplica estos tres pasos en orden estricto. Abrir la compuerta repetidamente bajo luz ambiental intensa puede filtrar claridad y estropear la primera toma.</p> <h3>Paso 1: Carga completa de la batería de 3,7 V</h3>\n<p>Enchufa la Polaroid Go Gen 2 mediante USB-C a un cargador de pared de 5 V (1 A a 2 A) durante 60 a 90 minutos hasta que el LED lateral se apague. Evita puertos USB antiguos de baja entrega y no pruebes la expulsión tras cinco minutos de carga.</p> <h3>Paso 2: Reasentado del cartucho en oscuridad total</h3>\n<p>Si tras cargar al máximo sigue sin salir la lámina negra, entra en un cuarto totalmente oscuro o utiliza una bolsa cambiadora. Abre la tapa, extrae el paquete tirando de su lengüeta y verifica al tacto que la cartulina negra permanece plana dentro de las guías. Reintroduce el cartucho alineando las flechas amarillas hasta el fondo, pliega la lengüeta debajo sin pisar la junta y cierra la compuerta hasta oír un clic firme.</p> <h3>Paso 3: Limpieza de rodillos y disparo en vacío</h3>\n<p>Si oyes el motor pero la lámina no avanza, limpia los rodillos sin el cartucho dentro. Pasa un paño de microfibra apenas humedecido en agua destilada —nunca alcohol ni disolventes— girando los ejes manualmente hasta eliminar cualquier costra seca, y sécalos bien. Si el contador ya marca «8» con la cartulina aún dentro, dispara una vez tapando el objetivo en oscuridad para que el brazo extractor repita el barrido y expulse solo la lámina negra.</p> <h2 id=\"errores-graves-que-rompen-el-brazo-extractor-o-velan-las-fotos\">Errores graves que rompen el brazo extractor o velan las fotos</h2>\n<blockquote><p><strong>Advertencia técnica:</strong> Si la lámina negra asoma 5 o 10 mm por la ranura, nunca tires de ella con los dedos ni con pinzas. La tracción forzada desajusta los engranajes internos y puede doblar el brazo extractor metálico de la Polaroid Go Gen 2.</p></blockquote>\n<ul> <li><strong>Apretar el centro del cartucho al cargarlo:</strong> Sujétalo solo por los bordes laterales rígidos. Presionar la cara central deforma las 8 hojas de 66,6 × 53,9 mm e impide el enganche limpio.</li> <li><strong>Confundir este atasco con fotos subexpuestas:</strong> Si el dark slide salió bien pero las imágenes revelan negras, el fallo es de luz o alcance del flash (0,5 a 2 m), no de arrastre; consúltalo en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-instax-mini-12-y-11/\">Por Qué las Fotos Salen Completamente Negras en Instax Mini 12 y 11: Solución Paso a Paso</a>.</li> <li><strong>Abrir la tapa a plena luz tras un desplazamiento parcial:</strong> Si la lámina avanzó apenas 4 mm, la luz lateral velará la primera hoja ISO 640.</li>\n</ul> <h2 id=\"temperatura-de-conservacion-y-cuando-tramitar-garantia\">Temperatura de conservación y cuándo tramitar garantía</h2>\n<p>La emulsión instantánea exige control térmico estricto. Almacena los cartuchos cerrados entre 4 °C y 18 °C (sin congelar) y déjalos atemperar 60 minutos antes de disparar dentro del margen óptimo de 13 °C a 28 °C. Tras cada disparo, deja la foto bajo el escudo 5 segundos y guárdala boca abajo en un bolsillo templado durante los 10 a 15 minutos de revelado completo, una rutina clave en jornadas largas como detallamos en <a href=\"/trucos/como-tomar-polaroid-en-eventos/\">Cómo Tomar Fotos Polaroid En Eventos: Consejos y Trucos para Capturar Momentos Inolvidables</a>. Si pruebas un segundo paquete reciente (fabricado hace menos de 12 meses), con batería al 100 % y rodillos limpios, y el motor sigue sin expulsar la lámina negra, solicita revisión técnica en garantía.</p>",
+  "words": 1575,
+  "image": null
+}

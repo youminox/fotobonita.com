@@ -1,0 +1,136 @@
+{
+  "path": "/camaras-polaroid/compatibilidad-pelicula-polaroid-sx-70/",
+  "slug": "compatibilidad-pelicula-polaroid-sx-70",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "datePublished": "2027-03-12",
+  "dateModified": "2027-03-12",
+  "title": "Qué Película Exacta Funciona en la Polaroid SX-70 y Cuál Evitar",
+  "seoTitle": "Película Compatible Polaroid SX-70: Guía Técnica Exacta",
+  "metaDescription": "Descubre qué película compatible Polaroid SX-70 usar (ISO 160 vs 600), por qué evitar i-Type e Instax, voltajes de 6V y ajustes para no quemar fotos.",
+  "primaryKeyword": "pelicula compatible polaroid sx-70",
+  "requiresImage": false,
+  "quickAnswer": "La única película compatible directamente con la Polaroid SX-70 sin modificar es la Polaroid SX-70 (ISO 160, 107 × 88 mm), que integra su propia batería de 6V para alimentar cámara y motor. También puedes usar película Polaroid 600 (ISO 640) añadiendo un filtro ND4 (2 pasos). Evita Polaroid i-Type (sin batería), Polaroid Go, Fujifilm Instax y cartuchos Time-Zero caducados.",
+  "keyPoints": [
+    "Formato nativo: cartucho Polaroid SX-70 de 8 exposiciones (107 × 88 mm, imagen 79 × 79 mm) con sensibilidad ISO 160 y batería integrada de 6V.",
+    "Alternativa con Polaroid 600: funciona físicamente y alimenta la cámara, pero su ISO 640 requiere filtro ND4 (-2 EV) o calibración electrónica.",
+    "Cartuchos prohibidos: i-Type no trae batería de 6V; Polaroid Go, Spectra e Instax tienen dimensiones y químicas incompatibles.",
+    "Voltajes externos: usa 4 pilas alcalinas AA de 1,5 V (6,0 V) en lugar de NiMH de 1,2 V (4,8 V) para evitar bloqueos de espejo.",
+    "Revelado y entorno: 10 a 15 minutos en color (5 a 10 min en B&N) dentro del rango óptimo de 13 °C a 28 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Película",
+      "Sensibilidad ISO",
+      "Medidas (marco / imagen)",
+      "Batería 6V integrada",
+      "Compatibilidad con Polaroid SX-70"
+    ],
+    "rows": [
+      [
+        "Polaroid SX-70 (Color / B&N)",
+        "160",
+        "107 × 88 mm / 79 × 79 mm",
+        "Sí (6,0–6,3 V)",
+        "Nativa directa (8 exposiciones)"
+      ],
+      [
+        "Polaroid 600 (Color / B&N)",
+        "640",
+        "107 × 88 mm / 79 × 79 mm",
+        "Sí (6,0–6,3 V)",
+        "Compatible con filtro ND4 (-2 EV) o ajuste ISO"
+      ],
+      [
+        "Polaroid i-Type",
+        "640",
+        "107 × 88 mm / 79 × 79 mm",
+        "No",
+        "Evitar (no alimenta la cámara sin mod externo)"
+      ],
+      [
+        "Polaroid Go",
+        "640",
+        "66,6 × 53,9 mm / 47 × 46 mm",
+        "No",
+        "Incompatible (formato miniatura)"
+      ],
+      [
+        "Fujifilm Instax Square",
+        "800",
+        "86 × 72 mm / 62 × 62 mm",
+        "No",
+        "Incompatible (expone por detrás y medidas distintas)"
+      ],
+      [
+        "Polaroid Spectra / Time-Zero pre-2009",
+        "150–640",
+        "103 × 102 mm (Spectra) / 107 × 88 mm",
+        "Sí (agotada < 4,5 V)",
+        "Evitar (Spectra no entra; Time-Zero química seca)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Alternativa compatible con filtro ND4 (-2 EV)"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Cartucho sin batería incompatible con SX-70 de serie"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara moderna compatible con i-Type y 600 sin adaptadores"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar película Polaroid i-Type en una Polaroid SX-70?",
+      "a": "No en una cámara de serie. Aunque el cartucho i-Type mide exactamente 107 × 88 mm igual que el SX-70, carece de la batería plana de 6V integrada. Sin esa fuente de energía, ni el motor de eyección ni el fotómetro de la SX-70 reciben corriente, salvo que hayas instalado una modificación electrónica externa."
+    },
+    {
+      "q": "¿Qué pasa si meto un cartucho Polaroid 600 sin filtro en la SX-70?",
+      "a": "La cámara expulsará el cartón protector y disparará con normalidad porque el cartucho 600 sí incluye batería de 6V, pero las fotografías saldrán muy sobreexpuestas (+2 pasos de luz). Al ser ISO 640 frente al ISO 160 que espera el fotómetro de la SX-70, necesitas colocar un filtro ND4 (-2 EV) sobre el cartucho o sobre la lente."
+    },
+    {
+      "q": "¿Por qué los cartuchos modernos de Polaroid SX-70 traen 8 fotos en lugar de 10?",
+      "a": "La emulsión actual de Polaroid utiliza capas químicas y bolsas de reactivo ligeramente más gruesas que la fórmula Time-Zero original anterior a 2008. Para mantener el grosor estándar del cartucho y garantizar que el muelle interno empuje cada lámina sin atascos en los rodillos, la capacidad actual se limita a 8 exposiciones."
+    },
+    {
+      "q": "¿Cuántos voltios necesita la SX-70 si uso un adaptador externo con pilas AA?",
+      "a": "Necesita entre 5,4 V y 6,2 V bajo carga. Un error habitual es usar cuatro pilas recargables NiMH de 1,2 V, que entregan 4,8 V y dejan el espejo bloqueado a mitad del disparo. Debes emplear cuatro pilas alcalinas AA de 1,5 V (6,0 V) frescas y de baja resistencia interna."
+    }
+  ],
+  "toc": [
+    {
+      "id": "pelicula-nativa-para-polaroid-sx-70-medidas-iso-y-bateria",
+      "text": "Película nativa para Polaroid SX-70: medidas, ISO y batería"
+    },
+    {
+      "id": "como-usar-pelicula-polaroid-600-iso-640-paso-a-paso",
+      "text": "Cómo usar película Polaroid 600 (ISO 640) paso a paso"
+    },
+    {
+      "id": "peliculas-que-debes-evitar-en-la-polaroid-sx-70",
+      "text": "Películas que debes evitar en la Polaroid SX-70"
+    },
+    {
+      "id": "voltajes-reales-1-5v-vs-1-2v-y-codigos-led",
+      "text": "Voltajes reales (1,5V vs 1,2V) y códigos LED"
+    },
+    {
+      "id": "tiempos-de-revelado-temperaturas-y-limpieza-de-rodillos",
+      "text": "Tiempos de revelado, temperaturas y limpieza de rodillos"
+    }
+  ],
+  "html": "<p>Elegir la <strong>pelicula compatible polaroid sx-70</strong> correcta no depende solo de que el cartucho entre en el compartimento inferior. En la réflex plegable lanzada en 1972, el cartucho funciona también como batería eléctrica, muelle de presión y plano focal exacto frente al espejo. Insertar un formato erróneo provoca desde fotografías quemadas hasta el bloqueo mecánico del espejo a mitad del disparo.</p> <p>Para no desperdiciar cartuchos ni forzar la electrónica analógica original, conviene dominar las cifras exactas de sensibilidad ISO, medidas en milímetros, voltajes de alimentación y diferencias entre la emulsión nativa, la serie 600 y los packs sin pila.</p> <h2 id=\"pelicula-nativa-para-polaroid-sx-70-medidas-iso-y-bateria\">Película nativa para Polaroid SX-70: medidas, ISO y batería</h2> <p>La opción directa sin adaptadores ni filtros es la <strong>película Polaroid SX-70</strong> actual (disponible en Color y Blanco y Negro). Conserva el formato cuadrado clásico: marco exterior de <strong>107 × 88 mm</strong> con área de imagen útil de <strong>79 × 79 mm</strong> dentro de un cartucho rígido de 108 × 91 × 21 mm.</p> <p>Frente a la película Time-Zero vintage anterior a 2008 (de 10 disparos), los cartuchos actuales incluyen <strong>8 exposiciones</strong> debido al mayor grosor de las capas químicas modernas. Si quieres comparar este rendimiento por carga con otros soportes analógicos, consulta <a href=\"/curiosidades/cuantas-fotos-se-pueden-sacar-con-un-rollo/\">¿Cuántas Fotos Caben en un Rollo? Descubre la Capacidad Completa</a>.</p> <ul>\n<li><strong>Sensibilidad nominal:</strong> ISO 160, calibrada para el fotómetro CdS o fotodiodo original (diseñado alrededor de 150–160 ASA).</li>\n<li><strong>Batería de 6V integrada:</strong> pila plana de litio-manganeso (6,0 V a 6,3 V en reposo) en la base del cartucho. Alimenta obturador, fotómetro, motor de eyección y flashes conectados al puerto superior.</li>\n<li><strong>Conservación previa:</strong> almacena los cartuchos sin abrir en nevera entre 4 °C y 18 °C (nunca en congelador) y atempéralos una hora antes de disparar.</li>\n</ul> <h2 id=\"como-usar-pelicula-polaroid-600-iso-640-paso-a-paso\">Cómo usar película Polaroid 600 (ISO 640) paso a paso</h2> <p>Si no encuentras stock de SX-70, la alternativa práctica es la película <strong>Polaroid 600</strong>. Comparte idénticas medidas (107 × 88 mm, imagen de 79 × 79 mm) e incluye la batería plana de 6V, pero su sensibilidad es <strong>ISO 640</strong>: cuatro veces más rápida (+2 EV) que el ISO 160 nativo. Sin compensación, las fotografías en exteriores saldrán totalmente sobreexpuestas.</p> <h3>1. Filtro de densidad neutra ND4 (ND 0.6)</h3>\n<p>Un filtro ND4 recorta exactamente 2 pasos de luz (deja pasar el 25 % de la iluminación), igualando el ISO 640 a 160. Puedes instalarlo de dos maneras:</p>\n<ul>\n<li><strong>Lámina ND sobre el cartucho:</strong> se desliza encima del pack justo bajo el cartón protector antes de cargarlo; reduce 2 EV sobre la película sin engañar al fotómetro.</li>\n<li><strong>Filtro ND sobre el objetivo:</strong> con un adaptador de 37 mm montado sobre la lente de 116 mm f/8, debes cubrir únicamente el cristal del objetivo y dejar totalmente despejado el ojo eléctrico del fotómetro. Si tapas el sensor, la cámara alargará la exposición y volverá a quemar la toma.</li>\n</ul> <h3>2. Rueda L/D y modificación electrónica</h3>\n<p>Girar la rueda <strong>Lighten/Darken</strong> al máximo hacia el extremo oscuro resta entre 1,3 y 1,5 EV según la calibración de cada unidad, suficiente en días nublados o interiores suaves pero insuficiente bajo sol directo. Otra vía definitiva consiste en recalibrar la placa electrónica (o instalar un módulo SX-70R) a ISO 640 para disparar cartuchos 600 sin filtros.</p> <h2 id=\"peliculas-que-debes-evitar-en-la-polaroid-sx-70\">Películas que debes evitar en la Polaroid SX-70</h2> <p>Muchos fallos de carga, fotografías en blanco o mecanismos bloqueados ocurren por usar cartuchos parecidos pero incompatibles. Evita estas cuatro opciones:</p> <ul>\n<li><strong>Polaroid i-Type (ISO 640):</strong> mide 107 × 88 mm igual que la SX-70, pero <strong>carece de batería de 6V</strong> porque está pensada para cámaras con batería USB-C integrada. Sin energía en el cartucho, una SX-70 de serie ni siquiera expulsará el cartón negro protector.</li>\n<li><strong>Polaroid Go:</strong> sus 66,6 × 53,9 mm (imagen de 47 × 46 mm) no encajan en la bahía de carga. Para comparar formatos pequeños y anchos modernos, revisa <a href=\"/camaras-polaroid/polaroid-go-gen-2-vs-lomo-instant-wide/\">Polaroid Go Gen 2 vs Lomo'Instant Wide: Comparativa de Óptica, Película y Costo por Foto</a>.</li>\n<li><strong>Fujifilm Instax (Mini, Square y Wide):</strong> expone por el reverso, no lleva pila y sus medidas difieren (Instax Square mide 86 × 72 mm con imagen de 62 × 62 mm). Si buscas la estética de <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-instax-mini-monochrome-b-n/\">Fidelidad de Color, Contraste y Acabado de Instax Mini Monochrome B&N en Exteriores e Interiores</a>, necesitas obligatoriamente una cámara Instax.</li>\n<li><strong>Polaroid Spectra y Time-Zero caducados:</strong> Spectra (103 × 102 mm) es demasiado ancho y no entra en la cámara; los cartuchos Time-Zero pre-2009 tienen las bolsas de reactivo secas y baterías por debajo de 4,5 V que atascan el espejo.</li>\n</ul> <h2 id=\"voltajes-reales-1-5v-vs-1-2v-y-codigos-led\">Voltajes reales (1,5V vs 1,2V) y códigos LED</h2> <p>El motor de corriente continua exige un pico alto de arranque al pulsar el disparador rojo. Una batería de cartucho sana entrega entre <strong>6,0 V y 6,2 V</strong> en vacío y no debe caer de <strong>5,4 V bajo carga</strong>. Este dato es crítico si montas un portapilas externo para aprovechar película i-Type.</p> <p>Un error muy extendido es montar cuatro pilas recargables <strong>NiMH de 1,2 V</strong>: suman apenas <strong>4,8 V</strong>, provocando que el espejo quede bloqueado arriba sin completar la eyección. Debes emplear cuatro pilas alcalinas <strong>AA de 1,5 V (6,0 V totales)</strong> frescas y de baja resistencia interna.</p> <p>Respecto a los avisos luminosos, la SX-70 clásica no lleva luces LED en el chasis (usa un contador mecánico trasero de 8 o 10 fotos). Sin embargo, verás <strong>códigos LED</strong> en accesorios y conversiones actuales: el MiNT Flash Bar 2 muestra LED verde fijo cuando el condensador está listo o parpadeante en modo de compensación para película 600, y las placas modernas SX-70R parpadean en rojo cuando la tensión del cartucho cae por debajo de 5,3 V.</p> <h2 id=\"tiempos-de-revelado-temperaturas-y-limpieza-de-rodillos\">Tiempos de revelado, temperaturas y limpieza de rodillos</h2> <p>La emulsión contemporánea exige proteger cada fotografía nada más salir de la ranura frontal para evitar velos azulados y asegurar una distribución química uniforme.</p> <blockquote><strong>Regla de los primeros 30 segundos:</strong> la capa opacificante actual bloquea la luz ambiental más despacio que la fórmula antigua. Instala un escudo protector (frog tongue) en la boca de salida o guarda la fotografía boca abajo inmediatamente.</blockquote> <ul>\n<li><strong>Tiempos de revelado:</strong> la imagen empieza a insinuarse entre 1 y 2 minutos, completándose en <strong>10 a 15 minutos en color</strong> y <strong>5 a 10 minutos en blanco y negro</strong>.</li>\n<li><strong>Rango térmico óptimo:</strong> entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C surgen dominantes cian o verdosas; por encima de 28 °C viran hacia tonos magenta y pierden detalle en luces altas.</li>\n<li><strong>Rodillos limpios:</strong> si aparecen bandas verticales sin revelar, limpia la pasta seca de los rodillos de acero siguiendo las pautas de <a href=\"/camaras-polaroid/limpieza-rodillos-cuidado-polaroid-onestep-plus/\">Cómo Limpiar los Rodillos y Proteger el Objetivo de la Polaroid OneStep+</a> con un paño sin pelusa humedecido en agua destilada.</li>\n</ul>",
+  "words": 1573,
+  "image": null
+}

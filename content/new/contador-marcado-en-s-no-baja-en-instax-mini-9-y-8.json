@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-instax-mini-9-y-8/",
+  "slug": "contador-marcado-en-s-no-baja-en-instax-mini-9-y-8",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "datePublished": "2027-04-20",
+  "dateModified": "2027-04-20",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Instax Mini 9 y 8: Solución Paso a Paso",
+  "seoTitle": "Contador en S no baja en Instax Mini 9 y 8: Solución Real",
+  "metaDescription": "¿El contador marcado en S no baja en tu Instax Mini 9 o 8? Descubre causas por pilas 1,5 V, puerta trasera o cartucho y soluciónalo paso a paso.",
+  "primaryKeyword": "contador marcado en s no baja instax mini 9 8",
+  "requiresImage": false,
+  "quickAnswer": "Si el contador marcado en S no baja en tu Instax Mini 9 u 8, instala dos pilas alcalinas AA nuevas de 1,5 V (evita recargables de 1,2 V), verifica que el objetivo esté totalmente extendido y espera a que el LED deje de parpadear. Si persiste, comprueba que la puerta trasera cierre firme para accionar el pin mecánico de reinicio.",
+  "keyPoints": [
+    "El contador de las Instax Mini 8 y 9 es puramente mecánico: pasa de «S» a «10» tras expulsar la lámina protectora negra en el primer disparo.",
+    "Las pilas recargables NiMH de 1,2 V (2,4 V totales) provocan caídas bajo 2,2 V al cargar el flash y frenan el motor; usa siempre 2 alcalinas AA LR6 de 1,5 V (3,0 V).",
+    "Un cierre flojo de la puerta trasera o un pin de reinicio atascado impide que el engranaje avance o devuelve el dial a «S» a mitad de paquete.",
+    "Nunca abras la tapa con luz si el cartucho ya está en uso (velarás la película ISO 800) ni tires con alicates de una lámina atascada en los rodillos de 55 mm.",
+    "Puedes comprobar la mecánica del contador reutilizando la lámina negra en un chasis vacío antes de cargar un cartucho nuevo de 86 × 54 mm."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma observado",
+      "Causa técnica probable",
+      "Parámetro / Medida clave",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Se queda en «S» y el LED parpadea o no expulsa",
+        "Caída de tensión con pilas NiMH 1,2 V o alcalinas gastadas",
+        "3,0 V (2× LR6 1,5 V) vs 2,4 V NiMH; caída bajo 2,2 V en carga",
+        "Instalar 2 pilas alcalinas AA LR6 nuevas de 1,5 V del mismo lote"
+      ],
+      [
+        "Dispara o suena el motor pero la «S» no avanza",
+        "Puerta trasera mal cerrada o pin de reinicio trabado",
+        "Recorrido de pestaña plástica y muelle en borde interno de bahía",
+        "Asegurar cierre con clic firme; revisar y liberar el micropin en oscuridad total"
+      ],
+      [
+        "No expulsa la lámina negra y el motor se frena",
+        "Cartucho mal asentado o suciedad en rodillos de salida",
+        "Rodillos de 55 mm; película de 86 × 54 mm (área útil 62 × 46 mm)",
+        "Alinear marcas amarillas sin presionar el centro y limpiar rodillos con microfibra"
+      ],
+      [
+        "El contador volvió de repente a «S» a mitad de paquete",
+        "Apertura accidental de la puerta trasera con película cargada",
+        "Emulsión ISO 800 velada (1–2 fotos) y reinicio mecánico del dial",
+        "No abrir de día; contar mentalmente las fotos restantes hasta acabar el cartucho"
+      ],
+      [
+        "El obturador no responde y sigue en «S»",
+        "Objetivo no extendido por completo o flash cargando",
+        "Extensión de ~18 mm (lente 60 mm f/12.7); carga de 0,2 a 6 s",
+        "Extender el barril hasta el tope y esperar a que el LED rojo quede estable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-film-20",
+      "role": "Película original Instax Mini de 20 fotos para recambio y pruebas"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Pack ahorro de 40 fotos Instax Mini para uso habitual"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Sucesora moderna con exposición automática si el contador tiene avería mecánica"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué significa la letra S en el contador de la Instax Mini 9 y Mini 8?",
+      "a": "El testigo «S» (Start) indica que acabas de cargar un cartucho nuevo de 10 fotos y que la lámina protectora negra aún está en su interior. Al pulsar el disparador por primera vez, la cámara expulsa esa lámina en ~1,5 segundos y el contador mecánico baja automáticamente de «S» a «10»."
+    },
+    {
+      "q": "¿Las pilas recargables de 1,2 V hacen que el contador se quede en S?",
+      "a": "Sí, es una de las causas más habituales. Dos pilas recargables NiMH suman solo 2,4 V nominales frente a los 3,0 V de dos alcalinas LR6 de 1,5 V. Al cargar el flash y arrancar el motor a la vez, la tensión cae por debajo de 2,2 V y el sistema aborta la expulsión antes de mover el contador."
+    },
+    {
+      "q": "¿Puedo abrir la puerta trasera para revisar el cartucho si ya disparé una foto?",
+      "a": "No. Si la lámina negra ya fue expulsada y abres la puerta con luz ambiental, velarás la primera foto (y posiblemente los bordes de la segunda) y el resorte devolverá el contador mecánico a «S». Si necesitas reacomodar el cartucho, hazlo únicamente en una habitación completamente a oscuras."
+    },
+    {
+      "q": "¿Qué hago si la lámina protectora se quedó atascada a medio salir y el contador sigue en S?",
+      "a": "No tires de ella con pinzas o alicates, porque puedes dañar los engranajes internos del arrastre. Sustituye primero las pilas por dos alcalinas AA de 1,5 V nuevas, limpia los contactos metálicos si tienen óxido y vuelve a pulsar el disparador para que el motor complete el ciclo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-contador-se-queda-en-s-en-las-instax-mini-9-y-8",
+      "text": "Por qué el contador se queda en S en las Instax Mini 9 y 8"
+    },
+    {
+      "id": "diagnostico-electrico-pilas-alcalinas-de-1-5-v-frente-a-recargab",
+      "text": "Diagnóstico eléctrico: pilas alcalinas de 1,5 V frente a recargables de 1,2 V"
+    },
+    {
+      "id": "solucion-paso-a-paso-cuando-el-contador-no-baja-de-la-s",
+      "text": "Solución paso a paso cuando el contador no baja de la S"
+    },
+    {
+      "id": "que-hacer-si-las-fotos-salen-pero-el-contador-volvio-a-s",
+      "text": "Qué hacer si las fotos salen pero el contador volvió a S"
+    },
+    {
+      "id": "errores-comunes-que-agravan-el-atasco-y-cuando-reparar",
+      "text": "Errores comunes que agravan el atasco y cuándo reparar"
+    }
+  ],
+  "html": "<p>Ver la letra <strong>S</strong> en la ventana trasera tras cargar un cartucho nuevo es normal: significa <em>Start</em> e indica que la lámina protectora negra sigue dentro del chasis. El problema aparece cuando tienes el <strong>contador marcado en S que no baja en Instax Mini 9 y 8</strong> incluso tras pulsar el disparador.</p>\n<p>A diferencia de modelos digitales, la Instax Mini 8 y la Mini 9 emplean un contador <strong>100 % mecánico</strong> accionado por un trinquete y un resorte acoplado a la puerta trasera. Cada paquete Instax Mini incluye 10 fotos ISO 800 de 86 × 54 mm (imagen útil de 62 × 46 mm). Para pasar de «S» a «10», la cámara debe cargar el flash, disparar a 1/60 s y expulsar la lámina protectora en un ciclo de unos 1,5 segundos.</p> <h2 id=\"por-que-el-contador-se-queda-en-s-en-las-instax-mini-9-y-8\">Por qué el contador se queda en S en las Instax Mini 9 y 8</h2>\n<p>Al insertar el cartucho alineando su marca amarilla con la guía del compartimento y cerrar la tapa, una pestaña plástica presiona el pin de reinicio ubicado en el borde interior. Ese micropin libera el engranaje para que descienda un paso tras cada expulsión.</p>\n<p>Si el visor sigue marcando «S», el fallo obedece casi siempre a cuatro causas técnicas:</p>\n<ul>\n<li><strong>Caída de tensión bajo carga:</strong> cuando el motor DC y el flash arrancan a la vez con pilas débiles, la tensión cae y aborta el ciclo antes de accionar la leva del contador.</li>\n<li><strong>Puerta trasera mal cerrada o pin trabado:</strong> si la tapa no presiona por completo el pin lateral, el muelle mantiene la rueda en «S» o la devuelve al origen al soltar el pestillo.</li>\n<li><strong>Cartucho mal asentado o formato erróneo:</strong> un chasis torcido impide que la garra metálica enganche la lámina negra. Asimismo, no fuerces formatos incompatibles; si usas otra cámara de la marca, revisa los <a href=\"/peliculas-y-papel/pack-ahorro-instax-square-black-frame/\">Packs Ahorro de Instax Square Black Frame: Precio por Foto y Dónde Comprar Original</a>, ya que el papel Square (62 × 62 mm) no cabe en la serie Mini.</li>\n<li><strong>Suciedad en los rodillos de salida:</strong> restos de pasta reveladora seca en los rodillos de 55 mm frenan la lámina y detienen el arrastre.</li>\n</ul> <h2 id=\"diagnostico-electrico-pilas-alcalinas-de-1-5-v-frente-a-recargab\">Diagnóstico eléctrico: pilas alcalinas de 1,5 V frente a recargables de 1,2 V</h2>\n<p>La causa más frecuente del bloqueo es una alimentación insuficiente. Ambas cámaras requieren <strong>dos pilas AA alcalinas (LR6) de 1,5 V</strong> (3,0 V nominales). Instalar recargables NiMH de 1,2 V (2,4 V en serie) o pilas de zinc-carbón provoca fallos intermitentes difíciles de detectar a simple vista.</p>\n<p>Aunque los LED del dial se iluminen con 2,4 V, al disparar coinciden el pico del condensador del flash (más de 300 V internos) y el arranque del motor de arrastre. El voltaje cae por debajo de 2,2 V efectivos, el motor pierde par y la rueda se queda clavada en «S». Además, respeta el rango térmico oficial de <strong>5 °C a 40 °C</strong>: bajo 10 °C las alcalinas entregan menos corriente y el revelado —de unos 90 segundos a 20–25 °C— se alarga hasta 4 minutos. Si ves parpadeos anómalos junto al visor, consulta <a href=\"/guias-y-soluciones/luz-naranja-parpadea-rapido-en-instax-mini-9-y-8/\">Qué Significa el Parpadeo Rápido de Luz Naranja o Roja en Instax Mini 9 y 8: Solución Paso a Paso</a>.</p> <h2 id=\"solucion-paso-a-paso-cuando-el-contador-no-baja-de-la-s\">Solución paso a paso cuando el contador no baja de la S</h2>\n<p>Aplica este procedimiento en orden para desbloquear la cámara sin velar las 10 exposiciones del paquete:</p> <h3>Paso 1: Verifica la extensión del objetivo y la carga del flash</h3>\n<p>Pulsa el botón lateral hasta extender por completo la lente Fujinon de 60 mm f/12.7 (unos 18 mm de recorrido). Si queda a medio camino, el microinterruptor interno bloquea el obturador. Espera entre 0,2 y 6 segundos hasta que el LED rojo del visor deje de parpadear antes de disparar.</p> <h3>Paso 2: Instala dos pilas alcalinas LR6 nuevas de 1,5 V</h3>\n<p>Coloca dos pilas alcalinas nuevas del mismo lote (3,0 V en reposo). Revisa antes los contactos de latón del compartimento: si detectas sulfatación u óxido, límpialos con un bastoncillo y alcohol isopropílico al 99 %, dejando secar dos minutos.</p> <h3>Paso 3: Comprueba la puerta trasera y el pin de reinicio a oscuras</h3>\n<p>Presiona la tapa trasera hasta oír el clic del pestillo. Si ya expulsaste la lámina negra, <strong>nunca la abras con luz</strong>: entra en una habitación totalmente a oscuras. Palpa o revisa con el cartucho vacío el diminuto pin con resorte en el borde superior izquierdo y asegúrate de que baja y recupera sin atascos.</p> <h3>Paso 4: Reasienta el cartucho y limpia los rodillos</h3>\n<p>En oscuridad total o con chasis vacío, extrae el cartucho por los bordes rígidos, alinea las marcas amarillas y vuelve a encajarlo. Limpia los dos rodillos internos de la puerta con microfibra apenas humedecida en agua destilada para retirar cualquier resto químico seco.</p> <blockquote>Consejo de taller: conserva siempre un cartucho vacío con su lámina negra protectora. Al reintroducir la lámina en la carcasa usada y disparar, podrás comprobar si el motor expulsa y el contador baja de «S» a «10» sin gastar película nueva.</blockquote> <h2 id=\"que-hacer-si-las-fotos-salen-pero-el-contador-volvio-a-s\">Qué hacer si las fotos salen pero el contador volvió a S</h2>\n<p>Si abres la puerta trasera con un paquete a medias, la luz vela una o dos hojas ISO 800 y el resorte devuelve de golpe el contador a <strong>«S»</strong>. Al cerrar de nuevo, la cámara no detecta cuántas fotos quedan: en el siguiente disparo expulsará una foto real mientras marca «10». Anota manualmente las tomas restantes hasta agotar el chasis. En sesiones nocturnas de alto consumo de flash —donde las pilas caen antes—, aplica las pautas de gestión de luz y energía de nuestra <a href=\"/trucos/como-tomar-polaroid-de-noche/\">Guía Definitiva: Cómo Tomar Polaroid de Noche con Resultados Asombrosos</a>.</p> <h2 id=\"errores-comunes-que-agravan-el-atasco-y-cuando-reparar\">Errores comunes que agravan el atasco y cuándo reparar</h2>\n<ul>\n<li><strong>Abrir la tapa a plena luz:</strong> arruina la primera placa del cartucho y quema los bordes de la segunda.</li>\n<li><strong>Tirar de la lámina atascada con alicates:</strong> daña los piñones de la caja reductora; cambia primero a pilas de 1,5 V nuevas y vuelve a disparar.</li>\n<li><strong>Apretar el centro del cartucho:</strong> deforma la placa de presión trasera y bloquea la garra de arrastre.</li>\n<li><strong>Mezclar pilas usadas y nuevas:</strong> la batería gastada frena el voltaje total bajo carga.</li>\n</ul>\n<p>Si tras cambiar a alcalinas LR6 nuevas, limpiar contactos y revisar el pin de la puerta el contador sigue fijo en «S», existe rotura física en la pestaña de la tapa o en el trinquete interno. Si el presupuesto del servicio técnico supera el valor de la cámara, valorar una generación actual con exposición automática resulta la alternativa más práctica.</p>",
+  "words": 1647,
+  "image": null
+}

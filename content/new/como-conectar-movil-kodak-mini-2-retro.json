@@ -1,0 +1,133 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-kodak-mini-2-retro/",
+  "slug": "como-conectar-movil-kodak-mini-2-retro",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "datePublished": "2027-04-14",
+  "dateModified": "2027-04-14",
+  "title": "Cómo Conectar la Kodak Mini 2 Retro a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Kodak Mini 2 Retro a iPhone y Android: Guía",
+  "metaDescription": "Conecta tu Kodak Mini 2 Retro a iPhone y Android por Bluetooth paso a paso. Descubre si tiene WiFi, códigos LED, permisos y solución de errores.",
+  "primaryKeyword": "conectar kodak mini 2 retro iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Mini 2 Retro (P210R) no tiene WiFi: se conecta exclusivamente por Bluetooth. Enciéndela hasta ver el LED blanco fijo, activa Bluetooth (y Ubicación en Android), abre la app KODAK Photo Printer, pulsa el icono de impresora y elige KODAK Mini-XXXX sin necesidad de PIN. En unos 55 segundos imprimirá tu copia 4PASS de 53 × 86 mm.",
+  "keyPoints": [
+    "La Kodak Mini 2 Retro (P210R) opera exclusivamente por Bluetooth (hasta 10 m) y NFC en Android compatibles; no dispone de Wi-Fi.",
+    "La vinculación debe hacerse dentro de la app KODAK Photo Printer buscando KODAK Mini-XXXX para evitar peticiones de PIN erróneas.",
+    "En Android es obligatorio activar Ubicación (GPS) y el permiso de Dispositivos cercanos para detectar la impresora.",
+    "Su batería Li-Po de 7,4 V (620 mAh) se carga en ~90 min y rinde ~20 copias 4PASS de 53 × 86 mm en 50-60 segundos cada una.",
+    "Trabaja entre 0 °C y 40 °C y vigila el LED frontal: blanco fijo indica lista/carga y rojo alerta de batería baja o atasco."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Kodak Mini 2 Retro (P210R)",
+      "Configuración en iPhone (iOS)",
+      "Configuración en Android"
+    ],
+    "rows": [
+      [
+        "Conectividad inalámbrica",
+        "Bluetooth exclusivo (hasta 10 m); sin Wi-Fi ni Wi-Fi Direct",
+        "Activar Bluetooth y enlace en app (sin buscar red Wi-Fi)",
+        "Activar Bluetooth o usar NFC en modelos compatibles"
+      ],
+      [
+        "Aplicación y detección",
+        "KODAK Photo Printer (identificador KODAK Mini-XXXX)",
+        "Conceder permiso Bluetooth y acceso completo a Fotos",
+        "Activar Ubicación (GPS) y Dispositivos cercanos"
+      ],
+      [
+        "Código PIN y sesión activa",
+        "Sin PIN manual desde la app (1 móvil conectado a la vez)",
+        "Desconectar móviles previos si no aparece en la lista",
+        "Evitar vincular desde Ajustes BT (evita error PIN 0000/1234)"
+      ],
+      [
+        "Formato y tiempo de ciclo",
+        "4PASS 53 × 86 mm (2,1 × 3,4\"), 4 pases en 50-60 s",
+        "No bloquear app ni tocar la hoja durante los 4 pases",
+        "Desactivar ahorro de batería extremo en MIUI / One UI"
+      ],
+      [
+        "Batería, carga y temperatura",
+        "Li-Po 7,4 V (620 mAh), USB 5 V (~90 min), 0 °C a 40 °C",
+        "Imprimir con carga >25 % y en rango de 15 °C a 30 °C",
+        "Recargar al 100 % antes de actualizar firmware por BT"
+      ],
+      [
+        "Indicadores LED de estado",
+        "Blanco fijo (lista/carga), Apagado (100 %), Rojo (error/<10 %)",
+        "Si parpadea rojo: revisar compuerta o atasco lateral",
+        "Borrar caché Bluetooth si persiste fallo de conexión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Consumible 4PASS compatible (60 copias)"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Alternativa 4PASS 10 × 15 cm con base dock"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa térmica de sobremesa con Wi-Fi"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Kodak Mini 2 Retro se puede conectar por Wi-Fi a un router o PC?",
+      "a": "No. La Kodak Mini 2 Retro (modelo P210R) funciona exclusivamente mediante Bluetooth (además de soporte NFC en teléfonos Android compatibles) y no incluye módulo Wi-Fi ni Wi-Fi Direct. Toda la impresión se gestiona desde la aplicación KODAK Photo Printer."
+    },
+    {
+      "q": "¿Qué código PIN pide la Kodak Mini 2 Retro al conectar por Bluetooth?",
+      "a": "No hace falta introducir ningún PIN cuando realizas el emparejamiento correctamente desde dentro de la app KODAK Photo Printer. Ese aviso (como 0000 o 1234) suele aparecer únicamente cuando intentas vincular la impresora de forma manual desde el menú Bluetooth nativo de Android."
+    },
+    {
+      "q": "¿Por qué mi móvil Android no encuentra la Kodak Mini 2 Retro aunque el Bluetooth esté encendido?",
+      "a": "Android exige tener activados tanto la Ubicación (GPS) del sistema como el permiso de Dispositivos cercanos para permitir que una aplicación escanee accesorios Bluetooth. Sin ambos permisos habilitados para KODAK Photo Printer, la impresora KODAK Mini-XXXX no aparecerá en pantalla."
+    },
+    {
+      "q": "¿Qué significan los colores blanco y rojo del LED de la Kodak Mini 2 Retro?",
+      "a": "El testigo LED blanco fijo indica encendido normal o carga en curso, y se apaga al alcanzar el 100 % tras unos 90 minutos. Si el LED se pone rojo fijo o parpadea, señala batería por debajo del 10 %, compuerta lateral abierta, cartucho agotado o atasco de papel en los 4 pases térmicos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-o-wifi-conectividad-real-de-la-kodak-mini-2-retro-p210",
+      "text": "¿Bluetooth o WiFi? Conectividad real de la Kodak Mini 2 Retro (P210R)"
+    },
+    {
+      "id": "preparacion-previa-cartucho-4pass-temperatura-y-aplicacion-ofici",
+      "text": "Preparación previa: cartucho 4PASS, temperatura y aplicación oficial"
+    },
+    {
+      "id": "como-conectar-la-kodak-mini-2-retro-a-un-iphone-ios",
+      "text": "Cómo conectar la Kodak Mini 2 Retro a un iPhone (iOS)"
+    },
+    {
+      "id": "como-conectar-la-kodak-mini-2-retro-a-android-permisos-y-error-d",
+      "text": "Cómo conectar la Kodak Mini 2 Retro a Android (permisos y error del PIN)"
+    },
+    {
+      "id": "codigos-led-y-tiempos-reales-del-proceso-termico-4pass",
+      "text": "Códigos LED y tiempos reales del proceso térmico 4PASS"
+    },
+    {
+      "id": "solucion-rapida-a-fallos-comunes-y-alternativas-con-wi-fi",
+      "text": "Solución rápida a fallos comunes y alternativas con Wi-Fi"
+    }
+  ],
+  "html": "<p>Si quieres <strong>conectar kodak mini 2 retro iphone android</strong> sin perder tiempo en menús erróneos, conviene aclarar un dato técnico desde el principio: la <strong>Kodak Mini 2 Retro (P210R)</strong> se comunica únicamente por <strong>Bluetooth</strong> y no incorpora módulo Wi-Fi ni Wi-Fi Direct. En esta guía técnica te explicamos el emparejamiento paso a paso en iOS y Android, los permisos que bloquean la detección, el significado de los códigos LED y cómo resolver errores de PIN o cortes térmicos.</p> <h2 id=\"bluetooth-o-wifi-conectividad-real-de-la-kodak-mini-2-retro-p210\">¿Bluetooth o WiFi? Conectividad real de la Kodak Mini 2 Retro (P210R)</h2> <p>Con un cuerpo compacto de <strong>132,4 × 78,2 × 25,8 mm</strong> y <strong>255 gramos</strong> de peso, la Mini 2 Retro prescinde de antena Wi-Fi (cuyos picos de consumo en 2,4 GHz penalizan la autonomía en bolsillo) y utiliza exclusivamente <strong>Bluetooth</strong> con un alcance efectivo de hasta 10 metros sin obstáculos, además de etiqueta NFC para emparejamiento rápido en teléfonos Android compatibles.</p> <p>Muchos usuarios buscan red Wi-Fi al confundirla con modelos de sobremesa o estación dock como los que comparamos en <a href=\"/impresoras-portatiles/canon-selphy-cp1500-vs-canon-zoemini-2/\">Canon SELPHY CP1500 vs Canon Zoemini 2: Comparativa de Calidad de Color y Costo por Copia</a>. En la P210R los datos viajan comprimidos del teléfono a la memoria interna de la impresora por enlace Bluetooth punto a punto.</p> <h3>Alimentación interna frente a sistemas con pilas AA</h3> <p>Mientras las cámaras instantáneas analógicas utilizan pilas alcalinas AA de 1,5 V (o baterías NiMH de 1,2 V que a veces fallan al cargar el flash), la Kodak Mini 2 Retro monta una batería interna de polímero de litio de <strong>7,4 V y 620 mAh</strong>. Carga a 5 V mediante USB-C (o Micro-USB en lotes iniciales) en unos <strong>90 minutos</strong> y rinde cerca de <strong>20 impresiones</strong> por ciclo.</p> <h2 id=\"preparacion-previa-cartucho-4pass-temperatura-y-aplicacion-ofici\">Preparación previa: cartucho 4PASS, temperatura y aplicación oficial</h2> <p>Antes de emparejar el teléfono, prepara el hardware para evitar bloqueos en la aplicación:</p> <ul> <li><strong>Instala la app oficial:</strong> descarga <strong>KODAK Photo Printer</strong> desde App Store (iPhone) o Google Play (Android). Las apps heredadas de impresión ZINK no reconocen la serie Retro 4PASS.</li> <li><strong>Inserta el cartucho MC o PHC:</strong> usa consumibles 4PASS de tamaño tarjeta (<strong>53 × 86 mm</strong> o 2,1 × 3,4 pulgadas). Empuja el cartucho lateral hasta el clic sin tocar la lámina térmica ni el papel fotográfico con los dedos.</li> <li><strong>Controla carga y temperatura:</strong> mantén la batería por encima del 25 % y trabaja entre <strong>0 °C y 40 °C</strong> (rango óptimo de 15 °C a 30 °C).</li>\n</ul> <p>A diferencia de la emulsión instantánea química ISO 800, que exige refrigeración estricta según detallamos en <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-square-sunset/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Square Sunset</a>, los cartuchos secos 4PASS aguantan bien a temperatura ambiente en lugar seco, aunque por debajo de 5 °C la cinta de poliéster se endurece y puede atascar el arrastre.</p> <h2 id=\"como-conectar-la-kodak-mini-2-retro-a-un-iphone-ios\">Cómo conectar la Kodak Mini 2 Retro a un iPhone (iOS)</h2> <p>Apple restringe el acceso Bluetooth por aplicación, por lo que iniciar la vinculación desde el lugar equivocado suele dejar el dispositivo invisible. Aplica esta secuencia:</p> <ul> <li><strong>Paso 1:</strong> activa el Bluetooth en Ajustes del iPhone y comprueba en Privacidad y seguridad que <strong>KODAK Photo Printer</strong> tiene permiso de Bluetooth y acceso completo a Fotos.</li> <li><strong>Paso 2:</strong> pulsa el botón lateral de la impresora durante 2 o 3 segundos hasta que el LED blanco quede fijo.</li> <li><strong>Paso 3:</strong> abre la app oficial, toca el icono de impresora en la parte superior y selecciona <strong>KODAK Mini-XXXX</strong> (las cuatro cifras identifican tu unidad) sin introducir ningún código PIN.</li> <li><strong>Paso 4:</strong> selecciona la fotografía, elige diseño con borde blanco o a sangre y confirma la impresión.</li>\n</ul> <blockquote><strong>Aviso importante en iOS:</strong> el canal Bluetooth admite un único teléfono activo a la vez. Si la usaste con otro móvil, desconéctalo antes o reinicia la impresora para liberar el enlace.</blockquote> <h2 id=\"como-conectar-la-kodak-mini-2-retro-a-android-permisos-y-error-d\">Cómo conectar la Kodak Mini 2 Retro a Android (permisos y error del PIN)</h2> <p>En Android casi todos los fallos de conexión tienen dos causas concretas: permisos de ubicación bloqueados o emparejamiento manual desde los ajustes del sistema.</p> <h3>Por qué Android pide Ubicación y Dispositivos cercanos</h3> <p>Aunque la impresora no usa GPS, Android asocia el escaneo Bluetooth a la geolocalización de proximidad. Si el interruptor de <strong>Ubicación</strong> está apagado o falta el permiso de <strong>Dispositivos cercanos</strong> (Android 12 y posteriores), la aplicación <strong>KODAK Photo Printer</strong> mostrará la búsqueda vacía aunque el Bluetooth esté activo.</p> <h3>Evita el código PIN (0000 / 1234) emparejando dentro de la app</h3> <p>Si entras en Ajustes del teléfono e intentas enlazar <strong>KODAK Mini-XXXX</strong> desde el menú Bluetooth nativo, Samsung, Xiaomi o Pixel suelen solicitar un <strong>código PIN</strong> (como 0000 o 1234) y terminan rechazando el emparejamiento. La vía correcta es vincular <strong>directamente desde el icono de impresora dentro de KODAK Photo Printer</strong>, o acercar la zona NFC trasera de un Android compatible. Además, desactiva la optimización agresiva de batería para la app en MIUI o One UI para que no corte la transferencia a mitad de envío.</p> <h2 id=\"codigos-led-y-tiempos-reales-del-proceso-termico-4pass\">Códigos LED y tiempos reales del proceso térmico 4PASS</h2> <p>Al recibir la foto, el mecanismo 4PASS realiza <strong>cuatro pases sucesivos</strong> por el cabezal térmico: amarillo, magenta, cian y una capa transparente protectora frente a agua y huellas. El ciclo completo dura entre <strong>50 y 60 segundos</strong>, frente a los 90 segundos a 15 minutos del revelado químico en película instantánea tradicional. Vigila el LED indicador durante el proceso:</p> <ul> <li><strong>Blanco fijo:</strong> impresora encendida y lista para transmitir, o cargando por cable USB.</li> <li><strong>Apagado tras carga:</strong> batería de 7,4 V completa al 100 % (~90 minutos).</li> <li><strong>Rojo fijo o parpadeante:</strong> error de batería baja (&lt;10 %), compuerta mal cerrada, cartucho agotado o atasco de papel.</li>\n</ul> <p>No sujetes ni tires de la hoja mientras entra y sale entre capas; espera a la expulsión definitiva antes de separar la pestaña perforada.</p> <h2 id=\"solucion-rapida-a-fallos-comunes-y-alternativas-con-wi-fi\">Solución rápida a fallos comunes y alternativas con Wi-Fi</h2> <ul> <li><strong>Impresora invisible en Android:</strong> borra la caché de la app del sistema Bluetooth en Ajustes, reinicia el móvil y vuelve a buscar dentro de KODAK Photo Printer.</li> <li><strong>Parada en el pase cian o magenta:</strong> recarga por encima del 30 % y comprueba que la temperatura ambiente no esté cerca de 0 °C ni supere los 38 °C.</li> <li><strong>Necesitas Wi-Fi o formato 10 × 15 cm:</strong> si buscas imprimir desde varios dispositivos en red doméstica sin emparejamiento uno a uno, revisa nuestra comparativa <a href=\"/impresoras-portatiles/instax-link-wide-vs-liene-4x6-photo-printer/\">Instax Link Wide vs Liene 4x6 Photo Printer: Comparativa de Calidad de Color y Costo por Copia</a>.</li>\n</ul> <p>Siguiendo la vinculación desde la app oficial, con Bluetooth y Ubicación activos y respetando los cuatro pases térmicos de 60 segundos, la Kodak Mini 2 Retro mantiene un enlace estable tanto en iPhone como en cualquier móvil Android.</p>",
+  "words": 1597,
+  "image": null
+}

@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/compatibilidad-pelicula-polaroid-flip/",
+  "slug": "compatibilidad-pelicula-polaroid-flip",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "datePublished": "2027-04-05",
+  "dateModified": "2027-04-05",
+  "title": "Qué Película Exacta Funciona en la Polaroid Flip y Cuál Evitar",
+  "seoTitle": "Película Compatible Polaroid Flip: Qué Usar y Evitar",
+  "metaDescription": "Descubre qué película compatible Polaroid Flip funciona sin fallos: i-Type y 600 (ISO 640), formatos a evitar como SX-70 o Go, voltajes y códigos LED.",
+  "primaryKeyword": "pelicula compatible polaroid flip",
+  "requiresImage": false,
+  "quickAnswer": "La película compatible Polaroid Flip exacta es la Polaroid i-Type (ISO 640, sin batería integrada) y, como alternativa, la Polaroid 600 (ISO 640, con pila de 6 V), ambas en chasis de 107 × 88 mm. Debes evitar la película SX-70 (ISO 160, subexposición severa) y los formatos Polaroid Go o Fujifilm Instax, incompatibles por tamaño y química.",
+  "keyPoints": [
+    "La Polaroid Flip solo funciona con película Polaroid i-Type (opción principal) y Polaroid 600, ambas de 107 × 88 mm e ISO 640.",
+    "Evita los cartuchos Polaroid SX-70 (ISO 160): encajan físicamente, pero generan fotos muy oscuras por dos pasos de subexposición.",
+    "Los formatos Polaroid Go (66,6 × 53,9 mm), Fujifilm Instax y Kodak 4Pass/Zink son incompatibles con el chasis y los rodillos.",
+    "Su batería interna Li-ion USB-C de 3,7 V (750 mAh) elimina las caídas de tensión de pilas AA (1,5 V vs 1,2 V NiMH) y rinde hasta 15 cartuchos.",
+    "Revela entre 13 °C y 28 °C durante 10 a 15 minutos, vigilando los avisos LED del visor (rojo parpadeante bajo 0,4 m)."
+  ],
+  "comparison": {
+    "columns": [
+      "Película / Formato",
+      "Dimensiones hoja (mm)",
+      "ISO",
+      "Batería integrada",
+      "Compatible con Polaroid Flip"
+    ],
+    "rows": [
+      [
+        "Polaroid i-Type",
+        "107 × 88 mm (imagen 79 × 77 mm)",
+        "ISO 640",
+        "No (usa la Li-ion 3,7 V de la cámara)",
+        "Sí — Opción principal recomendada"
+      ],
+      [
+        "Polaroid 600",
+        "107 × 88 mm (imagen 79 × 77 mm)",
+        "ISO 640",
+        "Sí (litio 6 V en el cartucho)",
+        "Sí — Compatible (ideal para ediciones especiales)"
+      ],
+      [
+        "Polaroid SX-70",
+        "107 × 88 mm (imagen 79 × 77 mm)",
+        "ISO 160",
+        "Sí (litio 6 V en el cartucho)",
+        "No — Encaja, pero sale muy subexpuesta"
+      ],
+      [
+        "Polaroid Go",
+        "66,6 × 53,9 mm (imagen 47 × 46 mm)",
+        "ISO 640",
+        "No",
+        "No — Demasiado pequeña para la bahía"
+      ],
+      [
+        "Fujifilm Instax Square",
+        "86 × 72 mm (imagen 62 × 62 mm)",
+        "ISO 800",
+        "No",
+        "No — Chasis y exposición trasera incompatibles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película principal recomendada (pack doble)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Alternativa compatible con batería de 6 V"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara Polaroid avanzada compatible con i-Type y 600"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar película Polaroid 600 en la Polaroid Flip sin dañar la cámara?",
+      "a": "Sí. Los cartuchos Polaroid 600 tienen exactamente las mismas dimensiones (107 × 88 mm) y sensibilidad (ISO 640) que los i-Type. Aunque el paquete 600 incluye una batería interna de 6 V, la Polaroid Flip funciona con su batería Li-ion USB-C de 3,7 V y no sufre daños ni sobrecargas al usarla."
+    },
+    {
+      "q": "¿Qué ocurre si meto por error un cartucho Polaroid SX-70 en la Polaroid Flip?",
+      "a": "El cartucho SX-70 entra físicamente sin problema porque mide 107 × 88 mm, pero su emulsión es ISO 160 en lugar de ISO 640. Como el fotómetro de la Flip calcula la exposición para ISO 640, todas las fotos saldrán dos pasos subexpuestas, prácticamente negras o con sombras muy empastadas."
+    },
+    {
+      "q": "¿Por qué parpadea el LED rojo del visor y aparece una «c» en la pantalla de la Polaroid Flip?",
+      "a": "Indica que el sujeto está a menos de 0,4 m (40 cm), por debajo del alcance mínimo del sensor sonar (0,4 m a 4,0 m). La cámara bloquea el disparo para evitar copias desenfocadas; basta con alejarte un poco hasta que el LED rojo deje de parpadear."
+    },
+    {
+      "q": "¿La Polaroid Flip necesita pilas AA de 1,5 V o recargables NiMH de 1,2 V?",
+      "a": "No. A diferencia de cámaras instantáneas que dependen de pilas AA (donde las NiMH de 1,2 V provocan caídas de voltaje frente a las alcalinas de 1,5 V), la Polaroid Flip integra una batería recargable de 3,7 V y 750 mAh por USB-C con autonomía para hasta 15 cartuchos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "peliculas-compatibles-con-la-polaroid-flip-i-type-frente-a-600",
+      "text": "Películas compatibles con la Polaroid Flip: i-Type frente a 600"
+    },
+    {
+      "id": "formatos-que-debes-evitar-en-la-polaroid-flip-y-por-que-fallan",
+      "text": "Formatos que debes evitar en la Polaroid Flip y por qué fallan"
+    },
+    {
+      "id": "energia-y-voltajes-bateria-usb-c-frente-a-pilas-aa-1-5-v-vs-1-2-",
+      "text": "Energía y voltajes: batería USB-C frente a pilas AA (1,5 V vs 1,2 V) y cartuchos 600"
+    },
+    {
+      "id": "codigos-led-de-la-polaroid-flip-y-control-de-disparo",
+      "text": "Códigos LED de la Polaroid Flip y control de disparo"
+    },
+    {
+      "id": "carga-del-cartucho-tiempos-de-revelado-y-ventana-termica",
+      "text": "Carga del cartucho, tiempos de revelado y ventana térmica"
+    }
+  ],
+  "html": "<p>Elegir la <strong>pelicula compatible polaroid flip</strong> adecuada marca la diferencia entre conseguir copias nítidas desde el primer disparo o desperdiciar un cartucho entero por subexposición y atascos. Con su cuerpo abatible de 163,5 × 117,2 × 89,7 mm cerrada (121,6 mm abierta) y 648 gramos de peso, la Polaroid Flip integra un sistema óptico hiperfocal rotatorio de cuatro lentes (de 94,17 mm a 106,99 mm, con apertura entre f/8,5 y f/66,6) asistido por enfoque sonar de 0,4 m a 4,0 m. Toda esa electrónica está calibrada para una sensibilidad y geometría exactas.</p> <h2 id=\"peliculas-compatibles-con-la-polaroid-flip-i-type-frente-a-600\">Películas compatibles con la Polaroid Flip: i-Type frente a 600</h2>\n<p>La Polaroid Flip admite exclusivamente dos familias de película integral cuadrada de formato clásico: <strong>Polaroid i-Type</strong> y <strong>Polaroid 600</strong>. Ambas comparten las mismas medidas exteriores de hoja (107 × 88 mm, con tolerancia nominal de 107,52 × 88,47 mm), un área de imagen de 79 × 77 mm y una sensibilidad nativa de <strong>ISO 640</strong>, el parámetro exacto para el que trabaja su fotómetro ponderado al centro.</p> <h3>Por qué Polaroid i-Type es la opción recomendada</h3>\n<p>La película <strong>i-Type</strong> nació para cámaras modernas con batería recargable integrada. Al prescindir de pila desechable en la base del cartucho, reduce el coste por paquete de ocho fotos y genera menos residuo. En la Flip ofrece el mejor rendimiento económico para el día a día, tanto en color como en blanco y negro o ediciones de marco especial.</p> <h3>Cuándo utilizar cartuchos Polaroid 600 en la Flip</h3>\n<p>Las cargas <strong>Polaroid 600</strong> son idénticas en emulsión (ISO 640) y carcasa (107 × 88 mm), pero incluyen una batería plana de litio de <strong>6 V</strong> en la base destinada a cámaras vintage sin puerto de carga. En la Polaroid Flip funcionan sin riesgo eléctrico: la cámara ignora esa pila auxiliar y tira de su propia energía interna, lo que te permite aprovechar ediciones especiales exclusivas de la serie 600. Si quieres comparar cómo rinden estos formatos entre generaciones, consulta <a href=\"/camaras-polaroid/polaroid-i-2-vs-polaroid-600-vintage/\">Polaroid I-2 vs Polaroid 600 Vintage: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"formatos-que-debes-evitar-en-la-polaroid-flip-y-por-que-fallan\">Formatos que debes evitar en la Polaroid Flip y por qué fallan</h2>\n<p>Introducir un cartucho incompatible provoca copias inutilizables o bloqueos en el brazo extractor y los rodillos de acero:</p>\n<ul> <li><strong>Polaroid SX-70 (ISO 160):</strong> Es la trampa habitual porque comparte la carcasa de 107 × 88 mm y entra sin forzar. Sin embargo, su sensibilidad es de <strong>ISO 160</strong> (dos pasos menos luz que ISO 640). La Flip medirá la escena para ISO 640 y entregará fotos muy oscuras o casi negras, irrecuperables incluso compensando la exposición.</li> <li><strong>Polaroid Go (66,6 × 53,9 mm):</strong> Aunque trabaja a ISO 640, este formato en miniatura (imagen de 47 × 46 mm) baila en la bahía, no cierra contactos y no alcanza los rodillos.</li> <li><strong>Fujifilm Instax (Mini, Square y Wide):</strong> Las cargas Instax (de 86 × 54 mm a 86 × 108 mm, ISO 800) se exponen por el reverso y tienen grosor y sentido de expulsión incompatibles.</li> <li><strong>Papel Kodak 4Pass y Zink:</strong> Son soportes térmicos sin reactivos líquidos ni compatibilidad mecánica con cámaras de película integral.</li>\n</ul> <h2 id=\"energia-y-voltajes-bateria-usb-c-frente-a-pilas-aa-1-5-v-vs-1-2-\">Energía y voltajes: batería USB-C frente a pilas AA (1,5 V vs 1,2 V) y cartuchos 600</h2>\n<p>Una duda recurrente al pasar de otros sistemas instantáneos a Polaroid es si la cámara usa pilas recargables externas. En equipos que montan cuatro pilas AA, la diferencia entre alcalinas de <strong>1,5 V</strong> (6,0 V nominales en serie) y NiMH recargables de <strong>1,2 V</strong> (solo 4,8 V en serie) provoca caídas de tensión que frenan los rodillos o ralentizan la carga del flash.</p>\n<p>La Polaroid Flip evita esos problemas gracias a su batería interna de iones de litio de <strong>3,7 V y 750 mAh</strong> (2,775 Wh), recargable por <strong>USB-C en 1 a 2 horas</strong>. Con una carga completa alcanza hasta <strong>15 cartuchos</strong> (unas 120 fotos) manteniendo un par motor constante, independientemente de usar i-Type sin pila o 600 con celda de 6 V.</p> <h2 id=\"codigos-led-de-la-polaroid-flip-y-control-de-disparo\">Códigos LED de la Polaroid Flip y control de disparo</h2>\n<p>Interpretar la pantalla LED trasera y el indicador luminoso del visor evita desperdiciar hojas ISO 640 por errores de enfoque o luz:</p>\n<ul> <li><strong>LED rojo parpadeante y «c» parpadeante en pantalla:</strong> Al presionar a mitad el disparador, alerta de que el sujeto está a menos de <strong>0,4 m (40 cm)</strong>, por debajo del alcance mínimo del sonar. La cámara bloquea el disparo para evitar fotos borrosas.</li> <li><strong>LED rojo fijo al presionar a mitad:</strong> Aviso del sistema Scene Analysis por subexposición o sobreexposición extrema, acompañado del icono luminoso correspondiente en pantalla.</li> <li><strong>LED naranja parpadeante:</strong> Indica la cuenta atrás de <strong>12 segundos</strong> del autodisparador.</li> <li><strong>«1» y «2» parpadeando o «0» fijo:</strong> Los dígitos alternos confirman el modo de doble exposición y el «0» señala cartucho vacío. El icono de batería parpadea durante la carga USB-C y se apaga al completarse.</li>\n</ul>\n<p>Si quieres perfeccionar el disparo diferido y las exposiciones múltiples, revisa nuestra guía <a href=\"/camaras-polaroid/doble-exposicion-y-temporizador-polaroid-600-vintage/\">Cómo Hacer Doble Exposición y Usar el Temporizador en la Polaroid 600 Vintage</a>.</p> <h2 id=\"carga-del-cartucho-tiempos-de-revelado-y-ventana-termica\">Carga del cartucho, tiempos de revelado y ventana térmica</h2>\n<p>Para garantizar un reparto uniforme del reactivo químico y proteger la emulsión desde el primer segundo, sigue estos pasos concretos:</p>\n<ul> <li><strong>Comprueba la carga USB-C:</strong> Asegúrate de que el icono de batería no parpadee antes de cargar un paquete nuevo.</li> <li><strong>Inserta el cartucho i-Type o 600:</strong> Abre el pestillo lateral, desliza el chasis de 107 × 88 mm con la cartulina negra hacia arriba hasta el clic de tope y cierra la tapa para expulsar la lámina protectora.</li> <li><strong>Protege la copia bajo la lengüeta:</strong> Deja la foto cubierta por el escudo opaco unos 5 segundos tras la expulsión y tómala solo por el marco blanco.</li> <li><strong>Espera el revelado completo a oscuras:</strong> Guárdala boca abajo en un bolsillo durante <strong>10 a 15 minutos</strong> (los primeros trazos aparecen en 60 segundos, pero el contraste y la saturación tardan hasta 15 minutos en estabilizarse).</li>\n</ul> <blockquote><strong>Ventana térmica recomendada:</strong> La química i-Type y 600 trabaja de forma óptima entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C el revelado se frena y vira hacia tonos azul verdosos (mantén las copias pegadas al cuerpo); por encima de 28 °C se acelera, lava luces altas y adquiere un matiz cálido rojizo. Guarda los cartuchos cerrados en nevera entre 4 °C y 10 °C, nunca congelados, y atempéralos una hora antes de disparar.</blockquote> <p>Evita agitar o doblar la foto mientras cura y limpia los rodillos de acero con un paño humedecido en agua destilada entre paquetes. Para afinar encuadre e iluminación en cada disparo, completa esta lectura con nuestra <a href=\"/curiosidades/como-hacer-fotos-de-camara-instantanea/\">Guía Definitiva: ¿Cómo Hacer Fotos de Cámara Instantánea Perfectas?</a>.</p>",
+  "words": 1543,
+  "image": null
+}

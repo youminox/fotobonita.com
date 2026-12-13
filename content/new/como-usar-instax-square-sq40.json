@@ -1,0 +1,135 @@
+{
+  "path": "/camaras-instax/como-usar-instax-square-sq40/",
+  "slug": "como-usar-instax-square-sq40",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "datePublished": "2027-04-18",
+  "dateModified": "2027-04-18",
+  "title": "Cómo Usar la Instax Square SQ40 Paso a Paso desde el Primer Cartucho",
+  "seoTitle": "Cómo usar la Instax Square SQ40 paso a paso desde cero",
+  "metaDescription": "Aprende cómo usar la Instax Square SQ40 desde el primer cartucho: pilas CR2, carga de película ISO 800, enfoque selfie, códigos LED y revelado.",
+  "primaryKeyword": "como usar instax square sq40",
+  "requiresImage": false,
+  "quickAnswer": "Para usar la Instax Square SQ40, inserta dos pilas CR2 de 3 V, alinea las marcas amarillas del cartucho ISO 800 y cierra la compuerta. Gira el objetivo a ON para expulsar el protector negro, espera al LED fijo y dispara entre 0,5 m e infinito, o usa SELFIE ON de 0,3 a 0,5 m.",
+  "keyPoints": [
+    "Usa exclusivamente 2 pilas de litio CR2 de 3 V (nunca AA de 1,5 V, NiMH de 1,2 V ni recargables RCR2 de 3,7 V).",
+    "Carga cartuchos Instax Square ISO 800 (86 × 72 mm) alineando la marca amarilla y expulsa la lámina negra cuando el contador marque S.",
+    "Gira el objetivo a ON para tomas de 0,5 m a infinito y a SELFIE ON para retratos cercanos de 0,3 m a 0,5 m con el espejo frontal.",
+    "Espera al LED fijo junto al visor (recarga de flash ≤ 7,5 s; alcance útil de 0,3 m a 2,2 m).",
+    "Deja revelar cada copia ~90 segundos boca abajo entre 5 °C y 40 °C sin agitarla ni abrir la compuerta antes del 0."
+  ],
+  "comparison": {
+    "columns": [
+      "Aspecto / Modo",
+      "Valor o estado en SQ40",
+      "Rango / Condición técnica",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Alimentación",
+        "2 pilas litio CR2 (3 V c/u)",
+        "6 V en serie (~30 cartuchos)",
+        "No usar AA 1,5 V, NiMH 1,2 V ni RCR2 3,7 V"
+      ],
+      [
+        "Película compatible",
+        "Instax Square ISO 800",
+        "Lámina 86 × 72 mm (62 × 62 mm)",
+        "Alinear marca amarilla y expulsar lámina S"
+      ],
+      [
+        "Modo estándar (ON)",
+        "Objetivo 65,75 mm f/12.6",
+        "Enfoque de 0,5 m a infinito",
+        "Compensar paralaje del visor bajo 1,5 m"
+      ],
+      [
+        "Modo Selfie (SELFIE ON)",
+        "Enfoque macro por zonas",
+        "Distancia de 0,3 m a 0,5 m",
+        "Encuadrar con el espejo frontal integrado"
+      ],
+      [
+        "Flash y obturación",
+        "Disparo automático constante",
+        "Alcance 0,3–2,2 m; 1/2 a 1/400 s",
+        "Esperar LED fijo (≤ 7,5 s) antes de pulsar"
+      ],
+      [
+        "LED parpadeo rápido",
+        "Error de voltaje o atasco",
+        "Tensión baja o bloqueo lógico",
+        "Con lente en ON, retirar CR2 10 s sin abrir tapa"
+      ],
+      [
+        "Revelado químico",
+        "Expulsión superior motorizada",
+        "~90 segundos entre 5 °C y 40 °C",
+        "No agitar; templar en bolsillo bajo 5 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq40",
+      "role": "Cámara instantánea principal"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Cartuchos compatibles (20 fotos)"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Álbum para copias 62 × 62 mm"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Instax Square SQ40 usa pilas AA recargables o baterías CR2?",
+      "a": "No. La Instax Square SQ40 funciona exclusivamente con dos pilas de litio CR2 de 3 V (6 V en serie). A diferencia de modelos como la Mini 12, no admite pilas AA de 1,5 V ni NiMH de 1,2 V, y tampoco debes usar recargables RCR2 de 3,7 V porque el exceso de voltaje puede activar bloqueos electrónicos."
+    },
+    {
+      "q": "¿Qué hago si la luz LED junto al visor parpadea rápido sin parar?",
+      "a": "Indica un fallo de alimentación por pilas CR2 agotadas, un atasco en la expulsión o un bloqueo temporal del microcontrolador. No abras la tapa trasera: deja el objetivo en posición ON, extrae ambas pilas CR2 durante 10 segundos y vuelve a colocarlas (o pon unas nuevas) para reiniciar la cámara sin velar el cartucho."
+    },
+    {
+      "q": "¿Se puede desactivar el flash en la Instax Square SQ40?",
+      "a": "No es posible apagar el flash manualmente. La SQ40 dispara el flash en todas las fotografías y ajusta su intensidad de forma automática entre 0,3 m y 2,2 m según la lectura del fotómetro (Lv 5,0 a 15,5) y la velocidad de obturación programada de 1/2 s a 1/400 s."
+    },
+    {
+      "q": "¿Por qué mis fotos salen verdosas o muy oscuras en invierno?",
+      "a": "Si la temperatura ambiente baja de 5 °C, el revelado tarda más de los 90 segundos habituales y los colores tienden a tonos azulados o verdosos. Guarda la fotografía recién expulsada en un bolsillo interior cerca del cuerpo para mantenerla templada sin doblarla ni agitarla."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-alimentacion-electrica-por-que-exige-pilas-cr2-de-3-v",
+      "text": "1. Alimentación eléctrica: por qué exige pilas CR2 de 3 V"
+    },
+    {
+      "id": "2-como-cargar-el-primer-cartucho-instax-square-sin-velar-la-peli",
+      "text": "2. Cómo cargar el primer cartucho Instax Square sin velar la película"
+    },
+    {
+      "id": "3-modos-del-objetivo-enfoque-por-zonas-y-control-del-flash",
+      "text": "3. Modos del objetivo, enfoque por zonas y control del flash"
+    },
+    {
+      "id": "4-codigos-led-del-visor-revelado-y-temperatura-operativa",
+      "text": "4. Códigos LED del visor, revelado y temperatura operativa"
+    },
+    {
+      "id": "5-errores-frecuentes-al-empezar-y-solucion-rapida",
+      "text": "5. Errores frecuentes al empezar y solución rápida"
+    }
+  ],
+  "html": "<p>Dominar <strong>cómo usar la Instax Square SQ40</strong> desde el primer disparo evita desperdiciar cartuchos y garantiza copias nítidas en formato cuadrado 1:1. Esta cámara instantánea completamente analógica mide 134,2 × 120,2 × 60,5 mm, pesa 453 g sin accesorios e integra un objetivo de 65,75 mm f/12.6 calibrado para película Instax Square <strong>ISO 800</strong>. Su fotómetro automático cubre un rango de exposición de Lv 5,0 a 15,5, por lo que conocer sus límites mecánicos y ópticos marca la diferencia desde el primer carrete.</p> <h2 id=\"1-alimentacion-electrica-por-que-exige-pilas-cr2-de-3-v\">1. Alimentación eléctrica: por qué exige pilas CR2 de 3 V</h2>\n<p>Antes de abrir el cartucho, retira la tapa lateral de la empuñadura e inserta <strong>dos pilas de litio CR2 de 3 V</strong> respetando la polaridad grabada en el interior (6 V en serie). A diferencia de modelos básicos que trabajan con pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V —donde la menor tensión nominal ralentiza la recarga del flash—, la SQ40 está diseñada específicamente para celdas de litio CR2 no recargables, con autonomía cercana a 30 cartuchos (300 fotos).</p>\n<p>No utilices baterías recargables RCR2 de 3,7 V: ese voltaje superior puede activar bloqueos electrónicos o forzar el circuito del condensador. Si el flash demora en cargar o la cámara no responde al girar el barril, reemplaza ambas pilas al mismo tiempo por unidades nuevas del mismo lote para evitar desequilibrios de descarga.</p> <h2 id=\"2-como-cargar-el-primer-cartucho-instax-square-sin-velar-la-peli\">2. Cómo cargar el primer cartucho Instax Square sin velar la película</h2>\n<p>Carga el cartucho de 10 exposiciones a la sombra o en interior. Desliza el pestillo superior de la puerta trasera y ábrela con suavidad. Sujeta el chasis plástico únicamente por los bordes rígidos: nunca presiones la ventana trasera cubierta por lámina negra ni la zona frontal, pues dañarías los depósitos de reactivo o la emulsión ISO 800.</p>\n<ul>\n<li><strong>Alineación:</strong> Haz coincidir la pestaña amarilla del cartucho con la muesca amarilla de la esquina superior derecha del compartimento interno.</li>\n<li><strong>Cierre y lectura:</strong> Cierra la compuerta hasta oír un clic firme; el contador inferior mostrará la letra <strong>S</strong> y la ventanilla de verificación confirmará que hay película cargada.</li>\n<li><strong>Expulsión del protector:</strong> Gira el objetivo de OFF a <strong>ON</strong>, espera a que el LED del visor quede fijo y pulsa el disparador. La cámara expulsará la lámina negra protectora y el contador pasará a <strong>10</strong>.</li>\n</ul>\n<p>Los cartuchos Square miden <strong>86 × 72 mm</strong> (con área de imagen de <strong>62 × 62 mm</strong>) y no son intercambiables con cuerpos Mini más pequeños. Si quieres comparar formatos y tipos de emulsión, revisa nuestra guía sobre <a href=\"/peliculas-y-papel/instax-mini-monochrome-b-n-vs-instax-mini-rainbow/\">películas Instax Mini Monochrome B&amp;N y Rainbow</a>.</p> <h2 id=\"3-modos-del-objetivo-enfoque-por-zonas-y-control-del-flash\">3. Modos del objetivo, enfoque por zonas y control del flash</h2>\n<p>La SQ40 no incluye botones para desactivar el flash ni diales manuales; la exposición depende de la distancia al sujeto, la posición del barril y su obturador electrónico programado (de <strong>1/2 s a 1/400 s</strong> con sincronización lenta en baja luz).</p> <h3>Posición ON (modo estándar: 0,5 m a infinito)</h3>\n<p>Al girar el anillo un cuarto de vuelta hasta <strong>ON</strong>, la cámara queda lista para encuadrar entre <strong>0,5 m y el infinito</strong>. A menos de 1,5 metros conviene compensar ligeramente el encuadre hacia arriba y a la izquierda respecto al visor óptico para corregir el error de paralaje de la lente de 65,75 mm. En interiores poco iluminados, el obturador puede bajar hasta 1/2 s para rescatar el fondo, así que sujeta el cuerpo con ambas manos hasta oír el motor de expulsión. Si buscas contrastar esta experiencia analógica frente a otros cuerpos de la marca, consulta la <a href=\"/camaras-instax/instax-mini-70-vs-instax-square-sq20-comparativa/\">comparativa entre Instax Mini 70 e Instax Square SQ20</a>.</p> <h3>Posición SELFIE ON (modo macro y autorretrato: 0,3 m a 0,5 m)</h3>\n<p>Un segundo giro hasta <strong>SELFIE ON</strong> adelanta la óptica para enfocar entre <strong>30 cm y 50 cm</strong>. Apóyate en el espejo convexo frontal situado junto al objetivo para centrar el encuadre. El flash ajusta su potencia automáticamente con un <strong>alcance efectivo de 0,3 m a 2,2 m</strong>. En fiestas o interiores nocturnos, mantén a los sujetos dentro de esa franja usando trucos de distancia similares a los de nuestra guía sobre <a href=\"/trucos/como-tomar-polaroid-en-cumpleanos/\">cómo tomar fotos instantáneas en cumpleaños</a>.</p> <h2 id=\"4-codigos-led-del-visor-revelado-y-temperatura-operativa\">4. Códigos LED del visor, revelado y temperatura operativa</h2>\n<p>La luz indicadora junto al visor informa el estado del flash y la electrónica:</p>\n<ul>\n<li><strong>LED apagado:</strong> cámara en OFF o pilas CR2 agotadas o mal colocadas.</li>\n<li><strong>Parpadeo lento:</strong> condensador cargando (tarda <strong>7,5 segundos o menos</strong> con pilas nuevas). El obturador permanece bloqueado mientras parpadea.</li>\n<li><strong>LED fijo:</strong> flash cargado y cámara lista para disparar.</li>\n<li><strong>Parpadeo rápido continuo:</strong> caída severa de voltaje en las CR2, atasco de expulsión o bloqueo del microcontrolador.</li>\n</ul>\n<p>Al expulsarse la copia por la ranura superior, sujétala por el borde inferior blanco más ancho y déjala reposar boca abajo unos <strong>90 segundos</strong>. El rango térmico óptimo va de <strong>5 °C a 40 °C</strong>: por debajo de 5 °C el revelado se vuelve lento y adquiere tonos verdosos (conviene guardar la foto en un bolsillo interior); por encima de 40 °C el calor produce sobreexposición química y dominantes cálidas. Almacena además los cartuchos cerrados en un lugar fresco y seco, lejos de radiadores o del salpicadero del coche.</p> <h2 id=\"5-errores-frecuentes-al-empezar-y-solucion-rapida\">5. Errores frecuentes al empezar y solución rápida</h2>\n<p>Evita estos fallos habituales para no perder exposiciones del cartucho:</p>\n<ul>\n<li><strong>Abrir la puerta trasera antes de llegar a 0:</strong> la luz ambiental velará las fotos restantes y reiniciará el contador mecánico.</li>\n<li><strong>Agitar o doblar la lámina recién salida:</strong> los rodillos ya esparcieron el reactivo; agitar puede crear burbujas o manchas en la emulsión.</li>\n<li><strong>Tapar los sensores frontales:</strong> cubrir las ventanas junto al flash engaña al exposímetro (Lv 5,0–15,5) y quema la escena.</li>\n<li><strong>Disparar a contraluz directo:</strong> con apertura fija f/12.6, coloca siempre el sol detrás de ti o en ángulo lateral para evitar rostros oscuros.</li>\n<li><strong>Guardar la cámara en ON:</strong> consume las CR2 y expone el barril extendido a golpes accidentales.</li>\n</ul>\n<blockquote><strong>Reinicio eléctrico sin perder el cartucho:</strong> si el LED parpadea rápido tras un bloqueo, deja el objetivo en ON, retira ambas pilas CR2 durante 10 segundos y vuelve a colocarlas (sin abrir la puerta trasera) para restablecer la electrónica.</blockquote>",
+  "words": 1486,
+  "image": null
+}

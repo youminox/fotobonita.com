@@ -1,0 +1,121 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-kodak-mini-shot-2-retro/",
+  "slug": "control-exposicion-ev-kodak-mini-shot-2-retro",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "datePublished": "2027-04-23",
+  "dateModified": "2027-04-23",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Kodak Mini Shot 2 Retro",
+  "seoTitle": "Compensación de Exposición en Kodak Mini Shot 2 Retro",
+  "metaDescription": "Aprende a regular la exposición (+/- EV) en la Kodak Mini Shot 2 Retro usando flash, fotómetro y la app KODAK para lograr copias 4PASS perfectas.",
+  "primaryKeyword": "compensacion exposicion kodak mini shot 2 retro",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Mini Shot 2 Retro no incluye dial físico de +/- EV en su cuerpo; su sensor mide automáticamente entre ISO 100 y 1600. Para compensar la exposición, controla el modo de flash desde el menú, evita contraluces directos y ajusta el brillo (+/- 10-15 %) en la app KODAK Photo Printer antes de imprimir en papel 4PASS.",
+  "keyPoints": [
+    "La Kodak Mini Shot 2 Retro (C210R) mide automáticamente entre ISO 100 y 1600 y no tiene dial físico de +/- EV en su menú LCD.",
+    "El ajuste equivalente a +/- EV se logra combinando Flash (Auto/On/Off) al disparar y controles de Brillo/Contraste en la app KODAK Photo Printer antes de imprimir.",
+    "Subir el brillo entre +10 % y +15 % en interiores compensa la diferencia frente a pantallas móviles de 600–1.200 nits sobre papel 4PASS de 53 × 86 mm.",
+    "El proceso 4PASS tarda de 50 a 60 segundos sin revelado químico posterior, operando de 0 °C a 40 °C con batería Li-Po interna de 3,7 V."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de luz",
+      "Equivalencia +/- EV",
+      "Ajuste en cámara (C210R)",
+      "Ajuste en app KODAK Photo Printer",
+      "Resultado en copia 4PASS (53 × 86 mm)"
+    ],
+    "rows": [
+      [
+        "Selfie o retrato a menos de 80 cm",
+        "-1,0 EV aprox.",
+        "Flash: Off (menú físico)",
+        "Brillo 0 % / Contraste -5 %",
+        "Piel natural sin luces altas quemadas"
+      ],
+      [
+        "Contraluz frente a ventana o cielo brillante",
+        "+1,0 EV aprox.",
+        "Flash: On (sujeto a 1-2 m)",
+        "Brillo +10 % en sombras",
+        "Rostro bien iluminado conservando fondo"
+      ],
+      [
+        "Interior con luz cálida o tenue",
+        "+0,5 a +1,0 EV",
+        "Flash: Auto o On según distancia",
+        "Brillo +10 % a +15 % / Contraste -5 %",
+        "Detalle recuperado en ropa y cabello oscuros"
+      ],
+      [
+        "Playa, nieve o sol directo de mediodía",
+        "-0,5 a -1,0 EV",
+        "Flash: Off / Bajar ángulo al medir",
+        "Brillo -10 % a -15 %",
+        "Nubes y texturas claras sin empastado blanco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 4PASS 53 × 86 mm para pruebas y copias"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Alternativa 4PASS en formato cuadrado 76 × 76 mm"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Híbrida con dial físico de +/- EV (-2 a +2 EV)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Tiene dial físico o menú de +/- EV la Kodak Mini Shot 2 Retro?",
+      "a": "No. El modelo C210R no incluye rueda mecánica ni ajuste numérico de -2 a +2 EV en su pantalla LCD de 1,7 pulgadas. Su menú físico solo permite configurar Marco, Filtro, Flash (Auto/On/Off) e Idioma, mientras el sensor mide automáticamente entre ISO 100 y 1600."
+    },
+    {
+      "q": "¿Por qué mis fotos salen más oscuras impresas que en la pantalla del móvil o cámara?",
+      "a": "Las pantallas OLED de los móviles emiten entre 600 y 1.200 nits de brillo propio, mientras que una copia térmica 4PASS de 53 × 86 mm depende de la luz reflejada. Si editas con el brillo del teléfono al máximo, percibirás la foto más clara de lo que imprimirá el cabezal térmico."
+    },
+    {
+      "q": "¿Qué significa el LED parpadeando en rojo y verde al intentar imprimir?",
+      "a": "Indica una condición de voltaje crítico o batería insuficiente que bloquea el cabezal térmico y el flash para evitar impresiones defectuosas. Conecta la cámara a un cargador de pared USB de 5 V / 2 A durante 30 a 60 minutos hasta ver el LED rojo fijo y luego verde fijo al completar los 90 minutos."
+    },
+    {
+      "q": "¿A qué temperatura ambiente conviene imprimir con cartuchos 4PASS?",
+      "a": "Entre 0 °C y 40 °C. Si disparas o imprimes por debajo de 5 °C, la transferencia térmica pierde densidad en tonos negros; por encima de 38 °C, la cinta de tinta puede saturar en exceso o sufrir atascos mecánicos durante las cuatro pasadas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-fotometro-y-el-menu-de-exposicion-en-la-c210r",
+      "text": "Cómo funciona el fotómetro y el menú de exposición en la C210R"
+    },
+    {
+      "id": "paso-a-paso-para-compensar-la-exposicion-ev-antes-y-despues-del-",
+      "text": "Paso a paso para compensar la exposición (+/- EV) antes y después del disparo"
+    },
+    {
+      "id": "tecnologia-4pass-tiempos-de-proceso-y-fidelidad-frente-a-pelicul",
+      "text": "Tecnología 4PASS, tiempos de proceso y fidelidad frente a película química"
+    },
+    {
+      "id": "temperatura-operativa-voltajes-y-codigos-led-de-diagnostico",
+      "text": "Temperatura operativa, voltajes y códigos LED de diagnóstico"
+    },
+    {
+      "id": "errores-frecuentes-al-ajustar-la-exposicion-y-consejos-reales",
+      "text": "Errores frecuentes al ajustar la exposición y consejos reales"
+    }
+  ],
+  "html": "<p>Quien busca ajustar la <strong>compensación de exposición Kodak Mini Shot 2 Retro</strong> descubre rápido una particularidad del modelo C210R: su chasis clásico no incluye rueda física de +/- EV ni una escala numérica en la pantalla LCD de 1,7 pulgadas. Aun así, puedes controlar con exactitud la densidad de tus copias de 53 × 86 mm si comprendes cómo mide su exposímetro automático y aplicas el ajuste adecuado antes de la impresión térmica 4PASS.</p> <h2 id=\"como-funciona-el-fotometro-y-el-menu-de-exposicion-en-la-c210r\">Cómo funciona el fotómetro y el menú de exposición en la C210R</h2>\n<p>Con unas medidas de 132 × 104 × 30 mm y un peso de 370 gramos, la Kodak Mini Shot 2 Retro integra un sensor CMOS (10 MP o 13 MP según lote) acoplado a una impresora Bluetooth. Su fotómetro trabaja de forma automática entre <strong>ISO 100 y 1600</strong>, calculando la exposición según la luz del centro del encuadre.</p>\n<p>Al abrir el botón físico <strong>Menu</strong>, el sistema solo permite modificar cuatro opciones: <strong>Border</strong> (con marco o sin bordes), <strong>Filter</strong> (filtros en vivo), <strong>Flash</strong> (Auto, On u Off) y <strong>Language</strong>. No existe ajuste manual de -2 a +2 EV en la propia cámara, a diferencia de modelos con dial de compensación o funciones avanzadas como los revisados en <a href=\"/camaras-polaroid/doble-exposicion-y-temporizador-polaroid-now-plus-gen-2/\">Cómo Hacer Doble Exposición y Usar el Temporizador en la Polaroid Now+ Gen 2</a>.</p>\n<p>El mayor desajuste ocurre entre la vista previa y la copia impresa: la pantalla LCD retroiluminada de 1,7 pulgadas aclara visualmente las sombras. Por eso, una captura que parece correcta en cámara puede salir subexpuesta y sin detalle en negros al pasar al papel.</p> <h2 id=\"paso-a-paso-para-compensar-la-exposicion-ev-antes-y-despues-del-\">Paso a paso para compensar la exposición (+/- EV) antes y después del disparo</h2>\n<p>Para replicar una compensación de +/- EV fiable, combina el control de flash en la toma con la calibración digital previa al volcado térmico.</p> <h3>1. Control físico durante la toma mediante flash y encuadre</h3>\n<ul>\n<li><strong>Evita luces quemadas en primer plano (-1 EV efectivo):</strong> Por debajo de 60 a 80 cm, como en selfies con el espejo frontal, el flash en <strong>Auto</strong> sobreexpone rostros en ISO 100–400. Cambia a <strong>Flash Off</strong> si cuentas con luz natural lateral o lámparas suaves.</li>\n<li><strong>Relleno en contraluz (+1 EV efectivo):</strong> Frente a ventanas o cielos brillantes, el medidor cierra la exposición y oscurece el sujeto. Activa <strong>Flash On</strong> entre 1 y 2 metros para equilibrar el rostro sin quemar el fondo.</li>\n<li><strong>Control del encuadre en exteriores:</strong> Si el cielo ocupa más del 40 % de la escena, baja ligeramente el ángulo antes de disparar para evitar que el sensor subexponga al sujeto.</li>\n</ul>\n<p>Este balance entre destello y luz ambiente coincide con las reglas básicas de interiores que detallamos en <a href=\"/trucos/como-tomar-instax-mini-en-interiores/\">Cómo Tomar Fotos Perfectas con Instax Mini en Interiores: Guía Definitiva</a>.</p> <h3>2. Calibración digital equivalente a +/- EV en la app KODAK Photo Printer</h3>\n<p>Recuerda que la C210R guarda las fotos tomadas con su lente en memoria temporal y las borra al apagarse si no se imprimen o transfieren. Sigue este flujo por Bluetooth:</p>\n<ul>\n<li><strong>Paso 1:</strong> Vincula el móvil iOS o Android con la app <strong>KODAK Photo Printer</strong> e importa la foto desde la cámara o desde tu galería.</li>\n<li><strong>Paso 2:</strong> Pulsa el icono de edición (<strong>Adjust</strong>) para abrir los controles de <strong>Brillo</strong>, <strong>Contraste</strong> y <strong>Saturación</strong>.</li>\n<li><strong>Paso 3:</strong> Compensa la diferencia entre pantalla y papel. Los paneles OLED alcanzan de 600 a 1.200 nits, mientras que el papel 4PASS solo refleja luz ambiente. En retratos de interior, sube el brillo entre <strong>+10 % y +15 %</strong> (equivalente cercano a +0,5 EV) y baja el contraste un 5 % para rescatar sombras. En nieve o playa a pleno sol, reduce el brillo entre <strong>-10 % y -15 %</strong>.</li>\n</ul> <h2 id=\"tecnologia-4pass-tiempos-de-proceso-y-fidelidad-frente-a-pelicul\">Tecnología 4PASS, tiempos de proceso y fidelidad frente a película química</h2>\n<p>La Mini Shot 2 Retro imprime por sublimación térmica <strong>4PASS</strong> sobre papel de <strong>53 × 86 mm (2,1\" × 3,4\")</strong>. El soporte realiza cuatro pasadas internas para transferir amarillo (Y), magenta (M), cian (C) y una capa laminada transparente resistente a huellas y agua.</p>\n<p>El ciclo completo dura de <strong>50 a 60 segundos</strong> y la copia sale seca, sin espera química posterior. En cambio, la película Fujifilm tarda unos 90 segundos en revelarse —como analizamos en <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-instax-mini-clasica/\">Fidelidad de Color, Contraste y Acabado de Instax Mini Clásica en Exteriores e Interiores</a>—, y los formatos Polaroid i-Type o 600 exigen entre 10 y 15 minutos protegidos de la luz, tal como comparamos en <a href=\"/camaras-polaroid/polaroid-now-plus-gen-2-vs-polaroid-go-gen-2/\">Polaroid Now+ Gen 2 vs Polaroid Go Gen 2: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"temperatura-operativa-voltajes-y-codigos-led-de-diagnostico\">Temperatura operativa, voltajes y códigos LED de diagnóstico</h2>\n<p>La estabilidad eléctrica y ambiental influye directamente en la densidad final de la copia térmica y en el rendimiento del flash:</p>\n<ul>\n<li><strong>Pilas AA 1,5 V vs. NiMH 1,2 V frente a batería Li-Po:</strong> En cámaras instantáneas tradicionales a pilas AA, usar recargables NiMH de <strong>1,2 V</strong> en vez de alcalinas de <strong>1,5 V</strong> reduce la tensión total (por ejemplo, 2,4 V frente a 3,0 V en pares, o 4,8 V frente a 6,0 V en cuatro celdas), ralentizando la carga del flash y causando subexposiciones. La Kodak Mini Shot 2 Retro elimina ese problema con una batería interna <strong>Li-Po</strong> de 3,7 V (620 a 1.250 mAh según versión), recargable por USB (5 V / 1–2 A) en unos <strong>90 minutos</strong> para rendir de <strong>15 a 20 impresiones</strong>.</li>\n<li><strong>Temperatura de trabajo (0 °C a 40 °C):</strong> Por debajo de 5 °C el cabezal térmico transfiere tinta con menos densidad en negros; por encima de 38–40 °C puede saturar en exceso o provocar atascos de cinta.</li>\n<li><strong>Códigos LED clave:</strong> El LED <strong>rojo fijo</strong> indica carga activa; el <strong>verde fijo</strong> confirma batería al 100 %; y el <strong>parpadeo alterno rojo/verde</strong> alerta de voltaje crítico, bloqueando flash e impresión. Conecta un cargador de pared de 5 V / 2 A durante 30–60 minutos o pulsa con un clip el orificio <strong>Reset</strong> si el estado queda bloqueado.</li>\n</ul> <h2 id=\"errores-frecuentes-al-ajustar-la-exposicion-y-consejos-reales\">Errores frecuentes al ajustar la exposición y consejos reales</h2>\n<blockquote><strong>Ajuste maestro antes de editar:</strong> Fija el brillo de tu móvil al 50–60 % y desactiva True Tone o filtros nocturnos antes de abrir la app KODAK Photo Printer. Así evitarás subexponer tus copias al juzgar la imagen en una pantalla demasiado brillante.</blockquote>\n<ul>\n<li><strong>Apagar la cámara antes de imprimir:</strong> La caché interna se vacía al apagar el equipo; transfiere o imprime cada toma al instante.</li>\n<li><strong>Abusar del botón de mejora automática (AI):</strong> Suele saturar tonos cálidos en pieles; es preferible ajustar manualmente +10 % de brillo y mantener el contraste neutro.</li>\n<li><strong>Lanzar lotes con batería baja:</strong> Por debajo del 15 % de carga conviene recargar antes de imprimir para sostener la potencia térmica uniforme entre las cuatro pasadas.</li>\n</ul>",
+  "words": 1541,
+  "image": null
+}

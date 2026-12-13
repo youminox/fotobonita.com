@@ -1,0 +1,119 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-polaroid-hi-print-gen-2/",
+  "slug": "calibracion-color-y-brillo-polaroid-hi-print-gen-2",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "datePublished": "2027-03-13",
+  "dateModified": "2027-03-13",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Polaroid Hi-Print Gen 2",
+  "seoTitle": "Ajustar Color y Bordes en App Polaroid Hi-Print Gen 2",
+  "metaDescription": "Aprende a ajustar color, contraste y bordes en la app Polaroid Hi-Print Gen 2. Guía técnica con medidas en mm, códigos LED, temperatura y trucos 4PASS.",
+  "primaryKeyword": "ajustar color app polaroid hi-print gen 2",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar el color en la app de Polaroid Hi-Print Gen 2 sin copias oscuras, desactiva el modo nocturno de tu pantalla, sube el brillo entre +10 % y +15 %, añade +8 % de contraste y modera la saturación en retratos. Elige formato sin bordes (54 × 86 mm) o marco clásico vigilando el recorte 2:3.",
+  "keyPoints": [
+    "Compensa el brillo entre +10 % y +15 % en la app para equilibrar la diferencia entre pantallas OLED y papel de 54 × 86 mm.",
+    "Desactiva True Tone o Night Shift antes de calibrar para evitar desviaciones cálidas falsas.",
+    "Mantén la saturación entre -5 % y +5 % en retratos debido a la viveza natural del sistema 4PASS (291 dpi).",
+    "Deja de 2 a 3 mm de margen de seguridad al pasar de fotos 4:3 o 16:9 al formato 2:3 con marco clásico.",
+    "Imprime entre 18 °C y 25 °C con más del 15 % de batería (7,4 V) y vigila los códigos LED rojo y azul."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario o parámetro",
+      "Ajuste recomendado / Condición",
+      "Resultado en copia 54 × 86 mm",
+      "Error común a evitar"
+    ],
+    "rows": [
+      [
+        "Fotos de interior o ISO 1600–3200",
+        "Brillo +10 % a +15 %, Contraste 0 %",
+        "Recupera detalle en sombras sin empastar negros",
+        "Subir contraste en archivos ruidosos del móvil"
+      ],
+      [
+        "Retratos con luz cálida artificial",
+        "Brillo +5 % a +10 %, Saturación -5 % a 0 %",
+        "Tonos de piel naturales sin exceso de magenta",
+        "Aplicar filtros cálidos sobre el canal rojo 4PASS"
+      ],
+      [
+        "Paisajes nublados o planos",
+        "Contraste +8 % a +12 %, Saturación +5 % a +8 %",
+        "Mayor separación tonal en cielos y follaje",
+        "Saturar por encima de +15 % quemando verdes y azules"
+      ],
+      [
+        "Marco clásico vs Sin bordes",
+        "Reencuadre 2:3 con 2–3 mm de margen libre",
+        "Evita cortes mecánicos en bordes tras 4 pasadas",
+        "Imprimir fotos 4:3 o 16:9 sin ajustar recorte previo"
+      ],
+      [
+        "Temperatura y energía operativa",
+        "18 °C–25 °C (límite 0–40 °C), batería >15 % (7,4 V)",
+        "Densidad uniforme en amarillo, magenta y cian",
+        "Imprimir bajo 10 °C o con batería casi agotada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Impresora protagonista"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa Instax"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa sublimación"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos en Polaroid Hi-Print Gen 2 salen oscuras?",
+      "a": "Las pantallas OLED emiten luz y el papel de 54 × 86 mm la refleja. Sube el brillo entre +10 % y +15 % en la app y desactiva True Tone."
+    },
+    {
+      "q": "¿Qué significa el LED rojo parpadeante en la Hi-Print Gen 2?",
+      "a": "Indica cartucho ausente, agotado (10 hojas) o tapa mal cerrada. Reinstala el cartucho hasta oír el clic y reinicia."
+    },
+    {
+      "q": "¿Es mejor imprimir sin bordes o con marco clásico?",
+      "a": "Sin bordes aprovecha los 622 × 992 píxeles en formato 2:3. El marco clásico añade espacio inferior para notas, exigiendo reencuadrar fotos 4:3 con 2 a 3 mm libres."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-gestiona-el-color-el-sistema-4pass-de-la-polaroid-hi-print-",
+      "text": "Cómo gestiona el color el sistema 4PASS de la Polaroid Hi-Print Gen 2"
+    },
+    {
+      "id": "calibracion-paso-a-paso-brillo-contraste-y-saturacion-en-la-app",
+      "text": "Calibración paso a paso: brillo, contraste y saturación en la app"
+    },
+    {
+      "id": "configuracion-de-bordes-marcos-clasicos-y-recorte-en-54-86-mm",
+      "text": "Configuración de bordes, marcos clásicos y recorte en 54 × 86 mm"
+    },
+    {
+      "id": "temperatura-estabilidad-electrica-y-codigos-led-de-diagnostico",
+      "text": "Temperatura, estabilidad eléctrica y códigos LED de diagnóstico"
+    },
+    {
+      "id": "errores-comunes-al-calibrar-e-imprimir-y-como-evitarlos",
+      "text": "Errores comunes al calibrar e imprimir y cómo evitarlos"
+    }
+  ],
+  "html": "<h2 id=\"como-gestiona-el-color-el-sistema-4pass-de-la-polaroid-hi-print-\">Cómo gestiona el color el sistema 4PASS de la Polaroid Hi-Print Gen 2</h2>\n<p>Antes de mover cualquier deslizador para ajustar color en la app de Polaroid Hi-Print Gen 2, conviene entender qué ocurre dentro de su chasis de <strong>149,8 × 79,5 × 26,9 mm</strong> y <strong>255 g</strong>. A diferencia de las cámaras químicas instantáneas o de las impresoras ZINK sin tinta, la Hi-Print Gen 2 emplea transferencia térmica por difusión de tinte (<strong>D2T2 o 4PASS</strong>) a <strong>291 dpi</strong> sobre papel autoadhesivo de <strong>54 × 86 mm</strong> (equivalente a unos <strong>622 × 992 píxeles</strong> efectivos).</p>\n<p>En cada copia, la hoja entra y sale cuatro veces en menos de <strong>50 segundos</strong>: deposita amarillo, magenta, cian y una capa protectora transparente contra humedad, huellas y luz ultravioleta. Gracias a este sellado térmico, la fotografía sale seca al instante, mientras que la película química Instax (ISO 800) tarda unos 90 segundos de revelado a 20 °C y la Polaroid i-Type o 600 (ISO 640) necesita entre 10 y 15 minutos hasta estabilizar los tonos medios. Si evalúas sistemas de bolsillo, consulta <a href=\"/impresoras-portatiles/instax-link-wide-vs-kodak-step-instant/\">Instax Link Wide vs Kodak Step Instant: Comparativa de Calidad de Color y Costo por Copia</a> y <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-instax-mini-link-2/\">Instax Mini Link 3 vs Instax Mini Link 2: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"calibracion-paso-a-paso-brillo-contraste-y-saturacion-en-la-app\">Calibración paso a paso: brillo, contraste y saturación en la app</h2>\n<p>El fallo más habitual al imprimir desde el teléfono nace de la diferencia física entre una pantalla OLED emisiva (que supera fácilmente los 800 nits) y un papel reflectivo de 54 × 86 mm. Una fotografía equilibrada en el móvil tiende a salir entre medio y un paso más oscura en copia térmica si no se compensa previamente.</p> <h3>Brillo y control de archivos con ISO elevado</h3>\n<p>Aunque el cartucho 4PASS carece de sensibilidad ISO nativa, sí delata las carencias del archivo digital original. Las tomas nocturnas del smartphone disparadas a <strong>ISO 1600 o ISO 3200</strong> arrastran ruido cromático y sombras empastadas que el cabezal térmico oscurece aún más.</p>\n<ul> <li><strong>Compensación de brillo:</strong> sube el deslizador entre <strong>+10 % y +15 %</strong> en interiores, sombras densas o contraluces, evitando quemar altas luces por encima del 90 % de luminancia.</li> <li><strong>Escenas diurnas:</strong> con exposición correcta, mantén el brillo entre <strong>0 % y +5 %</strong> para conservar detalle en nubes y tejidos blancos.</li> <li><strong>Exposición previa:</strong> domina la medición antes de imprimir con <a href=\"/trucos/como-tomar-instax-mini-en-exteriores/\">Cómo Tomar Fotos Impresionantes con tu Instax Mini en Exteriores: Guía Completa</a>.</li>\n</ul> <h3>Contraste, saturación y equilibrio de pieles</h3>\n<p>La sublimación 4PASS entrega negros profundos y colores vivos con ligero sesgo cálido hacia rojo y magenta. Aplicar filtros intensos sobre un retrato ya procesado por el móvil aplasta las transiciones de mejillas y labios.</p>\n<ul> <li><strong>Contraste (+5 % a +12 %):</strong> resérvalo para días nublados o archivos planos; en escenas contrastadas déjalo en <strong>0 %</strong> para no cerrar los tonos medios.</li> <li><strong>Saturación (-5 % a +5 %):</strong> redúcela levemente en retratos bajo luz cálida y súbela hasta <strong>+8 %</strong> solo en paisajes apagados.</li>\n</ul>\n<blockquote>Regla práctica de taller: desactiva True Tone, Night Shift o filtros de luz azul en tu smartphone antes de editar; evitarás compensar manualmente un tono cálido inexistente en la impresora.</blockquote> <h2 id=\"configuracion-de-bordes-marcos-clasicos-y-recorte-en-54-86-mm\">Configuración de bordes, marcos clásicos y recorte en 54 × 86 mm</h2>\n<p>La app oficial (iOS 16.0+ y Android 7.0+ vía Bluetooth 5.0) permite imprimir a sangre completa (<em>borderless</em>) en los <strong>54 × 86 mm</strong> íntegros o añadir el clásico marco blanco inferior de Polaroid, bordes de color sólido, tipografías y pegatinas.</p>\n<p>El formato físico presenta una relación de aspecto aproximada de <strong>1:1,59</strong> (cercana al estándar 2:3), mientras la mayoría de móviles disparan por defecto en <strong>4:3 (1:1,33)</strong> o <strong>16:9</strong>. Al elegir un marco clásico dentro del editor, el área útil de la foto se reduce y exige reencuadrar manualmente mediante pellizco. Deja siempre entre <strong>2 y 3 mm de margen visual</strong> respecto al borde para que el arrastre mecánico de las cuatro pasadas no corte cabezas ni textos. Además, los bordes blancos claros disimulan mucho mejor el contraste extremo en fotografías nocturnas que el formato sin margen. Compara proporciones físicas en <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-square-star-illumination/\">Medidas Exactas en mm y Cámaras Compatibles con Instax Square Star Illumination</a>.</p> <h2 id=\"temperatura-estabilidad-electrica-y-codigos-led-de-diagnostico\">Temperatura, estabilidad eléctrica y códigos LED de diagnóstico</h2>\n<p>La fidelidad cromática depende del entorno térmico y del voltaje entregado al cabezal. La Polaroid Hi-Print Gen 2 opera oficialmente entre <strong>0 °C y 40 °C</strong> con una humedad relativa del <strong>5 % al 70 % sin condensación</strong>, aunque su rango óptimo de color se sitúa entre <strong>18 °C y 25 °C</strong>. Por debajo de 10 °C los negros pierden densidad; por encima de 35 °C aumentan los dominantes magenta y el riesgo de marcas en el laminado.</p>\n<p>Frente a dispositivos de pilas externas —donde la caída entre <strong>AA alcalinas de 1,5 V y NiMH recargables de 1,2 V</strong> altera la estabilidad térmica en picos de consumo—, la Hi-Print Gen 2 integra una batería Li-ion de <strong>7,4 V nominales (620 mAh / 4,588 Wh)</strong> recargable por <strong>USB-C (5 V)</strong> en menos de 60 minutos para unas <strong>20 copias por carga</strong>. Evita imprimir bajo el 15 % de carga para prevenir bandas horizontales.</p>\n<ul> <li><strong>LED de encendido rojo parpadeante:</strong> cartucho ausente, agotado tras 10 hojas o mal encajado en la bahía lateral.</li> <li><strong>LED Bluetooth azul parpadeante:</strong> impresora lista para emparejar; <strong>azul fijo</strong> confirma enlace activo con la app.</li> <li><strong>Bloqueo de estado:</strong> introduce un clip en el orificio <strong>Reset</strong> junto al puerto USB-C durante 3 segundos.</li>\n</ul> <h2 id=\"errores-comunes-al-calibrar-e-imprimir-y-como-evitarlos\">Errores comunes al calibrar e imprimir y cómo evitarlos</h2>\n<p>Incluso con una calibración cuidada, estos descuidos habituales arruinan cartuchos enteros:</p>\n<ul> <li><strong>Usar archivos comprimidos:</strong> fotos reenviadas por mensajería por debajo de 622 × 992 píxeles muestran pixelado evidente al imprimirse en 54 × 86 mm.</li> <li><strong>Doble filtrado:</strong> combinar filtros de otra aplicación con ajustes agresivos dentro de Hi-Print rompe los degradados de piel y cielo.</li> <li><strong>Despegar el adhesivo en caliente:</strong> espera <strong>15 segundos</strong> sobre superficie plana tras la cuarta pasada para que el laminado estabilice su rigidez antes de retirar el papel trasero.</li> <li><strong>Abrir la tapa en mitad del ciclo:</strong> interrumpir cualquiera de las cuatro pasadas inutiliza la hoja y puede desalinear la cinta térmica del cartucho.</li>\n</ul>",
+  "words": 1349,
+  "image": null
+}

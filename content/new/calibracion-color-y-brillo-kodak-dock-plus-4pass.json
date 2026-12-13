@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-kodak-dock-plus-4pass/",
+  "slug": "calibracion-color-y-brillo-kodak-dock-plus-4pass",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "datePublished": "2027-03-31",
+  "dateModified": "2027-03-31",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Kodak Dock Plus 4PASS",
+  "seoTitle": "Ajustar Color y Bordes en App Kodak Dock Plus 4PASS",
+  "metaDescription": "Aprende a ajustar color, brillo, contraste y bordes en la app de Kodak Dock Plus 4PASS: valores exactos, medidas en mm, códigos LED y errores a evitar.",
+  "primaryKeyword": "ajustar color app kodak dock plus 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color, contraste y bordes en la app Kodak Photo Printer de tu Dock Plus 4PASS, fija el brillo de la pantalla al 50 % sin filtros cálidos, aplica +8 % de brillo y +5 % de contraste en retratos, y elige formato 2:3 (100 × 150 mm) con o sin margen blanco antes de imprimir a 300 ppp.",
+  "keyPoints": [
+    "Sublimación térmica 4PASS a 300 ppp sobre formato postal 100 × 150 mm (101,6 × 152,4 mm con pestañas) en ~55 segundos con laminado protector seco al instante.",
+    "Compensar el brillo de pantalla OLED al 50 % sin True Tone ni filtro azul evita copias entre un 10 % y un 15 % subexpuestas.",
+    "Valores base recomendados: retratos a +8 %/+12 % brillo, +3 %/+5 % contraste y −5 % saturación; blanco y negro a +12 %/+18 % contraste.",
+    "El modo Sin borde aplica un overscan de 1,5–2 mm y el modo Con borde deja 92 × 142 mm útiles; la proporción óptima del archivo es 2:3 (mín. 1.200 × 1.800 px).",
+    "Alimentación obligatoria a 24 V / 2,5 A, rango térmico óptimo de 15 °C a 30 °C y 12 cm libres detrás para las cuatro pasadas mecánicas sin desalineación LED."
+  ],
+  "comparison": {
+    "columns": [
+      "Escena o modo de ajuste",
+      "Brillo y Contraste",
+      "Saturación y Temperatura",
+      "Borde y medidas útiles (mm)",
+      "Detalle técnico clave en la app"
+    ],
+    "rows": [
+      [
+        "Retrato en interiores (ISO 800–1600)",
+        "Brillo +8 % a +12 % / Contraste +3 % a +5 %",
+        "Saturación −5 % / Temp. −5 % (frío)",
+        "Sin borde: 100 × 150 mm (2:3)",
+        "Compensa luz cálida artificial sin empastar pieles"
+      ],
+      [
+        "Paisaje exterior diurno (ISO 50–200)",
+        "Brillo +5 % / Contraste +8 %",
+        "Saturación +5 % / Nitidez +10 %",
+        "Sin borde: 100 × 150 mm (overscan 1,5–2 mm)",
+        "Aporta detalle en vegetación y nubes sin halos"
+      ],
+      [
+        "Blanco y negro (Monocromo)",
+        "Brillo +6 % / Contraste +12 % a +18 %",
+        "Filtro B/N activo (sin tinte adicional)",
+        "Con borde: imagen útil ~92 × 142 mm",
+        "Evita dominantes verdosas o cálidas en sombras YMC"
+      ],
+      [
+        "Escenas nocturnas o neones",
+        "Brillo +10 % / Contraste 0 %",
+        "Saturación −8 % / Nitidez +5 %",
+        "Sin borde o Con borde según encuadre 2:3",
+        "Preserva detalle oscuro sin saturar LEDs magenta/azul"
+      ],
+      [
+        "Collage y estilo instantáneo",
+        "Brillo +8 % / Contraste +5 %",
+        "Saturación 0 % / Nitidez +5 %",
+        "Margen 4–5 mm sup./lat. y 12–15 mm inf.",
+        "Reencuadra manualmente desde 4:3 o 16:9 a proporción 2:3"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora térmica 10x15 4PASS"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho 4PASS oficial de 60 copias"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa de sublimación 10x15"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos en la Kodak Dock Plus 4PASS salen más oscuras o rojizas que en el móvil?",
+      "a": "Las pantallas OLED móviles emiten entre 600 y 1.200 nits en espacio Display P3 y muestran sombras más luminosas que el papel reflectante. Para compensarlo, baja el brillo del teléfono al 50 % sin filtros cálidos (True Tone o Night Shift) y aplica en la app Kodak Photo Printer entre +8 % y +12 % de brillo, +3 % a +5 % de contraste y −5 % de saturación en retratos."
+    },
+    {
+      "q": "¿Qué medidas exactas tiene la foto con borde y sin borde en la Kodak Dock Plus 4PASS?",
+      "a": "Sin borde obtienes una copia de 100 × 150 mm completos (el papel mide 101,6 × 152,4 mm antes de retirar las pestañas perforadas), con un sangrado automático de 1,5 a 2 mm por lado. Si activas el modo Con borde, añade un marco blanco de unos 4 mm por lado y el área útil de imagen pasa a ser de aproximadamente 92 × 142 mm. Para nitidez óptima a 300 ppp usa archivos 2:3 de al menos 1.200 × 1.800 px."
+    },
+    {
+      "q": "¿Qué significa el LED rojo o por qué salen capas de color desalineadas?",
+      "a": "El LED rojo indica cinta YMC agotada o atascada, bandeja mal encajada o sobrecalentamiento del cabezal térmico (si superas 32 °C tras varias copias seguidas). Las capas de color desplazadas o efecto fantasma suelen deberse a obstruir la salida trasera: debes dejar al menos 12 cm libres detrás de la impresora para que la hoja entre y salga recta en las cuatro pasadas."
+    },
+    {
+      "q": "¿Cuánto tarda en imprimirse y secarse una copia 4PASS frente a una foto instantánea química?",
+      "a": "La Kodak Dock Plus 4PASS tarda entre 50 y 60 segundos en completar sus cuatro pasadas térmicas (amarillo, magenta, cian y laminado protector) y entrega la fotografía totalmente seca, impermeable y lista para guardar, sin tiempo adicional de revelado químico ni necesidad de esperar 90 segundos como en otros sistemas instantáneos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-tus-fotos-impresas-en-4pass-salen-mas-oscuras-que-en-pan",
+      "text": "Por qué tus fotos impresas en 4PASS salen más oscuras que en pantalla"
+    },
+    {
+      "id": "calibracion-paso-a-paso-de-color-brillo-y-contraste-en-la-app",
+      "text": "Calibración paso a paso de color, brillo y contraste en la app"
+    },
+    {
+      "id": "configuracion-de-bordes-proporcion-2-3-y-collages-sin-recortes",
+      "text": "Configuración de bordes, proporción 2:3 y collages sin recortes"
+    },
+    {
+      "id": "temperatura-operativa-alimentacion-de-24-v-y-codigos-led",
+      "text": "Temperatura operativa, alimentación de 24 V y códigos LED"
+    },
+    {
+      "id": "errores-comunes-al-calibrar-color-y-bordes-que-debes-evitar",
+      "text": "Errores comunes al calibrar color y bordes que debes evitar"
+    }
+  ],
+  "html": "<p>Lograr copias fieles en papel exige entender cómo interpreta los píxeles la sublimación térmica. Si buscas <strong>ajustar color app kodak dock plus 4pass</strong> sin desperdiciar cartuchos ni obtener pieles anaranjadas, debes compensar las diferencias entre una pantalla retroiluminada y el tinte sobre papel de 100 × 150 mm.</p> <p>Aunque la impresora trabaja a 300 ppp reales mediante transferencia térmica continua, los perfiles automáticos del teléfono suelen engañar al ojo. Calibrar brillo, contraste, saturación y márgenes dentro de la aplicación oficial Kodak Photo Printer marca la diferencia entre una copia apagada y una fotografía equilibrada.</p> <h2 id=\"por-que-tus-fotos-impresas-en-4pass-salen-mas-oscuras-que-en-pan\">Por qué tus fotos impresas en 4PASS salen más oscuras que en pantalla</h2> <p>Las pantallas OLED modernas operan en Display P3 y emiten entre 600 y 1.200 nits. Por el contrario, una hoja de 100 × 150 mm refleja luz ambiental tras cuatro pasadas mecánicas consecutivas (amarillo, magenta, cian y laminado protector) en unos 55 segundos.</p> <p>Frente al revelado químico instantáneo que tarda cerca de 90 segundos en estabilizarse —como analizamos en <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-instax-link-wide/\">Tecnología de Impresión de la Instax Link Wide: Durabilidad Frente a Humedad y Luz</a>—, el cabezal 4PASS sella el pigmento al instante. Aun así, editar con el brillo del móvil al máximo o filtros nocturnos activos produce impresiones entre un 10 % y un 15 % subexpuestas.</p> <p>También supera el rango dinámico del papel ZINK sin tinta, que tiende a derivas verdosas en sombras según vimos en <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-xiaomi-mi-portable-photo-printer/\">Instax Mini Link 2 vs Xiaomi Mi Portable Photo Printer: Comparativa de Calidad de Color y Costo por Copia</a>, siempre que evites empastar el punto negro.</p> <h2 id=\"calibracion-paso-a-paso-de-color-brillo-y-contraste-en-la-app\">Calibración paso a paso de color, brillo y contraste en la app</h2> <h3>Preparación del archivo, resolución e ISO de captura</h3> <p>Antes de tocar los deslizadores en Kodak Photo Printer, revisa el archivo origen. Para cubrir 100 × 150 mm a 300 ppp necesitas al menos 1.200 × 1.800 píxeles en relación 2:3; evita copias recomprimidas por aplicaciones de mensajería porque pierden el perfil sRGB y muestran bloques en degradados.</p> <p>El ISO de disparo condiciona el ajuste: fotos diurnas a ISO 50–200 toleran más nitidez, mientras que tomas nocturnas a ISO 800–1.600 amplifican el ruido si subes la saturación. Si disparas antes con cámara compacta o flash externo, recuerda que pilas alcalinas AA de 1,5 V mantienen un reciclado más constante que baterías NiMH de 1,2 V; además, sigue los consejos de luz de <a href=\"/trucos/como-tomar-polaroid-en-interiores/\">Cómo Tomar Polaroid en Interiores: Consejos y Trucos para Fotos Perfectas</a>.</p> <h3>Valores de partida recomendados según la escena</h3> <p>En el editor de la app, abre el ajuste tonal y aplica estas referencias según el tipo de toma:</p> <ul> <li><strong>Retratos en interiores:</strong> sube <strong>Brillo +8 % a +12 %</strong>, aplica <strong>Contraste +3 % a +5 %</strong>, baja <strong>Saturación −5 %</strong> y enfría <strong>Temperatura −5 %</strong> para evitar tonos naranja en la piel.</li> <li><strong>Paisajes diurnos:</strong> configura <strong>Brillo +5 %</strong>, <strong>Contraste +8 %</strong>, <strong>Saturación +5 %</strong> y <strong>Nitidez +10 %</strong> para ganar detalle sin halos en nubes o vegetación.</li> <li><strong>Blanco y negro:</strong> ajusta <strong>Contraste +12 % a +18 %</strong> y <strong>Brillo +6 %</strong> tras activar el filtro monocromo, evitando matices cálidos o verdosos en sombras profundas.</li> <li><strong>Escenas nocturnas o neones:</strong> deja <strong>Brillo +10 %</strong>, <strong>Contraste 0 %</strong> y baja <strong>Saturación −8 %</strong> si predominan luces magenta o azules intensas.</li>\n</ul> <blockquote>Regla de taller: coloca el brillo del móvil al 50 %, desactiva True Tone o el filtro de luz azul y compara una primera copia de prueba bajo luz natural de ventana antes de lanzar un lote completo.</blockquote> <h2 id=\"configuracion-de-bordes-proporcion-2-3-y-collages-sin-recortes\">Configuración de bordes, proporción 2:3 y collages sin recortes</h2> <p>El consumible oficial mide 101,6 × 152,4 mm con sus pestañas perforadas y queda exactamente en <strong>100 × 150 mm</strong> útiles al retirarlas. Dentro de la aplicación dispones de estas opciones de encuadre:</p> <ul> <li><strong>Sin borde (Borderless):</strong> llena los 100 × 150 mm aplicando un sangrado automático (overscan) de 1,5 a 2 mm por lado; no acerques rostros ni textos al filo del encuadre.</li> <li><strong>Con borde (Border):</strong> añade un marco blanco de unos 4 mm por lado, dejando un área de imagen aproximada de 92 × 142 mm ideal para álbumes tradicionales o montaje con esquineras.</li> <li><strong>Estilo instantáneo y collages:</strong> las plantillas con faldón inferior reservan 4–5 mm en laterales y arriba frente a 12–15 mm abajo para anotar fechas; en collages de 2 a 9 fotos, limita la nitidez a +5 %.</li>\n</ul> <p>Como la mayoría de móviles disparan en 4:3 o 16:9 y el papel es <strong>2:3</strong> (3:2 en horizontal), utiliza el gesto de pellizco en la vista previa para reencuadrar manualmente antes de enviar la orden de impresión.</p> <h2 id=\"temperatura-operativa-alimentacion-de-24-v-y-codigos-led\">Temperatura operativa, alimentación de 24 V y códigos LED</h2> <p>La estabilidad térmica del cabezal influye tanto en la fidelidad cromática como los propios controles digitales. La Kodak Dock Plus 4PASS no incluye batería interna y trabaja conectada a un adaptador de <strong>24 V / 2,5 A</strong> (entregando 5 V por su puerto superior para cargar el smartphone acoplado). El rango ambiental óptimo de trabajo es de <strong>15 °C a 30 °C</strong> con humedad relativa del 30 % al 70 %.</p> <p>Por debajo de 10 °C los tintes subliman con menor densidad y aparecen microbandas; por encima de 32 °C tras ocho o diez copias seguidas, el sistema pausa entre 20 y 30 segundos para proteger el cabezal. Asimismo, deja al menos <strong>12 cm libres detrás de la impresora</strong>, ya que la hoja entra y sale por detrás en cada una de las cuatro pasadas.</p> <ul> <li><strong>LED blanco fijo:</strong> alimentación de 24 V correcta e impresora lista para imprimir.</li> <li><strong>LED blanco o azul parpadeante lento:</strong> emparejamiento Bluetooth activo o transferencia de imagen en curso.</li> <li><strong>Parpadeo continuo durante 50–60 s:</strong> cuatro pasadas 4PASS activas; nunca sujetes ni tires del papel mientras avanza.</li> <li><strong>LED rojo fijo o intermitente:</strong> cinta YMC agotada o atascada, bandeja mal encajada o alerta térmica del cabezal.</li>\n</ul> <h2 id=\"errores-comunes-al-calibrar-color-y-bordes-que-debes-evitar\">Errores comunes al calibrar color y bordes que debes evitar</h2> <p>Incluso con el cartucho recién instalado, ciertos hábitos arruinan la consistencia entre copias:</p> <ul> <li><strong>Doble procesado de imagen:</strong> aplicar filtros preestablecidos de Kodak sobre fotos ya editadas en Lightroom o Snapseed empasta las sombras y satura los rojos.</li> <li><strong>Editar con filtro de luz azul:</strong> mantener True Tone o Night Shift encendido engaña al ojo y provoca copias azuladas y subexpuestas.</li> <li><strong>Obstruir la salida trasera:</strong> si la hoja choca contra la pared o un cable durante las pasadas, aparecen contornos fantasma cian o amarillos.</li> <li><strong>Arrancar las pestañas sin marcar el pliegue:</strong> dóblalas suavemente hacia ambos lados antes de desprenderlas para no levantar la película laminada en una esquina.</li>\n</ul>",
+  "words": 1656,
+  "image": null
+}

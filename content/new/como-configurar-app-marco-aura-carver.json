@@ -1,0 +1,135 @@
+{
+  "path": "/albumes-y-accesorios/como-configurar-app-marco-aura-carver/",
+  "slug": "como-configurar-app-marco-aura-carver",
+  "category": "albumes-y-accesorios",
+  "cluster": "albumes-y-accesorios",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "datePublished": "2027-03-27",
+  "dateModified": "2027-03-27",
+  "title": "Cómo Configurar y Enviar Fotos desde el Móvil al Marco Aura Carver",
+  "seoTitle": "Cómo configurar marco digital Aura Carver desde el móvil",
+  "metaDescription": "Guía técnica para configurar tu marco digital Aura Carver por Wi-Fi 2,4 GHz y Bluetooth, enviar fotos sin recortes y resolver fallos de red.",
+  "primaryKeyword": "configurar marco digital aura carver",
+  "requiresImage": false,
+  "quickAnswer": "Para configurar el marco digital Aura Carver, conéctalo a la corriente con su adaptador de 5 V y 3 A, instala la app Aura Frames en iOS 15 o Android 8.0+ y activa el Bluetooth para validar el código de 4 dígitos. Selecciona tu red Wi-Fi de 2,4 GHz (no admite 5 GHz), nombra el marco y envía fotos o vídeos.",
+  "keyPoints": [
+    "Requiere alimentación estable de 5 V / 3 A y red Wi-Fi exclusiva en banda de 2,4 GHz (802.11 b/g/n); no es compatible con 5 GHz ni portales cautivos.",
+    "La vinculación inicial se realiza mediante Bluetooth Low Energy (BLE) validando un código de 4 dígitos desde la app Aura Frames (iOS 15+ o Android 8.0+).",
+    "El panel apaisado 16:10 de 10,1 pulgadas (1280 x 800 px) empareja automáticamente dos fotos verticales lado a lado y permite ajustar el encuadre manual en la app.",
+    "Admite fotos JPEG, PNG, HEIC, Live Photos, vídeos de hasta 30 segundos y escaneos de copias instantáneas Instax o Polaroid digitalizados a 300–600 ppp.",
+    "La barra táctil superior gestiona el pase de fotos sin manchar el cristal, mientras el sensor de luz ambiental apaga el panel LED al oscurecer la sala."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Especificación Aura Carver",
+      "Requisito o límite",
+      "Impacto y solución práctica"
+    ],
+    "rows": [
+      [
+        "Dimensiones y base",
+        "270 x 66 x 188 mm (cuña de mesa)",
+        "Solo horizontal sobre superficie plana",
+        "No admite montaje en pared; ubícalo cerca de una toma eléctrica"
+      ],
+      [
+        "Pantalla y relación",
+        "10,1 pulgadas (256 mm), 1280 x 800 px",
+        "Proporción nativa 16:10 apaisada",
+        "Muestra 1 horizontal o 2 verticales emparejadas sin bandas negras"
+      ],
+      [
+        "Alimentación eléctrica",
+        "100–240 V AC a 5 V DC / 3 A (15 W)",
+        "No usar cargadores USB de 5 V / 1 A",
+        "Evita reinicios en bucle durante actualizaciones de firmware"
+      ],
+      [
+        "Conectividad inalámbrica",
+        "Wi-Fi 2,4 GHz (802.11 b/g/n) + BLE",
+        "Sin soporte para 5 GHz ni portal cautivo",
+        "Separa el SSID de 2,4 GHz en el router si falla el enlace inicial"
+      ],
+      [
+        "Compatibilidad móvil",
+        "App Aura Frames gratuita",
+        "iOS/iPadOS 15+ y Android 8.0+ con BLE",
+        "Concede permisos de Bluetooth y Ubicación para detectar el marco"
+      ],
+      [
+        "Formatos admitidos",
+        "JPEG, PNG, HEIC, Live Photos y vídeo",
+        "Clips de hasta 30 s; nube ilimitada",
+        "Escanea copias Instax o Polaroid a 300–600 ppp sin reflejos"
+      ],
+      [
+        "Control y sensores",
+        "Barra táctil superior + sensor ambiental",
+        "Sin pantalla táctil ni ranura SD",
+        "Cambia fotos sin huellas y apaga el LED al oscurecer la sala"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "marco-digital-wifi-frameo",
+      "role": "Alternativa de marco digital Wi-Fi"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida para copia física y envío digital"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Archivo físico para conservar copias impresas"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo conectar el Aura Carver a una red Wi-Fi de 5 GHz?",
+      "a": "No. El Aura Carver opera únicamente en la banda de 2,4 GHz (802.11 b/g/n) por su mayor alcance y estabilidad a través de paredes. Si tu router unifica 2,4 GHz y 5 GHz bajo el mismo SSID, debes separar ambas redes o activar una red de invitados de 2,4 GHz durante el alta."
+    },
+    {
+      "q": "¿Cómo evita el Aura Carver que las fotos verticales del móvil salgan recortadas?",
+      "a": "Sí. La aplicación oficial permite emparejar dos fotografías verticales similares lado a lado en la pantalla de 16:10 para aprovechar el espacio sin bandas negras, aunque puedes desactivar el emparejamiento o ajustar el zoom manualmente en el menú Posición de cada foto."
+    },
+    {
+      "q": "¿Cuántas fotos caben en el Aura Carver y qué ocurre si falla la conexión?",
+      "a": "El Aura Carver no utiliza tarjetas SD ni memoria USB interna; almacena tus álbumes de forma ilimitada y gratuita en los servidores de Aura. Tras la descarga inicial, necesita conexión Wi-Fi estable de 2,4 GHz para recibir nuevas imágenes o actualizar la cola."
+    },
+    {
+      "q": "¿Cuál es la mejor forma de enviar copias físicas Instax o Polaroid al Aura Carver?",
+      "a": "Digitaliza las copias en un escáner plano entre 300 y 600 ppp sin luz directa sobre el acetato para evitar reflejos. Después, súbelas desde la galería de tu móvil y ajusta el zoom en la app si quieres conservar íntegro el marco blanco de Instax o Polaroid."
+    }
+  ],
+  "toc": [
+    {
+      "id": "requisitos-previos-de-red-energia-y-compatibilidad-movil",
+      "text": "Requisitos previos de red, energía y compatibilidad móvil"
+    },
+    {
+      "id": "paso-a-paso-para-configurar-el-marco-digital-aura-carver",
+      "text": "Paso a paso para configurar el marco digital Aura Carver"
+    },
+    {
+      "id": "como-enviar-fotos-y-videos-desde-el-movil-sin-recortes",
+      "text": "Cómo enviar fotos y vídeos desde el móvil sin recortes"
+    },
+    {
+      "id": "ajustes-avanzados-barra-tactil-y-sensor-de-luz-ambiental",
+      "text": "Ajustes avanzados, barra táctil y sensor de luz ambiental"
+    },
+    {
+      "id": "errores-comunes-al-configurar-el-aura-carver-y-como-solucionarlo",
+      "text": "Errores comunes al configurar el Aura Carver y cómo solucionarlos"
+    }
+  ],
+  "html": "<p>Saber <strong>configurar marco digital Aura Carver</strong> correctamente desde el primer encendido evita la mayoría de los bloqueos con routers actuales y garantiza que tus fotografías móviles o copias instantáneas digitalizadas se muestren con la nitidez adecuada. A diferencia de los portarretratos genéricos con ranura SD, el Aura Carver funciona en la nube gratuita de la marca mediante una conexión estable de 2,4 GHz.</p> <p>En esta guía técnica repasamos sus requisitos eléctricos y de red, el proceso completo de vinculación por Bluetooth Low Energy (BLE), los ajustes para enviar imágenes verticales sin recortes y el diagnóstico de los fallos más frecuentes.</p> <h2 id=\"requisitos-previos-de-red-energia-y-compatibilidad-movil\">Requisitos previos de red, energía y compatibilidad móvil</h2> <p>El Aura Carver está diseñado únicamente para colocarse sobre mesas o estanterías gracias a su base en cuña de <strong>270 x 66 x 188 mm</strong>; no incluye anclajes de pared. Si prefieres exhibir copias físicas colgadas, conviene optar por soluciones dedicadas como los <a href=\"/albumes-y-accesorios/mejores-marcos-multiples-de-pared-para-polaroid-now-y-now-plus/\">marcos múltiples de pared para Polaroid Now y Now+</a>, reservando el escritorio para este panel apaisado de 10,1 pulgadas (256 mm en diagonal) y resolución HD de 1280 x 800 píxeles en formato 16:10.</p> <h3>Alimentación eléctrica y conectividad Wi-Fi</h3> <ul> <li><strong>Adaptador de corriente:</strong> fuente universal de entrada 100–240 V (~50/60 Hz) con salida regulada de <strong>5 V DC y 3 A</strong> (15 W). Evita cargadores USB de 5 V / 1 A con adaptadores genéricos, ya que provocan reinicios en bucle al descargar actualizaciones.</li> <li><strong>Banda Wi-Fi obligatoria:</strong> estándar <strong>2,4 GHz (802.11 b/g/n)</strong>. El módulo interno no detecta redes de 5 GHz ni portales cautivos que exijan validación en navegador, habituales en hoteles o residencias.</li> <li><strong>Teléfono compatible:</strong> iPhone o iPad con iOS/iPadOS 15 o superior, o smartphone Android 8.0 (Oreo) o posterior con Bluetooth Low Energy (BLE) activo.</li>\n</ul> <h2 id=\"paso-a-paso-para-configurar-el-marco-digital-aura-carver\">Paso a paso para configurar el marco digital Aura Carver</h2> <p>Antes de iniciar la vinculación, conecta tu teléfono a la misma red Wi-Fi de 2,4 GHz que usará el marco y mantén el equipo a menos de 2 metros del router durante el primer arranque.</p> <ul> <li><strong>1. Encendido inicial:</strong> conecta el cable trenzado al puerto trasero del marco y enchúfalo a la toma de pared. Tras 15 a 30 segundos de arranque, la pantalla mostrará un <strong>código de emparejamiento de 4 dígitos</strong>.</li> <li><strong>2. Instalación de la app Aura Frames:</strong> descarga la aplicación oficial gratuita en App Store o Google Play, crea una cuenta con tu correo y concede permisos de Bluetooth y Ubicación (necesarios para detectar el SSID local).</li> <li><strong>3. Vinculación por Bluetooth BLE:</strong> pulsa en \"+ Nuevo marco\", elige si es uso propio o regalo y confirma en la app que el código de 4 dígitos coincide con el mostrado en pantalla.</li> <li><strong>4. Conexión Wi-Fi y firmware:</strong> selecciona tu red de 2,4 GHz, introduce la contraseña WPA2/WPA3 y aguarda entre 1 y 2 minutos mientras el marco descarga la actualización inicial.</li> <li><strong>5. Nombre e invitados:</strong> asigna un identificador claro (por ejemplo, \"Salón\") e invita a familiares por correo o enlace para que envíen recuerdos a distancia sin límite de almacenamiento.</li>\n</ul> <blockquote><strong>Nota técnica sobre regalos precargados:</strong> si vas a regalar el marco, puedes escanear el código de configuración de la caja desde la app sin abrir el precinto, cargar un álbum completo y añadir un mensaje de bienvenida que aparecerá en cuanto el destinatario lo conecte a su Wi-Fi.</blockquote> <h2 id=\"como-enviar-fotos-y-videos-desde-el-movil-sin-recortes\">Cómo enviar fotos y vídeos desde el móvil sin recortes</h2> <p>Una vez vinculado, abre tu marco en la app y pulsa \"Añadir fotos\". Puedes elegir tomas sueltas o activar la sincronización automática de álbumes de Apple Fotos o Google Fotos. El sistema acepta JPEG, PNG, HEIC, Live Photos de iOS y clips de vídeo de hasta <strong>30 segundos</strong> con audio mediante el altavoz integrado.</p> <h3>Emparejamiento inteligente y digitalización de instantáneas</h3> <p>Al ser un panel apaisado (16:10), el software activa por defecto el <strong>emparejamiento inteligente de retratos</strong>: agrupa automáticamente dos fotos verticales afines lado a lado para evitar franjas negras laterales. Si deseas mostrar una toma panorámica o cuadrada a pantalla completa, pulsa la foto en la app, entra en \"Posición\" y ajusta el zoom manual o desactiva la pareja para esa imagen.</p> <p>Muchos aficionados utilizan el Aura Carver para disfrutar a diario de escaneos de sus copias analógicas y proteger los originales de la humedad y el sol, aplicando medidas sobre <a href=\"/trucos/como-evitar-que-tus-fotos-instantaneas-se-arruinen-con-el-tiempo/\">cómo evitar que tus fotos instantáneas se arruinen con el tiempo</a>. Si digitalizas película Instax Mini (área de imagen de 62 x 46 mm) o cartuchos cuadrados Polaroid (79 x 79 mm) con escáner plano a 300–600 ppp, evitarás reflejos en el acetato y conservarás los matices pastel de emulsiones como <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-instax-mini-macaron/\">Instax Mini Macaron en exteriores e interiores</a>. También rinde muy bien con copias exportadas desde cámaras híbridas o formatos compactos como <a href=\"/albumes-y-accesorios/como-elegir-tamano-bolsillo-polaroid-go-gen-2/\">Polaroid Go Gen 2</a>.</p> <h2 id=\"ajustes-avanzados-barra-tactil-y-sensor-de-luz-ambiental\">Ajustes avanzados, barra táctil y sensor de luz ambiental</h2> <p>El Aura Carver prescinde de pantalla táctil sobre el cristal para evitar huellas dactilares y conservar su acabado antirreflejos. En su lugar, incorpora una <strong>barra táctil superior</strong> con gestos directos:</p> <ul> <li><strong>Deslizar a izquierda o derecha:</strong> avanza o retrocede manualmente por la colección de fotografías.</li> <li><strong>Toque simple:</strong> muestra en pantalla la fecha, la ubicación EXIF y el nombre del remitente.</li> <li><strong>Doble toque:</strong> envía una reacción de corazón al autor de la foto directamente en su aplicación móvil.</li> <li><strong>Pulsación prolongada:</strong> abre el menú rápido para poner el marco en reposo o revisar el estado Wi-Fi.</li>\n</ul> <p>Además, integra un <strong>sensor de luz ambiental</strong> calibrado que regula el brillo según la iluminación de la estancia y apaga la retroiluminación LED por completo en oscuridad total, reduciendo el consumo y alargando la vida útil del panel. Desde los ajustes de la app puedes fijar el intervalo de cambio (de 15 segundos a 24 horas), alternar orden aleatorio o cronológico y definir horarios de encendido.</p> <h2 id=\"errores-comunes-al-configurar-el-aura-carver-y-como-solucionarlo\">Errores comunes al configurar el Aura Carver y cómo solucionarlos</h2> <p>Incluso siguiendo el asistente, ciertas configuraciones de router pueden frenar el enlace inicial. Estos son los fallos más frecuentes y cómo resolverlos:</p> <ul> <li><strong>Bloqueo en \"Conectando a Wi-Fi\":</strong> ocurre cuando el router unifica las bandas de 2,4 GHz y 5 GHz bajo un mismo nombre (SSID con band steering). Accede a tu router, separa ambos SSID o crea una red de invitados exclusiva en 2,4 GHz durante el alta.</li> <li><strong>No aparece el código de 4 dígitos:</strong> comprueba que el Bluetooth del móvil esté activo, concede permiso de Ubicación en Android y confirma que el adaptador entrega 5 V / 3 A estables.</li> <li><strong>Marco \"Sin conexión\" o sincronización lenta:</strong> verifica que la señal Wi-Fi en la ubicación elegida supere los -75 dBm. En viviendas con muros gruesos, fija el canal 2,4 GHz en el 1, 6 u 11 para reducir interferencias.</li> <li><strong>Recortes en bordes blancos de instantáneas:</strong> abre la imagen en la app, entra en \"Posición\" y reduce el zoom hasta encuadrar el marco completo de la copia física.</li>\n</ul>",
+  "words": 1627,
+  "image": null
+}
