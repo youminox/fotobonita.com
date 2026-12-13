@@ -1,0 +1,128 @@
+{
+  "path": "/peliculas-y-papel/viajar-avion-rayos-x-polaroid-i-type-b-n/",
+  "slug": "viajar-avion-rayos-x-polaroid-i-type-b-n",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-01",
+  "datePublished": "2027-05-01",
+  "dateModified": "2027-05-01",
+  "title": "Cómo Proteger Polaroid i-Type B&N de los Escáneres de Rayos X y CT en Aeropuertos",
+  "seoTitle": "Rayos X y CT en aeropuertos: proteger Polaroid i-Type B&N",
+  "metaDescription": "Evita velados y pérdida de contraste en tu Polaroid i-Type B&N al pasar controles de rayos X y CT en aeropuertos con protocolo de mano y cifras exactas.",
+  "primaryKeyword": "rayos x aeropuerto polaroid i-type b&n",
+  "requiresImage": false,
+  "quickAnswer": "La película Polaroid i-Type B&N (ISO 640) es sensible a escáneres CT 3D y rayos X de bodega. Transporta siempre los cartuchos en equipaje de mano dentro de una bolsa transparente, nunca en maleta facturada, y pide inspección manual antes del túnel CT. Así evitas niebla gris, pérdida de contraste y daños en las copias sin revelar.",
+  "keyPoints": [
+    "Sensibilidad ISO 640 en Polaroid i-Type B&N: los escáneres CT 3D de cabina dañan la emulsión en una sola pasada, a diferencia de los rayos X 2D clásicos.",
+    "Equipaje de mano obligatorio: la bodega facturada combina dosis superiores a 100 mrem con temperaturas de hasta -30 °C que alteran la pasta reveladora.",
+    "Preparación rápida para inspección manual: extrae los cartuchos (107 × 88 mm por copia) de sus cajas opacas dentro de una bolsa zip transparente sin abrir el aluminio.",
+    "Evita bolsas plomadas en túneles CT automáticos: la silueta opaca dispara la potencia del haz o fuerza una apertura de equipaje que anula el ahorro de tiempo."
+  ],
+  "comparison": {
+    "columns": [
+      "Escáner / Entorno",
+      "Dosis / Tecnología",
+      "Riesgo en i-Type B&N (ISO 640)",
+      "Efecto visible en la copia",
+      "Protocolo recomendado"
+    ],
+    "rows": [
+      [
+        "Rayos X 2D convencional (cabina)",
+        "Baja dosis (< 1 mrem / ~0,01 mSv)",
+        "Bajo en 1-2 pasadas; acumulativo desde la 3.ª-4.ª",
+        "Leve velo grisáceo en sombras profundas",
+        "Pedir inspección manual; aceptable si deniegan (máx. 2 pasadas)"
+      ],
+      [
+        "Escáner CT 3D (cabina moderna)",
+        "Tomografía volumétrica 360° (10x a 50x más dosis)",
+        "Muy alto desde la primera pasada",
+        "Niebla gris general, pérdida de Dmax y grano grueso",
+        "Inspección manual obligatoria antes de entrar al túnel"
+      ],
+      [
+        "Rayos X de bodega (maleta facturada)",
+        "Alta penetración (> 100 mrem / > 1 mSv) y frío hasta -30 °C",
+        "Crítico e irreversible en 1 pasada",
+        "Bandeado ondulado, velo denso y pasta congelada",
+        "Prohibido facturar cartuchos ni cámara cargada"
+      ],
+      [
+        "Inspección manual (frotis ETD)",
+        "Sin radiación; hisopo químico externo sobre aluminio",
+        "Nulo (0 % de exposición radiactiva)",
+        "Ninguno; emulsión y reactivos intactos",
+        "Método óptimo llevando los packs en bolsa zip transparente"
+      ],
+      [
+        "Bolsas plomadas anti-rayos X",
+        "Atenuación parcial mediante capa de plomo/tungsteno",
+        "Contraproducente ante escáneres CT automáticos",
+        "Silueta opaca que provoca subida automática de potencia",
+        "Evitar en túneles CT; declarar antes en controles 2D antiguos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película Polaroid i-Type para viaje"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara i-Type de uso diario"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara i-Type con control manual"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas pasadas por rayos X 2D soporta Polaroid i-Type B&N sin velarse?",
+      "a": "En escáneres 2D convencionales de equipaje de mano (< 1 mrem por pasada), un cartucho ISO 640 suele tolerar hasta 2 pasadas sin degradación evidente. A partir de la tercera o cuarta pasada la radiación acumulada eleva el velo base y resta contraste en los negros."
+    },
+    {
+      "q": "¿Qué pasa si ya pasé mi Polaroid i-Type B&N por un escáner CT 3D?",
+      "a": "El daño en emulsiones sin revelar es irreversible, pero no siempre destruye el 100 % de las tomas si la exposición fue breve. Dispara el cartucho en un entorno controlado con buena luz; notarás sombras más grisáceas, menor densidad máxima y grano más marcado."
+    },
+    {
+      "q": "¿Las bolsas plomadas protegen la película i-Type en los controles modernos?",
+      "a": "No frente a los sistemas CT 3D. Al detectar un bloque opaco en pantalla, el software o el operador suele elevar la intensidad del haz o retener la maleta para apertura forzosa. Lleva los packs en una bolsa transparente y pide inspección manual directa."
+    },
+    {
+      "q": "¿Puedo llevar la cámara Polaroid cargada con un cartucho en el avión?",
+      "a": "Sí, siempre en cabina y nunca en bodega. Si contiene un paquete empezado, no abras la compuerta porque velarías la primera foto; solicita inspección manual con frotis ETD de la cámara completa o termina las exposiciones antes de embarcar."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-los-rayos-x-y-los-escaneres-ct-afectan-a-polaroid-i-type",
+      "text": "Por qué los rayos X y los escáneres CT afectan a Polaroid i-Type B&amp;N"
+    },
+    {
+      "id": "equipaje-de-mano-frente-a-bodega-facturada-y-bolsas-plomadas",
+      "text": "Equipaje de mano frente a bodega facturada y bolsas plomadas"
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-pedir-inspeccion-manual-en-el-aeropue",
+      "text": "Protocolo paso a paso para pedir inspección manual en el aeropuerto"
+    },
+    {
+      "id": "camaras-cargadas-alimentacion-electrica-y-codigos-led-en-viaje",
+      "text": "Cámaras cargadas, alimentación eléctrica y códigos LED en viaje"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-y-errores-frecuentes-tras-aterri",
+      "text": "Tiempos de revelado, temperatura y errores frecuentes tras aterrizar"
+    }
+  ],
+  "html": "<h2 id=\"por-que-los-rayos-x-y-los-escaneres-ct-afectan-a-polaroid-i-type\">Por qué los rayos X y los escáneres CT afectan a Polaroid i-Type B&amp;N</h2>\n<p>La película <strong>Polaroid i-Type B&amp;N</strong> trabaja con una sensibilidad nominal de <strong>ISO 640</strong>, una cifra elevada frente a las películas negativas de 100 o 200 ISO. Su emulsión de haluros de plata responde tanto a la luz visible como a los fotones de alta energía que emiten los arcos de seguridad aeroportuarios. Cuando la radiación atraviesa la caja de cartón y el envoltorio metalizado, ioniza microcristales de bromuro de plata que crean centros de velo latente sin que haya entrado luz por el objetivo.</p>\n<p>No todos los túneles de control emiten la misma dosis. Los escáneres convencionales de rayos X 2D para equipaje de mano aplican una descarga baja, inferior a 1 mrem (alrededor de 0,01 mSv) por pasada. En teoría, un cartucho de i-Type B&amp;N soporta una o dos pasadas por equipos 2D antiguos sin cambios drásticos, aunque el daño es acumulativo a partir de la tercera o cuarta inspección. El mayor riesgo técnico son los <strong>escáneres CT 3D</strong> (tomografía computarizada), ya instalados en grandes terminales. Estos equipos hacen girar un tubo de rayos X 360 grados alrededor de la bandeja para generar modelos volumétricos, multiplicando la dosis entre 10 y 50 veces respecto a un sistema 2D.</p>\n<p>En película en blanco y negro, una sola pasada por un túnel CT no genera tintes magentas ni cianes como en el color, sino un efecto más sutil pero igual de destructivo: <strong>sube el velo base</strong>, se pierde densidad máxima (Dmax) y los negros profundos pasan a verse gris pizarra con grano más basto. Cada cartucho contiene 8 exposiciones de 107 × 88 mm con un área de imagen útil de 79 × 79 mm y cápsulas de reactivo alcalino selladas en la base blanca; la radiación altera la emulsión fotográfica antes del disparo, mientras que los cambios térmicos extremos comprometen la viscosidad de esa pasta reveladora.</p> <h2 id=\"equipaje-de-mano-frente-a-bodega-facturada-y-bolsas-plomadas\">Equipaje de mano frente a bodega facturada y bolsas plomadas</h2>\n<p>La regla número uno al volar con cualquier emulsión instantánea es tajante: <strong>jamás factures Polaroid i-Type B&amp;N en la maleta de bodega</strong>. Los sistemas de detección automática de explosivos para equipaje facturado utilizan haces de penetración elevada (superiores a 100 mrem por escaneo) capaces de atravesar carcasas rígidas y ropa densa. El resultado tras una sola pasada suele ser un bandeado ondulado transversal o una pérdida severa de contraste que deja inservibles los ocho fotogramas del paquete.</p>\n<p>A la radiación se suma el estrés térmico en altura. Aunque la bodega vaya presurizada, sin calefacción baja hasta <strong>-20 °C o -30 °C</strong> en crucero. Polaroid recomienda almacenar sus cartuchos entre 4 °C y 18 °C sin congelar. Si el reactivo químico se congela y forma cristales, la pasta no se distribuirá de forma uniforme entre los rodillos al disparar, generando manchas blancas o esquinas sin revelar, un fenómeno análogo al que detallamos en nuestra guía sobre <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-wide-clasica/\">Cómo Afecta el Frío o Calor al Revelado de Instax Wide Clásica</a>.</p>\n<p>Tampoco conviene fiarse ciegamente de las bolsas plomadas anti-rayos X frente a los escáneres CT 3D. En túneles 2D antiguos, el plomo reducía la exposición; en cambio, los tomógrafos modernos detectan la mancha opaca de alta densidad, marcan el bulto como sospechoso y aumentan la potencia del tubo para atravesarlo o bloquean la bandeja para revisión manual forzosa. Es preferible mostrar los paquetes y pedir revisión manual antes del arco.</p> <h2 id=\"protocolo-paso-a-paso-para-pedir-inspeccion-manual-en-el-aeropue\">Protocolo paso a paso para pedir inspección manual en el aeropuerto</h2>\n<p>En filtros de seguridad concurridos, la agilidad ayuda a conseguir el control manual:</p>\n<ul>\n<li><strong>Desembalaje previo en bolsa transparente:</strong> saca las cajas de cartón exteriores, conserva sellada la bolsa metalizada de cada pack y agrúpalos en una bolsa zip transparente de 1 litro.</li>\n<li><strong>Separación de la cámara antes de la cinta:</strong> descarga la cámara antes de viajar o agota las últimas exposiciones antes de entrar en la terminal siguiendo técnicas de <a href=\"/trucos/como-tomar-polaroid-en-exteriores/\">Cómo Tomar Polaroid en Exteriores: Guía Completa para Capturar Momentos Perfectos</a>. Una cámara i-Type vacía pasa por el escáner junto al resto de electrónica sin riesgo para el material fotosensible.</li>\n<li><strong>Solicitud directa antes del túnel CT:</strong> entrega la bolsa al agente antes de poner la bandeja en la cinta CT, solicitando revisión manual para película ISO 640.</li>\n<li><strong>Frotis químico de trazas (ETD):</strong> el procedimiento habitual consiste en pasar una tira de muestreo por el exterior de los sobres metalizados. No necesitan abrir el sellado de aluminio ni exponer el cartucho a la luz.</li>\n</ul>\n<blockquote>Si el primer agente duda ante un escáner CT 3D, solicita con calma hablar con el supervisor antes de que la bandeja entre en el túnel; en la mayoría de aeropuertos europeos y estadounidenses conceden el frotis manual para emulsiones de ISO 640 o superior.</blockquote> <h2 id=\"camaras-cargadas-alimentacion-electrica-y-codigos-led-en-viaje\">Cámaras cargadas, alimentación eléctrica y códigos LED en viaje</h2>\n<p>Si llegas al aeropuerto con un cartucho empezado dentro de una Polaroid Now Gen 2 o una Polaroid I-2, <strong>no abras la compuerta frontal para sacarlo</strong>: la lámina protectora ya se expulsó en el primer disparo y velarías el fotograma superior. Solicita que inspeccionen la cámara entera manualmente; si el filtro lo deniega y es un escáner 2D, una sola pasada resulta asumible, pero nunca ante un CT 3D.</p>\n<h3>Voltajes, baterías y lectura rápida de códigos LED</h3>\n<p>Los cartuchos i-Type carecen de batería integrada y dependen de la batería de ion-litio de la cámara, siempre en cabina. Si además viajas con cámaras instantáneas alimentadas por pilas cilíndricas, conviene elegir alcalinas <strong>AA de 1,5V</strong> frente a recargables <strong>NiMH de 1,2V</strong>: ese margen de 0,3 V por celda evita reciclados lentos del flash o paradas de motor en climas fríos al aterrizar. En modelos Polaroid i-Type, vigila además los códigos LED del visor trasero antes de volar: el LED de carga en rojo fijo o parpadeante avisa de energía insuficiente para mover los rodillos, una <strong>c</strong> parpadeante indica sujeto por debajo de la distancia mínima (0,4–0,55 m) y una <strong>L</strong> señala escena subexpuesta que exige flash.</p> <h2 id=\"tiempos-de-revelado-temperatura-y-errores-frecuentes-tras-aterri\">Tiempos de revelado, temperatura y errores frecuentes tras aterrizar</h2>\n<p>En destino, recuerda que la <strong>Polaroid i-Type B&amp;N revela en 5 a 10 minutos</strong> entre <strong>13 °C y 28 °C</strong>, más rápido que los 10–15 minutos del color. Protege cada copia bajo la lengüeta negra al salir y guárdala boca abajo al instante. Si el ambiente supera los 28 °C, el contraste cae y surgen tonos pardos; por debajo de 13 °C, resguárdala junto al cuerpo para completar el revelado. Si alternas soportes en tu viaje, compara la estabilidad térmica del blanco y negro con nuestra reseña de <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-instax-square-sunset/\">Fidelidad de Color, Contraste y Acabado de Instax Square Sunset en Exteriores e Interiores</a>.</p>\n<ul>\n<li><strong>Acumular escalas sin aviso:</strong> cada filtro CT multiplica el velo gris; pide revisión manual en cada conexión.</li>\n<li><strong>Apilar fotos húmedas:</strong> espera 24 horas antes de guardar las copias reveladas en álbumes herméticos para evitar adherencias químicas.</li>\n</ul>",
+  "words": 1599,
+  "image": null
+}

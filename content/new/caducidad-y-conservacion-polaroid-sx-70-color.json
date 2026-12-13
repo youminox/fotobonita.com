@@ -1,0 +1,136 @@
+{
+  "path": "/peliculas-y-papel/caducidad-y-conservacion-polaroid-sx-70-color/",
+  "slug": "caducidad-y-conservacion-polaroid-sx-70-color",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-04",
+  "datePublished": "2027-06-04",
+  "dateModified": "2027-06-04",
+  "title": "Fecha de Caducidad y Cómo Conservar en Nevera el Polaroid SX-70 Color",
+  "seoTitle": "Caducidad y Nevera: Polaroid SX-70 Color (Guía Técnica)",
+  "metaDescription": "Aprende a leer la fecha de fabricación del Polaroid SX-70 Color, conservarlo en nevera entre 4 y 10 °C sin condensación y evitar fallos de revelado.",
+  "primaryKeyword": "caducidad conservar nevera polaroid sx-70 color",
+  "requiresImage": false,
+  "quickAnswer": "El Polaroid SX-70 Color (ISO 160) indica fecha de fabricación, recomendándose su uso en 12 meses. Guárdalo sellado en nevera entre 4 °C y 10 °C dentro de una bolsa hermética con sílice para alargar su vida útil de 6 a 12 meses adicionales. Nunca lo congeles bajo 0 °C y atempéralo 60 a 90 minutos antes de abrirlo.",
+  "keyPoints": [
+    "Formato Polaroid SX-70 Color: hoja de 107 × 88 mm, imagen cuadrada de 79 × 79 mm, 8 exposiciones, ISO 160 y ventana oficial de 12 meses desde fabricación.",
+    "Refrigeración óptima entre 4 °C y 10 °C en posición horizontal dentro de bolsa hermética con gel de sílice; prohibido congelar por debajo de 0 °C.",
+    "Atemperado obligatorio de 60 a 90 minutos a temperatura ambiente (18 °C – 24 °C) antes de romper el sobre metalizado para evitar condensación.",
+    "Revelado estándar de 10 a 15 minutos protegido de la luz inicial con lengüeta opaca; el frío genera dominante cian y el calor tinte magenta.",
+    "No confundir fallos de la batería integrada de 6 V (< 5,2 V bajo carga) o flashes con pilas AA/AAA NiMH de 1,2 V frente a alcalinas de 1,5 V con película caducada."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario térmico / estado",
+      "Temperatura",
+      "Tiempo de revelado",
+      "Comportamiento químico y 6 V",
+      "Resultado en Polaroid SX-70 Color"
+    ],
+    "rows": [
+      [
+        "Estándar óptimo (disparo y uso)",
+        "18 °C – 24 °C",
+        "10 a 15 minutos",
+        "Pasta fluida y batería ≥ 5,8 V",
+        "Colores equilibrados y contraste fiel"
+      ],
+      [
+        "Nevera sellada (almacenaje)",
+        "4 °C – 10 °C",
+        "Requiere 60–90 min atemperado",
+        "Frena degradación 6–12 meses extra",
+        "Mantiene ISO 160 sin condensación"
+      ],
+      [
+        "Congelador (prohibido)",
+        "< 0 °C",
+        "Fallo o expansión irregular",
+        "Cristalización del reactivo acuoso",
+        "Manchas marrones y fugas en rodillos"
+      ],
+      [
+        "Ambiente frío al disparar",
+        "< 13 °C",
+        "15 a 25 minutos",
+        "Reactivo espeso y caída de 6 V",
+        "Dominante cian/verde y posible atasco"
+      ],
+      [
+        "Calor excesivo",
+        "> 28 °C",
+        "7 a 9 minutos",
+        "Difusión acelerada de tintes",
+        "Tinte magenta/cálido y pérdida de detalle"
+      ],
+      [
+        "Caducada (>18 meses sin frío)",
+        "20 °C – 30 °C",
+        "Irregular / incompleto",
+        "Pasta reseca y pérdida de ~1 EV",
+        "Esquinas secas y negros lavados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película Polaroid 600 Color (ISO 640, requiere filtro ND en SX-70)"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack doble Polaroid i-Type (mismo formato 107 × 88 mm sin batería)"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara Polaroid I-2 con control manual y diagnósticos LED"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Dónde aparece la fecha de caducidad en el Polaroid SX-70 Color?",
+      "a": "Polaroid no imprime fecha de caducidad (EXP), sino la fecha de fabricación en la solapa lateral de la caja (DD/MM/AA o MM/AA) y en el código de 12 dígitos del reverso. La ventana óptima recomendada es de 12 meses desde esa fecha."
+    },
+    {
+      "q": "¿Se puede congelar la película Polaroid SX-70 Color para que dure más?",
+      "a": "No. Por debajo de 0 °C el agua del reactivo alcalino cristaliza, se expande y rompe las cápsulas internas del borde inferior, dejando manchas marrones sin revelar y fugas sobre los rodillos de acero."
+    },
+    {
+      "q": "¿Cuánto tiempo debo esperar tras sacar el Polaroid SX-70 de la nevera?",
+      "a": "Espera entre 60 y 90 minutos (hasta 120 minutos en verano) antes de abrir el sobre metalizado sellado. Así evitas condensación sobre las hojas de 107 × 88 mm y sobre los contactos de la batería de 6 V."
+    },
+    {
+      "q": "¿Por qué mi SX-70 deja la foto a medio salir o da manchas marrones?",
+      "a": "Suele deberse a una caída de voltaje de la batería integrada de 6 V por debajo de 5,2 – 5,4 V al disparar en frío o con un pack muy antiguo, o bien a pasta alcalina reseca que ya no alcanza los 79 mm superiores."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-leer-la-fecha-de-fabricacion-y-caducidad-del-polaroid-sx-70",
+      "text": "Cómo leer la fecha de fabricación y caducidad del Polaroid SX-70 Color"
+    },
+    {
+      "id": "como-conservar-el-polaroid-sx-70-color-en-la-nevera-paso-a-paso",
+      "text": "Cómo conservar el Polaroid SX-70 Color en la nevera paso a paso"
+    },
+    {
+      "id": "atemperado-revelado-y-control-termico-al-disparar",
+      "text": "Atemperado, revelado y control térmico al disparar"
+    },
+    {
+      "id": "diagnostico-pelicula-caducada-frente-a-bateria-6-v-y-fallos-de-v",
+      "text": "Diagnóstico: película caducada frente a batería 6 V y fallos de voltaje"
+    },
+    {
+      "id": "senales-visuales-de-caducidad-y-errores-que-debes-evitar",
+      "text": "Señales visuales de caducidad y errores que debes evitar"
+    }
+  ],
+  "html": "<p>La película <strong>Polaroid SX-70 Color</strong> es mucho más sensible al calor, la humedad y el envejecimiento que las emulsiones instantáneas modernas. Cada cartucho contiene 8 hojas integrales de <strong>107 × 88 mm</strong> (imagen cuadrada de <strong>79 × 79 mm</strong>), sensibilidad nominal <strong>ISO 160</strong> y una batería plana de <strong>6 V</strong> integrada en la base. Saber leer su fecha de producción y refrigerarla correctamente evita dominantes magenta, fugas de reactivo y atascos de expulsión.</p> <h2 id=\"como-leer-la-fecha-de-fabricacion-y-caducidad-del-polaroid-sx-70\">Cómo leer la fecha de fabricación y caducidad del Polaroid SX-70 Color</h2>\n<p>A diferencia de Fujifilm, Polaroid B.V. no imprime fecha de caducidad (EXP) en sus envases. En la solapa lateral de la caja estampa la <strong>fecha de fabricación</strong> (Production Date) en formato DD/MM/AA o MM/AA, y la repite codificada en el número de serie de 12 dígitos impreso en el reverso de cada copia.</p>\n<p>El fabricante garantiza estabilidad cromática durante <strong>12 meses desde la fecha de producción</strong>, la mitad que los 24 meses detallados en nuestra guía sobre <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-square-black-frame/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Square Black Frame</a>. Superado el año a temperatura ambiente (20 °C – 25 °C), el gel alcalino empieza a espesarse y los acopladores de cian y amarillo pierden densidad máxima (Dmax).</p> <h3>Por qué la emulsión SX-70 Color envejece más rápido</h3>\n<ul>\n<li><strong>Capas cromogénicas sensibles:</strong> Los tintes cian, magenta y amarillo deben migrar de forma sincronizada; el calor altera su velocidad y produce sesgos cálidos irreversibles.</li>\n<li><strong>Reactivo acuoso en el borde inferior:</strong> El margen ancho aloja tres cápsulas de pasta alcalina. Con los meses pierde agua, impidiendo que los rodillos la extiendan hasta el borde superior de los 79 × 79 mm.</li>\n<li><strong>Autodescarga de la pila de 6 V:</strong> Pasados 18 meses sin refrigeración, la batería plana pierde capacidad de entrega bajo carga.</li>\n</ul> <h2 id=\"como-conservar-el-polaroid-sx-70-color-en-la-nevera-paso-a-paso\">Cómo conservar el Polaroid SX-70 Color en la nevera paso a paso</h2>\n<p>Si compras varios paquetes para optimizar el coste por disparo —igual que analizamos en <a href=\"/peliculas-y-papel/pack-ahorro-instax-square-white/\">Packs Ahorro de Instax Square White: Precio por Foto y Dónde Comprar Original</a>, aunque aquí cada carga rinda solo 8 tomas frente a las 27 vistas en <a href=\"/curiosidades/cuantas-fotos-se-pueden-sacar-con-una-camara-desechable/\">¿Cuántas Fotos Puedes Tomar con una Cámara Desechable? - Descúbrelo Aquí</a>—, refrigerar el stock extiende su vida útil entre <strong>6 y 12 meses adicionales</strong>.</p>\n<ul>\n<li><strong>Temperatura segura (4 °C a 10 °C):</strong> Guarda las cajas en el cajón de las verduras o en una balda intermedia (5 °C – 8 °C). Evita la puerta por las oscilaciones térmicas y la pared trasera por el riesgo de escarcha.</li>\n<li><strong>Prohibido congelar (&lt; 0 °C):</strong> La pasta reveladora contiene agua; por debajo de 0 °C cristaliza, se expande y rompe las cápsulas internas, inutilizando el cartucho y manchando los rodillos.</li>\n<li><strong>Doble barrera antihumedad:</strong> Mantén intacto el sobre metalizado dentro de la caja e introdúcelo en una bolsa hermética tipo zip con gel de sílice para bloquear la humedad del frigorífico (50 % – 80 % HR).</li>\n<li><strong>Almacenaje horizontal:</strong> Coloca las cajas tumbadas para no comprimir de forma desigual las cápsulas de pasta situadas en la base.</li>\n</ul> <h2 id=\"atemperado-revelado-y-control-termico-al-disparar\">Atemperado, revelado y control térmico al disparar</h2>\n<p>Cargar un cartucho recién salido de la nevera provoca condensación interna y fallos de arrastre. Saca el paquete sellado y respeta un <strong>atemperado de 60 a 90 minutos</strong> a temperatura ambiente (<strong>18 °C – 24 °C</strong>) antes de rasgar el sobre metalizado; amplía a 120 minutos si tu nevera estaba a 4 °C y la estancia supera los 25 °C. Abrir en frío condensa agua sobre las hojas de 107 × 88 mm y los contactos metálicos, pegando las láminas en el brazo extractor.</p> <h3>Ventana térmica y tiempos de revelado</h3>\n<p>El rango operativo seguro oscila entre <strong>13 °C y 28 °C</strong> (óptimo <strong>18 °C – 24 °C</strong>). A 21 °C, el <strong>revelado tarda de 10 a 15 minutos</strong>. Protege la copia con una lengüeta opaca (frog tongue) los primeros 5 a 10 segundos tras la expulsión y guárdala boca abajo en un bolsillo oscuro hasta completar el proceso.</p>\n<ul>\n<li><strong>Frío (&lt; 13 °C):</strong> Ralentiza la difusión (15 a 25 minutos) y genera una <strong>dominante cian o azul-verdosa</strong> con sombras subexpuestas. Lleva la cámara bajo el abrigo y revela la foto en un bolsillo interior templado, siempre en plano.</li>\n<li><strong>Calor (&gt; 28 °C):</strong> Acelera la química (7 a 9 minutos), tiñendo los tonos piel hacia <strong>magenta o rojo ladrillo</strong> y lavando las altas luces.</li>\n</ul> <h2 id=\"diagnostico-pelicula-caducada-frente-a-bateria-6-v-y-fallos-de-v\">Diagnóstico: película caducada frente a batería 6 V y fallos de voltaje</h2>\n<p>Si una SX-70 se detiene con el espejo arriba o un flash externo falla, no asumas que la película está caducada sin comprobar antes el voltaje:</p>\n<p>Cada cartucho incluye una batería plana de <strong>6 V</strong> (6,0 V – 6,2 V nominales). Al disparar en frío o con packs de más de 24 meses, la resistencia interna sube y la tensión bajo carga cae por debajo de <strong>5,2 V – 5,4 V</strong>, deteniendo el motor a mitad de expulsión. Medir menos de 5,5 V en vacío con un multímetro confirma pila agotada.</p>\n<p>En accesorios externos como barras de flash electrónicas (MiNT Flash Bar 2) o cámaras híbridas actuales, ocurre un problema paralelo con el voltaje: usar pilas recargables <strong>NiMH de 1,2 V</strong> en lugar de alcalinas <strong>AA o AAA de 1,5 V</strong> provoca caídas prematuras que disparan códigos de error mediante <strong>LED rojo o naranja parpadeante</strong> y bloquean el reciclado del disparo.</p>\n<blockquote><strong>Limpieza de rodillos:</strong> Antes de cargar un pack refrigerado, limpia los dos rodillos de acero de la puerta frontal con un bastoncillo y agua destilada. Un resto seco de pasta alcalina deja manchas blancas repetitivas cada 52 – 54 mm.</blockquote> <h2 id=\"senales-visuales-de-caducidad-y-errores-que-debes-evitar\">Señales visuales de caducidad y errores que debes evitar</h2>\n<ul>\n<li><strong>Esquinas superiores secas o llamas marrones:</strong> La pasta del borde inferior perdió humedad y no alcanza el extremo superior de los 79 mm.</li>\n<li><strong>Negros lechosos y velo rosado:</strong> Emulsión degradada por calor superior a 30 °C, con pérdida de Dmax y contraste plano.</li>\n<li><strong>Confundir ISO 160 con ISO 640:</strong> Usar película Polaroid 600 sin filtro ND de 2 pasos en una SX-70 estándar sobreexpondrá 2 EV, simulando película velada.</li>\n<li><strong>Agitar la foto recién expulsada:</strong> Separa las capas internas húmedas, agrieta la emulsión y crea burbujas blancas permanentes.</li>\n</ul>",
+  "words": 1429,
+  "image": null
+}

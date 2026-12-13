@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/flash-no-dispara-en-interiores-en-instax-square-sq1-y-sq40/",
+  "slug": "flash-no-dispara-en-interiores-en-instax-square-sq1-y-sq40",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-01",
+  "datePublished": "2027-06-01",
+  "dateModified": "2027-06-01",
+  "title": "El Flash No Salta en Interiores: Revisión de Condensador y Pilas en Instax Square SQ1 y SQ40: Solución Paso a Paso",
+  "seoTitle": "Flash no dispara en Instax SQ1 y SQ40: pilas y condensador",
+  "metaDescription": "¿El flash no dispara en interiores en tu Instax Square SQ1 o SQ40? Revisa pilas CR2, códigos LED y el condensador con esta guía paso a paso.",
+  "primaryKeyword": "flash no dispara en interiores instax square sq1 sq40",
+  "requiresImage": false,
+  "quickAnswer": "Si el flash no dispara en interiores en tu Instax Square SQ1 o SQ40, realiza un reinicio eléctrico sacando las dos pilas CR2 de 3,0 V durante 60 segundos con el objetivo abierto en ON. Coloca litio CR2 nuevas, limpia contactos y verifica que el LED estabilice en menos de 7,5 segundos antes de sospechar del condensador.",
+  "keyPoints": [
+    "Las Instax Square SQ1 y SQ40 usan 2 pilas de litio CR2 de 3,0 V (6,0 V en serie), no pilas AA de 1,5 V ni recargables NiMH de 1,2 V.",
+    "El LED junto al visor tarda ≤ 7,5 s en carga normal; un parpadeo rápido continuo > 10 s indica caída de voltaje o error lógico.",
+    "El reinicio eléctrico correcto exige extraer ambas CR2 durante 60 segundos con el barril del objetivo abierto en ON.",
+    "Respeta el alcance útil del flash en interiores (0,3 m a 2,2 m, f = 65,75 mm, 1:12,6, ISO 800) y el rango térmico de 5 °C a 40 °C.",
+    "No abras el chasis por cuenta propia: el condensador almacena ~300 V incluso sin pilas y requiere descarga técnica segura."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma / Estado LED",
+      "Causa técnica probable",
+      "Parámetro de referencia",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Parpadeo lento (2 a 7,5 s) y disparador bloqueado",
+        "Carga normal del condensador del flash",
+        "Reciclaje estándar ≤ 7,5 s con CR2 nuevas (6,0 V)",
+        "Esperar a que estabilice el LED antes de pulsar el obturador"
+      ],
+      [
+        "Parpadeo rápido continuo (> 10 s) sin disparo",
+        "Caída de tensión bajo carga en CR2 o bloqueo lógico",
+        "Tensión nominal 2 × CR2 litio 3,0 V (5 °C a 40 °C)",
+        "Hacer hard reset 60 s con objetivo en ON y cambiar ambas CR2"
+      ],
+      [
+        "LED estabiliza, obturador suena, pero no hay destello",
+        "Fallo del tubo de xenón, cableado o condensador principal",
+        "Condensador ~300 V / sincronización lenta hasta 1/2 s",
+        "No abrir el cuerpo; enviar a servicio técnico para descarga y revisión"
+      ],
+      [
+        "Flash dispara en interior, pero la copia sale muy oscura",
+        "Sujeto fuera de alcance o revelado incompleto por frío",
+        "Alcance efectivo 0,3 m a 2,2 m (ISO 800, f = 65,75 mm, 1:12,6)",
+        "Acercarse bajo 2,2 m y esperar 90 s de revelado a > 5 °C"
+      ],
+      [
+        "No carga el flash tras girar el aro frontal",
+        "Barril sin hacer clic de tope o contactos sulfatados",
+        "Autoapagado 5 min; microinterruptor en posición ON / Selfie",
+        "Girar el anillo hasta el clic firme y limpiar muelles con isopropílico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq1",
+      "role": "Cámara instantánea Square (CR2 3,0 V)"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Cámara instantánea Square clásica (CR2 3,0 V)"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Película compatible 86 × 72 mm (ISO 800)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Las Instax Square SQ1 y SQ40 usan pilas AA o pilas CR2?",
+      "a": "No. Tanto la Instax Square SQ1 como la SQ40 utilizan exclusivamente dos pilas de litio CR2 de 3,0 V conectadas en serie (6,0 V en total). No admiten pilas AA alcalinas de 1,5 V ni recargables NiMH de 1,2 V como las Instax Mini; intentar adaptarlas o usar baterías RCR2 recargables de voltaje inestable provoca fallos de carga en el condensador del flash."
+    },
+    {
+      "q": "¿Qué significa que el LED junto al visor parpadee y no deje disparar en interiores?",
+      "a": "Un parpadeo lento de hasta 7,5 segundos indica carga normal del condensador y bloquea temporalmente el disparador. Si el parpadeo es rápido y continuo más allá de 10 segundos en una estancia a 20 °C, señala caída de voltaje bajo carga en las CR2, contactos sulfatados o un bloqueo electrónico que requiere reiniciar la cámara con el objetivo abierto."
+    },
+    {
+      "q": "¿Puedo abrir la SQ1 o SQ40 en casa para revisar o cambiar el condensador?",
+      "a": "No. El condensador electrolítico del flash almacena alrededor de 300 voltios incluso después de apagar la cámara y retirar las dos pilas CR2. Manipular la placa interna sin descargarlo mediante una resistencia adecuada conlleva riesgo real de descarga eléctrica severa y daño irreversible en el circuito elevador."
+    },
+    {
+      "q": "¿Por qué las fotos en interiores salen oscuras si el flash sí saltó?",
+      "a": "El motivo más habitual es superar el alcance efectivo del flash (0,3 m a 2,2 m) con un objetivo de abertura fija 1:12,6, lo que deja el fondo negro. También ocurre si tapas la ventana del sensor automático (Lv 5,0 a 15,5) o si evalúas la copia antes de completar los 90 segundos de revelado en ambientes fríos por debajo de 10 °C."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-falla-el-flash-en-interiores-pilas-cr2-frente-a-aa-y-nim",
+      "text": "Por qué falla el flash en interiores: pilas CR2 frente a AA y NiMH"
+    },
+    {
+      "id": "lectura-de-codigos-led-y-diagnostico-rapido",
+      "text": "Lectura de códigos LED y diagnóstico rápido"
+    },
+    {
+      "id": "solucion-paso-a-paso-reseteo-contactos-y-condensador",
+      "text": "Solución paso a paso: reseteo, contactos y condensador"
+    },
+    {
+      "id": "errores-en-interiores-que-simulan-averia-del-flash",
+      "text": "Errores en interiores que simulan avería del flash"
+    },
+    {
+      "id": "mantenimiento-preventivo-para-alargar-el-condensador",
+      "text": "Mantenimiento preventivo para alargar el condensador"
+    }
+  ],
+  "html": "<p>Cuando el <strong>flash no dispara en interiores en Instax Square SQ1 y SQ40</strong>, la toma suele quedar subexpuesta o con el disparador bloqueado. Aunque difieren en dimensiones —<strong>130,7 mm × 118,6 mm × 57,5 mm</strong> y <strong>390 g</strong> en la SQ1 frente a <strong>134,2 mm × 120,2 mm × 60,5 mm</strong> y <strong>453 g</strong> en la SQ40—, ambas comparten el objetivo retráctil de 2 elementos (<strong>f = 65,75 mm</strong>, abertura fija <strong>1:12,6</strong>), visor de <strong>0,4×</strong> y película cuadrada de <strong>86 mm × 72 mm</strong> (imagen de <strong>62 mm × 62 mm</strong>) con sensibilidad <strong>ISO 800</strong>.</p> <p>En interiores oscuros, la exposición automática (<strong>Lv 5,0 a 15,5</strong>) alarga el obturador electrónico hasta <strong>1/2 s</strong> en sincronización lenta y exige que el flash de disparo constante cubra de <strong>0,3 m a 2,2 m</strong>. Si el condensador de alta tensión no completa su carga, la cámara bloquea la captura o dispara sin destello.</p> <h2 id=\"por-que-falla-el-flash-en-interiores-pilas-cr2-frente-a-aa-y-nim\">Por qué falla el flash en interiores: pilas CR2 frente a AA y NiMH</h2> <p>Tanto la SQ1 como la SQ40 utilizan <strong>dos pilas de litio CR2 de 3,0 V</strong> en serie (<strong>6,0 V nominales</strong>), capaces de alimentar unos 30 cartuchos con reciclaje de <strong>7,5 segundos o menos</strong>. Conviene no confundirlas con las Instax Mini de dos pilas AA alcalinas de <strong>1,5 V</strong> (3,0 V totales), que fallan con recargables NiMH de <strong>1,2 V</strong> (2,4 V totales), como detallamos en <a href=\"/guias-y-soluciones/mejores-pilas-aa-para-camaras-instax/\">Mejores Pilas AA Alcalinas para Instax Mini: Evita Fallos de Flash</a>.</p> <p>En la serie Square SQ1 y SQ40 tampoco sirven adaptadores AA ni celdas CR2 de baja descarga. El circuito inversor requiere un pico de amperaje limpio para elevar los 6,0 V de entrada hasta los ~300 V que almacena el condensador del tubo de xenón.</p> <h3>Causas eléctricas que apagan el destello</h3> <ul>\n<li><strong>Caída de tensión bajo carga:</strong> una CR2 envejecida puede marcar 2,8 V en reposo y caer por debajo de 2,4 V cuando el transformador empieza a cargar el condensador.</li>\n<li><strong>Baterías CR2 recargables inestables:</strong> muchas RCR2 LiFePO4 (3,2 V) o ion-litio (3,7 V) activan su placa de protección ante picos de corriente o desajustan la lectura de voltaje.</li>\n<li><strong>Frío fuera de rango:</strong> el rango operativo va de <strong>5 °C a 40 °C</strong>. Por debajo de 5 °C sube la resistencia interna del litio, se alarga el reciclaje y el revelado de <strong>90 segundos</strong> se vuelve más lento.</li>\n<li><strong>Autoapagado y contactos sucios:</strong> tras <strong>5 minutos</strong> sin uso la cámara se desconecta, y la sulfatación en los muelles frena la corriente inicial.</li>\n</ul> <h2 id=\"lectura-de-codigos-led-y-diagnostico-rapido\">Lectura de códigos LED y diagnóstico rápido</h2> <p>El LED indicador junto al visor refleja en tiempo real la carga del condensador y el estado lógico del disparador:</p> <ul>\n<li><strong>Parpadeo lento (2 a 7,5 segundos):</strong> carga normal tras encender o disparar. El obturador queda bloqueado hasta completar la tensión del condensador.</li>\n<li><strong>LED fijo o apagado según ciclo tras cargar:</strong> listo para disparar. Si el obturador suena pero no salta luz, existe fallo en el tubo de xenón o su cableado.</li>\n<li><strong>Parpadeo rápido continuo (más de 10 segundos):</strong> error de voltaje insuficiente o bloqueo electrónico tras una caída brusca de alimentación.</li>\n</ul> <blockquote>Regla de taller: cronometra el parpadeo inicial a 20 °C. Si supera los 10 segundos con pilas supuestamente nuevas, sustituye ambas CR2 por unidades frescas antes de revisar el condensador.</blockquote> <h2 id=\"solucion-paso-a-paso-reseteo-contactos-y-condensador\">Solución paso a paso: reseteo, contactos y condensador</h2> <h3>Paso 1: Reinicio eléctrico con objetivo abierto</h3> <p>Gira el anillo frontal hasta el clic firme de <strong>ON</strong> (o modo <strong>Selfie</strong> para <strong>0,3 m a 0,5 m</strong>). Con la óptica extendida, abre la tapa inferior, extrae las dos <strong>CR2</strong> y espera <strong>60 segundos</strong> para descargar la lógica interna. Inserta dos pilas CR2 nuevas de <strong>3,0 V</strong> respetando la polaridad y cierra la puerta.</p> <h3>Paso 2: Limpieza de pletinas y control del barril</h3> <p>Revisa los resortes del compartimento con una linterna. Si ves óxido o residuo mate, límpialos con un bastoncillo levemente humedecido en alcohol isopropílico y espera 5 minutos. Verifica que el barril retráctil complete todo su giro sin holguras ni bloqueos por polvo, ya que un microinterruptor impide cargar el flash si la lente queda a mitad de recorrido.</p> <h3>Paso 3: Comprobación segura del condensador</h3> <p>Enciende la SQ1 o SQ40 entre <strong>18 °C y 25 °C</strong>. Si el LED estabiliza en <strong>7,5 segundos o menos</strong>, prueba un disparo en interior a <strong>1,2 m</strong>. Si con CR2 nuevas de marca reconocida (Panasonic, Duracell o Energizer) el LED sigue parpadeando rápido o el zumbido del elevador se corta sin destello, el fallo radica en el <strong>condensador electrolítico principal</strong> o el inversor.</p> <p><strong>Advertencia de seguridad:</strong> nunca desmontes la carcasa para manipular el condensador. Retiene unos 300 V incluso sin pilas y requiere descarga controlada con resistencia en servicio técnico.</p> <h2 id=\"errores-en-interiores-que-simulan-averia-del-flash\">Errores en interiores que simulan avería del flash</h2> <ul>\n<li><strong>Disparar a más de 2,2 m:</strong> con abertura <strong>1:12,6</strong>, más allá de <strong>2,2 m</strong> la luz del flash cae bruscamente y la copia sale oscura aunque el tubo haya funcionado.</li>\n<li><strong>Tapar el sensor o fotografiar espejos:</strong> bloquear la ventana fotométrica altera la medición entre <strong>Lv 5,0 y 15,5</strong>; si obtienes copias totalmente blancas, compara el síntoma en <a href=\"/guias-y-soluciones/fotos-salen-totalmente-blancas-en-instax-wide-300-y-400/\">Por Qué las Fotos Salen Totalmente Blancas en Instax Wide 300 y 400: Solución Paso a Paso</a>.</li>\n<li><strong>Abrir el chasis trasero con película cargada:</strong> si el contador marca entre 1 y 10, abrir la puerta vela el paquete al instante; revisa qué hacer en <a href=\"/curiosidades/que-pasa-si-abro-el-rollo-de-mi-instax/\">Guía Completa: ¿Qué Pasa Si Abro el Rollo de Mi Instax? Consecuencias y Soluciones</a>.</li>\n<li><strong>Juzgar el revelado antes de los 90 segundos:</strong> en estancias frías cercanas a <strong>5 °C</strong>, protege la fotografía recién expulsada dentro de un bolsillo para evitar dominantes verdosas o subexposición aparente.</li>\n</ul> <h2 id=\"mantenimiento-preventivo-para-alargar-el-condensador\">Mantenimiento preventivo para alargar el condensador</h2> <p>Para conservar estable el condensador electrolítico en SQ1 y SQ40, realiza un disparo mensual en interiores por encima de <strong>10 °C</strong>, evita mezclar una CR2 usada con otra nueva y retira ambas baterías si guardarás la cámara más de dos meses. Si el atasco viene acompañado de un paquete mal asentado que detiene el ciclo mecánico antes de cargar el flash, agota primero ese cartucho sin forzar los rodillos. Cuando el parpadeo rápido persiste tras cambiar las dos CR2 y completar el reseteo, acude al servicio técnico oficial antes de forzar el circuito.</p>",
+  "words": 1596,
+  "image": null
+}

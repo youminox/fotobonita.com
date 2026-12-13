@@ -1,0 +1,126 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-kodak-step-touch/",
+  "slug": "bateria-carga-autonomia-kodak-step-touch",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-16",
+  "datePublished": "2027-06-16",
+  "dateModified": "2027-06-16",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Kodak Step Touch",
+  "seoTitle": "Batería Kodak Step Touch: Autonomía, Carga y Cuidado",
+  "metaDescription": "Descubre la batería y autonomía real de la Kodak Step Touch: cómo cargarla desde USB-C sin dañarla, códigos LED, voltajes y cuidado térmico ZINK.",
+  "primaryKeyword": "bateria autonomia kodak step touch",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Step Touch integra una batería de litio de 1100 mAh que rinde entre 25 y 40 impresiones ZINK de 50×76 mm por carga, según el brillo de su pantalla táctil. Completa la recarga en unas 2 horas a 5 V mediante su puerto Micro-USB y admite cargadores USB-C utilizando un cable o adaptador certificado de 5 V.",
+  "keyPoints": [
+    "Batería interna Li-ion no extraíble de 1100 mAh (3,7 V) con rendimiento real de 25 a 40 impresiones ZINK de 50 × 76 mm por ciclo.",
+    "Puerto físico Micro-USB regulado a 5 V (1 A–2 A, ~2 h de carga) compatible con cargadores USB-C mediante cable certificado de 5 V.",
+    "Códigos LED: rojo fijo en carga activa, verde o azul fijo al 100 % y parpadeo o apagado ante descarga profunda bajo 3,0 V.",
+    "Rango térmico óptimo de 15 °C a 32 °C; el frío extremo provoca caídas de voltaje y la tarjeta SmartSheet evita reimpresiones costosas.",
+    "Almacenamiento prolongado ideal entre 40 % y 60 % de carga (10 °C–25 °C) con recarga de mantenimiento trimestral."
+  ],
+  "comparison": {
+    "columns": [
+      "Modelo",
+      "Batería y voltaje",
+      "Puerto y entrada",
+      "Autonomía por carga",
+      "Formato y proceso"
+    ],
+    "rows": [
+      [
+        "Kodak Step Touch",
+        "Li-ion 1100 mAh (3,7 V)",
+        "Micro-USB 5 V (1–2 A)",
+        "25–40 copias (~2 h carga)",
+        "ZINK 50 × 76 mm (45–60 s en seco)"
+      ],
+      [
+        "Kodak Printomatic",
+        "Li-ion integrada (7,4 V)",
+        "Micro-USB 5 V",
+        "20–25 copias (~2 h carga)",
+        "ZINK 50 × 76 mm (sin pantalla)"
+      ],
+      [
+        "Canon Zoemini 2",
+        "Li-Po 500 mAh (7,4 V)",
+        "USB-C nativo (5 V)",
+        "~20 copias (~50 min carga)",
+        "ZINK 50 × 76 mm (impresora pura)"
+      ],
+      [
+        "Fujifilm Instax Mini 12",
+        "2× AA (1,5 V alc. / 1,2 V NiMH)",
+        "Sin puerto USB (pilas)",
+        "~100 disparos por juego",
+        "Instax Mini 54 × 86 mm (revelado 90 s)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-printomatic",
+      "role": "Alternativa ZINK compacta sin pantalla táctil"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora ZINK 50×76 mm con puerto USB-C nativo"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa analógica con pilas AA de 1,5 V / NiMH 1,2 V"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo cargar la Kodak Step Touch con un cargador USB-C de móvil?",
+      "a": "La Kodak Step Touch no lleva puerto USB-C integrado; utiliza un conector Micro-USB regulado a 5 V (1 A–2 A). No obstante, puedes cargarla sin riesgo desde un cargador de pared o power bank USB-C moderno usando un cable USB-C a Micro-USB certificado que mantenga la salida en 5 V sin activar perfiles de carga rápida de 9 V o 12 V."
+    },
+    {
+      "q": "¿Cuántas fotos imprime realmente la Kodak Step Touch por carga?",
+      "a": "Con una carga completa de su batería de 1100 mAh rinde entre 25 y 40 impresiones ZINK de 50 × 76 mm. Si mantienes el brillo de la pantalla de 3,5 pulgadas alto, disparas con flash LED y editas cada foto en vivo, rondará las 25 copias; con brillo medio y sin flash alcanza cerca de 40."
+    },
+    {
+      "q": "¿Qué significan los colores del LED de carga y por qué a veces no enciende?",
+      "a": "El LED rojo fijo indica carga activa y cambia a verde fijo (o azul según la revisión de firmware) cuando la batería llega al 100 %. Si el LED no enciende o parpadea tras estar meses guardada, déjala conectada 20 minutos a una fuente estable de 5 V / 1 A para sacar la celda del estado de descarga profunda."
+    },
+    {
+      "q": "¿A qué temperatura debo usar y guardar la cámara para cuidar la batería?",
+      "a": "El rango ideal de trabajo es de 15 °C a 32 °C. Para almacenarla más de tres semanas sin degradar la batería interna no extraíble, déjala entre el 40 % y el 60 % de carga en un entorno seco entre 10 °C y 25 °C y realiza una recarga breve cada tres meses."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-energetica-y-autonomia-real-de-la-kodak-step-touch",
+      "text": "Arquitectura energética y autonomía real de la Kodak Step Touch"
+    },
+    {
+      "id": "carga-usb-c-puerto-micro-usb-voltajes-y-codigos-led",
+      "text": "Carga USB-C, puerto Micro-USB, voltajes y códigos LED"
+    },
+    {
+      "id": "temperatura-ambiental-y-consumo-del-cabezal-termico-zink",
+      "text": "Temperatura ambiental y consumo del cabezal térmico ZINK"
+    },
+    {
+      "id": "pasos-practicos-para-estirar-la-autonomia-en-eventos",
+      "text": "Pasos prácticos para estirar la autonomía en eventos"
+    },
+    {
+      "id": "cuidado-de-la-bateria-de-litio-y-almacenamiento-prolongado",
+      "text": "Cuidado de la batería de litio y almacenamiento prolongado"
+    },
+    {
+      "id": "errores-comunes-que-acortan-la-vida-util",
+      "text": "Errores comunes que acortan la vida útil"
+    }
+  ],
+  "html": "<p>Analizar la <strong>batería y autonomía de la Kodak Step Touch</strong> exige entender cómo se reparte la energía en una cámara híbrida con impresora térmica integrada. A diferencia de las cámaras instantáneas analógicas que solo accionan un obturador y un motor de arrastre, este modelo combina un sensor digital de 13 megapíxeles, una pantalla táctil LCD de 3,5 pulgadas (89 mm de diagonal) y un cabezal térmico ZINK para papel adhesivo de 50 × 76 mm.</p> <h2 id=\"arquitectura-energetica-y-autonomia-real-de-la-kodak-step-touch\">Arquitectura energética y autonomía real de la Kodak Step Touch</h2>\n<p>La Kodak Step Touch monta una batería interna de iones de litio de <strong>1100 mAh y 3,7 V nominales</strong> (4,2 V a plena carga). En uso real, ofrece entre <strong>25 y 40 copias</strong> por ciclo completo. La diferencia depende del tiempo de pantalla encendida entre tomas, el uso del flash LED y la edición previa en pantalla.</p>\n<p>Conviene comparar esta base eléctrica frente a otros sistemas instantáneos. Las cámaras analógicas básicas suelen usar dos pilas alcalinas AA de 1,5 V o NiMH de 1,2 V para exponer película Instax Mini de 54 × 86 mm (ISO 800, revelado químico en unos 90 segundos), mientras los modelos Polaroid alimentan película i-Type o 600 con revelados de 10 a 15 minutos. La Step Touch, en cambio, regula el ISO digitalmente e imprime en seco por calor en unos <strong>45 a 60 segundos</strong> sin revelado posterior. Si quieres contrastar este rendimiento con impresoras de sublimación térmica, consulta <a href=\"/camaras-polaroid/bateria-carga-autonomia-kodak-mini-shot-3-retro/\">Autonomía, Carga USB-C y Cuidado de Batería de la Kodak Mini Shot 3 Retro</a>.</p> <h2 id=\"carga-usb-c-puerto-micro-usb-voltajes-y-codigos-led\">Carga USB-C, puerto Micro-USB, voltajes y códigos LED</h2>\n<p>Aunque muchos usuarios buscan carga USB-C directa para unificar cargadores, la Kodak Step Touch equipa un puerto físico <strong>Micro-USB</strong> con entrada regulada de <strong>5 V en corriente continua</strong> (1 A a 2 A, entre 5 W y 10 W). Puedes alimentarla con un cargador de pared USB-C o una batería externa USB-C Power Delivery siempre que emplees un cable USB-C a Micro-USB certificado o una salida USB-A estándar de 5 V.</p>\n<p>Los cargadores USB-C PD mantienen la línea en 5 V mientras el dispositivo no solicite perfiles de 9 V o 12 V. Con un adaptador de 5 V / 1,5 A–2 A, la recarga del 10 % al 100 % dura alrededor de <strong>2 horas</strong>; desde el puerto USB de un ordenador (500 mA–900 mA) se extiende a 2,5 o 3 horas.</p> <h3>Lectura de los códigos LED de estado</h3>\n<ul>\n<li><strong>LED rojo fijo:</strong> carga activa mediante el puerto Micro-USB; evita imprimir mientras el nivel siga por debajo del 20 %.</li>\n<li><strong>LED verde fijo (o azul según revisión de firmware):</strong> carga al 100 %. Desconecta el cable para evitar calentamiento residual innecesario.</li>\n<li><strong>Parpadeo rápido o ausencia de luz:</strong> descarga profunda bajo 3,0 V, cable Micro-USB dañado o fuente incapaz de sostener 5 V estables.</li>\n</ul>\n<p>Si la cámara deja de encender o no detecta corriente tras meses guardada, puedes ampliar el diagnóstico eléctrico en <a href=\"/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/\">Polaroid No Carga: Causas Comunes y Soluciones Efectivas para tu Cámara</a>.</p> <h2 id=\"temperatura-ambiental-y-consumo-del-cabezal-termico-zink\">Temperatura ambiental y consumo del cabezal térmico ZINK</h2>\n<p>El papel ZINK de 50 × 76 mm integra cristales cian, magenta y amarillo activados por pulsos térmicos. Por eso la temperatura ambiental condiciona la autonomía: el rango operativo óptimo va de <strong>15 °C a 32 °C</strong>.</p>\n<p>Bajo 10 °C, la resistencia interna del litio sube y cae el voltaje justo cuando el cabezal exige más corriente para calentar el papel, provocando apagados al 20 % restante o copias frías. Sobre 35 °C, la electrónica espacia las impresiones para disipar calor. Además, cargar la <strong>tarjeta azul de calibración SmartSheet</strong> con el código de barras hacia abajo en cada paquete de 10 hojas limpia el cabezal y evita atascos o reimpresiones que consumen hasta un 4 % de batería por hoja perdida.</p> <h2 id=\"pasos-practicos-para-estirar-la-autonomia-en-eventos\">Pasos prácticos para estirar la autonomía en eventos</h2>\n<ul>\n<li><strong>Baja el brillo de la pantalla de 3,5 pulgadas:</strong> en interiores basta un nivel medio; el brillo máximo consume casi tanto como varias impresiones seguidas.</li>\n<li><strong>Activa el apagado automático a 1 o 2 minutos:</strong> si guardas fotos en microSD para imprimirlas luego, evita dejar el visor activo continuamente.</li>\n<li><strong>Desactiva el flash LED de día:</strong> prescindir del destello suma entre 4 y 6 impresiones extra por carga.</li>\n<li><strong>Espera 20 a 30 segundos tras tandas de 6 copias:</strong> encadenar 10 hojas eleva la temperatura interna y acentúa la caída de tensión.</li>\n<li><strong>Lleva una power bank de 5 V (5000–10 000 mAh):</strong> permite dos o tres recargas completas con un cable corto certificado a Micro-USB.</li>\n</ul>\n<p>Si evalúas dar el salto a sistemas ópticos con película química clásica, compara formatos y costes en <a href=\"/camaras-polaroid/polaroid-flip-vs-lomo-instant-automat/\">Polaroid Flip vs Lomo'Instant Automat: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"cuidado-de-la-bateria-de-litio-y-almacenamiento-prolongado\">Cuidado de la batería de litio y almacenamiento prolongado</h2>\n<p>Como la batería de 1100 mAh no es extraíble, su vida útil depende de cómo gestiones los ciclos. Evita descargarla al 0 % de forma sistemática: recargar entre el 20 % y el 90–100 % reduce el estrés del ánodo y conserva más del 80 % de capacidad tras 300 ciclos.</p>\n<p>Para guardarla más de tres semanas, déjala entre un <strong>40 % y un 60 % de carga</strong> (unos 3,8 V en celda) en un lugar seco entre 10 °C y 25 °C, lejos del sol o salpicaderos. Realiza una recarga breve cada tres meses para impedir la descarga profunda irreversible.</p> <h2 id=\"errores-comunes-que-acortan-la-vida-util\">Errores comunes que acortan la vida útil</h2>\n<ul>\n<li><strong>Imprimir mientras carga desde un puerto USB de 500 mA:</strong> el cabezal demanda más corriente de la que entra, generando microcortes y calor extra.</li>\n<li><strong>Usar cables USB-C a Micro-USB defectuosos o sin certificación:</strong> provocan caídas de tensión que duplican el tiempo de carga y dañan los pines.</li>\n<li><strong>Dejar la cámara enchufada toda la noche tras el LED verde:</strong> mantiene la celda en tensión máxima a temperatura templada sin beneficio alguno.</li>\n</ul>\n<blockquote>Regla de taller: si la cámara lleva semanas parada y no enciende el LED rojo al instante, déjala conectada a un cargador estable de 5 V / 1 A durante 20 minutos antes de pulsar el botón de encendido para recuperar el umbral mínimo de arranque.</blockquote>",
+  "words": 1455,
+  "image": null
+}

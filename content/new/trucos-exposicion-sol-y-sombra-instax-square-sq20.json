@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-instax/trucos-exposicion-sol-y-sombra-instax-square-sq20/",
+  "slug": "trucos-exposicion-sol-y-sombra-instax-square-sq20",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-01",
+  "datePublished": "2027-06-01",
+  "dateModified": "2027-06-01",
+  "title": "Cómo Evitar Fotos Quemadas o Subexpuestas con la Instax Square SQ20",
+  "seoTitle": "Exposición Sol y Sombra en Instax Square SQ20: Guía Real",
+  "metaDescription": "Aprende a controlar la exposicion sol sombra instax square sq20: ajustes EV, alcance de flash, temperaturas y trucos para evitar copias quemadas.",
+  "primaryKeyword": "exposicion sol sombra instax square sq20",
+  "requiresImage": false,
+  "quickAnswer": "Para evitar fotos quemadas o subexpuestas con la Instax Square SQ20, ajusta la compensación de brillo entre -1,0 EV y +1,0 EV (en pasos de 1/3 EV) antes de imprimir. A pleno sol, fuerza el flash de relleno a menos de 2 metros y, en sombras densas, desactiva el flash o revisa la escena lejos del resplandor directo del LCD.",
+  "keyPoints": [
+    "Sensor CMOS 1/5\" (1920 × 1920 px, ISO 100–1600) con óptica equivalente de 33,4 mm f/2.4 y enfoque desde 10 cm, impreso a 318 ppp sobre película Instax Square ISO 800 de 62 × 62 mm.",
+    "Compensación manual en pasos de 1/3 EV (-2,0 a +2,0 EV): usa -0,7 a -1,3 EV bajo sol intenso y +0,7 a +1,0 EV en sombras cerradas sin fondos quemados.",
+    "Flash efectivo entre 0,5 m y 2,0 m: fórzaIo en contraluces cercanos y suprímelo en paisajes o sombras suaves para evitar primer plano subexpuesto.",
+    "Control térmico y tiempos: margen oficial de 5 °C a 40 °C, con 12 s de expulsión y 90 s de revelado químico (proteger en frío < 10 °C y compensar -0,3 EV > 35 °C).",
+    "Alimentación y LED: batería interna de litio (~100 copias por carga micro-USB) libre de caídas de voltaje de AA 1,5 V vs NiMH 1,2 V; vigila el parpadeo del LED del flash y del autodisparador."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de luz / clima",
+      "Compensación EV en SQ20",
+      "Modo de flash recomendado",
+      "Respuesta estimada (ISO / obturación)",
+      "Cuidado de copia (62 × 62 mm)"
+    ],
+    "rows": [
+      [
+        "Sol directo / playa / fachada blanca",
+        "-0,7 EV a -1,3 EV",
+        "Forzado (relleno a 0,5–2,0 m) o suprimido en paisaje",
+        "ISO 100–200; hasta 1/7500 s a f/2.4",
+        "Evita revisar el LCD al sol y protege la foto los 90 s de revelado"
+      ],
+      [
+        "Sombra abierta o día nublado",
+        "0 EV a +0,3 EV",
+        "Suprimido (o auto en primer plano cercano)",
+        "ISO 200–400; 1/125 s a 1/250 s",
+        "Conserva tonos medios equilibrados sin lavar el cielo"
+      ],
+      [
+        "Contraluz fuerte (sujeto en sombra)",
+        "+0,7 EV a +1,3 EV",
+        "Flash forzado (sujeto entre 1,0 m y 1,8 m)",
+        "Medición TTL 256 zonas tiende a oscurecer el rostro",
+        "Desactiva el viñeteado digital para no cerrar las esquinas"
+      ],
+      [
+        "Interior o sombra profunda",
+        "+0,3 EV a +1,0 EV",
+        "Suprimido para ambiente; forzado a ≤ 1,5 m",
+        "ISO 800–1600; obturación lenta hasta 1/2 s",
+        "Apoya la cámara por debajo de 1/30 s y evita el zoom digital 4×"
+      ],
+      [
+        "Frío intenso (< 10 °C) o calor (> 35 °C)",
+        "+0,3 EV (frío) / -0,3 EV (calor)",
+        "Según distancia al sujeto (máx. 2,0 m)",
+        "Emulsión ISO 800 altera su densidad fuera de 5–40 °C",
+        "En frío guarda la copia en el bolsillo tras los 12 s de expulsión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-square-film-20",
+      "role": "Película oficial ISO 800"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Alternativa analógica Square"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Archivo para copias 62×62 mm"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos de la Instax Square SQ20 salen bien en la pantalla pero quemadas al imprimir?",
+      "a": "Porque la pantalla LCD engaña a la vista bajo sol directo al perder contraste por los reflejos, y la película química ISO 800 posee menos latitud en altas luces que el archivo digital. Baja entre -0,7 EV y -1,3 EV antes de imprimir y revisa la imagen tapando el monitor con tu propia sombra."
+    },
+    {
+      "q": "¿A qué distancia funciona mejor el flash de relleno al sol en la SQ20?",
+      "a": "El alcance efectivo verificado del flash integrado de la SQ20 va de 0,5 m a 2,0 m. Para rellenar sombras faciales a contraluz sin sobreexponer el cielo, activa el flash forzado y colócate entre 1,0 m y 1,8 m del sujeto; por encima de 2 metros conviene suprimirlo."
+    },
+    {
+      "q": "¿Influye la temperatura ambiente en la exposición de la Instax Square SQ20 si el sensor es digital?",
+      "a": "Sí. Aunque el sensor CMOS (ISO 100–1600) sea digital, el revelado sobre el cartucho de 86 × 72 mm es químico y está calibrado entre 5 °C y 40 °C. Por debajo de 10 °C la copia tiende a subexponerse con tonos fríos, y por encima de 35 °C acelera la ganancia y quema blancos."
+    },
+    {
+      "q": "¿Se pueden usar pilas AA recargables NiMH de 1,2 V en la Instax Square SQ20?",
+      "a": "No. A diferencia de las cámaras instantáneas analógicas a pilas AA —donde cambiar alcalinas de 1,5 V por NiMH de 1,2 V reduce la tensión de 3,0 V a 2,4 V y ralentiza el flash—, la Instax Square SQ20 integra una batería fija de ion de litio recargable por micro-USB (aproximadamente 100 copias por carga)."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-instax-square-sq20-quema-las-luces-o-empasta-las-somb",
+      "text": "Por qué la Instax Square SQ20 quema las luces o empasta las sombras"
+    },
+    {
+      "id": "pasos-para-ajustar-la-exposicion-en-sol-duro-y-sombra-densa",
+      "text": "Pasos para ajustar la exposición en sol duro y sombra densa"
+    },
+    {
+      "id": "temperatura-tiempos-de-revelado-12-s-90-s-y-deriva-termica",
+      "text": "Temperatura, tiempos de revelado (12 s + 90 s) y deriva térmica"
+    },
+    {
+      "id": "alimentacion-electrica-voltajes-aa-1-5-v-vs-nimh-1-2-v-y-codigos",
+      "text": "Alimentación eléctrica, voltajes AA (1,5 V vs NiMH 1,2 V) y códigos LED"
+    },
+    {
+      "id": "errores-frecuentes-al-alternar-sol-y-sombra-en-la-sq20",
+      "text": "Errores frecuentes al alternar sol y sombra en la SQ20"
+    }
+  ],
+  "html": "<p>Dominar la <strong>exposicion sol sombra instax square sq20</strong> exige comprender cómo trabaja este modelo híbrido frente a una cámara analógica tradicional. La Fujifilm Instax Square SQ20 no proyecta la luz directamente desde el objetivo hacia el cartucho: primero capta la escena con un sensor digital CMOS de 1/5 de pulgada (1920 × 1920 píxeles) detrás de una óptica equivalente a 33,4 mm f/2.4, y después imprime esa imagen desde una pantalla OLED interna sobre película química Instax Square de sensibilidad fija ISO 800. Este doble paso explica por qué una foto equilibrada en el monitor LCD puede expulsarse quemada o subexpuesta.</p> <h2 id=\"por-que-la-instax-square-sq20-quema-las-luces-o-empasta-las-somb\">Por qué la Instax Square SQ20 quema las luces o empasta las sombras</h2>\n<p>En la captura digital, la SQ20 opera automáticamente entre <strong>ISO 100 e ISO 1600</strong> con un obturador electrónico de 1/7500 s a 1/2 s (ampliable hasta 10 s en modo Bulb), midiendo la luz mediante fotometría TTL de 256 segmentos. Después, la unidad de impresión expone la copia de 86 × 72 mm (área útil de 62 × 62 mm) a 318 ppp (12,5 puntos/mm y paso de punto de 80 µm).</p>\n<p>El desajuste aparece porque la emulsión instantánea posee menor latitud en altas luces que un monitor retroiluminado. Bajo sol directo, el LCD pierde contraste visual por el reflejo ambiental y lleva al usuario a subir brillo sin necesidad, quemando cielos y pieles claras al imprimir. Para contrastar este comportamiento híbrido frente a cámaras ópticas puras, consulta nuestra <a href=\"/camaras-instax/instax-square-sq6-vs-instax-wide-400-comparativa/\">Instax Square SQ6 vs Instax Wide 400: Comparativa Técnica, Formato y Cuál Comprar</a>.</p> <h2 id=\"pasos-para-ajustar-la-exposicion-en-sol-duro-y-sombra-densa\">Pasos para ajustar la exposición en sol duro y sombra densa</h2>\n<p>La ventaja clave de la SQ20 es corregir la exposición antes de gastar película. Al alternar entre sol intenso y sombra cerrada, sigue esta calibración práctica:</p> <h3>Compensación de brillo en pasos de 1/3 EV (-2,0 EV a +2,0 EV)</h3>\n<ul> <li><strong>Sol directo, playa o fachadas claras:</strong> ajusta la compensación entre <strong>-0,7 EV y -1,3 EV</strong>. Incluso disparando a 1/7500 s y f/2.4, las superficies reflectantes engañan a la medición de 256 zonas y dejan los blancos sin textura.</li> <li><strong>Sombra abierta o cielo cubierto:</strong> trabaja entre <strong>0 EV y +0,3 EV</strong>. La luz difusa encaja con la curva de contraste de la película ISO 800 y conserva detalle en tonos medios.</li> <li><strong>Sombra profunda o interiores:</strong> sube entre <strong>+0,7 EV y +1,0 EV</strong> solo si no hay ventanas brillantes detrás. Por debajo de 1/30 s apoya la cámara para evitar trepidación en el rango lento hasta 1/2 s.</li>\n</ul> <h3>Uso táctico del flash (0,5 m a 2,0 m) y enfoque cercano</h3>\n<p>El flash integrado rinde de forma efectiva entre <strong>0,5 m y 2,0 m</strong>. En contraluces fuertes al sol —sujeto en sombra con fondo luminoso—, selecciona <strong>flash forzado</strong> y acércate a menos de 2 metros para rellenar el rostro sin reventar el cielo. En paisajes o retratos en sombra uniforme donde quieras luz natural, activa el <strong>flash suprimido</strong>; dispararlo fuera de alcance no ilumina al sujeto y hace que el exposímetro oscurezca el primer plano.</p>\n<p>Además, la óptica de 33,4 mm enfoca desde <strong>10 cm hasta infinito</strong>, permitiendo encuadres cercanos en sombra sin recurrir al zoom digital 4× del anillo frontal, que recorta resolución y acentúa el ruido de ISO 1600. Puedes ampliar cómo responden los tintes de Fujifilm a distintos contrastes en nuestra guía sobre <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-instax-mini-clasica/\">Fidelidad de Color, Contraste y Acabado de Instax Mini Clásica en Exteriores e Interiores</a>.</p> <h2 id=\"temperatura-tiempos-de-revelado-12-s-90-s-y-deriva-termica\">Temperatura, tiempos de revelado (12 s + 90 s) y deriva térmica</h2>\n<p>Aunque el archivo sea digital, el papel instantáneo depende de la temperatura ambiental. El margen operativo oficial de la SQ20 va de <strong>5 °C a 40 °C</strong> (20 % a 80 % de humedad sin condensación). Tras pulsar imprimir, la copia tarda unos <strong>12 segundos</strong> en exponerse internamente y salir por la ranura, seguidos de aproximadamente <strong>90 segundos</strong> de revelado químico exterior.</p>\n<p>En sombras frías por debajo de <strong>10 °C</strong>, la pasta alcalina reacciona más lento: la copia pierde densidad aparente y tiende a tonos verdosos o azulados subexpuestos. Guarda la foto boca abajo en un bolsillo interior durante esos 90 segundos para estabilizar su temperatura. Por encima de <strong>35 °C</strong>, la emulsión ISO 800 se acelera, elevando el riesgo de altas luces quemadas y virajes cálidos; compensa <strong>-0,3 EV</strong> extra y protege la copia del sol mientras termina el revelado.</p> <h2 id=\"alimentacion-electrica-voltajes-aa-1-5-v-vs-nimh-1-2-v-y-codigos\">Alimentación eléctrica, voltajes AA (1,5 V vs NiMH 1,2 V) y códigos LED</h2>\n<p>Un fallo habitual en cámaras instantáneas analógicas con pilas AA ocurre al sustituir alcalinas de <strong>1,5 V</strong> por recargables NiMH de <strong>1,2 V</strong>: la tensión conjunta cae de 3,0 V a 2,4 V, ralentizando el condensador del flash y provocando disparos subexpuestos si se pulsa antes de tiempo. La <strong>Instax Square SQ20</strong> evita este cuello de botella gracias a su <strong>batería interna de ion de litio recargable por micro-USB</strong>, con autonomía para unas 100 impresiones tras 2 a 3 horas de carga.</p>\n<p>Para evitar fallos de exposición y bloqueos de disparo, interpreta correctamente sus <strong>códigos LED</strong>:</p>\n<ul> <li><strong>LED de carga del flash parpadeando:</strong> indica que el condensador está recargando tras encender o disparar; el obturador queda bloqueado hasta que la luz permanece fija.</li> <li><strong>LED de autodisparador parpadeando durante la carga USB:</strong> advierte imposibilidad de carga segura por batería fuera del rango de 5 °C a 40 °C o fallo en el cable micro-USB.</li> <li><strong>Parpadeo lento a rápido en autodisparador:</strong> marca la cuenta atrás de 10 s y acelera en los últimos 2 s para estabilizar el pulso en sombras lentas.</li>\n</ul>\n<p>Si deseas comparar cómo gestionan batería y fotometría otros modelos portátiles, revisa nuestra <a href=\"/camaras-instax/mejor-marca-mini-camaras-instantaneas/\">Comparativa: ¿Qué marca es mejor en mini cámaras instantáneas?</a>.</p> <h2 id=\"errores-frecuentes-al-alternar-sol-y-sombra-en-la-sq20\">Errores frecuentes al alternar sol y sombra en la SQ20</h2>\n<ul> <li><strong>Fiarse del brillo LCD bajo sol intenso:</strong> haz sombra con tu cuerpo sobre la pantalla antes de imprimir; si el cielo no muestra detalle, baja -0,7 EV o repite la foto.</li> <li><strong>Agitar la copia durante los 90 segundos de revelado:</strong> sacudir el marco de 86 × 72 mm no acelera la química y puede generar marcas de presión.</li> <li><strong>Aplicar viñeteado en sombra densa:</strong> oscurece las esquinas sobre una toma ya forzada a ISO 1600 y empasta el contorno del encuadre.</li> <li><strong>Abrir la tapa trasera antes de terminar las 10 fotos:</strong> entra luz directa sobre la película ISO 800 y vela todo el cartucho restante.</li>\n</ul>\n<blockquote>Protocolo rápido para la Instax Square SQ20: expón siempre protegiendo las altas luces (de -0,7 EV a -1,3 EV al sol), limita el flash forzado a distancias entre 0,5 m y 2,0 m y revisa el archivo en pantalla a la sombra antes de imprimir.</blockquote>",
+  "words": 1631,
+  "image": null
+}

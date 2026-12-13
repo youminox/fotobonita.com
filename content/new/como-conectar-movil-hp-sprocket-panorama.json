@@ -1,0 +1,127 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-hp-sprocket-panorama/",
+  "slug": "como-conectar-movil-hp-sprocket-panorama",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-07",
+  "datePublished": "2027-06-07",
+  "dateModified": "2027-06-07",
+  "title": "Cómo Conectar la HP Sprocket Panorama a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar HP Sprocket Panorama a iPhone y Android: Guía",
+  "metaDescription": "Aprende a conectar la HP Sprocket Panorama a iPhone y Android por Bluetooth 5.0, por qué no usa WiFi, códigos LED, medidas y soluciones paso a paso.",
+  "primaryKeyword": "conectar hp sprocket panorama iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La HP Sprocket Panorama se conecta únicamente por Bluetooth 5.0, ya que no integra WiFi. Para vincularla a iPhone o Android, enciende el equipo hasta que el LED del botón de corte parpadee en azul, activa el Bluetooth (y el GPS en Android), abre la aplicación oficial HP Panorama y selecciona tu impresora comprobando el MAC ID impreso en la base.",
+  "keyPoints": [
+    "La HP Sprocket Panorama carece de módulo WiFi y se conecta exclusivamente mediante Bluetooth 5.0 con un solo móvil activo a la vez.",
+    "Requiere la aplicación específica HP Panorama en iOS y Android (no la app clásica HP Sprocket) e identificación por MAC ID.",
+    "En Android es imprescindible activar la Ubicación (GPS) y el permiso de Dispositivos cercanos para el escaneo Bluetooth Low Energy.",
+    "El LED azul parpadeando lento indica modo emparejamiento; el rojo parpadeante señala error de papel, tapa abierta, batería baja o exceso térmico.",
+    "Su batería Li-Ion de 7,4 V (1000 mAh) imprime rollos ZINK de 50,8 mm de ancho con 0 segundos de revelado entre 15 °C y 32 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "HP Sprocket Panorama",
+      "Requisito en iPhone / Android",
+      "Impacto en conexión e impresión"
+    ],
+    "rows": [
+      [
+        "Conectividad inalámbrica",
+        "Bluetooth 5.0 exclusivo (sin WiFi ni AirPrint)",
+        "Bluetooth 5.0 activo; Ubicación GPS y Dispositivos cercanos en Android",
+        "Solo 1 móvil activo a la vez; distancia óptima inferior a 2 m"
+      ],
+      [
+        "Aplicación de control",
+        "HP Panorama (incompatibilidad con HP Sprocket clásica)",
+        "iOS (App Store) y Android (Google Play) con permiso de fototeca",
+        "Permite emparejar vía MAC ID y controlar cortes de 12,7 a 228,6 mm"
+      ],
+      [
+        "Alimentación y voltaje",
+        "Li-Ion interna 7,4 V / 1000 mAh por USB-C (5 V, ~150 min)",
+        "Desconectar el cable USB-C antes de ejecutar un hard reset de 7 s",
+        "Evita caídas de tensión típicas de pilas AA 1,5 V o NiMH 1,2 V"
+      ],
+      [
+        "Formato y revelado",
+        "Rollo adhesivo ZINK continuo de 50,8 mm (2 pulgadas) de ancho",
+        "Editor de la app con archivos recomendados de ~12 MP y +0,2/+0,4 EV",
+        "0 s de revelado químico frente a 90 s (Instax) o 10–15 min (Polaroid)"
+      ],
+      [
+        "Temperatura y LEDs",
+        "Operación 15–32 °C (óptima 20–25 °C); LED azul/blanco/rojo/verde",
+        "Modo batería sin restricciones en Android para tiras de 228,6 mm",
+        "Bajo 10 °C cae el color; sobre 35 °C pausa con LED rojo parpadeante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa WiFi por sublimación térmica"
+    },
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Alternativa Bluetooth ZINK ultracompacta"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora ZINK Bluetooth para iOS y Android"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede conectar la HP Sprocket Panorama por WiFi a la red de casa?",
+      "a": "No. La HP Sprocket Panorama no incluye antena ni chip WiFi ni compatibilidad con Wi-Fi Direct o AirPrint. Toda la comunicación con iPhone y Android se realiza exclusivamente mediante Bluetooth 5.0 a través de la aplicación oficial HP Panorama."
+    },
+    {
+      "q": "¿Sirve la app clásica HP Sprocket para la HP Sprocket Panorama?",
+      "a": "No es el mismo software. La aplicación clásica HP Sprocket está diseñada para impresoras de hojas sueltas de 2×3 pulgadas (50 × 76 mm), mientras que la HP Sprocket Panorama requiere la app específica «HP Panorama» para gestionar el rollo continuo de 50,8 mm y su cuchilla automática."
+    },
+    {
+      "q": "¿Por qué mi móvil Android no detecta la impresora aunque el Bluetooth esté encendido?",
+      "a": "Android vincula el escaneo Bluetooth Low Energy (BLE) a los servicios de localización por privacidad. Si no activas el GPS/Ubicación y el permiso de Dispositivos cercanos antes de abrir HP Panorama, el teléfono no podrá descubrir la impresora aunque el LED parpadee en azul."
+    },
+    {
+      "q": "¿Cómo hago un reinicio completo si la HP Sprocket Panorama se queda bloqueada?",
+      "a": "Primero desconecta el cable USB-C, ya que el reinicio físico no se ejecuta mientras recibe carga de 5 V. Después mantén pulsado el botón de encendido unos 7 segundos hasta que los indicadores LED parpadeen y se apaguen por completo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-5-0-frente-a-wifi-como-se-comunica-la-hp-sprocket-pano",
+      "text": "Bluetooth 5.0 frente a WiFi: cómo se comunica la HP Sprocket Panorama"
+    },
+    {
+      "id": "paso-a-paso-para-conectar-la-hp-sprocket-panorama-a-iphone-ios",
+      "text": "Paso a paso para conectar la HP Sprocket Panorama a iPhone (iOS)"
+    },
+    {
+      "id": "como-emparejar-la-hp-sprocket-panorama-con-android-sin-bloqueos",
+      "text": "Cómo emparejar la HP Sprocket Panorama con Android sin bloqueos"
+    },
+    {
+      "id": "codigos-led-voltajes-de-bateria-y-control-termico",
+      "text": "Códigos LED, voltajes de batería y control térmico"
+    },
+    {
+      "id": "errores-comunes-de-conexion-y-como-resolverlos",
+      "text": "Errores comunes de conexión y cómo resolverlos"
+    },
+    {
+      "id": "consejos-practicos-para-imprimir-panoramicas-sin-cortes",
+      "text": "Consejos prácticos para imprimir panorámicas sin cortes"
+    }
+  ],
+  "html": "<h2 id=\"bluetooth-5-0-frente-a-wifi-como-se-comunica-la-hp-sprocket-pano\">Bluetooth 5.0 frente a WiFi: cómo se comunica la HP Sprocket Panorama</h2>\n<p>Una de las dudas habituales al configurar esta impresora portátil es si admite red inalámbrica doméstica, AirPrint o Mopria. A diferencia de equipos de sobremesa o de sublimación térmica, <strong>la HP Sprocket Panorama funciona exclusivamente mediante Bluetooth 5.0 y no integra chip WiFi</strong> ni protocolo Wi-Fi Direct. Su chasis compacto de 146 × 82,5 × 79,5 mm y unos 450 gramos de peso sin rollo prioriza autonomía para imprimir etiquetas, tiras de fotomatón y panorámicas sin depender de un router.</p>\n<p>El enlace Bluetooth 5.0 envía paquetes de imagen comprimidos con un alcance efectivo de hasta 10 metros en espacios despejados, aunque en tiras largas de 228,6 mm (9 pulgadas) conviene mantener el móvil a menos de 2 metros para evitar microcortes. Si buscas contrastar este flujo frente a modelos inalámbricos con otra tecnología de color, consulta nuestra comparativa <a href=\"/impresoras-portatiles/canon-selphy-qx10-vs-kodak-step-instant/\">Canon SELPHY QX10 vs Kodak Step Instant: Comparativa de Calidad de Color y Costo por Copia</a>.</p>\n<blockquote><strong>Dato técnico clave:</strong> la HP Sprocket Panorama solo mantiene un teléfono emparejado de forma activa a la vez; si otro dispositivo conserva la sesión abierta en segundo plano, la impresora permanecerá invisible para el resto.</blockquote> <h2 id=\"paso-a-paso-para-conectar-la-hp-sprocket-panorama-a-iphone-ios\">Paso a paso para conectar la HP Sprocket Panorama a iPhone (iOS)</h2>\n<p>En iPhone con iOS, el fallo más frecuente es intentar emparejar desde los Ajustes del sistema antes de abrir la aplicación del fabricante. La negociación inicial debe ejecutarse dentro del software oficial para habilitar el canal de datos del cabezal térmico.</p>\n<ul> <li><strong>Instala la app correcta:</strong> descarga <strong>HP Panorama</strong> en la App Store. No utilices la app clásica «HP Sprocket» diseñada para hojas de 50 × 76 mm, porque no reconoce el rollo continuo ni la cuchilla motorizada.</li> <li><strong>Enciende en modo enlace:</strong> desconecta el cable USB-C tras completar la carga y mantén pulsado el botón de encendido durante 3 segundos. El LED de la tecla de corte alternará colores brevemente y quedará <strong>parpadeando en azul lentamente</strong>.</li> <li><strong>Habilita permisos en iOS:</strong> en Ajustes, activa Bluetooth y entra en el apartado específico de la app HP Panorama para confirmar que dispone de permiso de Bluetooth y acceso completo a tu fototeca.</li> <li><strong>Vincula mediante MAC ID:</strong> abre HP Panorama, inicia sesión y sigue el asistente guiado. Selecciona tu impresora comprobando que el <strong>MAC ID</strong> mostrado en pantalla coincida exactamente con la etiqueta adhesiva de la base.</li>\n</ul> <h2 id=\"como-emparejar-la-hp-sprocket-panorama-con-android-sin-bloqueos\">Cómo emparejar la HP Sprocket Panorama con Android sin bloqueos</h2>\n<p>Android exige permisos adicionales para escanear accesorios Bluetooth Low Energy (BLE) que suelen dejar la lista de impresoras en blanco si se omiten durante el primer arranque.</p>\n<h3>Ubicación obligatoria y dispositivos cercanos</h3>\n<p>Antes de abrir <strong>HP Panorama</strong> desde Google Play, activa <strong>Bluetooth</strong> y <strong>Ubicación (GPS)</strong> en el panel rápido. Android vincula el rastreo BLE a los servicios de localización; sin ubicación activa, la aplicación no detectará la impresora aunque parpadee en azul. En Android 12 o superior, concede también el permiso específico de Dispositivos cercanos al iniciar la app.</p>\n<h3>Estabilidad en impresiones largas</h3>\n<p>Tras vincular por MAC ID, entra en los ajustes de batería del teléfono y configura HP Panorama en modo sin restricciones. Al enviar banners de 50,8 × 228,6 mm, la transferencia dura varios segundos y el ahorro energético agresivo puede interrumpir el enlace Bluetooth. Analizamos comportamientos similares de transferencia en <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-xiaomi-mi-portable-photo-printer/\">Tecnología de Impresión de la Xiaomi Mi Portable Photo Printer: Durabilidad Frente a Humedad y Luz</a>.</p> <h2 id=\"codigos-led-voltajes-de-bateria-y-control-termico\">Códigos LED, voltajes de batería y control térmico</h2>\n<p>Identificar los indicadores luminosos situados junto al botón de encendido, el puerto USB-C y la cuchilla evita reinicios innecesarios cuando la conexión se detiene:</p>\n<ul> <li><strong>Azul parpadeando lento:</strong> lista para emparejarse por Bluetooth desde HP Panorama.</li> <li><strong>Blanco parpadeante:</strong> arranque en curso, transferencia de datos o procesamiento de imagen.</li> <li><strong>Blanco fijo:</strong> impresora conectada y en espera.</li> <li><strong>Rojo fijo (LED de carga):</strong> batería cargándose mediante cable USB-C a 5 V (1 A–2 A recomendados).</li> <li><strong>Verde fijo:</strong> batería cargada al 100 % tras aproximadamente 150 minutos.</li> <li><strong>Rojo parpadeante (LED de estado):</strong> batería crítica, falta de papel, tapa abierta, atasco en la cuchilla o sobrecalentamiento del cabezal.</li>\n</ul>\n<p>Su <strong>batería interna Li-Ion de 7,4 V y 1000 mAh</strong> suministra corriente constante al cabezal térmico, evitando las caídas de tensión típicas de cámaras con pilas AA —donde usar alcalinas de 1,5 V frente a recargables NiMH de 1,2 V reduce el voltaje total de 6,0 V a 4,8 V y ralentiza el arrastre—. Al emplear papel adhesivo ZINK de <strong>50,8 mm de ancho</strong> (cortes de <strong>12,7 a 228,6 mm</strong>), el <strong>tiempo de revelado es de 0 segundos</strong>, frente a los 90 segundos de Instax a 20 °C o los 10–15 minutos de Polaroid.</p>\n<p>El cabezal térmico trabaja con seguridad entre <strong>15 °C y 32 °C</strong> (rango óptimo de <strong>20 °C a 25 °C</strong>): por debajo de 10 °C los tintes pierden saturación y por encima de 35 °C o tras cinco tiras largas seguidas se pausa con LED rojo parpadeante hasta enfriar. Aunque el envío digital evita las limitaciones de película fija ISO 640 u ISO 800, disparar en el móvil entre <strong>ISO 100 e ISO 400</strong> minimiza el grano en tiras de 50,8 mm.</p> <h2 id=\"errores-comunes-de-conexion-y-como-resolverlos\">Errores comunes de conexión y cómo resolverlos</h2>\n<h3>1. Vinculación previa desde Ajustes del sistema</h3>\n<p>Si enlazaste la impresora en el menú Bluetooth nativo del teléfono, el puerto queda bloqueado para la app. Pulsa «Olvidar este dispositivo» en Ajustes, apaga y enciende el Bluetooth y empareja únicamente desde HP Panorama.</p>\n<h3>2. Cable USB-C conectado durante el reinicio</h3>\n<p>Si el equipo se bloquea, desconecta primero el cable USB-C —con alimentación conectada no ejecuta el reinicio de fábrica— y mantén pulsado el botón de encendido unos <strong>7 segundos</strong> hasta que los LED parpadeen y se apaguen.</p>\n<h3>3. Tapa abierta o rollo ZINK desalineado</h3>\n<p>Si el LED parpadea en rojo tras conectar, abre la cubierta, alinea recto el extremo del rollo de 50,8 mm frente a los rodillos de arrastre y cierra hasta oír ambos clics laterales.</p> <h2 id=\"consejos-practicos-para-imprimir-panoramicas-sin-cortes\">Consejos prácticos para imprimir panorámicas sin cortes</h2>\n<p>Sube la exposición entre <strong>+0,2 y +0,4 EV</strong> en el editor antes de imprimir, ya que el papel térmico ZINK oscurece ligeramente las sombras frente a pantallas OLED. Trabaja con archivos de unos 12 megapíxeles para agilizar el envío Bluetooth y evitar atascos en memoria.</p>\n<p>Combinar tiras adhesivas de hasta 228,6 mm con copias instantáneas clásicas funciona genial en álbumes y eventos festivos; si disparas en interiores con poca luz, apóyate en nuestra guía <a href=\"/trucos/como-tomar-instax-mini-en-navidad/\">Cómo Tomar Fotos Perfectas con Instax Mini en Navidad: Guía Completa</a>.</p>",
+  "words": 1552,
+  "image": null
+}

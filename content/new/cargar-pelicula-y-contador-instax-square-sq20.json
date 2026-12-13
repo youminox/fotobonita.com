@@ -1,0 +1,134 @@
+{
+  "path": "/camaras-instax/cargar-pelicula-y-contador-instax-square-sq20/",
+  "slug": "cargar-pelicula-y-contador-instax-square-sq20",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-05",
+  "datePublished": "2027-06-05",
+  "dateModified": "2027-06-05",
+  "title": "Cómo Cargar el Cartucho y Leer el Contador de la Instax Square SQ20",
+  "seoTitle": "Cargar Cartucho y Leer el Contador en Instax Square SQ20",
+  "metaDescription": "Aprende a cargar el cartucho Instax Square en la Fujifilm SQ20, leer su contador digital LCD, evitar velados y diagnosticar errores de carga y batería.",
+  "primaryKeyword": "cargar cartucho contador instax square sq20",
+  "requiresImage": false,
+  "quickAnswer": "Para cargar la Instax Square SQ20, abre el compartimento trasero deslizando el pestillo, alinea la marca amarilla del cartucho con la ranura interna de la cámara y cierra la tapa sin presionar el dorso del chasis. Al encenderla o imprimir, expulsará la lámina negra protectora automáticamente y el contador digital de la pantalla LCD marcará «10».",
+  "keyPoints": [
+    "La SQ20 usa película Instax Square ISO 800 (86 × 72 mm total, 62 × 62 mm de imagen) y expulsa la lámina protectora en ~12 segundos.",
+    "El contador es digital (de 10 a 0) en la pantalla LCD de 2,7 pulgadas y se reinicia si abres la puerta antes de agotarlo.",
+    "Integra batería de ion-litio cargada por Micro-USB 5 V (2–3 horas, ~100 impresiones), evitando caídas de voltaje de pilas NiMH 1,2 V.",
+    "El revelado completo tarda ~90 segundos dentro del rango térmico de 5 °C a 40 °C sin agitar la fotografía."
+  ],
+  "comparison": {
+    "columns": [
+      "Especificación técnica",
+      "Instax Square SQ20 (Híbrida)",
+      "Instax SQ1 / SQ40 (Analógica)",
+      "Instax Mini 12 / 40 (Analógica)"
+    ],
+    "rows": [
+      [
+        "Formato y tamaño de película",
+        "Instax Square (86 × 72 mm)",
+        "Instax Square (86 × 72 mm)",
+        "Instax Mini (86 × 54 mm)"
+      ],
+      [
+        "Área útil de imagen",
+        "62 × 62 mm",
+        "62 × 62 mm",
+        "62 × 46 mm"
+      ],
+      [
+        "Sensibilidad ISO de película",
+        "ISO 800 (sensor 100–1600)",
+        "ISO 800",
+        "ISO 800"
+      ],
+      [
+        "Sistema de contador",
+        "Digital en pantalla LCD 2,7\" (10 a 0)",
+        "Ventanilla mecánica trasera (10 a 0)",
+        "Ventanilla mecánica trasera (10 a 0)"
+      ],
+      [
+        "Alimentación y voltaje",
+        "Ion-litio interna por Micro-USB 5 V",
+        "2 pilas de litio CR2 de 3 V",
+        "2 pilas AA alcalinas 1,5 V (evitar NiMH 1,2 V)"
+      ],
+      [
+        "Expulsión y revelado",
+        "~12 s expulsión / ~90 s revelado",
+        "Inmediata / ~90 s revelado",
+        "Inmediata / ~90 s revelado"
+      ],
+      [
+        "Rango térmico operativo",
+        "5 °C a 40 °C (20 %–80 % HR)",
+        "5 °C a 40 °C",
+        "5 °C a 40 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-square-film-20",
+      "role": "Película compatible (20 hojas)"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Alternativa analógica Square"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Álbum para copias 62×62 mm"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo sacar un cartucho a medio usar de la Instax Square SQ20 sin perder fotos?",
+      "a": "No es posible de forma fiable sin dañar las exposiciones. Al abrir la puerta trasera de la SQ20, el microinterruptor reinicia el contador digital a «10» (o hasta la siguiente expulsión) y la luz ambiente vela al instante la hoja superior del chasis. Agota siempre las 10 copias hasta que la pantalla marque «0» antes de abrir el compartimento."
+    },
+    {
+      "q": "¿Qué significa que el contador LCD de la SQ20 marque «0» o «--»?",
+      "a": "Significa que la cámara ha expulsado el protector negro inicial o ha completado las impresiones del cartucho, o bien que la puerta se abrió y el sistema necesita reconocer un chasis nuevo. Si hay un cartucho instalado pero acabas de cargarlo, enciende la SQ20 para expulsar la lámina protectora; si el chasis ya se agotó, retíralo con seguridad."
+    },
+    {
+      "q": "¿Por qué la Instax Square SQ20 no expulsa la lámina negra protectora tras cerrar la tapa?",
+      "a": "Comprueba primero el icono de batería en la pantalla LCD y conecta la cámara 20 minutos a un cargador USB de pared de 5 V / 1 A. Si el piloto LED frontal parpadea rápido, indica falta de tensión o temperatura fuera del rango de 5 °C a 40 °C. Verifica también que la marca amarilla del cartucho esté perfectamente alineada."
+    },
+    {
+      "q": "¿Puedo seguir haciendo fotos con la SQ20 cuando el contador de película llega a «0»?",
+      "a": "Sí. Al ser una cámara híbrida con memoria interna (para unas 50 fotos o 30 segundos de vídeo) y ranura microSD, puedes seguir disparando y guardando imágenes digitales cuando el contador marca «0». Cuando cargues un nuevo cartucho Instax Square, podrás seleccionar esas capturas e imprimirlas desde la galería."
+    }
+  ],
+  "toc": [
+    {
+      "id": "especificaciones-del-cartucho-instax-square-y-preparacion-previa",
+      "text": "Especificaciones del cartucho Instax Square y preparación previa"
+    },
+    {
+      "id": "como-cargar-el-cartucho-paso-a-paso-en-la-instax-square-sq20",
+      "text": "Cómo cargar el cartucho paso a paso en la Instax Square SQ20"
+    },
+    {
+      "id": "como-leer-el-contador-digital-lcd-y-que-pasa-si-abres-la-tapa",
+      "text": "Cómo leer el contador digital LCD y qué pasa si abres la tapa"
+    },
+    {
+      "id": "alimentacion-voltajes-y-codigos-del-piloto-led",
+      "text": "Alimentación, voltajes y códigos del piloto LED"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-y-errores-frecuentes",
+      "text": "Tiempos de revelado, temperatura y errores frecuentes"
+    }
+  ],
+  "html": "<p>La <strong>Fujifilm Instax Square SQ20</strong> combina un sensor CMOS digital de 1/5 de pulgada (1920 × 1920 píxeles, ISO 100–1600 y objetivo equivalente a 33,4 mm f/2,4) con película química instantánea. Por esa arquitectura híbrida, el proceso para <strong>cargar el cartucho y leer el contador en la Instax Square SQ20</strong> difiere notablemente de las cámaras analógicas convencionales.</p>\n<p>En lugar de una ventanilla mecánica trasera, la SQ20 gestiona el conteo de forma electrónica en su pantalla LCD de 2,7 pulgadas y mueve los rodillos de expulsión con una batería interna de ion-litio. Alinear correctamente el chasis, interpretar el indicador digital y leer los códigos del piloto LED evita velados, atascos y copias mal reveladas.</p> <h2 id=\"especificaciones-del-cartucho-instax-square-y-preparacion-previa\">Especificaciones del cartucho Instax Square y preparación previa</h2>\n<p>La SQ20 utiliza exclusivamente película <strong>Fujifilm Instax Square</strong> de sensibilidad <strong>ISO 800</strong>. Cada cartucho sellado incluye <strong>10 hojas fotosensibles</strong> y una lámina negra protectora superior (<em>dark slide</em>) que bloquea la luz hasta cerrar la tapa. Cada lámina mide <strong>86 × 72 mm</strong> en formato exterior, con un área de imagen cuadrada de <strong>62 × 62 mm</strong> y enfoque del objetivo desde 10 cm hasta infinito.</p>\n<p>Antes de abrir el sobre metalizado, revisa la fecha de caducidad y aclimata el paquete. Si almacenas tus cargas en frío siguiendo las recomendaciones de <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-square-white/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Square White</a>, espera al menos 45 minutos a temperatura ambiente (18–25 °C) antes de desprecintarlo para evitar condensación interna. Sujeta siempre el chasis por los bordes rígidos y nunca presiones las dos ventanas rectangulares posteriores.</p> <h2 id=\"como-cargar-el-cartucho-paso-a-paso-en-la-instax-square-sq20\">Cómo cargar el cartucho paso a paso en la Instax Square SQ20</h2>\n<p>Cargar la película lleva menos de un minuto, pero conviene verificar primero que la batería tenga carga suficiente para impulsar el motor de expulsión:</p>\n<ul>\n<li><strong>1. Comprueba el nivel de batería:</strong> Enciende la cámara y revisa el icono superior en la pantalla LCD; con carga crítica, el motor puede detenerse al intentar expulsar la lámina protectora.</li>\n<li><strong>2. Abre el compartimento trasero:</strong> Desliza el pestillo lateral para liberar la tapa. Si el contador marca «0», extrae el cartucho vacío tirando de sus laterales.</li>\n<li><strong>3. Alinea la marca amarilla:</strong> Haz coincidir la franja amarilla del borde superior del cartucho con la guía amarilla situada dentro del compartimento de la SQ20.</li>\n<li><strong>4. Encaja el chasis sin presionar el dorso:</strong> Coloca el paquete plano dentro del hueco sin tocar las aberturas traseras.</li>\n<li><strong>5. Cierra la tapa y expulsa el protector:</strong> Presiona hasta oír el clic del pestillo. Al encender la SQ20 o activar la expulsión, los rodillos sacan automáticamente la lámina negra en unos 12 segundos.</li>\n</ul> <h2 id=\"como-leer-el-contador-digital-lcd-y-que-pasa-si-abres-la-tapa\">Cómo leer el contador digital LCD y qué pasa si abres la tapa</h2>\n<p>A diferencia de las cámaras puramente ópticas —cuyo sistema repasamos en <a href=\"/camaras-instax/cargar-pelicula-y-contador-instax-mini-99/\">Cómo Cargar el Cartucho y Leer el Contador de la Instax Mini 99</a>—, la SQ20 prescinde de mirilla numérica mecánica. Un microinterruptor interno detecta el cierre de la compuerta y proyecta el <strong>contador digital</strong> en el monitor TFT LCD de 2,7 pulgadas (230.000 puntos).</p> <h3>Lectura del contador y memoria interna</h3>\n<p>Tras expulsar el protector negro, el indicador marca <strong>«10»</strong> y descuenta una unidad con cada impresión completada. Cuando llega a <strong>«0»</strong>, el chasis queda agotado y puede retirarse sin riesgo. Gracias a su memoria interna (aproximadamente 50 fotos o 30 segundos de vídeo) y ranura microSD, puedes seguir disparando en digital aunque el contador indique cero e imprimir esas capturas al insertar un nuevo cartucho.</p> <h3>Consecuencias de abrir la puerta antes de llegar a cero</h3>\n<p>El microinterruptor reinicia la secuencia al abrir la compuerta. Si la abres con exposiciones restantes (entre «1» y «10»), la luz velará al instante la hoja superior y desincronizará el contador LCD. Para conocer el alcance exacto de ese fallo y cómo actuar, consulta <a href=\"/curiosidades/que-pasa-si-saco-el-cartucho-de-una-instax/\">Consecuencias de Sacar el Cartucho de una Cámara Instax: Guía Completa</a>.</p> <h2 id=\"alimentacion-voltajes-y-codigos-del-piloto-led\">Alimentación, voltajes y códigos del piloto LED</h2>\n<p>La estabilidad eléctrica resulta determinante para los rodillos de arrastre. Mientras las cámaras analógicas básicas emplean <strong>2 pilas AA alcalinas de 1,5 V</strong> —donde el uso de pilas recargables <strong>NiMH de 1,2 V</strong> provoca caídas de tensión y atascos— y otros modelos Square como la SQ1 o SQ40 usan <strong>2 pilas de litio CR2 de 3 V</strong>, la Instax Square SQ20 incorpora una <strong>batería interna de ion-litio recargable</strong>.</p>\n<p>Se carga mediante el puerto <strong>Micro-USB lateral (5 V)</strong> en unas <strong>2 a 3 horas</strong> y rinde cerca de <strong>100 copias</strong> por carga. El <strong>piloto LED frontal</strong> (autodisparador/carga) indica el estado del sistema mediante estos códigos:</p>\n<ul>\n<li><strong>LED fijo durante la conexión USB:</strong> Carga activa dentro del rango térmico normal.</li>\n<li><strong>LED apagado con cable conectado:</strong> Carga completada al 100 %.</li>\n<li><strong>Parpadeo lento al disparar:</strong> Temporizador activo (2 o 10 segundos) o recarga del condensador del flash (3 a 10 segundos).</li>\n<li><strong>Parpadeo rápido o carga interrumpida:</strong> Adaptador USB insuficiente (menor de 5 V / 0,5 A), fallo de cable o temperatura fuera de rango.</li>\n</ul>\n<blockquote><strong>Consejo técnico:</strong> Si la SQ20 no expulsa la lámina negra al cerrar la compuerta y el LED frontal parpadea rápido, conéctala durante 20 minutos a un cargador de pared de 5 V / 1 A antes de reiniciar; los puertos USB de baja potencia suelen impedir que el motor arranque.</blockquote> <h2 id=\"tiempos-de-revelado-temperatura-y-errores-frecuentes\">Tiempos de revelado, temperatura y errores frecuentes</h2>\n<p>Tras pulsar imprimir, la SQ20 realiza la exposición interna y expulsa la hoja en aproximadamente <strong>12 segundos</strong>, mientras que el revelado químico completo tarda unos <strong>90 segundos</strong>. Durante ese tiempo no agites, dobles ni presiones la copia: agitarla no acelera la química y puede provocar manchas irregulares en los bordes de la imagen.</p>\n<p>Opera siempre entre <strong>5 °C y 40 °C</strong> (20 %–80 % de humedad sin condensación). Por debajo de 5 °C, la pasta reveladora espesa, el proceso supera los 2 minutos y aparecen dominantes azuladas; por encima de 40 °C, las altas luces pierden contraste y viran hacia tonos cálidos. En climas fríos, protege la fotografía recién expulsada dentro de un bolsillo templado durante los 90 segundos iniciales.</p>\n<ul>\n<li><strong>Error habitual 1:</strong> Tocar las aberturas traseras del chasis y marcar la emulsión antes del primer disparo.</li>\n<li><strong>Error habitual 2:</strong> Intentar retirar la lámina negra protectora manualmente antes de cerrar la puerta trasera.</li>\n<li><strong>Error habitual 3:</strong> Abrir el sobre sellado nada más sacarlo del frigorífico sin esperar a que alcance la temperatura ambiente.</li>\n</ul>",
+  "words": 1536,
+  "image": null
+}

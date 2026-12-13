@@ -1,0 +1,132 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-hp-sprocket-select/",
+  "slug": "calibracion-color-y-brillo-hp-sprocket-select",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-22",
+  "datePublished": "2027-06-22",
+  "dateModified": "2027-06-22",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de HP Sprocket Select",
+  "seoTitle": "Ajustar Color, Contraste y Bordes en HP Sprocket Select",
+  "metaDescription": "Guía técnica para ajustar color, brillo, contraste y bordes en la app de HP Sprocket Select. Datos reales de papel ZINK, Smartsheet y códigos LED.",
+  "primaryKeyword": "ajustar color app hp sprocket select",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color en la app HP Sprocket Select sin copias oscuras, pasa primero el Smartsheet azul para calibrar el cabezal, desactiva True Tone en tu móvil y abre el editor manual. Sube el brillo entre +15 % y +20 %, modera el contraste (+5 % o -5 % en alto rango) y reduce ligeramente la calidez para proteger los tonos de piel.",
+  "keyPoints": [
+    "Pasa siempre la tarjeta azul Smartsheet del paquete actual y evita calibrar con la batería de 7,4 V por debajo del 15 % (LED rojo parpadeante).",
+    "Trabaja entre 20 °C y 25 °C (rango operativo 15 °C a 32 °C) y desactiva True Tone o filtros nocturnos del teléfono antes de editar.",
+    "Sube el brillo entre +15 % y +20 %, modera el contraste (+5 % o -5 % bajo sol directo) y reduce ligeramente la saturación en retratos.",
+    "Adapta tus fotos a proporción 2:3 (58,4 x 86,4 mm) o añade un borde blanco de 3 a 4 mm para ganar punto blanco y evitar recortes mecánicos."
+  ],
+  "comparison": {
+    "columns": [
+      "Escena / Uso",
+      "Brillo en App",
+      "Contraste",
+      "Saturación / Calidez",
+      "Borde Recomendado"
+    ],
+    "rows": [
+      [
+        "Retrato y tonos de piel",
+        "+15 % a +20 %",
+        "+3 % a +5 %",
+        "-5 % sat. / -5 % calidez",
+        "Blanco 3-4 mm (evita recortes)"
+      ],
+      [
+        "Playa o sol intenso",
+        "+5 % a +10 %",
+        "-5 % a -10 %",
+        "-5 % sat. / neutro",
+        "Blanco 3-4 mm (punto blanco)"
+      ],
+      [
+        "Interior con luz cálida",
+        "+20 % a +25 %",
+        "+5 %",
+        "-10 % calidez / -5 % sat.",
+        "Blanco 4 mm o marco temático"
+      ],
+      [
+        "Paisaje nublado o urbano",
+        "+15 %",
+        "+8 % a +10 %",
+        "+10 % a +15 % sat.",
+        "A sangre (relación 2:3)"
+      ],
+      [
+        "Collage 2x2 o 3x3",
+        "+15 % a +20 %",
+        "+5 %",
+        "Neutro (0 %)",
+        "Margen externo mín. 4 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK ultracompacta"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa instantánea química"
+    },
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Alternativa portátil por sublimación"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos en HP Sprocket Select salen con rayas o tintes verdosos aunque ajuste el color en la app?",
+      "a": "Generalmente ocurre por omitir la tarjeta azul Smartsheet del paquete actual, tener residuos en el cabezal térmico o imprimir fuera del rango térmico de 15 °C a 32 °C. Pasa el Smartsheet con el código de barras hacia abajo y realiza una copia de prueba entre 20 °C y 25 °C antes de reajustar los deslizadores."
+    },
+    {
+      "q": "¿Qué proporción exacta debo usar para que la app no recorte los bordes de mis fotos?",
+      "a": "Las hojas ZINK de la HP Sprocket Select miden 2,3 x 3,4 pulgadas (58,4 x 86,4 mm), lo que equivale a una relación de aspecto aproximada de 2:3. Si tu móvil dispara en 4:3 o 16:9, recorta la imagen a 2:3 antes de imprimir o añade un borde blanco de 3 a 4 mm desde la app para evitar cortes."
+    },
+    {
+      "q": "¿Puedo calibrar el color en la app usando papel ZINK de otra marca en la HP Sprocket Select?",
+      "a": "No es recomendable. Aunque otros papeles ZINK tengan medidas similares, el Smartsheet de HP calibra el voltaje del cabezal de 321 x 600 dpi para las tolerancias térmicas de su propio papel adhesivo de 2,3 x 3,4 pulgadas. Usar papel genérico provoca desviaciones severas de magenta y riesgo de atascos."
+    },
+    {
+      "q": "¿Qué significan los códigos LED ámbar y rojo parpadeante durante la calibración?",
+      "a": "El LED izquierdo controla la batería de 7,4 V: verde indica 90-100 %, ámbar 16-89 % y rojo parpadeante 4-15 % (evita calibrar por debajo del 15 %). El LED derecho indica el estado operativo: blanco fijo es lista, blanco parpadeante es transmisión Bluetooth y rojo parpadeante señala tapa abierta, falta de papel o atasco."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-tus-copias-de-hp-sprocket-select-se-ven-mas-oscuras-que-",
+      "text": "Por qué tus copias de HP Sprocket Select se ven más oscuras que en la pantalla"
+    },
+    {
+      "id": "calibracion-previa-smartsheet-azul-temperatura-y-voltajes-de-bat",
+      "text": "Calibración previa: Smartsheet azul, temperatura y voltajes de batería"
+    },
+    {
+      "id": "como-ajustar-color-brillo-y-contraste-en-la-app-de-hp-sprocket",
+      "text": "Cómo ajustar color, brillo y contraste en la app de HP Sprocket"
+    },
+    {
+      "id": "configuracion-de-bordes-marcos-y-relacion-de-aspecto-sin-recorte",
+      "text": "Configuración de bordes, marcos y relación de aspecto sin recortes"
+    },
+    {
+      "id": "errores-comunes-al-calibrar-color-y-bordes",
+      "text": "Errores comunes al calibrar color y bordes"
+    },
+    {
+      "id": "protocolo-rapido-antes-de-imprimir-un-album-completo",
+      "text": "Protocolo rápido antes de imprimir un álbum completo"
+    }
+  ],
+  "html": "<h2 id=\"por-que-tus-copias-de-hp-sprocket-select-se-ven-mas-oscuras-que-\">Por qué tus copias de HP Sprocket Select se ven más oscuras que en la pantalla</h2>\n<p>Al imprimir desde el móvil en una HP Sprocket Select pasas de una pantalla OLED o LCD retroiluminada —con picos de 500 a 1.000 nits— a una hoja pasiva que solo refleja luz ambiental. A diferencia de la película química ISO 800 que revela en 90 segundos o 15 minutos, la tecnología <strong>ZINK (Zero Ink)</strong> activa cristales de tinte cian, magenta y amarillo dentro de un papel adhesivo de <strong>2,3 x 3,4 pulgadas (58,4 x 86,4 mm)</strong>.</p>\n<p>Durante un ciclo de unos <strong>68 segundos</strong> a <strong>321 x 600 dpi</strong>, el cabezal térmico aplica pulsos de calor para revelar cada capa sin cartuchos. Esto explica dos fenómenos habituales: las sombras densas se empastan en marrón oscuro y los rojos o magentas se saturan rápido. Si buscas fidelidad absoluta en pieles, las impresoras de sublimación ofrecen transiciones más lineales, como analizamos en <a href=\"/impresoras-portatiles/canon-selphy-cp1500-vs-canon-selphy-qx10/\">Canon SELPHY CP1500 vs Canon SELPHY QX10: Comparativa de Calidad de Color y Costo por Copia</a>. Aun así, al <strong>ajustar color app hp sprocket select</strong> con criterio obtendrás copias equilibradas.</p> <h2 id=\"calibracion-previa-smartsheet-azul-temperatura-y-voltajes-de-bat\">Calibración previa: Smartsheet azul, temperatura y voltajes de batería</h2>\n<p>Ningún deslizador compensa un cabezal descalibrado. Antes de editar, abre la cubierta e introduce el paquete completo de 10 hojas con los logotipos HP hacia abajo, colocando debajo la tarjeta azul (<strong>Smartsheet</strong>) con el código de barras hacia el fondo de la bandeja. En la primera impresión, la impresora lee ese código para adaptar la curva térmica al lote de papel y limpiar el cabezal. Si persisten bandas horizontales, consulta las pautas de mantenimiento de cabezales en <a href=\"/impresoras-portatiles/solucion-rayas-y-atascos-kodak-dock-plus-4pass/\">Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Kodak Dock Plus 4PASS</a>.</p> <h3>Rango térmico óptimo y códigos LED</h3>\n<p>La temperatura ambiente altera la reacción ZINK. El rango oficial de la Sprocket Select va de <strong>15 °C a 32 °C</strong>, con resultados óptimos entre <strong>20 °C y 25 °C</strong>. Por debajo de 15 °C el cian pierde fuerza; por encima de 32 °C el calor residual dispara el magenta.</p>\n<p>Controla también la alimentación. Frente a cámaras analógicas que pierden velocidad de arrastre al pasar de pilas alcalinas AA de 1,5 V a recargables NiMH de 1,2 V, la Sprocket Select monta una batería Li-Po de <strong>7,4 V (700 mAh)</strong> que carga por Micro-USB en unos <strong>120 minutos</strong>. Sus dos LED indican el estado real:</p>\n<ul>\n<li><strong>LED de carga (izquierdo):</strong> verde (90–100 % sin cable o carga completa); ámbar (16–89 %); rojo parpadeante (4–15 %, batería baja); rojo fijo con cable (carga crítica activa).</li>\n<li><strong>LED de estado (derecho):</strong> blanco fijo (lista por Bluetooth); blanco parpadeante (encendido, apagado o recibiendo datos); rojo parpadeante (error por tapa abierta, falta de papel o atasco).</li>\n</ul>\n<blockquote><strong>Regla de taller:</strong> evita calibrar perfiles cuando el LED de carga pase a rojo parpadeante (menos del 15 %): la caída de tensión vuelve irregulares los pulsos térmicos y oscurece la copia.</blockquote> <h2 id=\"como-ajustar-color-brillo-y-contraste-en-la-app-de-hp-sprocket\">Cómo ajustar color, brillo y contraste en la app de HP Sprocket</h2>\n<p>Desactiva en tu teléfono funciones como True Tone, Night Shift o filtros de luz azul y fija el brillo de pantalla al 50 %. Después abre la app HP Sprocket, entra en la vista previa, pulsa <strong>Editar</strong> (icono del lápiz) y selecciona <strong>Ajustes</strong> manuales en lugar de depender de <strong>Auto-Fix</strong>.</p> <h3>Brillo y contraste sin empastar sombras</h3>\n<p>Al faltar retroiluminación, sube el <strong>brillo entre +15 % y +20 %</strong> en exteriores normales, o hasta <strong>+25 %</strong> en interiores y contraluces, vigilando que nubes o camisas blancas conserven textura. En cuanto al <strong>contraste</strong>, evita exagerarlo: un exceso convierte el pelo oscuro y las prendas negras en bloques sin detalle. Usa <strong>+5 % a +8 %</strong> en fotos planas y bájalo a <strong>-5 % o -10 %</strong> bajo sol duro de mediodía. Si fotografías en la costa con reflejos intensos, aplica antes los consejos de exposición de <a href=\"/trucos/recomendaciones-para-tomar-fotos-instantaneas-en-la-playa/\">10 Recomendaciones Clave para Tomar Fotos Instantáneas en la Playa como un Profesional</a>.</p> <h3>Saturación, calidez y tonos de piel</h3>\n<p>Los cristales ZINK refuerzan el espectro cálido. En retratos o cenas con iluminación tungsteno, baja la <strong>saturación entre -5 % y -10 %</strong> y enfría ligeramente la temperatura si los rostros tiran a naranja. Reserva subidas de <strong>+10 % a +15 %</strong> solo para paisajes nublados o escenas urbanas apagadas.</p> <h2 id=\"configuracion-de-bordes-marcos-y-relacion-de-aspecto-sin-recorte\">Configuración de bordes, marcos y relación de aspecto sin recortes</h2>\n<p>El papel de <strong>2,3 x 3,4 pulgadas</strong> sigue una proporción cercana a <strong>2:3</strong>, mientras que la mayoría de móviles disparan en <strong>4:3</strong> o <strong>16:9</strong>. Si imprimes a sangre sin reencuadrar en la vista previa, la app recortará automáticamente los bordes laterales o superiores.</p> <h3>Ventajas técnicas de los bordes blancos frente a la impresión a sangre</h3>\n<p>Desde <strong>Marcos (Frames)</strong> puedes aplicar un borde blanco de <strong>3 a 4 mm</strong> alrededor de la toma. Más allá del estilo clásico, ofrece dos beneficios mecánicos y ópticos claros:</p>\n<ul>\n<li><strong>Referencia de punto blanco:</strong> el marco sin imprimir actúa como blanco puro de referencia y aumenta el contraste percibido sin saturar las sombras.</li>\n<li><strong>Tolerancia de arrastre:</strong> un chasis ultracompacto de 88,0 x 130,4 x 17,5 mm admite un desplazamiento lateral de 1 a 2 mm al expulsar la hoja; el borde blanco disimula ese desvío y protege los sujetos cercanos al margen.</li>\n</ul>\n<p>En collages 2x2 o 3x3, deja al menos 4 mm libres respecto al perímetro exterior y evita textos por debajo de 8 puntos a 321 x 600 dpi.</p> <h2 id=\"errores-comunes-al-calibrar-color-y-bordes\">Errores comunes al calibrar color y bordes</h2>\n<ul>\n<li><strong>Sumar filtros vintage cálidos:</strong> añaden amarillo sobre un soporte ya cálido, tiñendo las sombras de verde o marrón.</li>\n<li><strong>Omitir el Smartsheet azul:</strong> cada paquete de 10 hojas requiere su propia tarjeta para calibrar el balance de grises.</li>\n<li><strong>Tirar de la foto durante la expulsión:</strong> interrumpir el ciclo de ~68 segundos provoca bandas desalineadas y atascos.</li>\n<li><strong>Mezclar lotes o doblar esquinas:</strong> coloca el bloque bajo las pestañas de la bandeja y espera al LED blanco fijo antes de imprimir.</li>\n</ul> <h2 id=\"protocolo-rapido-antes-de-imprimir-un-album-completo\">Protocolo rápido antes de imprimir un álbum completo</h2>\n<p>Para tiradas de 10 o 20 fotos homogéneas, imprime una sola copia de prueba entre 20 °C y 25 °C, espera 30 segundos a que el papel se enfríe y evalúala bajo luz natural indirecta. Cuando los tonos medios y márgenes sean correctos, replica esos mismos valores numéricos en el resto del álbum.</p>",
+  "words": 1519,
+  "image": null
+}

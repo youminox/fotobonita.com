@@ -1,0 +1,136 @@
+{
+  "path": "/camaras-polaroid/compatibilidad-pelicula-kodak-printomatic/",
+  "slug": "compatibilidad-pelicula-kodak-printomatic",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-29",
+  "datePublished": "2027-05-29",
+  "dateModified": "2027-05-29",
+  "title": "Qué Película Exacta Funciona en la Kodak Printomatic y Cuál Evitar",
+  "seoTitle": "Película compatible Kodak Printomatic: guía y qué evitar",
+  "metaDescription": "Descubre la película compatible con Kodak Printomatic (ZINK 2x3 de 50x76 mm), qué papeles evitar, uso de la tarjeta azul, temperaturas y códigos LED.",
+  "primaryKeyword": "pelicula compatible kodak printomatic",
+  "requiresImage": false,
+  "quickAnswer": "La única película compatible con la Kodak Printomatic es el papel fotográfico Kodak ZINK de 2×3 pulgadas (50,8 × 76,2 mm) con reverso adhesivo y su tarjeta azul SmartSheet original. Debes evitar cartuchos Kodak 4PASS, película química Instax o Polaroid y paquetes ZINK de otras marcas cuyo código de barras bloquea el sensor, evitando atascos y errores LED.",
+  "keyPoints": [
+    "La película compatible con la Kodak Printomatic es exclusivamente papel Kodak ZINK de 2×3 pulgadas (50,8 × 76,2 mm) con adhesivo trasero.",
+    "Evita cartuchos Kodak 4PASS, Polaroid Hi-Print 2×3\", película química Instax/Polaroid y hojas ZINK de otras marcas con SmartSheet ajeno.",
+    "Coloca siempre un máximo de 10 hojas con la cara brillante hacia arriba y la tarjeta azul SmartSheet abajo del todo con el código de barras hacia abajo.",
+    "El papel ZINK no tiene ISO ni tiempo de revelado químico: imprime por calor en 40 a 60 segundos dentro de un rango operativo de 15,6 °C a 32,2 °C.",
+    "No utiliza pilas AA de 1,5 V ni NiMH de 1,2 V, sino una batería interna Li-ion de 7,4 V que rinde entre 25 y 40 copias por carga."
+  ],
+  "comparison": {
+    "columns": [
+      "Consumible / Formato",
+      "Medidas exactas (mm)",
+      "Tecnología y revelado / ISO",
+      "Compatibilidad Printomatic",
+      "Motivo técnico o riesgo"
+    ],
+    "rows": [
+      [
+        "Kodak ZINK 2×3\" (con SmartSheet)",
+        "50,8 × 76,2 mm",
+        "Térmica Zero Ink (0 s revelado, sin ISO)",
+        "100 % compatible",
+        "Único papel validado por el sensor óptico y perfil térmico original"
+      ],
+      [
+        "ZINK de terceros (HP Sprocket / Canon)",
+        "50,8 × 76,2 mm",
+        "Térmica Zero Ink (sin ISO)",
+        "No recomendada / Riesgo de error",
+        "El código de barras de su hoja azul suele disparar LED verde/rojo o alterar el color"
+      ],
+      [
+        "Kodak 4PASS (Mini Shot / Dock)",
+        "53 × 86 mm o 76 × 76 mm",
+        "Sublimación térmica D2T2 con cinta",
+        "Incompatible",
+        "Cartucho rígido cerrado que no entra en la bandeja plana trasera"
+      ],
+      [
+        "Polaroid Hi-Print 2×3\"",
+        "50,8 × 76,2 mm",
+        "Sublimación térmica en cartucho",
+        "Incompatible",
+        "Usa cartucho propietario todo en uno en lugar de hojas ZINK sueltas"
+      ],
+      [
+        "Fujifilm Instax Mini",
+        "54 × 86 mm (imagen 46 × 62 mm)",
+        "Química instantánea (ISO 800, 90 s revelado)",
+        "Incompatible",
+        "Contiene reactivo químico líquido y requiere rodillos de compresión mecánica"
+      ],
+      [
+        "Polaroid Go / i-Type y 600",
+        "53,9 × 66,6 mm / 88 × 107 mm",
+        "Química integral (ISO 640, 10–15 min revelado)",
+        "Incompatible",
+        "Grosor, dimensiones y proceso químico incompatibles con el cabezal ZINK"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-printomatic",
+      "role": "Cámara ZINK analizada"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho 4PASS incompatible con Printomatic"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Alternativa Kodak con sistema 4PASS"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar papel ZINK de HP Sprocket o Canon Zoemini en la Kodak Printomatic?",
+      "a": "Aunque las hojas miden igual (50,8 × 76,2 mm), no es recomendable. La Kodak Printomatic lee el código de barras de la tarjeta azul SmartSheet al inicio de cada paquete de 10 hojas; una tarjeta de HP o Canon suele provocar el error de LED verde y rojo parpadeante o desajustes de color por diferencias en la calibración térmica."
+    },
+    {
+      "q": "¿Qué hago si el papel ZINK se atasca y el LED parpadea en verde y rojo?",
+      "a": "No. Si tiras de la hoja atascada podrías desalinear los engranajes o dañar el cabezal térmico. Apaga la cámara y vuelve a encenderla para que el motor realice un ciclo de reinicio y expulse el papel de forma controlada."
+    },
+    {
+      "q": "¿Puedo tirar la tarjeta azul SmartSheet o usar una de un paquete anterior?",
+      "a": "No. La tarjeta azul contiene el código de barras que calibra la temperatura del cabezal para ese paquete específico de 10 hojas y limpia los rodillos al expulsarse en el primer disparo. Colócala siempre abajo del todo con el código de barras mirando hacia abajo."
+    },
+    {
+      "q": "¿Qué sensibilidad ISO tiene el papel Kodak ZINK y cuánto tarda en revelarse la foto?",
+      "a": "No tiene valor ISO ni tiempo de espera químico porque la Printomatic captura la foto con un sensor digital y activa los tintes del papel mediante calor. Una copia tarda entre 40 y 60 segundos en imprimirse y sale completamente seca al instante."
+    }
+  ],
+  "toc": [
+    {
+      "id": "cual-es-la-pelicula-compatible-con-la-kodak-printomatic-y-sus-me",
+      "text": "Cuál es la película compatible con la Kodak Printomatic y sus medidas exactas"
+    },
+    {
+      "id": "que-papeles-y-peliculas-debes-evitar-y-por-que-fallan",
+      "text": "Qué papeles y películas debes evitar (y por qué fallan)"
+    },
+    {
+      "id": "como-cargar-el-papel-y-la-tarjeta-azul-smartsheet-sin-errores",
+      "text": "Cómo cargar el papel y la tarjeta azul SmartSheet sin errores"
+    },
+    {
+      "id": "bateria-temperaturas-de-funcionamiento-y-codigos-led-de-diagnost",
+      "text": "Batería, temperaturas de funcionamiento y códigos LED de diagnóstico"
+    },
+    {
+      "id": "errores-comunes-al-imprimir-y-consejos-practicos-de-uso",
+      "text": "Errores comunes al imprimir y consejos prácticos de uso"
+    }
+  ],
+  "html": "<p>Elegir la <strong>película compatible con la Kodak Printomatic</strong> marca la diferencia entre obtener copias nítidas en menos de un minuto o bloquear la cámara con luces de error. A diferencia de las cámaras instantáneas analógicas tradicionales, este modelo no utiliza película química fotosensible ni cartuchos con cinta de sublimación. Funciona exclusivamente con papel térmico sin tinta en formato de 2×3 pulgadas, y cargar un consumible equivocado provoca desde fallos de lectura óptica hasta atascos mecánicos irreversibles en el cabezal.</p> <h2 id=\"cual-es-la-pelicula-compatible-con-la-kodak-printomatic-y-sus-me\">Cuál es la película compatible con la Kodak Printomatic y sus medidas exactas</h2>\n<p>El único consumible diseñado para garantizar compatibilidad total con esta cámara es el <strong>papel fotográfico Kodak ZINK de 2×3 pulgadas</strong> (<strong>50,8 × 76,2 mm</strong>, redondeado comercialmente a 50 × 76 mm). Cada hoja incorpora un reverso adhesivo despegable y una superficie brillante resistente al agua, a las manchas y al desgarro.</p> <h3>Por qué el papel ZINK no tiene valor ISO ni tiempo de revelado</h3>\n<p>Quienes vienen de la fotografía química suelen buscar la sensibilidad ISO de la película, como el estándar ISO 800 de Fujifilm o el ISO 640 de Polaroid. Sin embargo, el papel ZINK (Zero Ink) carece de haluros de plata y no es sensible a la luz ambiente: la Kodak Printomatic captura la escena mediante un sensor CMOS digital (de 5 MP o 10 MP según la revisión del modelo) y envía pulsos térmicos al papel.</p>\n<p>El calor activa cristales de tinte cian, magenta y amarillo encapsulados en capas de polímero dentro de la propia hoja. Por ese motivo, el tiempo de revelado químico es cero: la fotografía sale completamente seca tras un ciclo de impresión de entre <strong>40 y 60 segundos</strong>. Si quieres comparar este tamaño frente al estándar instantáneo químico más extendido (54 × 86 mm), puedes consultar nuestra guía sobre <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-mini-monochrome-b-n/\">Medidas Exactas en mm y Cámaras Compatibles con Instax Mini Monochrome B&N</a>.</p> <h2 id=\"que-papeles-y-peliculas-debes-evitar-y-por-que-fallan\">Qué papeles y películas debes evitar (y por qué fallan)</h2>\n<p>El mayor número de devoluciones y atascos ocurre al asumir que cualquier recambio de bolsillo o de la marca Kodak sirve para la Printomatic. Conviene descartar cuatro formatos incompatibles:</p>\n<ul> <li><strong>Papel ZINK de otras marcas (HP Sprocket, Canon Zoemini/Ivy):</strong> Aunque comparten las medidas de 50,8 × 76,2 mm, cada fabricante programa el lector óptico de su impresora para validar el código de barras de su propia tarjeta de calibración. Introducir una hoja azul ajena suele disparar el error de papel no detectado o alterar el balance cromático por diferencias en las curvas térmicas.</li> <li><strong>Cartuchos Kodak 4PASS (Mini Shot, Mini 2, Dock):</strong> Utilizan sublimación térmica por capas (D2T2) en cartuchos cerrados de 53 × 86 mm o 76 × 76 mm con cinta de tinta integrada. No caben en la bandeja trasera de la Printomatic.</li> <li><strong>Cartuchos Polaroid Hi-Print 2×3\":</strong> Pese a tener idéntico tamaño final de 50,8 × 76,2 mm, emplean un cartucho cerrado de sublimación incompatible con los rodillos térmicos ZINK.</li> <li><strong>Película química Instax y Polaroid:</strong> Las cargas Instax Mini (54 × 86 mm, revelado en 90 segundos), Polaroid Go (53,9 × 66,6 mm) o Polaroid i-Type y 600 (88 × 107 mm, revelado de 10 a 15 minutos) contienen bolsas de reactivo líquido pensadas para ser aplastadas por rodillos mecánicos, algo totalmente incompatible con el sistema ZINK.</li>\n</ul> <h2 id=\"como-cargar-el-papel-y-la-tarjeta-azul-smartsheet-sin-errores\">Cómo cargar el papel y la tarjeta azul SmartSheet sin errores</h2>\n<p>Cada paquete sellado de 10 hojas Kodak ZINK incluye una cartulina azul de calibración y limpieza denominada <strong>SmartSheet</strong>. Su código de barras indica al procesador interno el perfil térmico exacto de ese lote. Para evitar atascos, sigue estos pasos:</p>\n<ul> <li><strong>1. Vacía la bandeja por completo:</strong> Nunca mezcles hojas sobrantes de un paquete antiguo con uno nuevo ni superes el límite de <strong>10 hojas más 1 SmartSheet</strong>.</li> <li><strong>2. Coloca la SmartSheet debajo de todo:</strong> Sitúa la tarjeta azul al fondo de la pila, con el <strong>código de barras mirando hacia abajo</strong> para que el sensor óptico pueda leerlo.</li> <li><strong>3. Orienta las hojas fotográficas hacia arriba:</strong> Las 10 hojas ZINK deben quedar encima de la tarjeta azul con la cara blanca brillante mirando hacia arriba y el logotipo trasero mirando hacia abajo.</li> <li><strong>4. Ejecuta la primera expulsión:</strong> Al tomar la primera fotografía, la cámara expulsará primero la SmartSheet para limpiar los rodillos y calibrar el cabezal antes de imprimir tu foto.</li>\n</ul>\n<blockquote>Si la impresión muestra líneas verticales o manchas persistentes y ya no conservas una tarjeta SmartSheet limpia, apaga la cámara y limpia suavemente el rodillo visible con un paño sin pelusa ligeramente humedecido en alcohol isopropílico.</blockquote>\n<p>En cámaras químicas convencionales el mantenimiento mecánico exige aún más rigor para repartir el reactivo de forma uniforme, como explicamos en <a href=\"/camaras-polaroid/limpieza-rodillos-cuidado-polaroid-flip/\">Cómo Limpiar los Rodillos y Proteger el Objetivo de la Polaroid Flip</a>.</p> <h2 id=\"bateria-temperaturas-de-funcionamiento-y-codigos-led-de-diagnost\">Batería, temperaturas de funcionamiento y códigos LED de diagnóstico</h2>\n<p>Otro punto que confunde a quienes vienen de cámaras instantáneas analógicas es la alimentación. Equipos químicos como la Instax Mini dependen de dos pilas AA alcalinas de <strong>1,5 V</strong>, y fallan con frecuencia al usar recargables NiMH de <strong>1,2 V</strong> porque la caída de tensión detiene el motor. La Kodak Printomatic no usa pilas AA: integra una <strong>batería interna de ion de litio de 7,4 V</strong> (unos 1000–1100 mAh, carga USB a 5 V en 2 horas) con autonomía para <strong>25 a 40 impresiones</strong>. Al exigir picos altos de corriente térmica, imprimir con batería baja apaga los colores.</p>\n<p>El rendimiento de los cristales ZINK también depende del clima. El rango operativo recomendado va de <strong>15,6 °C a 32,2 °C</strong>, la carga segura exige entre 5 °C y 40 °C (ideal 10 °C – 35 °C) y el papel debe guardarse entre <strong>0 °C y 25 °C</strong> lejos de la humedad. Cuando ocurre un fallo, los LED muestran el estado:</p>\n<ul> <li><strong>Verde fijo:</strong> Cámara encendida y lista para disparar e imprimir.</li> <li><strong>Blanco parpadeante lento:</strong> Arranque en curso o procesamiento térmico de una copia.</li> <li><strong>Verde y rojo parpadeante:</strong> Bandeja vacía, atasco interno, SmartSheet mal orientada o papel incompatible no reconocido.</li> <li><strong>Rojo parpadeante:</strong> Batería descargada o temperatura ambiental excesiva.</li> <li><strong>Azul parpadeante:</strong> Temperatura ambiental demasiado baja para activar el cabezal térmico.</li> <li><strong>Azul y blanco rápido (Printomatic+):</strong> Enfriamiento automático del motor tras varias impresiones seguidas.</li>\n</ul> <h2 id=\"errores-comunes-al-imprimir-y-consejos-practicos-de-uso\">Errores comunes al imprimir y consejos prácticos de uso</h2>\n<p>Si una hoja se queda atascada a mitad de recorrido, <strong>nunca tires de ella con fuerza</strong> desde la ranura de salida, ya que podrías desalinear los engranajes del cabezal térmico. Apaga la cámara y vuelve a encenderla para que el mecanismo realice el reinicio y expulse el papel de forma segura.</p>\n<p>Aprovecha el búfer interno de la Printomatic en celebraciones o reuniones: mientras una copia tarda entre 40 y 60 segundos en procesarse y salir, puedes seguir disparando la siguiente toma sin esperar. Si buscas optimizar tus fotos físicas en eventos sociales, revisa estos consejos sobre <a href=\"/trucos/como-tomar-polaroid-en-eventos/\">Cómo Tomar Fotos Polaroid En Eventos: Consejos y Trucos para Capturar Momentos Inolvidables</a>.</p>",
+  "words": 1633,
+  "image": null
+}

@@ -1,0 +1,135 @@
+{
+  "path": "/peliculas-y-papel/medidas-y-compatibilidad-polaroid-go-color/",
+  "slug": "medidas-y-compatibilidad-polaroid-go-color",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-12",
+  "datePublished": "2027-06-12",
+  "dateModified": "2027-06-12",
+  "title": "Medidas Exactas en mm y Cámaras Compatibles con Polaroid Go Color",
+  "seoTitle": "Polaroid Go Color: Medidas en mm y Cámaras Compatibles",
+  "metaDescription": "Medidas exactas en mm de Polaroid Go Color, cámaras compatibles, tiempos de revelado, temperaturas óptimas y guía de códigos LED sin errores.",
+  "primaryKeyword": "medidas compatibilidad polaroid go color",
+  "requiresImage": false,
+  "quickAnswer": "La película Polaroid Go Color mide exactamente 66,6 × 53,9 mm en hoja completa y 47 × 46 mm de área útil (ISO 640). Solo es compatible con las cámaras Polaroid Go de 1.ª y 2.ª generación, ya que no incluye batería interna. Tarda entre 10 y 15 minutos en revelar y rinde mejor entre 13 °C y 28 °C.",
+  "keyPoints": [
+    "Hoja completa de 66,6 × 53,9 mm y área útil de imagen de 47 × 46 mm con sensibilidad ISO 640.",
+    "Compatible exclusivamente con Polaroid Go Gen 1 y Polaroid Go Gen 2; incompatible con Polaroid Now, 600, i-Type y Fujifilm Instax.",
+    "Cartucho sin batería interna: la cámara regula la expulsión y el flash desde su celda Li-ion de 3,7 V (750 mAh).",
+    "Tiempo de revelado de 10 a 15 minutos boca abajo, con rango térmico óptimo de 13 °C a 28 °C y almacenamiento entre 4 °C y 18 °C.",
+    "Diagnóstico rápido mediante contador trasero («0», «d o o r», «1»/«2») y LED de estado USB-C (verde, naranja, rojo fijo o parpadeante)."
+  ],
+  "comparison": {
+    "columns": [
+      "Formato de película",
+      "Hoja completa (mm)",
+      "Área de imagen (mm)",
+      "Sensibilidad ISO",
+      "Batería en cartucho",
+      "Cámaras compatibles"
+    ],
+    "rows": [
+      [
+        "Polaroid Go Color",
+        "66,6 × 53,9 mm",
+        "47 × 46 mm",
+        "ISO 640",
+        "No (3,7 V Li-ion en cámara)",
+        "Polaroid Go Gen 1 y Gen 2"
+      ],
+      [
+        "Polaroid i-Type Color",
+        "107 × 88 mm",
+        "79 × 79 mm",
+        "ISO 640",
+        "No (Li-ion en cámara)",
+        "Polaroid Now, Now+, I-2, Lab"
+      ],
+      [
+        "Polaroid 600 Color",
+        "107 × 88 mm",
+        "79 × 79 mm",
+        "ISO 640",
+        "Sí (6 V interna)",
+        "Polaroid 600, Now, Now+, I-2"
+      ],
+      [
+        "Fujifilm Instax Mini",
+        "86 × 54 mm",
+        "62 × 46 mm",
+        "ISO 800",
+        "No (2 × AA 1,5 V o Li-ion)",
+        "Serie Instax Mini e impresoras Mini Link"
+      ],
+      [
+        "Fujifilm Instax Square",
+        "86 × 72 mm",
+        "62 × 62 mm",
+        "ISO 800",
+        "No (CR2 / AA / Li-ion según modelo)",
+        "Instax SQ1, SQ6, SQ40, Square Link"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara compatible actual"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa formato clásico i-Type"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa compacta Instax Mini"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede usar película Polaroid Go Color en una Polaroid Now o en una Fujifilm Instax Mini?",
+      "a": "No. Los cartuchos Polaroid Go Color miden 66,6 × 53,9 mm y carecen de batería interna, por lo que únicamente encajan y exponen correctamente en la Polaroid Go de 1.ª y 2.ª generación. Ni las cámaras Polaroid de tamaño completo (Now, I-2, 600) ni los modelos Instax Mini pueden cargarlos ni expulsarlos."
+    },
+    {
+      "q": "¿Por qué mis fotos de Polaroid Go Color salen verdes o subexpuestas cuando hace frío?",
+      "a": "Por debajo de 13 °C las reacciones químicas de la emulsión ISO 640 se ralentizan y generan dominantes verdosas o azuladas. Para evitarlo, aclimata el cartucho a 20 °C antes de cargar y guarda la copia recién expulsada en un bolsillo interior tibio durante los 10 a 15 minutos de revelado."
+    },
+    {
+      "q": "¿Qué significa que parpadee el «0» o aparezca «d o o r» en la pantalla de la Polaroid Go?",
+      "a": "El «0» fijo o parpadeante indica que no hay cartucho útil o que el interruptor interno no lo detectó bien al cerrar. El mensaje «d o o r» señala que la compuerta inferior no cerró hasta el clic mecánico; presiónala con firmeza para que la cámara expulse la lámina negra protectora."
+    },
+    {
+      "q": "¿Cuál es la diferencia de medidas entre Polaroid Go Color e Instax Mini para elegir álbum o funda?",
+      "a": "Ambas comparten prácticamente el mismo ancho (53,9 mm frente a 54 mm), pero la hoja Polaroid Go Color es 19,4 mm más baja (66,6 mm frente a 86 mm) y ofrece un área útil casi cuadrada (47 × 46 mm frente a 62 × 46 mm). Por eso baila verticalmente en fundas estándar de Instax Mini."
+    }
+  ],
+  "toc": [
+    {
+      "id": "medidas-exactas-en-mm-de-polaroid-go-color-y-comparacion-de-form",
+      "text": "Medidas exactas en mm de Polaroid Go Color y comparación de formatos"
+    },
+    {
+      "id": "camaras-compatibles-con-polaroid-go-color-y-modelos-excluidos",
+      "text": "Cámaras compatibles con Polaroid Go Color y modelos excluidos"
+    },
+    {
+      "id": "alimentacion-del-cartucho-bateria-li-ion-frente-a-pilas-aa-de-1-",
+      "text": "Alimentación del cartucho: batería Li-ion frente a pilas AA de 1,5 V y NiMH de 1,2 V"
+    },
+    {
+      "id": "tiempos-de-revelado-temperaturas-optimas-y-conservacion",
+      "text": "Tiempos de revelado, temperaturas óptimas y conservación"
+    },
+    {
+      "id": "codigos-led-avisos-del-contador-y-errores-comunes-al-cargar",
+      "text": "Códigos LED, avisos del contador y errores comunes al cargar"
+    }
+  ],
+  "html": "<h2 id=\"medidas-exactas-en-mm-de-polaroid-go-color-y-comparacion-de-form\">Medidas exactas en mm de Polaroid Go Color y comparación de formatos</h2>\n<p>La película <strong>Polaroid Go Color</strong> utiliza el formato instantáneo más compacto de la marca, diseñado con cotas propias que no coinciden con ningún estándar de Fujifilm ni con los cartuchos clásicos de Polaroid. Cada hoja mide exactamente <strong>66,6 mm de alto por 53,9 mm de ancho</strong>, mientras que la ventana de imagen útil alcanza <strong>47 mm × 46 mm</strong>. Esa diferencia de un milímetro ofrece un encuadre casi cuadrado, rodeado por un marco lateral de unos 3,5 mm, un borde superior cercano a 3,4 mm y una base de 17,2 mm que alberga la bolsa sellada de reactivos químicos.</p>\n<p>Con una sensibilidad nativa de <strong>ISO 640</strong>, esta emulsión comparte la química integral de los formatos grandes de la firma, lo que exige abundante luz natural o apoyo de flash en interiores. Para dimensionar su tamaño frente a otros sistemas habituales:</p>\n<ul>\n<li><strong>Polaroid Go Color:</strong> hoja de 66,6 × 53,9 mm e imagen de 47 × 46 mm (ISO 640, 8 fotos por cartucho).</li>\n<li><strong>Fujifilm Instax Mini:</strong> hoja de 86 × 54 mm e imagen de 62 × 46 mm (ISO 800, 10 fotos por cartucho).</li>\n<li><strong>Fujifilm Instax Square:</strong> hoja de 86 × 72 mm e imagen de 62 × 62 mm (ISO 800, 10 fotos por cartucho).</li>\n<li><strong>Polaroid i-Type / 600:</strong> hoja de 107 × 88 mm e imagen de 79 × 79 mm (ISO 640, 8 fotos por cartucho).</li>\n</ul>\n<p>Aunque el ancho de 53,9 mm es prácticamente idéntico al de Instax Mini (54 mm), su altura resulta 19,4 mm menor. Por ello, las fundas rígidas para tarjetas dejan holgura vertical; si combinas ambos formatos en celebraciones, te servirá nuestra <a href=\"/trucos/como-tomar-instax-mini-en-eventos/\">Guía Completa: Cómo Tomar Fotos con Instax Mini en Eventos y Capturar Momentos Únicos</a>.</p> <h2 id=\"camaras-compatibles-con-polaroid-go-color-y-modelos-excluidos\">Cámaras compatibles con Polaroid Go Color y modelos excluidos</h2>\n<p>La compatibilidad de Polaroid Go Color es totalmente cerrada: <strong>solo funciona en la Polaroid Go (1.ª generación) y en la Polaroid Go Generation 2</strong>. Ambos cuerpos montan una lente fija de policarbonato de <strong>51,1 mm</strong> con espejo frontal para autorretratos y enfoque mínimo desde <strong>450 mm (45 cm)</strong>, pero cambian en exposición y electrónica:</p>\n<h3>Diferencias ópticas entre Polaroid Go Gen 1 y Gen 2</h3>\n<p>La primera generación opera entre <strong>f/12 y f/56</strong> con obturador de <strong>1/250 s a 1 s</strong>, lo que con ISO 640 tiende a subexponer escenas de contraste medio. En cambio, la Polaroid Go Gen 2 abre hasta <strong>f/9 – f/42</strong>, alcanza <strong>1/300 s</strong> y reubica el sensor de luz para equilibrar mejor las altas luces y los tonos de piel.</p>\n<p>Quedan descartadas todas las cámaras de tamaño completo (Polaroid Now, Now+, I-2, 600, SX-70 y Spectra) y cualquier cámara o impresora Fujifilm Instax. Si buscas formatos panorámicos con compatibilidad cruzada, revisa <a href=\"/peliculas-y-papel/camaras-compatibles-y-alternativas-instax-wide-monochrome/\">Qué Cámaras Usan Instax Wide Monochrome y Mejores Alternativas Compatibles</a>.</p> <h2 id=\"alimentacion-del-cartucho-bateria-li-ion-frente-a-pilas-aa-de-1-\">Alimentación del cartucho: batería Li-ion frente a pilas AA de 1,5 V y NiMH de 1,2 V</h2>\n<p>A diferencia de los cartuchos Polaroid 600 y SX-70 —que integran una batería de 6 V en la base—, los paquetes de <strong>Polaroid Go Color no llevan batería</strong>. La energía proviene de la celda interna de iones de litio de la cámara, de <strong>3,7 V nominales y 750 mAh (2,7 Wh)</strong>, recargable por Micro-USB en la Gen 1 y USB-C (5 V / 1 A) en la Gen 2 para rendir unos <strong>15 cartuchos</strong> por carga.</p>\n<p>Esta arquitectura evita los problemas habituales en cámaras instantáneas alimentadas por pilas AA. En equipos con dos o cuatro pilas AA, pasar de alcalinas de <strong>1,5 V</strong> (3,0 V o 6,0 V en serie) a recargables NiMH de <strong>1,2 V</strong> (2,4 V o 4,8 V) reduce el voltaje disponible bajo carga, alarga el reciclado del flash y resta par al motor. En cambio, la línea regulada de 3,7 V de la Polaroid Go mantiene constante la velocidad de los rodillos para extender el reactivo de forma uniforme sobre los 47 × 46 mm de imagen.</p> <h2 id=\"tiempos-de-revelado-temperaturas-optimas-y-conservacion\">Tiempos de revelado, temperaturas óptimas y conservación</h2>\n<p>Cada foto de Polaroid Go Color tarda entre <strong>10 y 15 minutos</strong> en completar su revelado químico. Durante los primeros 5 a 10 segundos tras la expulsión, deja la copia bajo la lengüeta protectora de la cámara y colócala después boca abajo sobre una superficie plana y oscura. <strong>Nunca agites ni dobles la película</strong>: la agitación separa capas internas y genera manchas blancas en el marco.</p>\n<p>Para conservar la fidelidad cromática, respeta tres rangos térmicos:</p>\n<ul>\n<li><strong>Almacenamiento:</strong> guarda los cartuchos cerrados en horizontal en frigorífico entre <strong>4 °C y 18 °C</strong>. Nunca los congeles, porque el hielo inutiliza la pasta reveladora.</li>\n<li><strong>Aclimatación:</strong> saca la bolsa sellada de <strong>1 a 2 horas</strong> antes de disparar hasta alcanzar unos 20 °C y evitar condensación interna.</li>\n<li><strong>Disparo y revelado:</strong> trabaja entre <strong>13 °C y 28 °C</strong> (el cuerpo admite de 4 °C a 38 °C con 5 %–90 % de humedad). Por debajo de 13 °C aparecen tintes verdes o azulados; por encima de 28 °C dominan tonos amarillos y rojizos.</li>\n</ul>\n<p>En salidas invernales o días de calor intenso, aplica las pautas de <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-polaroid-i-type-b-n/\">Cómo Afecta el Frío o Calor al Revelado de Polaroid i-Type B&N</a>.</p> <h2 id=\"codigos-led-avisos-del-contador-y-errores-comunes-al-cargar\">Códigos LED, avisos del contador y errores comunes al cargar</h2>\n<p>Interpretar el panel trasero y los diodos de estado evita desperdiciar cartuchos nuevos:</p>\n<ul>\n<li><strong>Contador en «0» fijo o parpadeante:</strong> indica cámara vacía o fallo al detectar el paquete; revisa el asentamiento del cartucho antes de abrir la compuerta.</li>\n<li><strong>Texto «d o o r» desplazándose:</strong> la tapa inferior no cerró bien; presiónala firme hasta el clic mecánico.</li>\n<li><strong>«1» o «2» parpadeante:</strong> espera la primera o segunda captura en modo de doble exposición.</li>\n<li><strong>LED del puerto USB-C:</strong> verde significa carga alta; naranja, nivel medio; rojo fijo, batería baja; rojo parpadeante bloquea el disparo hasta conectar 5 V / 1 A.</li>\n<li><strong>LED del flash junto al visor:</strong> círculo fijo indica listo; parpadeante señala recarga del condensador; apagado confirma flash desactivado.</li>\n</ul>\n<blockquote><strong>Carga segura en 3 pasos:</strong> 1) Aclimata el paquete 1 hora a 20 °C. 2) Sujeta el cartucho únicamente por los bordes laterales. 3) Insértalo con la flecha al frente y cierra la compuerta hasta el clic para expulsar la lámina protectora negra.</blockquote>\n<p>Evita retirar la lámina negra antes de cargar (vela la primera toma), usar cables USB defectuosos que no estabilizan 5 V o disparar a menos de <strong>450 mm (45 cm)</strong>, donde la lente fija pierde nitidez.</p>",
+  "words": 1540,
+  "image": null
+}

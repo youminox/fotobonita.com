@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/flash-no-dispara-en-interiores-en-polaroid-go-gen-2/",
+  "slug": "flash-no-dispara-en-interiores-en-polaroid-go-gen-2",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-06",
+  "datePublished": "2027-06-06",
+  "dateModified": "2027-06-06",
+  "title": "El Flash No Salta en Interiores: Revisión de Condensador y Pilas en Polaroid Go Gen 2: Solución Paso a Paso",
+  "seoTitle": "Flash no dispara en Polaroid Go Gen 2: revisión paso a paso",
+  "metaDescription": "¿El flash no dispara en interiores en tu Polaroid Go Gen 2? Revisa códigos LED, condensador, voltaje USB-C y ajustes para evitar fotos negras.",
+  "primaryKeyword": "flash no dispara en interiores polaroid go",
+  "requiresImage": false,
+  "quickAnswer": "Si el flash no dispara en interiores en tu Polaroid Go Gen 2, comprueba primero que aparezca el punto junto al contador de fotos (si falta, pulsa el botón de flash menos de 1 segundo). Si parpadea o no carga, conecta la cámara a un cargador de pared USB-C de 5V/1A-2A durante 2 horas y realiza un reinicio manteniendo encendido y disparador.",
+  "keyPoints": [
+    "La Polaroid Go Gen 2 usa una batería interna Li-Ion de 750 mAh (3,7 V / 2,7 Wh) por USB-C, no pilas AA, pero inhibe el flash cuando cae el voltaje bajo carga.",
+    "El punto junto al número del contador LCD indica el estado del condensador: fijo significa listo, parpadeante que está cargando y ausente que el flash se apagó manualmente.",
+    "Cargar desde puertos USB de ordenador (500 mA) deja insuficiente reserva de pico; utiliza un adaptador de pared de 5 V / 1 A o 5 V / 2 A durante 2 horas hasta apagarse el LED verde.",
+    "En cámaras instantáneas con pilas AA (como Instax Mini 12), sustituir alcalinas de 1,5 V por NiMH de 1,2 V reduce el pack de 3,0 V a 2,4 V y provoca bloqueos idénticos del condensador.",
+    "Un reinicio duro (botón de encendido + disparador pulsados a la vez) desbloquea el circuito lógico; si el punto parpadea sin fin en sala oscura, el condensador requiere servicio técnico."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador o síntoma",
+      "Estado eléctrico real",
+      "Causa probable",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Punto sólido (○) junto al contador",
+        "Condensador cargado a tensión nominal",
+        "Funcionamiento normal del tubo al vacío",
+        "Disparar en interiores a 0,6–1,5 m del sujeto"
+      ],
+      [
+        "Punto (○) parpadeante > 12 s",
+        "Carga de alta tensión estancada",
+        "Batería baja o puerto USB de solo 500 mA",
+        "Cargar 2 h en pared (5 V / 1–2 A) y reiniciar"
+      ],
+      [
+        "Sin punto junto al dígito LCD",
+        "Circuito de disparo inhibido por software",
+        "Flash desactivado con el botón multifunción",
+        "Pulsar botón de flash < 1 s hasta ver el punto"
+      ],
+      [
+        "LED rojo parpadeante al disparar",
+        "Caída crítica de celda Li-Ion (3,7 V)",
+        "Batería agotada o frío inferior a 13 °C",
+        "Recargar por USB-C a temperatura de 13–25 °C"
+      ],
+      [
+        "LED verde parpadeante (puerto USB-C)",
+        "Carga activa (750 mAh / 2,7 Wh)",
+        "Ciclo de recarga aún incompleto",
+        "Esperar ~2 h hasta que el LED se apague"
+      ],
+      [
+        "Fallo equivalente en cámaras AA (Instax)",
+        "2,4 V (NiMH 1,2 V) frente a 3,0 V (alcalina 1,5 V)",
+        "Uso de pilas recargables de menor voltaje",
+        "Instalar 2 pilas alcalinas AA de 1,5 V nuevas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara analizada (Li-Ion USB-C)"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa i-Type con mayor alcance de flash"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa compacta con pilas AA 1,5 V e ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Polaroid Go Gen 2 lleva pilas AA que se puedan cambiar si falla el flash?",
+      "a": "No. A diferencia de cámaras como la Instax Mini 12, la Polaroid Go Gen 2 integra una batería interna sellada de iones de litio de 750 mAh (3,7 V nominales y 2,7 Wh) que se recarga mediante cable USB-C en aproximadamente 2 horas usando un adaptador de pared de 5 V / 1 A o 5 V / 2 A."
+    },
+    {
+      "q": "¿Por qué la cámara expulsa la foto pero el flash no salta en interiores?",
+      "a": "En la Polaroid Go Gen 2 ocurre cuando la batería interna cae por debajo de su umbral mínimo o se carga en puertos USB de ordenador de 500 mA: el firmware reserva la poca energía restante para el motor de eyección e inhibe el condensador del flash. En cámaras con pilas AA pasa algo similar si usas NiMH de 1,2 V en lugar de alcalinas de 1,5 V."
+    },
+    {
+      "q": "¿Qué significa el punto parpadeante junto al número de fotos en la pantalla trasera?",
+      "a": "Indica que el circuito elevador está cargando el condensador de alta tensión. En condiciones normales tarda entre 3 y 5 segundos en quedar fijo. Si permanece parpadeando indefinidamente tras completar una carga de 2 horas en pared y realizar un reinicio duro (encendido + disparador), el condensador presenta fallo de hardware."
+    },
+    {
+      "q": "¿A qué distancia máxima ilumina bien el flash de la Polaroid Go Gen 2 en interiores?",
+      "a": "El alcance útil del flash en interiores se sitúa entre 0,6 m y 1,5 m con película Polaroid Go de ISO 640 y lente de 51,1 mm (f/9 y f/42). A más de 2 metros el destello no ilumina el fondo, y por debajo de 13 °C tanto la batería como el revelado (10–15 min en color) pierden rendimiento."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-flash-no-dispara-en-interiores-con-la-polaroid-go-gen",
+      "text": "Por qué el flash no dispara en interiores con la Polaroid Go Gen 2"
+    },
+    {
+      "id": "codigos-led-y-pantalla-contadora-diagnostico-del-condensador",
+      "text": "Códigos LED y pantalla contadora: diagnóstico del condensador"
+    },
+    {
+      "id": "pilas-aa-1-5-v-vs-1-2-v-nimh-frente-a-la-bateria-li-ion-de-3-7-v",
+      "text": "Pilas AA (1,5 V vs 1,2 V NiMH) frente a la batería Li-Ion de 3,7 V"
+    },
+    {
+      "id": "revision-paso-a-paso-del-condensador-y-recuperacion-del-flash",
+      "text": "Revisión paso a paso del condensador y recuperación del flash"
+    },
+    {
+      "id": "errores-comunes-en-interiores-y-cuando-cambiar-de-camara",
+      "text": "Errores comunes en interiores y cuándo cambiar de cámara"
+    }
+  ],
+  "html": "<h2 id=\"por-que-el-flash-no-dispara-en-interiores-con-la-polaroid-go-gen\">Por qué el flash no dispara en interiores con la Polaroid Go Gen 2</h2>\n<p>Cuando el <strong>flash no dispara en interiores polaroid go</strong>, el problema casi nunca reside en el tubo de xenón, sino en una desactivación involuntaria o en una caída de alimentación hacia el condensador de alta tensión. La Polaroid Go Gen 2 equipa una lente fija de policarbonato de <strong>51,1 mm</strong> con aperturas de <strong>f/9 y f/42</strong> y obturador electrónico de <strong>1/300 s a 1 s</strong>, calibrado para película <strong>ISO 640</strong> (tarjeta de 66,6 × 53,9 mm y área de imagen de 47 × 46 mm).</p>\n<p>En interiores sin luz natural intensa, la cámara necesita la descarga del tubo al vacío para congelar la escena. Si el condensador no recibe suficiente pico de corriente o el flash quedó apagado en memoria, el exposímetro alarga el disparo hasta 1 segundo completo. El resultado son copias muy oscuras o movidas por trepidación, un defecto explicado en nuestra guía sobre <a href=\"/problemas-y-soluciones/polaroid-saca-fotos-borrosas-guia-rapida/\">¿Por Qué Tu Polaroid Saca Fotos Borrosas? Guía Rápida para Soluciones Efectivas</a>.</p> <h2 id=\"codigos-led-y-pantalla-contadora-diagnostico-del-condensador\">Códigos LED y pantalla contadora: diagnóstico del condensador</h2>\n<p>Antes de asumir una avería interna, interpreta los dos indicadores de la cámara: el <strong>LED junto al puerto USB-C</strong> y la <strong>pantalla trasera del contador</strong>. Ambos muestran si el fallo responde a configuración, batería baja o bloqueo del elevador de tensión.</p>\n<ul>\n<li><strong>Punto sólido (○) junto al número:</strong> el condensador alcanzó la carga nominal y el flash disparará al pulsar el obturador.</li>\n<li><strong>Punto parpadeante junto al dígito:</strong> el circuito está cargando el condensador; disparar antes de que quede fijo provoca tomas sin destello.</li>\n<li><strong>Sin punto junto al contador:</strong> el flash fue apagado manualmente (se reactiva solo tras apagar y volver a encender la cámara).</li>\n<li><strong>LED rojo parpadeante al disparar:</strong> batería crítica; el firmware inhibe el flash para reservar energía al motor de eyección y evitar atascos.</li>\n<li><strong>LED verde parpadeante conectada / apagado al terminar:</strong> carga USB-C en curso; la carga completa tarda unas 2 horas y se confirma al apagarse el LED.</li>\n<li><strong>«0» parpadeante o «d o o r»:</strong> cartucho agotado o puerta mal cerrada, estados que bloquean tanto el obturador como la recarga del flash.</li>\n</ul>\n<blockquote><strong>Consejo práctico:</strong> en interiores oscuros, enciende la cámara y espera entre 3 y 5 segundos observando el punto trasero. Si tras una carga completa sigue parpadeando más de 12 segundos, existe un problema de alimentación o condensador.</blockquote> <h2 id=\"pilas-aa-1-5-v-vs-1-2-v-nimh-frente-a-la-bateria-li-ion-de-3-7-v\">Pilas AA (1,5 V vs 1,2 V NiMH) frente a la batería Li-Ion de 3,7 V</h2>\n<p>Un error habitual consiste en buscar un compartimento de pilas reemplazables. A diferencia de cámaras como la Fujifilm Instax Mini 12 o las antiguas Polaroid con batería integrada en el cartucho 600, la <strong>Polaroid Go Gen 2 no usa pilas AA</strong>: monta una <strong>batería interna de iones de litio de 750 mAh (3,7 V nominales, 2,7 Wh)</strong> recargable por USB-C, capaz de rendir hasta 15 paquetes por carga.</p>\n<p>Conviene entender la comparación eléctrica para no repetir fallos entre sistemas. En cámaras instantáneas con pilas AA, montar recargables <strong>NiMH de 1,2 V</strong> en lugar de alcalinas de <strong>1,5 V</strong> rebaja el conjunto de 3,0 V a 2,4 V; el motor arranca, pero el condensador del flash tarda demasiado o no llega a cebarse. En la Polaroid Go Gen 2 ocurre exactamente la misma inhibición cuando la celda Li-Ion baja de su umbral mínimo o se recarga en el puerto USB de un ordenador (limitado a 500 mA), dejando tensión insuficiente para el pulso del condensador.</p>\n<p>La temperatura ambiental también condiciona el circuito. Por debajo de <strong>13 °C</strong> aumenta la resistencia interna del litio y cae el voltaje bajo carga, mientras que el revelado químico se ralentiza fuera del rango óptimo de <strong>13 °C a 25 °C</strong> (10 a 15 minutos en película de color y 5 a 10 minutos en blanco y negro). Disparar en salas frías agrava la subexposición y produce irregularidades químicas similares a las vistas en <a href=\"/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-polaroid-600-vintage/\">Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Polaroid 600 Vintage: Solución Paso a Paso</a>.</p> <h2 id=\"revision-paso-a-paso-del-condensador-y-recuperacion-del-flash\">Revisión paso a paso del condensador y recuperación del flash</h2>\n<p>Aplica estas comprobaciones en orden para recuperar el destello sin gastar película innecesariamente.</p> <h3>1. Comprueba el botón multifunción junto al objetivo</h3>\n<p>Con la cámara encendida, verifica si aparece el punto junto al número del contador. Si falta, pulsa el botón del flash durante <strong>menos de 1 segundo</strong>. Mantenerlo pulsado 2 segundos o más activa el temporizador o la doble exposición («1» y «2» parpadeantes), un despiste frecuente en habitaciones con poca luz.</p> <h3>2. Carga regulada en pared y reinicio lógico</h3>\n<p>Conecta el cable USB-C a un <strong>adaptador de pared de 5 V / 1 A o 5 V / 2 A</strong> hasta que el LED verde parpadeante se apague por completo (aproximadamente 2 horas). Si tras la carga completa el punto del flash continúa parpadeando sin estabilizarse, apaga la cámara y ejecuta un <strong>reinicio duro</strong> manteniendo pulsados simultáneamente el botón de encendido y el disparador durante varios segundos.</p> <h3>3. Verifica el ciclo del condensador sin desperdiciar película</h3>\n<p>Con un cartucho cargado en la recámara, enciende la cámara en una habitación oscura sin presionar el disparador. El circuito elevador inicia la carga automática al encenderse: cronometra cuánto tarda el punto parpadeante en quedar fijo. Si permanece en bucle continuo tras una carga completa en pared y un reinicio lógico, el condensador electrolítico o su convertidor interno presentan fallo físico.</p> <h2 id=\"errores-comunes-en-interiores-y-cuando-cambiar-de-camara\">Errores comunes en interiores y cuándo cambiar de cámara</h2>\n<ul>\n<li><strong>Cargar desde baterías externas con corte automático:</strong> muchas power banks desconectan la salida cuando baja la corriente de absorción final, dejando la Go Gen 2 al 40 % sin margen para sostener el flash.</li>\n<li><strong>Superar la distancia útil del destello:</strong> el flash compacto cubre con solvencia entre <strong>0,6 m y 1,5 m</strong>; a más de 2 metros la luz cae drásticamente y la copia parece tomada sin flash.</li>\n<li><strong>Juzgar la exposición antes de tiempo:</strong> comprueba el contraste tras los <strong>10 a 15 minutos</strong> de revelado a 13–25 °C y digitaliza tus copias sin reflejos siguiendo nuestra guía de <a href=\"/guias-y-soluciones/mejores-cajas-de-luz-para-escanear-fotos-polaroid/\">Mejores Cajas de Luz Difusa para Fotografiar y Digitalizar Polaroids</a>.</li>\n</ul>\n<p>Si el condensador no responde tras completar todo el proceso, no abras el cuerpo de policarbonato: los condensadores de flash retienen picos de alto voltaje peligrosos incluso con la cámara apagada, por lo que corresponde tramitar garantía o servicio técnico. Y si fotografías a menudo en interiores amplios, valora dar el salto a la <strong>Polaroid Now Gen 2</strong> (mayor tubo de flash y formato i-Type de 79 × 79 mm) o a la <strong>Instax Mini 12</strong>, respaldada por película ISO 800 y dos pilas alcalinas AA de 1,5 V reemplazables al instante.</p>",
+  "words": 1645,
+  "image": null
+}

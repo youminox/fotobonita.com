@@ -1,0 +1,132 @@
+{
+  "path": "/impresoras-portatiles/imprimir-fotos-carnet-y-collage-hp-sprocket-panorama/",
+  "slug": "imprimir-fotos-carnet-y-collage-hp-sprocket-panorama",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-17",
+  "datePublished": "2027-06-17",
+  "dateModified": "2027-06-17",
+  "title": "Cómo Imprimir Collages, Marcos Polaroid y Fotos Carnet en HP Sprocket Panorama",
+  "seoTitle": "Collages, Marcos Polaroid y Carnet en HP Sprocket Panorama",
+  "metaDescription": "Aprende a imprimir collage, marco Polaroid y fotos carnet en HP Sprocket Panorama: medidas en mm, ajustes de la app ZINK, códigos LED y corte preciso.",
+  "primaryKeyword": "imprimir collage marco polaroid hp sprocket panorama",
+  "requiresImage": false,
+  "quickAnswer": "Para imprimir collage, marco Polaroid o fotos carnet en HP Sprocket Panorama, carga el rollo ZINK de 50,8 mm, selecciona un largo personalizado en la app entre 12,7 mm y 228,6 mm (0,5 a 9 pulgadas) a 313 ppp, deja 4 mm de margen inferior para la cuchilla y recorta tras terminar la salida térmica.",
+  "keyPoints": [
+    "El rollo ZINK de 50,8 mm de ancho permite longitudes personalizadas de 12,7 mm a 228,6 mm (0,5 a 9 pulgadas) a 313,58 ppp (12,35 px/mm).",
+    "Para lograr un marco Polaroid cuadrado equilibrado (43,8 × 44 mm), configura 63,5 mm de largo con márgenes superior y laterales de 3,5 mm e inferior de 16 mm.",
+    "Las fotos carnet de 26 × 32 mm (DNI) y 35 × 45 mm (pasaporte) caben en el ancho de 50,8 mm preparando un lienzo previo a escala real sin ajuste automático.",
+    "El rango térmico óptimo de impresión es de 15 °C a 32 °C; el LED rojo en el botón de corte avisa de sobrecalentamiento, atasco o fin de rollo."
+  ],
+  "comparison": {
+    "columns": [
+      "Formato en HP Sprocket Panorama",
+      "Medidas de corte (mm / pulgadas)",
+      "Lienzo recomendado (px a 313,58 ppp)",
+      "Ajuste clave en la app",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Tira Photo Booth (4 tomas)",
+        "50,8 × 177,8 mm (2\" × 7\")",
+        "627 × 2196 px",
+        "Modo Photo Booth + 4 mm de pie de corte",
+        "Álbumes, eventos y tiras verticales"
+      ],
+      [
+        "Marco estilo Polaroid 1:1",
+        "50,8 × 63,5 mm (2\" × 2,5\")",
+        "627 × 784 px",
+        "Custom 2,5\", borde inf. 16 mm y contraste -10 %",
+        "Pegatinas cuadradas con espacio para notas"
+      ],
+      [
+        "Foto Carnet DNI España",
+        "50,8 × 40,6 mm (corte final 26 × 32 mm)",
+        "627 × 494 px (retrato 321 × 395 px)",
+        "Custom 1,6\", sin filtros ni reescalado automático",
+        "Documentos de identidad y carnets escolares"
+      ],
+      [
+        "Foto Pasaporte Schengen",
+        "50,8 × 50,8 mm (corte final 35 × 45 mm)",
+        "627 × 618 px (retrato 432 × 556 px)",
+        "Custom 2\", fondo RGB 255,255,255 sin bordes",
+        "Visados, pasaportes y tarjetas oficiales"
+      ],
+      [
+        "Collage panorámico máximo",
+        "50,8 × 228,6 mm (2\" × 9\")",
+        "627 × 2823 px",
+        "Custom 9\", batería > 25 % y evitar fondos negros",
+        "Mosaicos de 6 a 8 fotos y etiquetas largas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK 2x3\" sin rollo"
+    },
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Sublimación térmica con marco blanco"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4PASS ideal para carnet"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Las fotos carnet impresas con HP Sprocket Panorama son válidas para DNI y pasaporte?",
+      "a": "Sí sirven en tamaño gracias al ancho de 50,8 mm del rollo ZINK, que aloja holgadamente los 26 × 32 mm del DNI español o los 35 × 45 mm del pasaporte Schengen si maquetas un lienzo exacto a 313,58 ppp. No obstante, para trámites muy estrictos conviene verificar que acepten papel semibrillante ZINK en lugar de papel fotográfico por sublimación 4PASS."
+    },
+    {
+      "q": "¿Por qué parpadea en rojo el LED del botón de corte al imprimir un collage largo?",
+      "a": "El parpadeo en rojo del botón de corte indica que el rollo se ha agotado, que existe un atasco mecánico en la ranura de salida o que el cabezal ZINK ha superado su límite térmico de 32 °C. En este último caso, deja reposar la impresora unos minutos antes de reanudar tiras largas."
+    },
+    {
+      "q": "¿Qué ajustes de color evitan que las fotos salgan oscuras o azuladas en papel ZINK?",
+      "a": "El cabezal térmico de 313 ppp tiene una curva agresiva en sombras que puede empastar negros y enfriar tonos piel. Reducir el contraste un 10 % y elevar las sombras un 15 % antes de imprimir equilibra el rango tonal, especialmente en marcos blancos estilo Polaroid."
+    },
+    {
+      "q": "¿Cuántas impresiones reales rinde un rollo continuo de 5 metros de HP Sprocket Panorama?",
+      "a": "Un rollo estándar mide 5 metros (5000 mm) de largo por 50,8 mm de ancho. Esto equivale a unas 78 copias con marco estilo Polaroid de 63,5 mm, alrededor de 28 tiras Photo Booth de 177,8 mm o cerca de 100 impresiones individuales de foto carnet con margen de corte de 50 mm."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-termica-zink-y-especificaciones-de-la-hp-sprocket-p",
+      "text": "Arquitectura térmica ZINK y especificaciones de la HP Sprocket Panorama"
+    },
+    {
+      "id": "como-imprimir-un-collage-o-tira-photo-booth-sin-recortar-caras",
+      "text": "Cómo imprimir un collage o tira Photo Booth sin recortar caras"
+    },
+    {
+      "id": "como-disenar-e-imprimir-un-marco-polaroid-en-hp-sprocket-panoram",
+      "text": "Cómo diseñar e imprimir un marco Polaroid en HP Sprocket Panorama"
+    },
+    {
+      "id": "como-imprimir-fotos-carnet-dni-y-pasaporte-con-medidas-exactas-e",
+      "text": "Cómo imprimir fotos carnet (DNI y pasaporte) con medidas exactas en mm"
+    },
+    {
+      "id": "diagnostico-tecnico-codigos-led-temperaturas-y-atascos",
+      "text": "Diagnóstico técnico: códigos LED, temperaturas y atascos"
+    },
+    {
+      "id": "errores-comunes-con-rollos-continuos-y-como-evitarlos",
+      "text": "Errores comunes con rollos continuos y cómo evitarlos"
+    }
+  ],
+  "html": "<h2 id=\"arquitectura-termica-zink-y-especificaciones-de-la-hp-sprocket-p\">Arquitectura térmica ZINK y especificaciones de la HP Sprocket Panorama</h2>\n<p>A diferencia de las impresoras de formato fijo, la <strong>HP Sprocket Panorama</strong> utiliza un rollo continuo autoadhesivo ZINK (Zero Ink) de <strong>50,8 mm (2 pulgadas) de ancho por 5 metros de longitud</strong>. Su cabezal térmico activa cristales cian, amarillo y magenta incrustados en el papel a <strong>313,58 × 313,58 ppp</strong> (12,35 píxeles por milímetro), permitiendo longitudes de <strong>12,7 mm a 228,6 mm</strong> (0,5 a 9 pulgadas) mediante una cuchilla manual integrada.</p>\n<p>Este sistema prescinde de cartuchos y revelado químico: frente a los 90 segundos de Instax o los 10 a 15 minutos de Polaroid, la copia ZINK sale seca al instante. Tampoco utiliza película con sensibilidad ISO física ni pilas AA alcalinas de 1,5 V o NiMH de 1,2 V; integra una batería interna de iones de litio de <strong>7,4 V y 1000 mAh</strong> recargable por USB-C en 150 minutos. Para optimizar ciclos de carga en impresión térmica portátil, consulta <a href=\"/impresoras-portatiles/bateria-autonomia-impresiones-polaroid-hi-print-gen-2/\">Cuántas Fotos Imprime por Carga la Polaroid Hi-Print Gen 2 y Cómo Cuidar la Batería</a>. Con todo, conviene usar archivos originales disparados entre <strong>ISO 50 e ISO 400</strong> para evitar ruido cromático al escalar a 313 ppp.</p> <h2 id=\"como-imprimir-un-collage-o-tira-photo-booth-sin-recortar-caras\">Cómo imprimir un collage o tira Photo Booth sin recortar caras</h2>\n<p>Si buscas <strong>imprimir collage marco polaroid hp sprocket panorama</strong> con encuadres limpios en la aplicación oficial (iOS y Android vía Bluetooth 5.0), evita el ajuste automático «Best Fit», ya que recorta los bordes laterales para rellenar el ancho de 50,8 mm.</p>\n<h3>Pasos para configurar tiras y mosaicos</h3>\n<ul>\n<li><strong>Define la longitud en Custom:</strong> En la app, elige <strong>Custom</strong> y marca entre <strong>152,4 mm (6 pulgadas) y 177,8 mm (7 pulgadas)</strong> para tiras de cuatro tomas, o sube hasta <strong>228,6 mm (9 pulgadas)</strong> para collages de seis u ocho miniaturas.</li>\n<li><strong>Calcula los márgenes en píxeles:</strong> Sobre los 50,8 mm de ancho (unos 627 px a 313,58 ppp), deja separadores y bordes blancos de <strong>3 a 4 mm (37 a 50 px)</strong>. Cada celda cuadrada medirá unos <strong>42 × 42 mm</strong> sin cortar cabezas.</li>\n<li><strong>Aprovecha el modo Photo Booth:</strong> Su temporizador dispara cuatro fotos seguidas y las maqueta en formato tira vertical automáticamente.</li>\n<li><strong>Corta tras el avance completo:</strong> Espera a que cese el motor de arrastre, comprueba los 4 mm de margen final y acciona la cuchilla física con un golpe firme.</li>\n</ul> <h2 id=\"como-disenar-e-imprimir-un-marco-polaroid-en-hp-sprocket-panoram\">Cómo diseñar e imprimir un marco Polaroid en HP Sprocket Panorama</h2>\n<p>El marco instantáneo tradicional combina una foto cuadrada con bordes finos arriba y a los lados más un faldón inferior ancho. Para replicarlo con exactitud sobre el rollo de 50,8 mm, fija la longitud en <strong>63,5 mm (2,5 pulgadas)</strong> en el modo Custom.</p>\n<p>Dentro de ese rectángulo de 50,8 × 63,5 mm, asigna <strong>3,5 mm</strong> de borde blanco superior y lateral, y <strong>16 mm</strong> en el margen inferior. El área visible quedará en <strong>43,8 × 44 mm</strong>, manteniendo una proporción 1:1 equilibrada. Para valorar cómo rinde este formato reducido frente a la emulsión instantánea real, revisa <a href=\"/peliculas-y-papel/instax-wide-brushed-metallics-vs-polaroid-i-type-color/\">Instax Wide Brushed Metallics vs Polaroid i-Type Color: Diferencias en Color, Medidas y Costo por Foto</a>.</p>\n<blockquote><strong>Ajuste de color en ZINK:</strong> Antes de imprimir un marco Polaroid, reduce el contraste un 10 % y sube las sombras un 15 % en el editor de la app para evitar negros empastados y tonos piel fríos.</blockquote> <h2 id=\"como-imprimir-fotos-carnet-dni-y-pasaporte-con-medidas-exactas-e\">Cómo imprimir fotos carnet (DNI y pasaporte) con medidas exactas en mm</h2>\n<p>El ancho de 50,8 mm admite tanto el formato español de DNI/pasaporte (<strong>26 × 32 mm</strong>) como el estándar Schengen internacional (<strong>35 × 45 mm</strong>). Como la app no incluye guías biométricas certificadas, prepara el archivo previamente en tu teléfono:</p>\n<ul>\n<li><strong>Crea un lienzo exacto a 313,58 ppp:</strong> Genera un fondo blanco puro (RGB 255,255,255) de <strong>627 × 494 px</strong> (50,8 × 40 mm) para DNI de 26 × 32 mm, o de <strong>627 × 618 px</strong> (50,8 × 50 mm) para carnet de 35 × 45 mm.</li>\n<li><strong>Centra el retrato a escala:</strong> Inserta la fotografía en <strong>321 × 395 px</strong> (26 × 32 mm) o <strong>432 × 556 px</strong> (35 × 45 mm) con finas marcas de corte grises de 1 px en las esquinas exteriores.</li>\n<li><strong>Imprime sin filtros ni reescalado:</strong> Carga el archivo en la app, selecciona <strong>Custom</strong> con <strong>1,6 pulgadas (40,6 mm)</strong> o <strong>2 pulgadas (50,8 mm)</strong> de largo y desactiva bordes decorativos.</li>\n</ul>\n<p>Ten presente que el papel ZINK tiene un ligero matiz cálido frente a la sublimación térmica (4PASS). Si necesitas copias oficiales con máxima neutralidad cromática o varias fotos carnet en una hoja de 10 × 15 cm, consulta <a href=\"/impresoras-portatiles/como-conectar-movil-kodak-dock-plus-4pass/\">Cómo Conectar la Kodak Dock Plus 4PASS a iPhone y Android por Bluetooth o WiFi</a>.</p> <h2 id=\"diagnostico-tecnico-codigos-led-temperaturas-y-atascos\">Diagnóstico técnico: códigos LED, temperaturas y atascos</h2>\n<p>El chasis de la Panorama (146 × 76 × 63,5 mm) informa cualquier incidencia mediante sus indicadores LED y sensores térmicos:</p>\n<h3>Códigos de luz LED</h3>\n<ul>\n<li><strong>LED de batería parpadeando en rojo:</strong> Nivel crítico entre el <strong>4 % y el 15 %</strong>; recarga por USB-C antes de lanzar collages largos.</li>\n<li><strong>LED del cortador parpadeando en rojo:</strong> Fin de rollo, atasco en la ranura de salida o sobrecalentamiento del cabezal térmico.</li>\n<li><strong>LED blanco fijo o parpadeante:</strong> Impresora lista, emparejando Bluetooth 5.0 o transfiriendo imagen.</li>\n</ul>\n<h3>Temperatura operativa y almacenamiento</h3>\n<p>Opera de forma óptima entre <strong>15 °C y 32 °C</strong>. Superar los 32 °C activa una pausa de protección térmica; por debajo de 15 °C, los tintes ZINK pierden saturación y viran al azul. Carga la batería entre <strong>0 °C y 45 °C</strong> y conserva los rollos sellados entre <strong>-10 °C y 45 °C</strong> lejos de la humedad.</p> <h2 id=\"errores-comunes-con-rollos-continuos-y-como-evitarlos\">Errores comunes con rollos continuos y cómo evitarlos</h2>\n<ul>\n<li><strong>Tirar de la tira antes de terminar la expulsión:</strong> Al ser un rollo continuo y no una hoja precortada de 50 × 76 mm, cualquier tracción manual altera el paso del motor y provoca bandas horizontales blancas en collages largos.</li>\n<li><strong>Cargar el rollo con holgura lateral:</strong> Si el papel no queda alineado contra las guías del carrete, las tiras de 150 a 228 mm salen torcidas.</li>\n<li><strong>Abusar de fondos negros en tiradas de 9 pulgadas:</strong> Eleva la temperatura del cabezal y acelera la caída de batería de 1000 mAh.</li>\n<li><strong>Retirar el protector adhesivo antes de cortar fotos carnet:</strong> Recorta siempre con regla y cúter sobre el respaldo intacto para no dañar las esquinas.</li>\n</ul>",
+  "words": 1545,
+  "image": null
+}

@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-polaroid-now-y-now-plus/",
+  "slug": "contador-marcado-en-s-no-baja-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "datePublished": "2027-04-28",
+  "dateModified": "2027-04-28",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Contador en S no baja en Polaroid Now y Now+: Solución",
+  "metaDescription": "¿El contador marcado en S no baja en tu Polaroid Now o Now+? Descubre por qué ocurre con el display 5/S y aplica el reset paso a paso para desbloquearlo.",
+  "primaryKeyword": "contador marcado en s no baja polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "En Polaroid Now y Now+, la aparente «S» del contador LED de 7 segmentos es en realidad el dígito «5» (cinco fotos restantes). Si no baja al disparar, se debe a batería insuficiente, puerta mal cerrada o atasco mecánico. Abre la compuerta a oscuras, pulsa ON/OFF durante 8 segundos, carga a 5 V por USB y reinserta el cartucho.",
+  "keyPoints": [
+    "En un display LED de 7 segmentos, el número 5 comparte exactamente los mismos trazos que una «S», a diferencia de las cámaras Instax donde «S» indica Start (vacío).",
+    "El reinicio oficial en Polaroid Now y Now+ consiste en abrir la puerta frontal y mantener pulsado el botón ON | OFF durante más de 8 segundos.",
+    "Una batería Li-ion por debajo del umbral bloquea el motor de expulsión y el condensador del flash aunque el visor trasero siga iluminado.",
+    "Estas cámaras no memorizan cartuchos a medias: al abrir y cerrar la puerta con un paquete de 107 × 88 mm dentro, el contador vuelve a marcar 8.",
+    "Por debajo de 13 °C, la pasta química aumenta su viscosidad y frena el avance entre los rodillos de acero inoxidable."
+  ],
+  "comparison": {
+    "columns": [
+      "Código / Síntoma en LED",
+      "Significado técnico real",
+      "Causa habitual del bloqueo",
+      "Acción correctiva recomendada"
+    ],
+    "rows": [
+      [
+        "5 (parece una S) fijo",
+        "Quedan 5 fotos en el cartucho (ISO 640)",
+        "Batería baja para flash/motor, puerta sin clic o disparo a medio ciclo",
+        "Cargar 90 min a 5 V y aplicar reset de 8 s con puerta abierta"
+      ],
+      [
+        "0 parpadeando o fijo",
+        "Sin película detectada (0 de 8 fotos)",
+        "Chasis i-Type/600 mal asentado o microinterruptor sucio",
+        "Presionar el cartucho de 107 × 88 mm hasta oír el clic"
+      ],
+      [
+        "- (guion central)",
+        "Darkslide protector sin expulsar",
+        "Obstrucción en la ranura de salida o motor sin fuerza",
+        "Revisar rodillos, recargar batería y cerrar compuerta firme"
+      ],
+      [
+        "door en pantalla",
+        "Puerta del compartimento abierta",
+        "Pestillo lateral sin encajar o sensor de cierre fatigado",
+        "Presionar la compuerta frontal hasta bloquear el pestillo"
+      ],
+      [
+        "c o L en pantalla",
+        "Sujeto a < 0,55 m (c) o fallo de lente (L)",
+        "Enfoque por debajo de 550 mm o bloqueo en doble lente",
+        "Alejarse al menos 0,6 m o reiniciar manteniendo ON/OFF 8 s"
+      ],
+      [
+        "b o LED rojo fijo",
+        "Batería Li-ion por debajo del umbral",
+        "Tensión insuficiente para mover rodillos y flash",
+        "Conectar USB-C (Gen 2) o Micro-USB (Gen 1) con cargador de 5 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara analizada (autofocus y USB-C)"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Versión avanzada con app Bluetooth"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type ISO 640 compatible"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué significa realmente la «S» que aparece en el contador de mi Polaroid Now o Now+?",
+      "a": "No es una letra «S». En el visor LED de 7 segmentos de la Polaroid Now y Now+, el número 5 comparte exactamente los mismos trazos que una S mayúscula y significa que quedan 5 disparos en el cartucho. Solo en cámaras Fujifilm Instax existe la letra S mecánica para indicar Start (inicio)."
+    },
+    {
+      "q": "¿Por qué el contador vuelve a marcar 8 si todavía me quedaban 5 fotos en el cartucho?",
+      "a": "Las Polaroid Now y Now+ no almacenan memoria por cartucho individual. Su interruptor mecánico reinicia automáticamente el contador digital a 8 cada vez que abres y cierras la compuerta frontal con un chasis insertado. Si te quedaban 5 fotos físicas tras un reinicio, anótalas aparte para saber cuándo termina el paquete."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid 600 para desbloquear la cámara si la batería está baja?",
+      "a": "No resolverá un bloqueo de batería de la cámara. Aunque los cartuchos Polaroid 600 integran una pila interna de 6 V para cámaras vintage, tanto la Polaroid Now como la Now+ alimentan su motor, su sistema autofocus y el flash exclusivamente desde su batería recargable de litio interna."
+    },
+    {
+      "q": "¿Cómo sé si el problema es de la cámara o de un cartucho i-Type defectuoso?",
+      "a": "Retira el cartucho en oscuridad total, inspecciona la lengüeta metálica inferior (pick arm) y coloca un paquete vacío de prueba con una foto velada. Si al cerrar la puerta expulsa la lámina y baja de 8 a 7 tras cargar 90 minutos a 5 V, el fallo estaba en un atasco del cartucho anterior."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-que-indica-realmente-el-contador-led-en-polaroid-now-y-now",
+      "text": "1. Qué indica realmente el contador LED en Polaroid Now y Now+"
+    },
+    {
+      "id": "2-causas-tecnicas-del-bloqueo-y-caida-de-tension",
+      "text": "2. Causas técnicas del bloqueo y caída de tensión"
+    },
+    {
+      "id": "3-solucion-paso-a-paso-para-desbloquear-el-contador",
+      "text": "3. Solución paso a paso para desbloquear el contador"
+    },
+    {
+      "id": "4-errores-comunes-que-agravan-el-atasco",
+      "text": "4. Errores comunes que agravan el atasco"
+    },
+    {
+      "id": "5-cuando-acudir-al-servicio-tecnico",
+      "text": "5. Cuándo acudir al servicio técnico"
+    }
+  ],
+  "html": "<p>Cuando buscas solución porque el <strong>contador marcado en S no baja en Polaroid Now</strong> o Now+, conviene aclarar primero un detalle de diseño: las cámaras Polaroid de las generaciones 1 y 2 no incluyen la letra «S» en su electrónica. Lo que muestra el visor LED trasero de 7 segmentos es el dígito <strong>5</strong>, idéntico visualmente a una «S» mayúscula.</p> <p>Esta confusión es habitual frente a cámaras Fujifilm Instax, cuyo contador mecánico sí marca una «S» («Start») antes de expulsar el cartón protector o <strong>darkslide</strong>. Aun así, si tu Polaroid marca ese <strong>5 con aspecto de S</strong> y no desciende a 4 al disparar, existe un bloqueo eléctrico, mecánico o de firmware que frena el ciclo.</p> <h2 id=\"1-que-indica-realmente-el-contador-led-en-polaroid-now-y-now\">1. Qué indica realmente el contador LED en Polaroid Now y Now+</h2> <p>El visor trasero de 7 segmentos muestra cifras del <strong>8 al 1</strong> junto a códigos de estado. A diferencia de otros sistemas, la memoria de estas cámaras no guarda el conteo por cartucho individual: cada vez que abres y cierras la puerta frontal con un chasis dentro, el marcador se reinicia a <strong>8</strong>.</p> <p>Si el display queda congelado en <strong>5</strong> (con forma de S) tras tres disparos y no baja en el cuarto, el microinterruptor de ciclo no registró la salida de la fotografía:</p> <ul> <li><strong>8 a 1:</strong> Fotos restantes (el 5 comparte trazos exactos con la S).</li> <li><strong>0:</strong> Cámara vacía o chasis sin detectar.</li> <li><strong>Guion (-):</strong> Cartucho nuevo con el darkslide aún dentro.</li> <li><strong>door:</strong> Puerta mal cerrada o sensor de pestillo sin contacto.</li> <li><strong>c / L:</strong> Sujeto a menos de 0,55 m (550 mm) o fallo en el cambio de doble lente.</li>\n</ul> <h2 id=\"2-causas-tecnicas-del-bloqueo-y-caida-de-tension\">2. Causas técnicas del bloqueo y caída de tensión</h2> <h3>Batería interna descargada frente a pilas AA (1,5 V vs 1,2 V)</h3> <p>Aunque el LED trasero apenas consume corriente y siga encendido mostrando 5/S, el motor de arrastre y el condensador del flash exigen un pico alto de energía. Las Polaroid Now y Now+ montan una celda interna de litio que carga a <strong>5 V</strong> por <strong>USB-C</strong> (Gen 2) o <strong>Micro-USB</strong> (Gen 1), con autonomía para unos 15 cartuchos (120 fotos).</p> <p>Ocurre un síntoma paralelo al de las cámaras con pilas AA, donde usar recargables NiMH de <strong>1,2 V</strong> en lugar de alcalinas de <strong>1,5 V</strong> reduce la tensión total (de 3,0 V a 2,4 V en pares, o de 6,0 V a 4,8 V en cuatro pilas) y deja el contador bloqueado en «S». Aunque uses película <strong>Polaroid 600</strong> —con batería integrada de <strong>6 V</strong>— en lugar de <strong>i-Type</strong>, la Now y Now+ dependen solo de su litio interno. De noche, si el flash dispara el consumo, puedes apoyarte en luz continua como la de <a href=\"/guias-y-soluciones/mejores-luces-led-portatiles-para-camaras-instantaneas/\">Mejores Mini Focos LED Portátiles para Fotos Instantáneas de Noche</a>.</p> <h3>Atasco en rodillos, película de 107 × 88 mm y sensores</h3> <p>Cada cartucho i-Type y 600 mide <strong>107 × 88 mm</strong> (imagen útil de <strong>79 × 79 mm</strong>, sensibilidad <strong>ISO 640</strong>). Un brazo extractor metálico («pick arm») empuja la lámina inferior hacia dos rodillos de acero inoxidable. Si la esquina choca, hay pasta reveladora seca o el chasis no encajó con un clic firme, el motor corta por sobrecorriente y el 5/S queda inmóvil.</p> <h3>Doble lente, temperatura y Bluetooth en la Now+</h3> <p>El autofocus alterna entre la lente de retrato de <strong>94,96 mm</strong> (0,55 m a 1,3 m) y la estándar de <strong>102,35 mm</strong> (1,3 m a infinito). Por debajo de <strong>0,55 m</strong> o ante un fallo de lente («L»), el obturador se inhibe. En la <strong>Polaroid Now+</strong>, además, una sesión <strong>Bluetooth</strong> abierta en la app puede dejar el disparo en pausa.</p> <p>También influye el clima: la cámara opera entre <strong>4 °C y 42 °C</strong>, pero la química exige de <strong>13 °C a 28 °C</strong> para revelarse en <strong>10 a 15 minutos</strong> (color) o <strong>5 a 10 minutos</strong> (blanco y negro). Con frío inferior a 13 °C la pasta se espesa y exige más par al motor; cuida la estabilidad de tus copias siguiendo <a href=\"/trucos/como-evitar-que-tus-fotos-instantaneas-se-arruinen-con-el-tiempo/\">Cómo Evitar que tus Fotos Instantáneas se Arruinen con el Tiempo: Consejos Prácticos y Efectivos</a>.</p> <h2 id=\"3-solucion-paso-a-paso-para-desbloquear-el-contador\">3. Solución paso a paso para desbloquear el contador</h2> <p>Sigue esta secuencia exacta para recuperar el conteo sin velar las exposiciones restantes:</p> <ul> <li><strong>Paso 1 — Carga 90 minutos con adaptador de 5 V:</strong> Usa un cargador de pared de 5 V / 1 A o 2 A por USB-C (Gen 2) o Micro-USB (Gen 1). Evita puertos USB antiguos de ordenador o cargadores rápidos de portátil que no despiertan celdas agotadas.</li> <li><strong>Paso 2 — Desconecta la app (solo Now+):</strong> Desactiva el Bluetooth del móvil y comprueba que el aro LED frontal no parpadea en azul esperando disparo remoto.</li> <li><strong>Paso 3 — Reinicio maestro de 8 segundos:</strong> Entra en una habitación a oscuras o usa una bolsa de cambio. Abre la puerta frontal del cartucho, mantén pulsado el botón <strong>ON | OFF</strong> durante <strong>más de 8 segundos</strong> hasta que el sistema reinicie y vuelve a cerrar.</li> <li><strong>Paso 4 — Limpia rodillos y reasienta el chasis:</strong> En oscuridad, retira el cartucho sin tocar la foto superior, limpia los rodillos con microfibra húmeda en agua (sin alcohol) y presiona el paquete de 107 × 88 mm hasta oír el clic.</li>\n</ul> <blockquote><strong>Aviso importante:</strong> Al cerrar la puerta tras el reset, el display marcará <strong>8</strong> aunque solo queden 5 fotos físicas. Apunta el número real para evitar disparos en vacío al final.</blockquote> <h2 id=\"4-errores-comunes-que-agravan-el-atasco\">4. Errores comunes que agravan el atasco</h2> <ul> <li><strong>Meter un clip en orificios de la carcasa:</strong> Las Polaroid Now y Now+ no tienen botón físico «pinhole»; el único reset oficial es mantener ON/OFF 8 segundos con la puerta abierta.</li> <li><strong>Abrir la compuerta con luz ambiente:</strong> Sin el darkslide, la luz vela al instante la foto superior (ISO 640) y la expulsa blanca. Este fallo químico difiere del de cabezal en equipos híbridos, como detallamos en <a href=\"/guias-y-soluciones/fotos-salen-totalmente-blancas-en-kodak-mini-shot-4pass/\">Por Qué las Fotos Salen Totalmente Blancas en Kodak Mini Shot 4PASS: Solución Paso a Paso</a>.</li> <li><strong>Cargar película fría sin aclimatar:</strong> Pasar un cartucho de la nevera a la cámara sin esperar a 18-22 °C crea condensación sobre contactos y rodillos, tal como ocurre en otras marcas al ignorar las pautas de <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-mini-contact-sheet/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Mini Contact Sheet</a>.</li> <li><strong>Jalar una foto trabada con pinzas:</strong> Tirar desde la ranura de salida descalibra la separación de los rodillos metálicos; libérala siempre abriendo la compuerta frontal despacio.</li>\n</ul> <h2 id=\"5-cuando-acudir-al-servicio-tecnico\">5. Cuándo acudir al servicio técnico</h2> <p>Si tras cargar al 100 %, limpiar rodillos y aplicar el reinicio de 8 segundos el marcador sigue clavado en 5/S o muestra el código «L» de manera permanente, existe un daño físico: brazo extractor doblado, microinterruptor de puerta vencido («door» continuo) o celda de litio degradada incapaz de entregar pico de corriente al motor. No desmontes la carcasa por tu cuenta, ya que el condensador del flash almacena alta tensión incluso con el equipo apagado.</p>",
+  "words": 1666,
+  "image": null
+}

@@ -1,0 +1,128 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-kodak-mini-shot-4pass/",
+  "slug": "contador-marcado-en-s-no-baja-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-04",
+  "datePublished": "2027-05-04",
+  "dateModified": "2027-05-04",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Contador en S no baja en Kodak Mini Shot 4PASS: Solución",
+  "metaDescription": "¿El contador marcado en S no baja en tu Kodak Mini Shot 4PASS? Revisa cartucho, voltajes, códigos LED y botón Reset con esta guía técnica.",
+  "primaryKeyword": "contador marcado en s no baja kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Si el contador marcado en S no baja en tu Kodak Mini Shot 4PASS, la cámara permanece en estado inicial (Start) por fallo de lectura del cartucho o bloqueo de firmware. Carga la batería al 100 % (5 V / 1 A), extrae el cartucho 4PASS, tensa suavemente la cinta amarilla, reinsértalo hasta el clic y pulsa el botón Reset con un alfiler.",
+  "keyPoints": [
+    "La letra «S» (Start) indica que la placa no detecta el inicio del cartucho 4PASS o que la cámara sufrió un bloqueo térmico o de firmware.",
+    "La batería Li-Po interna de 3,7 V necesita carga estable de 5 V / 1 A; por debajo de ~3,4 V bajo carga el motor de arrastre se detiene.",
+    "Cada impresión 4PASS tarda 50 a 60 segundos y requiere trabajar entre 15 °C y 30 °C sin extraer cartuchos a medio uso.",
+    "Tensar suavemente la cinta amarilla YMCO, reinsertar el cartucho hasta el clic y pulsar el botón Reset durante 3 segundos resuelve la mayoría de bloqueos."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Kodak Mini Shot 2 Retro (4PASS)",
+      "Kodak Mini Shot 3 Retro (4PASS)",
+      "Sistema químico Instax / Polaroid"
+    ],
+    "rows": [
+      [
+        "Formato de impresión",
+        "54 x 86 mm (2,1 x 3,4\")",
+        "76 x 76 mm (3 x 3\")",
+        "54 x 86 mm (Mini) / 88 x 107 mm (600)"
+      ],
+      [
+        "Tecnología y tiempo",
+        "Sublimación 4PASS (50-60 s)",
+        "Sublimación 4PASS (50-60 s)",
+        "Película química ISO 800/640 (90 s - 15 min)"
+      ],
+      [
+        "Alimentación / Voltaje",
+        "Li-Po interna 3,7 V (carga 5 V / 1 A)",
+        "Li-Po interna 3,7 V (carga 5 V / 1 A)",
+        "2x AA 1,5 V (evitar NiMH 1,2 V) o Li-Ion i-Type"
+      ],
+      [
+        "Temperatura óptima",
+        "15 °C a 30 °C",
+        "15 °C a 30 °C",
+        "13 °C a 28 °C (revelado sensible al frío)"
+      ],
+      [
+        "Significado de «S» / Bloqueo",
+        "Estado Start / error lectura cartucho o firmware",
+        "Estado Start / error lectura cartucho o firmware",
+        "Start: lámina protectora negra sin expulsar"
+      ],
+      [
+        "Acción de desbloqueo",
+        "Reasentar cartucho + botón Reset con alfiler",
+        "Reasentar cartucho + botón Reset con alfiler",
+        "Pulsar disparador con pilas AA 1,5 V nuevas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4PASS 76 x 76 mm"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho original 4PASS de recambio"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4PASS de sobremesa compatible"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi Kodak Mini Shot 4PASS marca S o no descuenta las fotos restantes?",
+      "a": "Indica que la cámara sigue en estado inicial (Start) porque no detecta el avance del cartucho 4PASS o sufrió un bloqueo electrónico. Suele resolverse cargando la batería Li-Po al 100 % con un cargador de 5 V / 1 A, reinsertando el cartucho hasta el clic tras tensar la cinta amarilla y pulsando el botón Reset."
+    },
+    {
+      "q": "¿Dónde está el botón Reset en la Kodak Mini Shot 2 y 3 Retro?",
+      "a": "El orificio Reset está empotrado en la base o en el lateral de la carcasa, normalmente cerca del puerto de carga USB. Introduce un alfiler, clip metálico o extractor de tarjeta SIM y mantén pulsado durante 3 segundos para reiniciar la placa sin perder tus ajustes básicos."
+    },
+    {
+      "q": "¿Se puede recuperar un cartucho 4PASS si lo saqué a medias y el contador se bloqueó?",
+      "a": "Si retiraste un cartucho a medio usar, el contador interno puede quedar desincronizado respecto a las hojas reales. Reinstala el cartucho hasta oír el clic, realiza un Reset físico y lanza una impresión de prueba; si la cinta YMCO está arrugada o rota, será necesario sustituir el cartucho por uno nuevo."
+    },
+    {
+      "q": "¿Qué cargador y temperatura evitan bloqueos en el contador 4PASS?",
+      "a": "Usa siempre un cargador estándar de 5 V / 1 A durante al menos 90 minutos y opera la cámara entre 15 °C y 30 °C. Las temperaturas inferiores a 10 °C reducen la tensión efectiva de la batería Li-Po y endurecen la cinta térmica, mientras que superar los 35 °C activa la protección contra sobrecalentamiento."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-contador-marcado-en-s-no-baja-en-kodak-mini-shot-4pas",
+      "text": "Por qué el contador marcado en S no baja en Kodak Mini Shot 4PASS"
+    },
+    {
+      "id": "diagnostico-electrico-bateria-li-po-voltajes-y-temperatura",
+      "text": "Diagnóstico eléctrico: batería Li-Po, voltajes y temperatura"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-desbloquear-el-contador-en-s",
+      "text": "Solución paso a paso para desbloquear el contador en S"
+    },
+    {
+      "id": "codigos-de-luces-led-y-errores-asociados",
+      "text": "Códigos de luces LED y errores asociados"
+    },
+    {
+      "id": "errores-de-uso-que-bloquean-el-contador-y-como-evitarlos",
+      "text": "Errores de uso que bloquean el contador y cómo evitarlos"
+    }
+  ],
+  "html": "<p>Ver que el <strong>contador marcado en S no baja en Kodak Mini Shot 4PASS</strong> frustra de inmediato, sobre todo al estrenar un cartucho de 8 o 10 hojas y comprobar que la cámara no imprime ni descuenta copias. Aunque el sistema híbrido de Kodak difiere del carrete químico clásico, la letra «S» (Start o espera inicial) indica que la controladora aún no ha validado el primer ciclo de avance físico del papel térmico.</p> <p>En esta guía técnica repasamos por qué se congela el conteo en las series <strong>Kodak Mini Shot 2 Retro (C210R)</strong>, <strong>Mini Shot 3 Retro (C300R)</strong> y <strong>Mini Shot 4 Era</strong>, qué papel juegan los voltajes y la temperatura, y cómo desbloquear el mecanismo paso a paso sin dañar la cinta YMCO.</p> <h2 id=\"por-que-el-contador-marcado-en-s-no-baja-en-kodak-mini-shot-4pas\">Por qué el contador marcado en S no baja en Kodak Mini Shot 4PASS</h2> <p>Una Kodak Mini Shot 4PASS combina un sensor CMOS de 10 a 13 MP (ISO automático gestionado por procesador y pantalla LCD de 1,7 a 3,5 pulgadas) con un motor de sublimación térmica YMCO. Su cartucho todo en uno integra el papel y la lámina de color amarillo, magenta, cian y el laminado protector.</p> <p>Cuando el indicador queda retenido en «S» o no descuenta copias tras pulsar imprimir, suelen intervenir tres causas:</p> <ul>\n<li><strong>Desajuste del cartucho ICRG:</strong> si la carcasa no presiona por completo el microinterruptor de la compuerta, el firmware interpreta que el paquete sigue sin inicializar.</li>\n<li><strong>Holgura en la cinta amarilla (YMCO):</strong> si el rollo interno perdió tensión durante el transporte, los sensores ópticos detectan un posible atasco antes de mover la hoja.</li>\n<li><strong>Desincronización de memoria:</strong> extraer un cartucho de 10 o 30 hojas a medio uso rompe la correspondencia entre el conteo guardado y las láminas reales.</li>\n</ul> <h3>Diferencia entre la «S» electrónica de 4PASS y el visor mecánico químico</h3> <p>Quienes vienen de cámaras analógicas suelen mezclar ambos sistemas. En una Fujifilm Instax con película química ISO 800 (90 segundos de revelado), la «S» figura en una ventana mecánica trasera hasta expulsar la lámina protectora negra; puedes ampliar detalles en <a href=\"/peliculas-y-papel/camaras-compatibles-y-alternativas-instax-mini-soft-lavender/\">Qué Cámaras Usan Instax Mini Soft Lavender y Mejores Alternativas Compatibles</a>.</p> <p>Por el contrario, Kodak 4PASS carece de lámina negra y revelado químico en frío: cada copia tarda <strong>50 a 60 segundos</strong> en completar cuatro pasadas térmicas (54 x 86 mm en Mini Shot 2, 76 x 76 mm en Mini Shot 3 y 100 x 100 mm en Mini Shot 4). Si el contador permanece en «S» en el LCD o en la app KODAK Photo Printer, el cabezal ni siquiera inició el precalentamiento.</p> <h2 id=\"diagnostico-electrico-bateria-li-po-voltajes-y-temperatura\">Diagnóstico eléctrico: batería Li-Po, voltajes y temperatura</h2> <p>La alimentación es el punto más olvidado cuando el contador se congela. Mientras muchas instantáneas clásicas emplean dos pilas AA alcalinas de 1,5 V (3,0 V) —y fallan con recargables NiMH de 1,2 V (2,4 V totales)—, la Kodak Mini Shot 4PASS integra una <strong>batería Li-Po de 3,7 V</strong> cargada por USB a <strong>5 V / 1 A</strong>.</p> <p>Aunque la pantalla LCD consuma poca corriente y parezca operativa, el cabezal térmico y el motor de arrastre exigen un pico alto de intensidad al transferir los tintes. Si la celda cae por debajo de ~3,4 V bajo carga o sufrió descarga profunda, la placa aborta la tracción y deja el contador bloqueado. Asimismo, la sublimación requiere trabajar entre <strong>15 °C y 30 °C</strong>: bajo 10 °C aumenta la resistencia interna de la batería y sobre 35 °C salta la protección térmica. Si observas bloqueos eléctricos similares en equipos analógicos, revisa <a href=\"/guias-y-soluciones/luz-naranja-parpadea-rapido-en-polaroid-600-vintage/\">Qué Significa el Parpadeo Rápido de Luz Naranja o Roja en Polaroid 600 Vintage: Solución Paso a Paso</a>.</p> <h2 id=\"solucion-paso-a-paso-para-desbloquear-el-contador-en-s\">Solución paso a paso para desbloquear el contador en S</h2> <p>Aplica estos cinco pasos en orden para restablecer la lectura del cartucho:</p> <ul>\n<li><strong>Paso 1. Carga estable de 5 V / 1 A:</strong> conecta la cámara a un cargador de pared de 5 V y 1 A (evita puertos USB de portátil con baja corriente) durante 90 minutos hasta que el LED marque carga completa.</li>\n<li><strong>Paso 2. Inspección de la cinta YMCO:</strong> apaga el equipo, abre la compuerta lateral y saca el cartucho (ICRG-2xx de 54 x 86 mm o ICRG-3xx de 76 x 76 mm). No toques las hojas ni el film con los dedos; si la cinta amarilla está floja, gira ligeramente el engranaje en el sentido de la flecha para tensarla.</li>\n<li><strong>Paso 3. Reinserción con clic firme:</strong> desliza el cartucho por sus guías hasta oír el clic de anclaje y cierra la tapa sin forzar las pestañas.</li>\n<li><strong>Paso 4. Pulsación del botón Reset:</strong> localiza el orificio <strong>Reset</strong> en la base o lateral junto al puerto USB (el cuerpo compacto original mide 132,4 x 78,2 x 25,4 mm). Presiona 3 segundos con un alfiler o extractor SIM para reiniciar el controlador.</li>\n<li><strong>Paso 5. Firmware y copia de prueba:</strong> enciende la cámara, comprueba actualizaciones en la app KODAK Photo Printer vía Bluetooth y lanza una impresión verificando el ciclo de ~55 segundos y la bajada del contador.</li>\n</ul> <blockquote><strong>Advertencia técnica:</strong> si una foto queda a medio salir durante el ciclo de cuatro pasadas, nunca tires de ella con la mano. Apaga y enciende el equipo para que expulse el papel automáticamente; forzar la hoja rompe la cinta YMCO e inutiliza el cartucho entero.</blockquote> <h2 id=\"codigos-de-luces-led-y-errores-asociados\">Códigos de luces LED y errores asociados</h2> <p>El LED de estado permite diagnosticar al instante por qué no avanza el conteo:</p> <ul>\n<li><strong>Blanco o verde fijo:</strong> batería lista, cartucho reconocido y equipo preparado.</li>\n<li><strong>Blanco parpadeante:</strong> transferencia térmica 4PASS activa; no muevas la cámara ni abras la tapa.</li>\n<li><strong>Rojo fijo:</strong> batería Li-Po en carga.</li>\n<li><strong>Rojo parpadeante:</strong> atasco de papel, cartucho mal encajado, cinta rota o sobrecalentamiento.</li>\n</ul> <p>Si el LED rojo persiste tras el reinicio con batería llena, descarta primero el consumible probando un cartucho sellado nuevo antes de asumir fallo de placa, un principio de diagnóstico equivalente al explicado en <a href=\"/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/\">Polaroid el Flash No Funciona: Guía Completa de Reparación Básica</a>.</p> <h2 id=\"errores-de-uso-que-bloquean-el-contador-y-como-evitarlos\">Errores de uso que bloquean el contador y cómo evitarlos</h2> <ul>\n<li><strong>Sacar cartuchos a medias:</strong> retirar un paquete de 10 hojas con copias pendientes descalibra el registro interno.</li>\n<li><strong>Confundir formatos ICRG:</strong> los cartuchos de 54 x 86 mm, 76 x 76 mm y 100 x 100 mm no son intercambiables.</li>\n<li><strong>Humedad superior al 70 % HR:</strong> pega las hojas y frena el rodillo en el primer arrastre.</li>\n<li><strong>Cortar energía en la cuarta pasada:</strong> interrumpe el laminado protector y bloquea el arranque siguiente.</li>\n</ul> <p>Si sueles fotografiar escenas rápidas como mascotas —tema que cubrimos en <a href=\"/guias-y-soluciones/mejores-camaras-instantaneas-para-mascotas/\">Mejores Cámaras Instantáneas Rápidas para Fotografiar Perros y Mascotas</a>—, dispara primero varias tomas en la memoria digital de la Mini Shot e imprime solo la mejor para evitar atascos y sobrecalentamientos.</p>",
+  "words": 1592,
+  "image": null
+}

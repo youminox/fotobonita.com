@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-polaroid-go-gen-2/",
+  "slug": "contador-marcado-en-s-no-baja-en-polaroid-go-gen-2",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-30",
+  "datePublished": "2027-04-30",
+  "dateModified": "2027-04-30",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Polaroid Go Gen 2: Solución Paso a Paso",
+  "seoTitle": "Contador en S no baja en Polaroid Go Gen 2: Solución",
+  "metaDescription": "¿El contador marcado en S no baja en tu Polaroid Go Gen 2? Aprende a distinguir el código LED 5/S, recargar la batería USB-C y desatascar el cartucho.",
+  "primaryKeyword": "contador marcado en s no baja polaroid go",
+  "requiresImage": false,
+  "quickAnswer": "Cuando el contador de tu Polaroid Go Gen 2 parece quedarse en «S» (en realidad el dígito LED «5» de 7 segmentos o un bloqueo tras cargar el cartucho), suele deberse a baja tensión de la batería Li-ion, cierre incompleto de la puerta o atasco del darkslide. Cárgala por USB-C (5V/1A), reasienta el cartucho en oscuridad total y limpia los rodillos.",
+  "keyPoints": [
+    "El display de 7 segmentos de la Polaroid Go Gen 2 comparte trazos entre el «5» y la «S»; si no avanza, indica un ciclo mecánico interrumpido.",
+    "Una batería Li-ion de 750 mAh por debajo de su umbral óptimo enciende la pantalla LED, pero carece de par para mover el motor de expulsión.",
+    "El código «door» exige verificar los dos pestillos laterales de la compuerta para que el microinterruptor reinicie el contador a «8».",
+    "Por debajo de 13 °C, la pasta química de la película ISO 640 se espesa y aumenta la fricción en los rodillos metálicos durante la salida.",
+    "Nunca tires con fuerza del darkslide atascado ni abras la cámara con luz ambiental si deseas salvar las exposiciones restantes del paquete."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador / Síntoma",
+      "Significado Técnico Real",
+      "Causa Habitual",
+      "Acción Correctiva Directa"
+    ],
+    "rows": [
+      [
+        "«S» o «5» congelado",
+        "5 fotos restantes en display LED de 7 segmentos o bloqueo tras carga",
+        "Fallo de sincronización del brazo extractor o caída de tensión",
+        "Cargar 100 % por USB-C (5V/1A) y reasentar el cartucho en oscuridad"
+      ],
+      [
+        "«d o o r» desplazándose",
+        "Microinterruptor de compuerta trasera abierto",
+        "Cierre incompleto o suciedad en el contacto de la puerta",
+        "Presionar ambos lados hasta oír clic y limpiar pestaña con alcohol"
+      ],
+      [
+        "«0» fijo o parpadeando",
+        "Sin película disponible o error de lectura de cartucho",
+        "Paquete agotado (8/8) o cartucho mal encajado",
+        "Sustituir por cartucho Polaroid Go ISO 640 nuevo y cerrar firme"
+      ],
+      [
+        "«c» minúscula en pantalla",
+        "Aviso de proximidad o medición bloqueada",
+        "Sujeto a menos de 45 cm o dedos tapando el sensor bajo el flash",
+        "Alejarse a ≥ 45 cm y despejar los sensores frontales"
+      ],
+      [
+        "«1» o «2» parpadeando",
+        "Modo de Doble Exposición activo (no es avería)",
+        "Pulsación doble prolongada del botón superior",
+        "Realizar ambas tomas para completar la foto de 47 × 46 mm"
+      ],
+      [
+        "LED lateral rojo parpadeante",
+        "Batería Li-ion 750 mAh insuficiente para el motor",
+        "Descarga profunda o cargador inferior a 5V/1A",
+        "Conectar vía USB-C 90–120 min hasta que el LED se apague"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara analizada"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa formato i-Type"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Rival con contador «S»"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Polaroid Go Gen 2 tiene realmente una letra «S» en su contador LED?",
+      "a": "No de forma nativa como código de inicio. El display de 7 segmentos muestra del 8 al 1, 0, «door» y «c». Sin embargo, el dígito «5» utiliza exactamente los mismos segmentos que una «S», por lo que cuando la cámara se bloquea con cinco tomas restantes parece haberse quedado en «S»."
+    },
+    {
+      "q": "¿Cuánto tiempo tarda en cargarse la batería de la Polaroid Go Gen 2 y qué cargador usar?",
+      "a": "Su batería interna de ion de litio de 750 mAh tarda entre 90 y 120 minutos en cargarse por completo mediante USB-C con un adaptador estándar de 5V/1A. Cuando alcanza el 100 %, el indicador LED situado junto al puerto lateral se apaga por completo."
+    },
+    {
+      "q": "¿Puedo sacar el cartucho para reiniciar el contador sin estropear las fotos?",
+      "a": "Solo si lo haces en oscuridad absoluta (una habitación sin ninguna rendija de luz o una bolsa cambiadora opaca) y colocas de nuevo el protector negro (darkslide) encima antes de encender la luz. Si abres la puerta con luz ambiental, velarás de inmediato la primera hoja ISO 640 expuesta."
+    },
+    {
+      "q": "¿Por qué el contador se congela más en invierno o con frío intenso?",
+      "a": "Aunque el cuerpo opera entre 4 °C y 42 °C, el rango óptimo de la química Polaroid Go ISO 640 es de 13 °C a 28 °C. Con frío, la resistencia interna de la batería sube y el reactivo líquido de la hoja de 66,6 × 53,9 mm se vuelve más viscoso, exigiendo más fuerza a los rodillos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-contador-se-queda-en-s-o-5-y-no-avanza-en-polaroid-go",
+      "text": "Por qué el contador se queda en «S» (o «5») y no avanza en Polaroid Go Gen 2"
+    },
+    {
+      "id": "codigos-reales-del-display-led-en-polaroid-go-gen-2",
+      "text": "Códigos reales del display LED en Polaroid Go Gen 2"
+    },
+    {
+      "id": "solucion-paso-a-paso-si-el-contador-marcado-en-s-no-baja",
+      "text": "Solución paso a paso si el contador marcado en S no baja"
+    },
+    {
+      "id": "voltaje-temperatura-y-quimica-iso-640-factores-que-bloquean-el-a",
+      "text": "Voltaje, temperatura y química ISO 640: factores que bloquean el arrastre"
+    },
+    {
+      "id": "errores-comunes-que-agravan-el-bloqueo-del-contador",
+      "text": "Errores comunes que agravan el bloqueo del contador"
+    }
+  ],
+  "html": "<p>Ver que el <strong>contador marcado en s no baja en Polaroid Go</strong> suele generar alarma inmediata, sobre todo cuando acabas de insertar un cartucho nuevo de ocho exposiciones o la cámara deja de expulsar película a mitad de paquete. Antes de asumir una avería electrónica, conviene entender cómo interpreta el display trasero de la Polaroid Go Gen 2 los distintos estados de carga, puerta y arrastre.</p> <h2 id=\"por-que-el-contador-se-queda-en-s-o-5-y-no-avanza-en-polaroid-go\">Por qué el contador se queda en «S» (o «5») y no avanza en Polaroid Go Gen 2</h2> <p>En la <a href=\"/curiosidades/como-se-usan-las-camaras-instantaneas/\">Guía Completa: ¿Cómo Se Usan las Cámaras Instantáneas? - Aprende a Capturar Momentos</a> explicamos cómo cada fabricante gestiona la carga del cartucho. En las Fujifilm Instax con ventanilla mecánica, la letra <strong>«S» (Start)</strong> indica que el paquete es nuevo y aún no ha salido el protector oscuro. Sin embargo, la <strong>Polaroid Go Gen 2</strong> (cuerpo de 105 × 84 × 62 mm y 239 g sin película) emplea un display LED trasero de 7 segmentos.</p> <p>En una matriz de 7 segmentos, el dígito <strong>«5»</strong> comparte exactamente los mismos cinco trazos que la letra <strong>«S»</strong>. Si el sistema se congela con cinco fotos restantes o tras un fallo de inicialización, percibes una «S» fija que no desciende al disparar.</p> <h3>Las tres causas mecánicas y eléctricas detrás del bloqueo</h3> <ul>\n<li><strong>Caída de tensión bajo carga:</strong> Aunque el LED consume miliamperios mínimos, el motor exige un pico de corriente elevado al mover los engranajes. Con batería baja, la pantalla se enciende, pero el mecanismo no completa el ciclo y el contador no resta.</li>\n<li><strong>Desincronización del brazo extractor:</strong> Al cerrar la compuerta, una uña metálica engancha la pestaña del cartucho para empujar el <em>darkslide</em> negro y cada hoja de 66,6 × 53,9 mm (imagen de 47 × 46 mm). Un cartucho desplazado un milímetro hace patinar el brazo.</li>\n<li><strong>Fallo en el microinterruptor de puerta:</strong> El firmware solo reinicia el contador a <strong>«8»</strong> al detectar apertura y cierre firme de la compuerta trasera.</li>\n</ul> <h2 id=\"codigos-reales-del-display-led-en-polaroid-go-gen-2\">Códigos reales del display LED en Polaroid Go Gen 2</h2> <p>Interpretar la señal luminosa evita desmontajes innecesarios y pérdida de película ISO 640. La segunda generación muestra seis códigos principales:</p> <ul>\n<li><strong>Números del «8» al «1» fijos:</strong> Exposiciones restantes exactas. El «5» luce idéntico a una «S».</li>\n<li><strong>«0» fijo o parpadeante:</strong> Paquete agotado o fallo al detectar película válida.</li>\n<li><strong>«d o o r» en desplazamiento:</strong> Compuerta trasera abierta o mal encajada en un lateral.</li>\n<li><strong>«c» minúscula:</strong> Alerta de distancia mínima o sensor tapado; su óptica dual (f/9 y f/42, obturación de 1/300 s a 1 s) exige al menos <strong>45 cm</strong> entre lente y sujeto.</li>\n<li><strong>«1» o «2» parpadeando:</strong> Doble Exposición activa esperando toma.</li>\n<li><strong>Barras animadas y punto de flash:</strong> Las líneas confirman expulsión en curso; el punto fijo indica flash cargado y el parpadeo señala recarga.</li>\n</ul> <blockquote>Diagnóstico rápido: con el contador fijo en «5»/«S», dispara con buena luz. Si oyes un zumbido breve sin salida de papel, hay atasco mecánico; si no suena el motor y parpadea el LED lateral, falta energía.</blockquote> <h2 id=\"solucion-paso-a-paso-si-el-contador-marcado-en-s-no-baja\">Solución paso a paso si el contador marcado en S no baja</h2> <p>Sigue este orden para desbloquear la cámara sin velar las hojas restantes.</p> <h3>1. Carga completa por USB-C con adaptador estable de 5V/1A</h3> <p>La Polaroid Go Gen 2 equipa una batería Li-ion interna de <strong>750 mAh</strong> (autonomía aproximada de 15 cartuchos o 120 fotos). Conéctala vía USB-C a un cargador de pared <strong>5V/1A</strong> durante 90 a 120 minutos, evitando puertos USB de portátil limitados a 500 mA. El LED lateral se apagará al alcanzar el 100 %.</p> <h3>2. Inspección de la ranura sin tirones bruscos</h3> <p>Revisa con linterna la ranura frontal bajo la lengüeta protectora. Si asoma el <em>darkslide</em> o una foto trabada, <strong>no tires con dedos ni pinzas</strong>: doblarías el brazo extractor interno.</p> <h3>3. Reasentamiento en oscuridad total y limpieza de rodillos</h3> <p>Si la carga no resuelve el bloqueo, entra en una habitación totalmente a oscuras o usa una bolsa cambiadora opaca. Apaga la cámara, abre el pestillo lateral y extrae el cartucho. Verifica que la lámina superior esté plana, vuelve a introducirlo hasta el fondo y cierra la puerta hasta oír el clic firme en ambos lados.</p> <p>Con el compartimento abierto, limpia los rodillos metálicos encargados de extender el químico revelador; los restos secos frenan la salida. Aplica el método seguro descrito en <a href=\"/guias-y-soluciones/fotos-con-lineas-verticales-repetitivas-en-instax-mini-evo-y-liplay/\">Cómo Eliminar Líneas Verticales o Marcas de Rodillo en Instax Mini Evo y LiPlay: Solución Paso a Paso</a> con un bastoncillo apenas humedecido en alcohol isopropílico y espera 5 minutos antes de recargar.</p> <h2 id=\"voltaje-temperatura-y-quimica-iso-640-factores-que-bloquean-el-a\">Voltaje, temperatura y química ISO 640: factores que bloquean el arrastre</h2> <p>Muchos usuarios asocian este fallo con las cámaras instantáneas alimentadas por dos pilas AA. En modelos como la Fujifilm Instax Mini 12, usar recargables <strong>NiMH de 1,2 V</strong> (2,4 V totales) frente a alcalinas de <strong>1,5 V</strong> (3,0 V totales) genera caídas de voltaje que dejan el contador mecánico atascado en la «S» sin expulsar el protector inicial.</p> <p>La Polaroid Go Gen 2 evita las pilas AA gracias a su celda Li-ion de 3,7 V nominales, pero sufre con el frío. Aunque el cuerpo opera entre <strong>4 °C y 42 °C</strong>, la química Polaroid Go (<strong>ISO 640</strong>, revelado en <strong>10 a 15 minutos</strong> boca abajo) rinde mejor entre <strong>13 °C y 28 °C</strong>. Por debajo de 13 °C aumenta la resistencia interna de la batería y se espesa la pasta reveladora del borde inferior, exigiendo mayor par a los rodillos. En invierno, lleva la cámara bajo el abrigo y guarda cada foto recién expulsada en un bolsillo templado.</p> <h2 id=\"errores-comunes-que-agravan-el-bloqueo-del-contador\">Errores comunes que agravan el bloqueo del contador</h2> <ul>\n<li><strong>Abrir la puerta con luz ambiental:</strong> La emulsión ISO 640 se vela al instante; haz cualquier extracción en oscuridad absoluta.</li>\n<li><strong>Forzar cartuchos incompatibles:</strong> Los paquetes Instax (como los de <a href=\"/peliculas-y-papel/camaras-compatibles-y-alternativas-instax-mini-soft-lavender/\">Qué Cámaras Usan Instax Mini Soft Lavender y Mejores Alternativas Compatibles</a>, de 54 × 86 mm) o los Polaroid i-Type no caben en la Go Gen 2 y dañan el microinterruptor.</li>\n<li><strong>Cargas cortas con cargadores PD inestables:</strong> Algunos cargadores de portátil cortan la entrega de 5V a bajo consumo y dejan la celda sin capacidad de arranque.</li>\n</ul> <p>Si tras completar 2 horas de carga USB-C, limpiar el contacto de puerta y probar un cartucho Polaroid Go nuevo el display sigue congelado en «5»/«S» o «door» sin ruido de engranajes, existe fallo en el sensor óptico o motor y conviene acudir a soporte técnico.</p>",
+  "words": 1576,
+  "image": null
+}

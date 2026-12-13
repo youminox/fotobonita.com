@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-kodak-printomatic/",
+  "slug": "bateria-carga-autonomia-kodak-printomatic",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-31",
+  "datePublished": "2027-05-31",
+  "dateModified": "2027-05-31",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Kodak Printomatic",
+  "seoTitle": "Batería Kodak Printomatic: Carga USB-C, Autonomía y LED",
+  "metaDescription": "Descubre la autonomía real de la Kodak Printomatic (20–25 fotos), carga USB-C vs Micro-USB a 5V/1A, códigos LED y cómo cuidar su batería Li-ion.",
+  "primaryKeyword": "bateria autonomia kodak printomatic",
+  "requiresImage": false,
+  "quickAnswer": "La batería interna de iones de litio de 7,4 V de la Kodak Printomatic ofrece una autonomía real de 20 a 25 impresiones ZINK de 50 × 76 mm por carga. Se recarga en 90 a 120 minutos con un adaptador de pared de 5 V / 1 A (Micro-USB clásico o USB-C en la Printomatic+), evitando frío extremo.",
+  "keyPoints": [
+    "Autonomía real de 20 a 25 impresiones ZINK de 50 × 76 mm gracias a su batería interna de iones de litio de 7,4 V.",
+    "Puerto Micro-USB en la Printomatic clásica y USB-C en la revisión Printomatic+, ambos diseñados para carga de 5 V / 1 A en 90–120 minutos.",
+    "El LED blanco y rojo parpadeante (3 ciclos) advierte de batería crítica, mientras que el rojo fijo sin cable suele indicar error o llenado de la tarjeta microSD.",
+    "Trabaja entre 10 °C y 35 °C; por debajo de 10 °C la autonomía cae a 10–14 fotos y el cabezal ZINK pierde saturación cromática.",
+    "Guarda la cámara con un 40 %–60 % de carga en ambiente seco de 15–25 °C y evita cargadores rápidos USB-PD C-a-C o puertos USB de 0,5 A."
+  ],
+  "comparison": {
+    "columns": [
+      "Modelo / Revisión",
+      "Batería y voltaje",
+      "Puerto y carga óptima",
+      "Autonomía real por carga",
+      "Formato y tiempo de salida"
+    ],
+    "rows": [
+      [
+        "Kodak Printomatic (Clásica)",
+        "Li-ion integrada 7,4 V",
+        "Micro-USB 5 V / 1 A (90–120 min)",
+        "20–25 fotos ZINK",
+        "50 × 76 mm (~45 s sin secado)"
+      ],
+      [
+        "Kodak Printomatic+ (Revisión)",
+        "Li-ion integrada 7,4 V",
+        "USB-C 5 V / 1 A (90–120 min)",
+        "20–25 fotos ZINK",
+        "50 × 76 mm (~45 s sin secado)"
+      ],
+      [
+        "Kodak Mini Shot 3 Retro",
+        "Li-ion integrada recargable",
+        "USB 5 V / 1 A (~90 min)",
+        "~20 copias 4PASS",
+        "76 × 76 mm (~60 s laminado)"
+      ],
+      [
+        "Polaroid Go Gen 2",
+        "Li-ion 750 mAh",
+        "USB-C 5 V (~90–120 min)",
+        "~120 fotos (15 packs)",
+        "53,9 × 66,6 mm (10–15 min revelado)"
+      ],
+      [
+        "Fujifilm Instax Mini 12",
+        "2 × AA alcalinas 1,5 V (o NiMH 1,2 V)",
+        "Pilas reemplazables",
+        "~100 fotos (10 packs)",
+        "54 × 86 mm ISO 800 (~90 s revelado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-printomatic",
+      "role": "Cámara protagonista ZINK 50 × 76 mm con batería 7,4 V"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Alternativa Kodak 4PASS USB con pantalla previa"
+    },
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Alternativa química ultracompacta USB-C de mayor autonomía"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas fotos dura realmente la batería de la Kodak Printomatic?",
+      "a": "La Kodak Printomatic ofrece entre 20 y 25 impresiones ZINK de 50 × 76 mm por carga completa en condiciones normales (10 °C a 35 °C). Con uso intensivo de flash o en temperaturas frías bajo 10 °C, esa cifra suele bajar a 10–15 fotos."
+    },
+    {
+      "q": "¿La Kodak Printomatic carga por USB-C o Micro-USB?",
+      "a": "La versión clásica de la Kodak Printomatic utiliza conector Micro-USB, mientras que la revisión actualizada Kodak Printomatic+ incorpora puerto USB-C. En ambos casos la entrada recomendada es de 5 V / 1 A con un adaptador de pared estándar y un tiempo de carga de 90 a 120 minutos."
+    },
+    {
+      "q": "¿Qué significa el LED rojo o blanco y rojo parpadeante en la Printomatic?",
+      "a": "El parpadeo alterno blanco y rojo durante tres ciclos antes de apagarse indica batería crítica, y exige recarga inmediata. Si el LED permanece rojo fijo sin cable conectado y se apaga al extraer la tarjeta, señala un error de microSD (capacidad máxima 32 GB en FAT32 en el modelo clásico), no un fallo de batería."
+    },
+    {
+      "q": "¿Se puede cargar la Kodak Printomatic con un cargador rápido de móvil o desde el portátil?",
+      "a": "No es recomendable usar cargadores rápidos USB-PD C-a-C ni hubs USB de ordenador de 0,5 A. En algunas unidades USB-C sin resistencias de detección CC estándar, los cargadores PD no negocian los 5 V, y los puertos de ordenador duplican el tiempo de carga a 3–4 horas; usa siempre un cable USB-A con adaptador de pared de 5 V / 1 A o 5 V / 2 A."
+    }
+  ],
+  "toc": [
+    {
+      "id": "especificaciones-de-bateria-voltaje-y-carga-usb-en-kodak-printom",
+      "text": "Especificaciones de batería, voltaje y carga USB en Kodak Printomatic"
+    },
+    {
+      "id": "por-que-la-tecnologia-zink-exige-mas-corriente-que-las-pilas-aa-",
+      "text": "Por qué la tecnología ZINK exige más corriente que las pilas AA de 1,5 V"
+    },
+    {
+      "id": "codigos-led-de-bateria-carga-y-errores-del-cabezal",
+      "text": "Códigos LED de batería, carga y errores del cabezal"
+    },
+    {
+      "id": "rangos-de-temperatura-autonomia-real-y-cuidado-de-la-celda-li-io",
+      "text": "Rangos de temperatura, autonomía real y cuidado de la celda Li-ion"
+    },
+    {
+      "id": "errores-comunes-al-cargar-la-kodak-printomatic-y-como-evitarlos",
+      "text": "Errores comunes al cargar la Kodak Printomatic y cómo evitarlos"
+    }
+  ],
+  "html": "<p>La <strong>batería y autonomía de la Kodak Printomatic</strong> determinan cuántas pegatinas ZINK de <strong>50 × 76 mm</strong> puedes imprimir en una jornada sin interrupciones. Su celda interna no extraíble de iones de litio de <strong>7,4 V</strong> rinde entre <strong>20 y 25 copias</strong> por ciclo completo, siempre que la recargues con un adaptador de pared de <strong>5 V / 1 A</strong> durante 90 a 120 minutos y respetes los descansos térmicos del cabezal.</p> <p>Aunque muchos usuarios buscan carga <strong>USB-C</strong> en cualquier unidad, existen dos revisiones del mismo cuerpo de <strong>119 × 76 × 23 mm</strong> (~180 g): la Printomatic original emplea puerto <strong>Micro-USB</strong>, mientras que la actualización <strong>Kodak Printomatic+</strong> incorpora conector USB-C y amplía el soporte microSD más allá de los 32 GB clásicos. En ambas, la impresión térmica sin tinta impone reglas eléctricas muy distintas a las de una cámara química tradicional.</p> <h2 id=\"especificaciones-de-bateria-voltaje-y-carga-usb-en-kodak-printom\">Especificaciones de batería, voltaje y carga USB en Kodak Printomatic</h2> <p>Al prescindir de pantalla LCD y Bluetooth, la Printomatic concentra su consumo energético en dos momentos: el destello del flash junto al sensor de <strong>5 MP</strong> (óptica <strong>f/2</strong>) y el calentamiento de la matriz térmica ZINK. Para sostener esa demanda instantánea sin caídas de tensión, monta una batería de litio de <strong>7,4 V</strong> (dos celdas en serie frente a las celdas simples de 3,7 V).</p> <p>El fabricante exige una toma de pared de <strong>5 V / 1 A (5 W)</strong>. Conectarla al puerto USB-A de un portátil (limitado a <strong>0,5 A</strong>) alarga la carga hasta las 3 o 4 horas y somete al controlador a cortes si el ordenador entra en reposo.</p> <ul>\n<li><strong>Unidades Printomatic+ con USB-C:</strong> usa un cable <strong>USB-A a USB-C</strong> conectado a un adaptador de 5 V / 1 A o 5 V / 2 A. Ciertas placas USB-C económicas omiten las resistencias de detección CC de 5,1 kΩ, por lo que cargadores rápidos <strong>USB-PD (20 W–65 W)</strong> con cable C-a-C a veces ni siquiera inician la entrega de 5 V.</li>\n<li><strong>Unidades clásicas Micro-USB:</strong> utiliza un cable corto de buena sección (22–24 AWG) para evitar caídas de voltaje que prolongan la fase final de carga más allá de las 2 horas.</li>\n<li><strong>Evita disparar conectada:</strong> imprimir mientras la batería recibe corriente eleva la temperatura interna de las celdas y acelera su degradación química.</li>\n</ul> <h2 id=\"por-que-la-tecnologia-zink-exige-mas-corriente-que-las-pilas-aa-\">Por qué la tecnología ZINK exige más corriente que las pilas AA de 1,5 V</h2> <p>El papel ZINK (2 × 3 pulgadas, <strong>50 × 76 mm</strong>) prescinde de tinta líquida y revelado químico: la copia sale seca en <strong>40 a 50 segundos</strong> gracias a miles de microrresistencias que alcanzan entre 150 °C y 200 °C para activar los cristales cian, magenta y amarillo. Cada foto exige una descarga eléctrica directa mucho mayor que el motor de arrastre de una cámara analógica.</p> <p>Como referencia, cámaras químicas como la Fujifilm Instax Mini 12 utilizan dos <strong>pilas AA alcalinas de 1,5 V</strong> (3,0 V en serie) y alcanzan unos <strong>100 disparos de 54 × 86 mm</strong> (película <strong>ISO 800</strong> con revelado de ~90 segundos). Si empleas pilas recargables <strong>NiMH de 1,2 V</strong> (2,4 V totales) en ese tipo de equipos, la menor tensión nominal suele ralentizar el flash o activar falsos avisos de batería baja. Para comparar la autonomía térmica de Kodak frente a cámaras químicas con batería recargable USB-C integrada, revisa <a href=\"/camaras-polaroid/polaroid-go-gen-2-vs-kodak-mini-shot-3-retro/\">Polaroid Go Gen 2 vs Kodak Mini Shot 3 Retro: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <p>Del mismo modo, formatos químicos cuadrados como Polaroid i-Type (con batería USB-C de 750 mAh en modelos compactos y revelado de <strong>10 a 15 minutos</strong>) o Instax Square logran mayor autonomía eléctrica porque la imagen se forma mediante reactivos químicos y no por calor. Consulta sus diferencias de tamaño y costo en <a href=\"/peliculas-y-papel/instax-square-star-illumination-vs-instax-square-sunset/\">Instax Square Star Illumination vs Instax Square Sunset: Diferencias en Color, Medidas y Costo por Foto</a>.</p> <h2 id=\"codigos-led-de-bateria-carga-y-errores-del-cabezal\">Códigos LED de batería, carga y errores del cabezal</h2> <p>Sin pantalla ni porcentaje en visor, el único diagnóstico de la Kodak Printomatic es su <strong>LED de estado</strong>. Leer bien cada código evita confundir un error de tarjeta o calor con una batería agotada:</p> <ul>\n<li><strong>LED apagado:</strong> cámara apagada, en reposo automático o batería por debajo del umbral de encendido.</li>\n<li><strong>Blanco fijo:</strong> en espera y lista para disparar (con respaldo en microSD hasta <strong>32 GB</strong> FAT32 en el modelo clásico).</li>\n<li><strong>Blanco parpadeante:</strong> imprimiendo copia ZINK; permite capturar una segunda foto mientras expulsa la anterior.</li>\n<li><strong>Rojo fijo (con cable):</strong> batería cargando; cambia a <strong>verde fijo</strong> (o se apaga según la revisión) al alcanzar el 100 %.</li>\n<li><strong>Blanco y rojo parpadeantes (3 ciclos antes de apagarse):</strong> batería crítica; recarga de inmediato para no interrumpir la expulsión del papel.</li>\n<li><strong>Rojo fijo (sin cable):</strong> fallo o llenado de microSD; si desaparece al retirar la tarjeta, formatéala en FAT32.</li>\n<li><strong>Rojo parpadeante continuo:</strong> atasco de papel o pausa de enfriamiento del cabezal térmico.</li>\n</ul> <blockquote><strong>Protocolo de campo recomendado:</strong> tras cada 4 o 5 copias seguidas, deja descansar la Printomatic entre 30 y 45 segundos. Además, introduce siempre la <strong>tarjeta azul SmartSheet</strong> boca abajo al abrir cada pack de 10 hojas para calibrar los sensores térmicos y limpiar los rodillos.</blockquote> <h2 id=\"rangos-de-temperatura-autonomia-real-y-cuidado-de-la-celda-li-io\">Rangos de temperatura, autonomía real y cuidado de la celda Li-ion</h2> <p>El rango operativo recomendado abarca de <strong>10 °C a 35 °C</strong>. Bajo los 10 °C, la resistencia interna del litio sube y la autonomía cae de 22–25 fotos a unas <strong>10–14 copias</strong>, con tonos verdosos o lavados por falta de temperatura en el cabezal. En invierno conviene llevar la cámara en un bolsillo interior antes de disparar.</p> <p>Por encima de <strong>38–40 °C</strong> (como en un coche cerrado al sol), el electrolito se degrada rápido y saltan bloqueos térmicos prematuros. Para guardarla más de tres semanas, déjala con <strong>40 %–60 % de carga</strong> en un sitio seco a 15–25 °C; agotarla al 0 % y olvidarla meses hunde el voltaje bajo 3,0 V por celda e inutiliza la batería. Si experimentas apagones o fallos de destello en cámaras instantáneas recargables, revisa nuestra guía técnica <a href=\"/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/\">Polaroid el Flash No Funciona: Guía Completa de Reparación Básica</a>.</p> <h2 id=\"errores-comunes-al-cargar-la-kodak-printomatic-y-como-evitarlos\">Errores comunes al cargar la Kodak Printomatic y cómo evitarlos</h2> <ul>\n<li><strong>Usar cargadores rápidos USB-PD C-a-C o puertos débiles:</strong> elige siempre un adaptador de <strong>5 V / 1 A o 5 V / 2 A</strong> con cable USB-A al conector correspondiente para asegurar un ciclo estable.</li>\n<li><strong>Forzar el flash con batería baja:</strong> en interiores oscuros el condensador demanda picos altos de corriente que disparan el apagado forzoso tras el triple aviso blanco/rojo.</li>\n<li><strong>Cargar papel ZINK curvado por humedad:</strong> aumenta la fricción en los rodillos de arrastre y eleva el gasto eléctrico por foto.</li>\n<li><strong>Dejarla enchufada días tras el LED verde:</strong> desconecta el cable al completar las dos horas para evitar estrés prolongado a 8,4 V máximos.</li>\n</ul>",
+  "words": 1575,
+  "image": null
+}

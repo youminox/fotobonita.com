@@ -1,0 +1,126 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-kodak-step-instant/",
+  "slug": "como-conectar-movil-kodak-step-instant",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-12",
+  "datePublished": "2027-05-12",
+  "dateModified": "2027-05-12",
+  "title": "Cómo Conectar la Kodak Step Instant a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Kodak Step Instant a iPhone y Android: Guía",
+  "metaDescription": "Cómo conectar la Kodak Step Instant a iPhone y Android por Bluetooth o NFC paso a paso. Códigos LED, papel ZINK 50×76 mm y solución de fallos.",
+  "primaryKeyword": "conectar kodak step instant iphone android",
+  "requiresImage": false,
+  "quickAnswer": "Para conectar la Kodak Step Instant a iPhone o Android usa Bluetooth y la app gratuita KODAK STEP Prints, pues este modelo no tiene WiFi. Mantén pulsado el botón de encendido 4 o 5 segundos hasta que parpadee el LED, selecciona «KODAK STEP» en los ajustes Bluetooth del móvil y abre la aplicación para imprimir en papel ZINK de 50×76 mm.",
+  "keyPoints": [
+    "La Kodak Step Instant no tiene WiFi: se conecta por Bluetooth (alcance de ~10 m) y NFC en Android mediante la app KODAK STEP Prints.",
+    "Mantén pulsado el botón de encendido 4-5 segundos para activar el emparejamiento y selecciona «KODAK STEP» en los ajustes Bluetooth del móvil.",
+    "En Android es obligatorio activar la Ubicación para detectar la impresora por Bluetooth; en iOS debes otorgar permiso de Bluetooth y fototeca completa.",
+    "Carga la batería de 7,4 V unos 90 minutos hasta ver el LED verde fijo, usa papel ZINK de 50 × 76 mm entre 15 °C y 30 °C y usa el orificio Reset si se bloquea."
+  ],
+  "comparison": {
+    "columns": [
+      "Método / Indicador",
+      "Compatibilidad",
+      "Requisito técnico clave",
+      "Comportamiento esperado"
+    ],
+    "rows": [
+      [
+        "Bluetooth estándar",
+        "iPhone (iOS) y Android",
+        "Pulsar encendido 4-5 s; Ubicación activa en Android",
+        "Aparece «KODAK STEP» y vincula con KODAK STEP Prints"
+      ],
+      [
+        "Toque rápido NFC",
+        "Android con lector NFC",
+        "Chip NFC activo en panel rápido del móvil",
+        "Lanza emparejamiento y abre la app automáticamente"
+      ],
+      [
+        "WiFi / Red local",
+        "No disponible en este modelo",
+        "No incluye módulo WiFi ni WiFi Direct",
+        "No aparece red inalámbrica propia en ajustes"
+      ],
+      [
+        "LED verde fijo (puerto)",
+        "Carga Micro-USB 5 V",
+        "Carga completa en ~90 min (batería 7,4 V)",
+        "Autonomía lista para unas 25 copias ZINK 50 × 76 mm"
+      ],
+      [
+        "LED rojo parpadeante",
+        "Diagnóstico de impresora",
+        "Papel ZINK cargado (máx. 10 hojas) y tapa cerrada",
+        "Indica falta de papel, atasco, tapa abierta o batería baja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK 50 × 76 mm con USB-C"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora Kodak 4PASS con batería superior"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Impresora portátil con WiFi real"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Kodak Step Instant se puede conectar por WiFi al móvil?",
+      "a": "No. La Kodak Step Instant no incluye chip WiFi ni crea una red inalámbrica propia; funciona únicamente por Bluetooth punto a punto en iPhone y Android, además de ofrecer toque rápido NFC en móviles Android compatibles."
+    },
+    {
+      "q": "¿Qué aplicación necesito para imprimir desde iPhone o Android?",
+      "a": "Descarga la aplicación oficial y gratuita KODAK STEP Prints en App Store (iOS) o Google Play (Android). Desde ella puedes editar, ajustar exposición, añadir marcos y enviar las fotos a la impresora tras emparejarla por Bluetooth."
+    },
+    {
+      "q": "¿Qué hago si mi móvil no detecta «KODAK STEP» por Bluetooth?",
+      "a": "Primero comprueba que el LED de carga esté en verde tras cargarla 90 minutos y que la batería de 7,4 V no esté agotada. Si persiste el fallo, olvida «KODAK STEP» en los ajustes Bluetooth del teléfono, activa la Ubicación en Android y pulsa con un clip el botón Reset junto al puerto Micro-USB durante 3 segundos."
+    },
+    {
+      "q": "¿Por qué salen las fotos oscuras o con tonos raros tras conectar la impresora?",
+      "a": "Suele deberse a imprimir sin haber pasado la hoja azul de calibración (Smart Sheet) incluida en cada paquete de 50 × 76 mm, a superar los 35 °C de temperatura ambiente o a no compensar un +10 % o +15 % de brillo en escenas oscuras antes de imprimir."
+    }
+  ],
+  "toc": [
+    {
+      "id": "tiene-wifi-la-kodak-step-instant-o-solo-bluetooth-y-nfc",
+      "text": "¿Tiene WiFi la Kodak Step Instant o solo Bluetooth y NFC?"
+    },
+    {
+      "id": "preparacion-previa-bateria-de-7-4-v-papel-zink-y-temperatura",
+      "text": "Preparación previa: batería de 7,4 V, papel ZINK y temperatura"
+    },
+    {
+      "id": "como-conectar-la-kodak-step-instant-a-iphone-ios-paso-a-paso",
+      "text": "Cómo conectar la Kodak Step Instant a iPhone (iOS) paso a paso"
+    },
+    {
+      "id": "como-conectar-la-kodak-step-instant-a-android-por-bluetooth-y-nf",
+      "text": "Cómo conectar la Kodak Step Instant a Android por Bluetooth y NFC"
+    },
+    {
+      "id": "codigos-led-boton-reset-y-errores-frecuentes",
+      "text": "Códigos LED, botón Reset y errores frecuentes"
+    },
+    {
+      "id": "ajustes-finales-en-la-app-para-obtener-mejor-color",
+      "text": "Ajustes finales en la app para obtener mejor color"
+    }
+  ],
+  "html": "<p>Si necesitas <strong>conectar Kodak Step Instant iPhone Android</strong> sin cortes ni menús confusos, conviene partir de un dato clave: esta impresora portátil no incorpora chip WiFi. Opera únicamente por <strong>Bluetooth</strong> con un alcance estable de unos 10 metros y, en móviles compatibles, mediante toque rápido <strong>NFC</strong>. Con unas medidas de 119 × 74 × 23 mm y unos 70 gramos sin papel, se empareja directamente con tu smartphone mediante la aplicación oficial <strong>KODAK STEP Prints</strong>.</p> <h2 id=\"tiene-wifi-la-kodak-step-instant-o-solo-bluetooth-y-nfc\">¿Tiene WiFi la Kodak Step Instant o solo Bluetooth y NFC?</h2>\n<p>Muchos usuarios buscan una red inalámbrica local porque confunden las impresoras térmicas ZINK de bolsillo con modelos de sublimación o escritorio. La Kodak Step Instant prescinde del módulo WiFi para contener el consumo y mantener un perfil ultrafino. La transferencia se realiza por enlace Bluetooth punto a punto, asistido por una etiqueta NFC pasiva en la carcasa superior.</p>\n<p>Si buscas conectividad WiFi real para imprimir desde varios equipos en casa con tamaño 10 × 15 cm, conviene comparar opciones en <a href=\"/impresoras-portatiles/canon-selphy-cp1500-vs-canon-zoemini-2/\">Canon SELPHY CP1500 vs Canon Zoemini 2: Comparativa de Calidad de Color y Costo por Copia</a>. En movilidad, el enlace Bluetooth directo resulta más ágil al no depender de routers ni contraseñas.</p> <h2 id=\"preparacion-previa-bateria-de-7-4-v-papel-zink-y-temperatura\">Preparación previa: batería de 7,4 V, papel ZINK y temperatura</h2>\n<p>Antes de emparejar, garantiza una carga estable con un adaptador estándar de 5 V y cable Micro-USB. La impresora integra una batería de ion-litio de <strong>7,4 V</strong> que completa su carga en unos 90 minutos y rinde unas <strong>25 impresiones por ciclo</strong>. A diferencia de cámaras instantáneas alimentadas por pilas AA —donde las alcalinas de 1,5 V entregan mayor tensión inicial que las recargables NiMH de 1,2 V, provocando fallos si cae la corriente—, aquí basta verificar que el LED de carga pase a verde fijo. Si quieres comparar su rendimiento energético frente a sistemas de cartucho térmico, consulta <a href=\"/impresoras-portatiles/bateria-autonomia-impresiones-kodak-dock-plus-4pass/\">Cuántas Fotos Imprime por Carga la Kodak Dock Plus 4PASS y Cómo Cuidar la Batería</a>.</p> <h3>Carga del papel térmico de 50 × 76 mm y calibración</h3>\n<p>Desliza la tapa trasera y coloca un paquete de papel adhesivo <strong>KODAK ZINK de 50 × 76 mm</strong> (2 × 3 pulgadas, máximo 10 hojas) con la hoja azul calibradora abajo y su código de barras hacia el interior. A diferencia de la película química instantánea de sensibilidad ISO 800 —que requiere varios minutos de revelado químico externo—, el papel ZINK carece de ISO y líquidos: sus cristales de tinte reaccionan por calor a <strong>313 × 400 ppp</strong> en menos de <strong>60 segundos</strong>. Trabaja entre 15 °C y 30 °C; por encima de 35 °C aparecen dominantes cálidas o bloqueos térmicos. Si también utilizas cámaras híbridas con película química, revisa <a href=\"/peliculas-y-papel/que-pelicula-usa-instax-mini-evo/\">Descubre el Tipo de Película Compatible con la Cámara Instax Mini Evo</a>.</p> <h2 id=\"como-conectar-la-kodak-step-instant-a-iphone-ios-paso-a-paso\">Cómo conectar la Kodak Step Instant a iPhone (iOS) paso a paso</h2>\n<p>En iOS conviene completar primero la vinculación en los ajustes del sistema y luego confirmar permisos dentro de la aplicación:</p>\n<ul> <li><strong>Instala la aplicación:</strong> descarga <strong>KODAK STEP Prints</strong> desde la App Store y sitúa el iPhone a menos de un metro de la impresora.</li> <li><strong>Activa el modo emparejamiento:</strong> mantén pulsado el botón de encendido entre <strong>4 y 5 segundos</strong> hasta que el LED de estado comience a parpadear.</li> <li><strong>Empareja desde Ajustes:</strong> entra en Ajustes &gt; Bluetooth en tu iPhone y selecciona <strong>«KODAK STEP»</strong> dentro de la lista de dispositivos cercanos.</li> <li><strong>Acepta los permisos:</strong> abre KODAK STEP Prints y autoriza el acceso al Bluetooth y a todas tus fotos para evitar errores al cargar la galería.</li>\n</ul>\n<p>En iPhone no intentes enlazar mediante NFC: Apple limita el emparejamiento automático de periféricos Bluetooth genéricos por proximidad, de modo que el menú Bluetooth del sistema es siempre la vía fiable.</p> <h2 id=\"como-conectar-la-kodak-step-instant-a-android-por-bluetooth-y-nf\">Cómo conectar la Kodak Step Instant a Android por Bluetooth y NFC</h2>\n<p>En Android dispones de dos métodos efectivos según si tu teléfono cuenta o no con lector NFC activo.</p> <h3>Conexión estándar por Bluetooth</h3>\n<p>Descarga KODAK STEP Prints desde Google Play. Activa el Bluetooth y, paso imprescindible en Android, activa también la <strong>Ubicación</strong> del teléfono para permitir el escaneo de dispositivos cercanos. Mantén pulsado el botón de encendido 4 o 5 segundos hasta ver el parpadeo del LED, accede a Ajustes &gt; Dispositivos conectados &gt; Vincular nuevo dispositivo y elige <strong>«KODAK STEP»</strong>. Si solicita PIN, introduce 0000.</p> <h3>Emparejamiento rápido mediante toque NFC</h3>\n<p>Activa el NFC en el panel rápido de Android, enciende la impresora y acerca la parte trasera superior del móvil al logotipo NFC de la carcasa durante dos segundos. El sistema lanzará la vinculación Bluetooth y abrirá la aplicación automáticamente.</p> <h2 id=\"codigos-led-boton-reset-y-errores-frecuentes\">Códigos LED, botón Reset y errores frecuentes</h2>\n<p>Leer correctamente los indicadores junto al puerto Micro-USB y la salida de papel evita diagnósticos erróneos:</p>\n<ul> <li><strong>LED verde fijo (carga):</strong> batería de 7,4 V al 100 %, lista para unas 25 copias.</li> <li><strong>LED rojo fijo (carga):</strong> recarga activa por cable Micro-USB (1,5 horas hasta carga total).</li> <li><strong>LED blanco parpadeante:</strong> impresora procesando el archivo o ejecutando el pase térmico ZINK.</li> <li><strong>LED rojo parpadeante:</strong> bandeja sin papel, atasco interno, tapa mal encajada o batería insuficiente para calentar el cabezal.</li>\n</ul>\n<blockquote><strong>Solución rápida si no vincula:</strong> olvida «KODAK STEP» en los ajustes Bluetooth del teléfono e introduce un clip en el orificio físico <strong>Reset</strong> junto al puerto Micro-USB durante 3 segundos para reiniciar la placa.</blockquote>\n<p>Evita buscar una red WiFi inexistente, superar las 10 hojas por carga u omitir la hoja azul calibradora al estrenar paquete. Ante bloqueos mecánicos o fallos de arrastre persistentes en equipos instantáneos, puedes consultar pautas adicionales en <a href=\"/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/\">Polaroid No Imprime: Guía Completa para Solucionarlo Rápidamente</a>.</p> <h2 id=\"ajustes-finales-en-la-app-para-obtener-mejor-color\">Ajustes finales en la app para obtener mejor color</h2>\n<p>Antes de pulsar imprimir, fija la relación de aspecto en <strong>2:3</strong> dentro de KODAK STEP Prints para evitar recortes indeseados sobre los 50 × 76 mm. Como las pantallas OLED muestran sombras más brillantes que el papel ZINK, compensa subiendo la exposición entre un <strong>+10 % y +15 %</strong> en fotos oscuras, evita archivos RAW pesados sin convertir a JPEG y deja descansar la impresora 30 segundos tras tandas de 5 copias seguidas.</p>",
+  "words": 1412,
+  "image": null
+}

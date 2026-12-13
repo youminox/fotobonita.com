@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-instax-wide-300-y-400/",
+  "slug": "lente-atascado-no-sale-ni-cierra-en-instax-wide-300-y-400",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-15",
+  "datePublished": "2027-05-15",
+  "dateModified": "2027-05-15",
+  "title": "Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Instax Wide 300 y 400: Solución Paso a Paso",
+  "seoTitle": "Lente atascado en Instax Wide 300 y 400: cómo arreglarlo",
+  "metaDescription": "¿Tu lente atascado no sale ni cierra en Instax Wide 300 o 400? Aprende a diagnosticar pilas de 1,5V, códigos LED y el engranaje paso a paso.",
+  "primaryKeyword": "lente atascado no sale ni cierra instax wide 300 400",
+  "requiresImage": false,
+  "quickAnswer": "Cuando un lente atascado no sale ni cierra en la Instax Wide 300 o 400, sustituye primero las cuatro pilas AA por alcalinas LR6 nuevas de 1,5V, ya que las recargables NiMH de 1,2V suelen bloquear el motor. Si persiste, limpia las ranuras del barril de 95 mm con cartulina fina y acompaña suavemente el recorrido al encender, sin forzar el engranaje interno.",
+  "keyPoints": [
+    "Las pilas recargables NiMH de 1,2 V suman 4,8 V frente a los 6,0 V de cuatro alcalinas LR6 de 1,5 V y provocan bloqueos del motor bajo carga del flash.",
+    "Un LED rojo con parpadeo rápido continuo indica caída de tensión o sobrecorriente; el reciclado normal dura hasta 6 s en Wide 300 y 7 s en Wide 400.",
+    "La limpieza perimetral del barril de 95 mm f/14 debe hacerse siempre en seco con cartulina de ~0,3 mm, evitando disolventes y aire comprimido.",
+    "Nunca fuerces el objetivo en frío ni desmontes el chasis sin descargar el condensador del flash (~300 V)."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro o síntoma",
+      "Instax Wide 300",
+      "Instax Wide 400",
+      "Diagnóstico y solución técnica"
+    ],
+    "rows": [
+      [
+        "Óptica retráctil y rango de enfoque",
+        "95 mm f/14 (0,9–3 m y 3 m–∞) con adaptador macro a 0,4 m",
+        "95 mm f/14 (0,9–3 m y 3 m–∞) con adaptador macro 0,4–0,5 m",
+        "Limpiar en seco las ranuras con cartulina de ~0,3 mm sin líquidos ni aire comprimido"
+      ],
+      [
+        "Mando de encendido y extensión",
+        "Anillo giratorio alrededor del botón disparador",
+        "Aro giratorio frontal integrado en el propio objetivo",
+        "Comprobar que el selector encaje en 0,9–3 m y reiniciar cerrando la tapa de pilas"
+      ],
+      [
+        "Alimentación eléctrica exigida",
+        "4 × AA alcalinas LR6 de 1,5 V (6,0 V nominales)",
+        "4 × AA alcalinas LR6 de 1,5 V (6,0 V nominales)",
+        "Sustituir celdas NiMH de 1,2 V o pilas mixtas por 4 alcalinas nuevas del mismo blíster"
+      ],
+      [
+        "Tiempo de carga flash y códigos LED",
+        "Reciclado hasta 6 s; parpadeo rápido continuo indica baja tensión o bloqueo",
+        "Reciclado hasta 7 s; apagado automático tras 5 min de inactividad",
+        "Esperar a luz fija antes de disparar; operar entre 5 °C y 40 °C para evitar caídas de voltaje"
+      ],
+      [
+        "Fallo mecánico frecuente ante golpes",
+        "Desacople o rotura del piñón plástico en la caja reductora",
+        "Desplazamiento de torre guía o resorte de trampilla tras caída",
+        "Si el motor zumba en vacío sin avance, evaluar garantía o reemplazo frente al coste de taller"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-400",
+      "role": "Cámara actual del formato panorámico Wide"
+    },
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película ISO 800 para pruebas y recambio"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil alternativa sin óptica retráctil"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar pilas recargables AA NiMH en lugar de alcalinas si el objetivo se atasca?",
+      "a": "No es recomendable. Aunque marquen carga completa, las pilas recargables NiMH entregan 1,2 V nominales (4,8 V en total frente a los 6,0 V de cuatro alcalinas LR6 de 1,5 V). Al cargar el condensador del flash y mover el barril de 95 mm a la vez, la tensión cae por debajo del umbral de funcionamiento y el objetivo suele quedarse bloqueado a medio recorrido."
+    },
+    {
+      "q": "¿Debo abrir la puerta trasera de la película para intentar desatascar el lente?",
+      "a": "No a plena luz. Abrir la compuerta trasera expone todas las hojas ISO 800 restantes del cartucho y no da acceso al mecanismo frontal del barril. Si necesitas retirar la película antes de manipular la cámara, hazlo únicamente dentro de una habitación en oscuridad total y guárdala en un envase opaco sellado."
+    },
+    {
+      "q": "¿Cómo sé si el engranaje interno está roto y no se trata de un simple atasco por suciedad?",
+      "a": "Si el motor produce un zumbido agudo continuo sin resistencia y el objetivo no avanza ni siquiera con asistencia axial muy suave, lo más probable es que el piñón plástico de reducción interna esté fisurado o fuera de su eje. En ese caso, ninguna maniobra externa devolverá la tracción al barril."
+    },
+    {
+      "q": "¿Por qué el frío afecta tanto al movimiento del objetivo como al revelado de la foto?",
+      "a": "En condiciones normales entre 5 °C y 40 °C, la imagen de 62 × 99 mm completa su revelado en unos 90 segundos. Por debajo de 5 °C, tanto la química instantánea como las pilas alcalinas pierden rendimiento bruscamente, provocando fotos subexpuestas o bloqueos del objetivo por falta de amperaje."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-un-lente-atascado-no-sale-ni-cierra-en-la-instax-wide-30",
+      "text": "Por qué un lente atascado no sale ni cierra en la Instax Wide 300 y 400"
+    },
+    {
+      "id": "diagnostico-rapido-mediante-voltaje-aa-y-codigos-led",
+      "text": "Diagnóstico rápido mediante voltaje AA y códigos LED"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-desatascar-el-objetivo-sin-danar-el-mo",
+      "text": "Solución paso a paso para desatascar el objetivo sin dañar el motor"
+    },
+    {
+      "id": "cuando-el-problema-es-mecanico-pinon-partido-o-guia-fuera-de-car",
+      "text": "Cuando el problema es mecánico: piñón partido o guía fuera de carril"
+    },
+    {
+      "id": "errores-comunes-que-agravan-el-atasco-y-mantenimiento-preventivo",
+      "text": "Errores comunes que agravan el atasco y mantenimiento preventivo"
+    }
+  ],
+  "html": "<h2 id=\"por-que-un-lente-atascado-no-sale-ni-cierra-en-la-instax-wide-30\">Por qué un lente atascado no sale ni cierra en la Instax Wide 300 y 400</h2>\n<p>Tanto la Fujifilm Instax Wide 300 como la Instax Wide 400 montan la misma óptica retráctil de <strong>95 mm f/14</strong> (2 componentes en 2 elementos) sobre un barril helicoidal motorizado. Aunque el formato panorámico genera copias de 62 × 99 mm en película ISO 800 de 86 × 108 mm, su mecanismo telescópico depende de engranajes plásticos de tolerancia muy ajustada.</p>\n<p>La diferencia está en el mando: en la Wide 300 giras el anillo alrededor del disparador para encender el motor y alternar el enfoque entre 0,9–3 m y 3 m–∞. En la Wide 400, el aro frontal actúa como interruptor al rotarlo hacia 0,9–3 m o modo paisaje (3 m–∞), ordenando la extensión automática del barril.</p>\n<p>Cuando un <strong>lente atascado no sale ni cierra en Instax Wide 300 y 400</strong>, el fallo obedece casi siempre a caída de tensión en las pilas, arena o pelusa alojada en las guías, o un golpe lateral con el barril desplegado. Antes de manipular nada, revisa el contador trasero; si dudas de cuántas tomas quedan, consulta <a href=\"/curiosidades/cuantas-fotos-tiene-un-rollo-de-camara-instantanea/\">Descubre Cuántas Fotos Tiene un Rollo de Cámara Instantánea</a> para no abrir la tapa antes de tiempo.</p> <h2 id=\"diagnostico-rapido-mediante-voltaje-aa-y-codigos-led\">Diagnóstico rápido mediante voltaje AA y códigos LED</h2>\n<p>Más de la mitad de los bloqueos aparentes se deben a falta de corriente útil. Ambos cuerpos exigen <strong>cuatro pilas AA alcalinas LR6 de 1,5 V</strong> en serie (6,0 V nominales; ~6,3 V en vacío). El motor del barril comparte alimentación con el condensador del flash, cuyo reciclado tarda hasta 6 segundos en la Wide 300 y 7 segundos en la Wide 400.</p>\n<p>Las pilas recargables NiMH solo entregan <strong>1,2 V por celda</strong> (4,8 V totales). Bajo carga intensa, el voltaje cae por debajo del umbral lógico (~4,5 V) y el barril se detiene a mitad de recorrido. Por debajo de 5 °C ocurre algo similar: sube la resistencia interna de las alcalinas y el revelado químico supera con creces los 90 segundos habituales entre 5 °C y 40 °C.</p> <h3>Lectura del indicador LED y extracción segura del cartucho</h3>\n<p>Observa el LED rojo junto al visor al encender la cámara:</p>\n<ul>\n<li><strong>Parpadeo lento (hasta 6–7 s) y luz fija:</strong> carga normal del flash; si el barril no responde, el bloqueo es mecánico.</li>\n<li><strong>Parpadeo rápido continuo sin disparo:</strong> caída de tensión o sobrecorriente por atasco físico en el tren de engranajes.</li>\n<li><strong>LED apagado al girar el mando:</strong> pilas agotadas, contactos sulfatados o interruptor desalineado.</li>\n</ul>\n<p>Si debes retirar un cartucho a medias antes de intervenir, hazlo en oscuridad absoluta, guárdalo en un envase opaco y sigue <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-wide-clasica/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Wide Clásica</a>.</p> <h2 id=\"solucion-paso-a-paso-para-desatascar-el-objetivo-sin-danar-el-mo\">Solución paso a paso para desatascar el objetivo sin dañar el motor</h2>\n<p>Aplica estos pasos en orden estricto y detente en cuanto el barril recupere su recorrido:</p>\n<ul>\n<li><strong>Paso 1: Instala cuatro pilas alcalinas LR6 idénticas.</strong> Limpia los bornes metálicos con un bastoncillo seco si ves óxido blanquecino y coloca cuatro celdas nuevas de 1,5 V del mismo blíster. No mezcles marcas ni uses pilas salinas de zinc-carbón.</li>\n<li><strong>Paso 2: Limpia en seco la rendija del barril de 95 mm.</strong> Pasa la esquina de una cartulina o tarjeta limpia (~0,3 mm de grosor) alrededor de toda la ranura entre el tubo móvil y el chasis para extraer arena o fibras. Evita líquidos penetrantes o aire comprimido directo, que empujan suciedad hacia el obturador.</li>\n<li><strong>Paso 3: Reinicio con el mando activo.</strong> Enciende la cámara en posición 0,9–3 m. Si el barril patina, abre brevemente la tapa de pilas sin apagar el interruptor, ciérrala y escucha si el motor busca el punto cero.</li>\n<li><strong>Paso 4: Asistencia axial suave y toque en palma.</strong> Si el motor zumba sin desplazar el tubo, acompaña el aro frontal con tracción o presión muy ligera perpendicular al cuerpo, nunca girando el barril interior. Si una guía se desencajó tras un golpe, da dos toques moderados con el lateral (167,8 × 94,7 × 120,9 mm en la 300; 162 × 98 × 123 mm en la 400) contra tu palma al encender.</li>\n</ul>\n<p>Tras liberarlo, ejecuta dos ciclos completos de apertura y cierre comprobando que la tapa protectora frontal despeja por completo la lente.</p> <h2 id=\"cuando-el-problema-es-mecanico-pinon-partido-o-guia-fuera-de-car\">Cuando el problema es mecánico: piñón partido o guía fuera de carril</h2>\n<p>Si con pilas nuevas y ranuras limpias oyes el motor girar en vacío con un zumbido agudo continuo y cero movimiento, el daño está en la caja reductora. En la Instax Wide 300 suele partirse o salirse de su eje un pequeño piñón plástico al encenderse dentro de una mochila. En la Wide 400, los impactos desplazan las torres guía o el resorte de la trampilla.</p>\n<blockquote><strong>Advertencia eléctrica:</strong> incluso sin pilas AA, el condensador del flash conserva cerca de 300 voltios. No abras la carcasa ni introduzcas herramientas metálicas cerca de la placa sin descargarlo correctamente.</blockquote>\n<p>Como ambos chasis ocultan tornillos bajo las gomas y la mano de obra técnica suele superar el coste de una cámara nueva, solo compensa reparar si conserva garantía oficial por defecto de fábrica sin señales de caída.</p> <h2 id=\"errores-comunes-que-agravan-el-atasco-y-mantenimiento-preventivo\">Errores comunes que agravan el atasco y mantenimiento preventivo</h2>\n<p>Evita estas prácticas que convierten un bloqueo leve en avería definitiva:</p>\n<ul>\n<li><strong>Empujar el barril a la fuerza estando apagado:</strong> rompe los dientes del reductor plástico y descentra los elementos de 95 mm.</li>\n<li><strong>Abrir la puerta trasera con luz:</strong> velarás las placas sin ayudar al objetivo; la mecánica trasera solo exige limpiar los rodillos, un cuidado distinto al de <a href=\"/guias-y-soluciones/fotos-con-lineas-verticales-repetitivas-en-polaroid-go-gen-2/\">Cómo Eliminar Líneas Verticales o Marcas de Rodillo en Polaroid Go Gen 2: Solución Paso a Paso</a>.</li>\n<li><strong>Llevar la cámara suelta en mochila:</strong> sus más de 610 gramos (612 g la Wide 300 y 616 g la Wide 400 sin pilas) facilitan que la presión accione el aro y trabe la óptica contra la tela.</li>\n</ul>\n<p>Espera siempre a la retracción total antes de guardarla, extrae las pilas si no la usarás en un mes y no confíes solo en el apagado automático de 5 minutos de la Wide 400.</p>",
+  "words": 1564,
+  "image": null
+}

@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/imprimir-fotos-carnet-y-collage-xiaomi-mi-portable-photo-printer/",
+  "slug": "imprimir-fotos-carnet-y-collage-xiaomi-mi-portable-photo-printer",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-04",
+  "datePublished": "2027-06-04",
+  "dateModified": "2027-06-04",
+  "title": "Cómo Imprimir Collages, Marcos Polaroid y Fotos Carnet en Xiaomi Mi Portable Photo Printer",
+  "seoTitle": "Collages, Marcos Polaroid y Carnet en Xiaomi Mi Printer",
+  "metaDescription": "Aprende a imprimir collages, marcos Polaroid y fotos carnet en tu Xiaomi Mi Portable Photo Printer: medidas en mm, ajustes de Xiaomi Home y códigos LED.",
+  "primaryKeyword": "imprimir collage marco polaroid xiaomi mi portable photo printer",
+  "requiresImage": false,
+  "quickAnswer": "Para imprimir collages, marcos tipo Polaroid y fotos carnet en la Xiaomi Mi Portable Photo Printer, vincula el equipo en Xiaomi Home por Bluetooth 5.0 y elige la plantilla adecuada para papel ZINK de 50x76 mm (313x400 ppp). Recorta con precisión, corrige exposición antes de enviar, inserta la lámina naranja calibradora boca abajo y espera 45 segundos de salida térmica seca.",
+  "keyPoints": [
+    "Papel ZINK de 50 × 76 mm con resolución nativa de 313 × 400 ppp, salida seca en 45 segundos y carga máxima de 10 hojas junto a la tarjeta naranja calibradora.",
+    "Estabilidad térmica y eléctrica: trabaja entre 15 °C y 32 °C con la batería Li-Po de 500 mAh (5 V / 1 A) por encima del 20 % para evitar bandas pálidas.",
+    "Para marcos estilo Polaroid sin recortes, prepara un lienzo 2:3 de 1200 × 1800 px con 4 mm en laterales/cabeza y 14 mm de base (ventana útil de 42 × 58 mm).",
+    "Para DNI español (26 × 32 mm) y pasaporte (35 × 45 mm), rota las copias 90 grados sobre el eje de 76 mm para obtener 2 unidades exactas por hoja sin usar presets asiáticos.",
+    "Interpreta los códigos LED (naranja parpadeante por atasco o tapa abierta; blanco parpadeante por batería <20 % o impresión activa) y corta siempre con cizalla o cúter."
+  ],
+  "comparison": {
+    "columns": [
+      "Modo o formato",
+      "Medidas útiles (mm)",
+      "Resolución recomendada (px)",
+      "Ajuste clave en Xiaomi Home",
+      "Capacidad por hoja (50 × 76 mm)"
+    ],
+    "rows": [
+      [
+        "Collage 2 × 2",
+        "22 × 34 mm por celda",
+        "900 × 1200 px (mín. 620 × 800)",
+        "Brillo +10 %, contraste −5 %",
+        "4 fotos por hoja"
+      ],
+      [
+        "Marco estilo Polaroid",
+        "42 × 58 mm (base 14 mm)",
+        "1200 × 1800 px (relación 2:3)",
+        "Impresión estándar sin doble borde",
+        "1 foto con marco"
+      ],
+      [
+        "Carnet / DNI España",
+        "26 × 32 mm",
+        "620 × 760 px por foto",
+        "Rotación 90° en eje de 76 mm",
+        "2 copias exactas"
+      ],
+      [
+        "Pasaporte europeo",
+        "35 × 45 mm",
+        "830 × 1060 px por foto",
+        "Alineación horizontal con 3 mm de margen",
+        "2 copias exactas"
+      ],
+      [
+        "Visado cuadrado",
+        "50 × 50 mm",
+        "1200 × 1200 px",
+        "Centrado sin recorte automático",
+        "1 copia por hoja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Impresora portátil ZINK protagonista"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK con carga USB-C"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa química con marco físico"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué salen rayas verticales o tonos rojizos al imprimir collages en la Xiaomi Mi Portable Photo Printer?",
+      "a": "Sue­le deberse a omitir la tarjeta naranja de calibración al abrir un paquete nuevo de 10 hojas o a imprimir con la batería por debajo del 20 % y temperatura inferior a 15 °C. Inserta de nuevo la lámina calibradora con el código de barras hacia abajo, recarga por Micro-USB a 5 V / 1 A y reduce un punto la saturación cálida en Xiaomi Home."
+    },
+    {
+      "q": "¿Cuántas fotos carnet de DNI español caben en una sola hoja ZINK de 50 × 76 mm?",
+      "a": "Caben exactamente 2 copias oficiales de 26 × 32 mm si las colocas rotadas 90 grados sobre el lado largo de 76 mm (32 + 32 = 64 mm). Colocarlas en vertical sumaría 52 mm de ancho y superaría los 50 mm del papel ZINK, provocando recortes laterales."
+    },
+    {
+      "q": "¿Se puede usar la plantilla automática de fotos de identificación de Xiaomi Home para el pasaporte europeo?",
+      "a": "No sin ajuste manual previo. El preset asiático de «1 pulgada» imprime a 25 × 35 mm y el de «2 pulgadas» a 35 × 49 mm, mientras que el pasaporte Schengen exige 35 × 45 mm exactos. Conviene crear un lienzo externo en proporción 50 × 76 mm a 313 × 400 ppp e imprimirlo sin márgenes automáticos."
+    },
+    {
+      "q": "¿Qué significa el LED naranja parpadeante y cómo solucionarlo sin perder una hoja?",
+      "a": "Indica un error de alimentación o detección: bandeja vacía, más de 10 hojas cargadas, tapa superior mal encajada, hoja atascada o tarjeta calibradora colocada al revés. Desliza la cubierta, verifica que la cara brillante mire hacia arriba y retira la hoja trabada sin tirar bruscamente del rodillo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "base-tecnica-del-papel-zink-y-preparacion-previa",
+      "text": "Base técnica del papel ZINK y preparación previa"
+    },
+    {
+      "id": "como-imprimir-collages-en-xiaomi-mi-portable-photo-printer",
+      "text": "Cómo imprimir collages en Xiaomi Mi Portable Photo Printer"
+    },
+    {
+      "id": "como-disenar-marcos-polaroid-sin-recortes-accidentales",
+      "text": "Cómo diseñar marcos Polaroid sin recortes accidentales"
+    },
+    {
+      "id": "fotos-carnet-y-pasaporte-en-50-76-mm-medidas-exactas",
+      "text": "Fotos carnet y pasaporte en 50 × 76 mm: medidas exactas"
+    },
+    {
+      "id": "codigos-led-y-errores-frecuentes-al-imprimir",
+      "text": "Códigos LED y errores frecuentes al imprimir"
+    }
+  ],
+  "html": "<p>La <strong>Xiaomi Mi Portable Photo Printer</strong> permite obtener copias térmicas sin tinta mediante papel ZINK en un cuerpo de 124 × 85 × 24,6 mm y 181 gramos. Para <strong>imprimir collage, marco Polaroid en Xiaomi Mi Portable Photo Printer</strong> o fotos carnet con cortes limpios y color equilibrado, conviene dominar su resolución nativa (313 × 400 ppp), el área útil de 50 × 76 mm y los ajustes manuales dentro de Xiaomi Home.</p> <h2 id=\"base-tecnica-del-papel-zink-y-preparacion-previa\">Base técnica del papel ZINK y preparación previa</h2>\n<p>Frente a la película instantánea de haluro de plata —que requiere unos 90 segundos de revelado químico a temperatura ambiente—, el papel ZINK (2 × 3 pulgadas; 50 × 76 mm) encapsula microcristales incoloros de cian, magenta y amarillo bajo una lámina protectora. El cabezal aplica pulsos térmicos de distinta duración e intensidad y entrega una copia adhesiva seca en unos 45 segundos.</p>\n<p>Esa física térmica exige estabilidad eléctrica y ambiental. Mientras las cámaras instantáneas de pilas AA sufren caídas de par al pasar de alcalinas de 1,5 V a NiMH de 1,2 V, esta impresora monta una batería Li-Po interna de 500 mAh (carga Micro-USB a 5 V y 1 A, unas 20 copias por ciclo). Imprime por encima del 20 % de carga y entre 15 °C y 32 °C: por debajo de 15 °C el cristal magenta reacciona de forma incompleta y aparecen bandas pálidas.</p>\n<p>Carga un máximo de 10 hojas ZINK con la cara brillante hacia arriba y coloca debajo la tarjeta naranja calibradora con el código de barras boca abajo. Esta lámina limpia el cabezal y ajusta la curva térmica del lote; retirarla antes de agotar el paquete suele provocar rayas verticales.</p> <h2 id=\"como-imprimir-collages-en-xiaomi-mi-portable-photo-printer\">Cómo imprimir collages en Xiaomi Mi Portable Photo Printer</h2>\n<p>La app <strong>Xiaomi Home</strong> enlaza por Bluetooth 5.0 (admite hasta tres teléfonos conectados a la vez) e incluye los módulos «Collage» y «Dividir foto». Ajustar la densidad de cuadrícula al cabezal evita pérdida de detalle.</p> <h3>Resolución útil y selección de cuadrícula</h3>\n<p>El cabezal trabaja a 313 × 400 ppp, lo que equivale a 620 × 800 píxeles mínimos y 900 × 1200 píxeles óptimos por hoja completa:</p>\n<ul>\n<li><strong>Collage de 2 fotos:</strong> deja unos 48 × 35 mm por toma. Adecuado para retratos de medio cuerpo o comparativas verticales con rostros nítidos.</li>\n<li><strong>Collage de 4 fotos (2 × 2):</strong> reduce cada celda a unos 22 × 34 mm; rinde bien en primeros planos luminosos y detalles de viaje.</li>\n<li><strong>Cuadrícula de 9 fotos o mosaico dividido:</strong> cada viñeta baja de 15 × 23 mm. Descarta textos pequeños o planos abiertos, porque la difusión térmica empasta trazos menores de 1,5 mm.</li>\n</ul> <h3>Compensación de brillo y contraste en la app</h3>\n<p>El papel ZINK oscurece las sombras entre un 10 % y un 15 % respecto a la pantalla del móvil y refuerza los rojos. Sube el brillo entre +8 % y +12 %, suaviza ligeramente el contraste y enfría un punto la temperatura antes de enviar. Si quieres comparar este ajuste frente a equipos de sublimación térmica, consulta nuestra guía sobre <a href=\"/impresoras-portatiles/calibracion-color-y-brillo-canon-selphy-qx10/\">Cómo Ajustar Color, Contraste y Bordes en la App de Canon SELPHY QX10</a>.</p> <h2 id=\"como-disenar-marcos-polaroid-sin-recortes-accidentales\">Cómo diseñar marcos Polaroid sin recortes accidentales</h2>\n<p>La estética Polaroid clásica depende de una base inferior ancha para escribir fechas, pero esta impresora trabaja a sangre sobre 50 × 76 mm. Si activas el borde automático sin vigilar la relación 2:3, el arrastre mecánico puede cortar la parte superior del encuadre.</p>\n<p>Existen dos métodos seguros. El rápido consiste en usar la herramienta «Marco» de Xiaomi Home y dejar al menos 3 mm libres sobre la cabeza para absorber la tolerancia de arrastre (±1,5 mm). El método preciso parte de un lienzo externo de 1200 × 1800 píxeles con márgenes blancos de 4 mm arriba y en los laterales y 14 mm en la base: obtendrás una ventana de 42 × 58 mm, muy cercana a los 46 × 62 mm útiles de la película instantánea tradicional.</p>\n<p>Al importar la imagen ya enmarcada, imprime sin bordes adicionales de la app para evitar un doble recorte. Quienes dudan entre pegatina ZINK y película química con marco físico pueden revisar <a href=\"/peliculas-y-papel/instax-mini-macaron-vs-instax-mini-mermaid-tail/\">Instax Mini Macaron vs Instax Mini Mermaid Tail: Diferencias en Color, Medidas y Costo por Foto</a>, o comparar coste por copia y fidelidad tonal en <a href=\"/impresoras-portatiles/instax-square-link-vs-hp-sprocket-panorama/\">Instax Square Link vs HP Sprocket Panorama: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"fotos-carnet-y-pasaporte-en-50-76-mm-medidas-exactas\">Fotos carnet y pasaporte en 50 × 76 mm: medidas exactas</h2>\n<p>La plantilla «Foto de identificación» de Xiaomi Home usa por defecto estándares asiáticos de 1 pulgada (25 × 35 mm) y 2 pulgadas (35 × 49 mm), medidas que no coinciden con las españolas y europeas.</p> <h3>Encaje geométrico por documento oficial</h3>\n<ul>\n<li><strong>DNI y carnet en España (26 × 32 mm):</strong> dos fotos verticales sumarían 52 mm y superarían los 50 mm de ancho del papel. Rótalas 90 grados sobre el eje de 76 mm (32 + 32 = 64 mm) para imprimir dos copias exactas con 6 mm de margen lateral seguro.</li>\n<li><strong>Pasaporte europeo y visado Schengen (35 × 45 mm):</strong> encajan dos copias horizontales en el eje largo (35 + 35 = 70 mm dentro de los 76 mm totales, y 45 mm dentro de los 50 mm).</li>\n<li><strong>Visados cuadrados (50 × 50 mm):</strong> imprime una sola copia centrada por hoja ZINK para respetar la escala facial.</li>\n</ul> <h3>Luz, ajuste ISO y guillotina</h3>\n<p>Fotografía el rostro con luz diurna difusa (5000–5500 K), sensibilidad entre ISO 100 e ISO 200 y fondo blanco mate a un metro de distancia para eliminar sombras. Separa las piezas con cizalla o regla metálica y cúter nuevo; las tijeras arrastran el adhesivo trasero. Recuerda que, aunque sirve para carnets escolares o abonos de transporte, algunas oficinas de pasaporte biométrico exigen papel fotográfico sin reverso adhesivo.</p> <h2 id=\"codigos-led-y-errores-frecuentes-al-imprimir\">Códigos LED y errores frecuentes al imprimir</h2>\n<p>Los tres indicadores de la carcasa permiten identificar cualquier incidencia en segundos:</p>\n<ul>\n<li><strong>Estado blanco fijo / parpadeante:</strong> fijo en reposo; parpadea durante los 45 s de impresión o al actualizar firmware.</li>\n<li><strong>Estado naranja parpadeante:</strong> bandeja vacía, atasco, tapa mal cerrada o tarjeta naranja invertida.</li>\n<li><strong>Bluetooth naranja / azul fijo:</strong> naranja esperando enlace; azul conectado por Bluetooth 5.0.</li>\n<li><strong>Batería blanco parpadeante / fijo:</strong> parpadeo por debajo del 20 %; fijo cargando por Micro-USB; apagado con cable al alcanzar el 100 %.</li>\n</ul>\n<blockquote><p><strong>Error crítico habitual:</strong> colocar el paquete con el reverso adhesivo hacia arriba expone la lámina protectora al cabezal térmico, provocando manchas marrones y atascos.</p></blockquote>\n<p>No abras la bandeja mientras el LED blanco parpadea ni cargues más de 10 hojas: el exceso de grosor provoca doble alimentación y descuadra los cortes de collages y carnets.</p>",
+  "words": 1563,
+  "image": null
+}

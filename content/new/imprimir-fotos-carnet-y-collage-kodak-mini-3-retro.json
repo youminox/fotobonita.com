@@ -1,0 +1,133 @@
+{
+  "path": "/impresoras-portatiles/imprimir-fotos-carnet-y-collage-kodak-mini-3-retro/",
+  "slug": "imprimir-fotos-carnet-y-collage-kodak-mini-3-retro",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-08",
+  "datePublished": "2027-05-08",
+  "dateModified": "2027-05-08",
+  "title": "Cómo Imprimir Collages, Marcos Polaroid y Fotos Carnet en Kodak Mini 3 Retro",
+  "seoTitle": "Collages, Marcos Polaroid y Carnet en Kodak Mini 3 Retro",
+  "metaDescription": "Guía técnica para imprimir collages, marcos tipo Polaroid y fotos carnet en Kodak Mini 3 Retro: medidas en mm, ajustes 4PASS, temperaturas y códigos LED.",
+  "primaryKeyword": "imprimir collage marco polaroid kodak mini 3 retro",
+  "requiresImage": false,
+  "quickAnswer": "Para imprimir collages, marcos tipo Polaroid o fotos carnet en la Kodak Mini 3 Retro, vincula la impresora por Bluetooth con la app KODAK Photo Printer sobre papel 4PASS de 76 × 76 mm. Elige Bordes para el estilo instantáneo, Collage para rejillas de hasta cuatro fotos o Foto ID para recortes milimetrados, y espera 55 segundos sin tocar la hoja.",
+  "keyPoints": [
+    "Formato cuadrado 4PASS de 76 × 76 mm a 291 × 300 DPI con laminado protector impermeable incluido en el cartucho todo en uno.",
+    "El modo con borde reduce el área útil a ~66 × 60 mm para dejar un pie tipo Polaroid de 10–12 mm rotulable con tinta permanente fina.",
+    "En collages 2 × 2 conviene usar archivos de al menos 450 × 450 px limpios por cuadrante y respetar 1–1,5 mm de tolerancia en bordes.",
+    "En fotos carnet (ID Photo) caben 4 copias de 26 × 32 mm o 2 de 35 × 45 mm por hoja usando luz difusa a ISO 100–200 y lente 2×–3×.",
+    "Ciclo térmico completo de ~55 s entre 15 °C y 30 °C; la batería Li-ion de 620 mAh (USB 5 V) evita caídas de voltaje de pilas NiMH 1,2 V."
+  ],
+  "comparison": {
+    "columns": [
+      "Modo o Parámetro Técnico",
+      "Medida / Especificación Real",
+      "Ajuste en App KODAK / Hardware",
+      "Uso Recomendado y Tolerancia"
+    ],
+    "rows": [
+      [
+        "Impresión sin borde (Borderless)",
+        "76 × 76 mm (3 × 3 pulgadas)",
+        "Modo Sin Borde | 875 × 890 px recomendados",
+        "Llenado completo con sangrado mecánico de 1 a 1,5 mm"
+      ],
+      [
+        "Marco tipo Polaroid (Border)",
+        "Área útil ~66 × 60 mm + pie 10–12 mm",
+        "Modo Con Borde | +5 % brillo en pantallas OLED",
+        "Estilo instantáneo clásico con espacio inferior para rotular"
+      ],
+      [
+        "Collage múltiple (2 a 4 fotos)",
+        "Cuadrantes ~35 × 35 mm (rejilla 2 × 2)",
+        "Pestaña Collage | Mínimo 450 × 450 px por celda",
+        "Álbumes y diarios; mantener balance de blancos homogéneo"
+      ],
+      [
+        "Foto carnet / Pasaporte (ID Photo)",
+        "26 × 32 mm (4/hoja) | 35 × 45 mm (2/hoja)",
+        "Herramienta Foto ID | ISO 100–200, lente 2×–3×",
+        "Trámites y acreditaciones; cortar con cúter y regla metálica"
+      ],
+      [
+        "Ciclo térmico 4PASS (D2T2)",
+        "291 × 300 DPI | 4 pasadas en ~55 s",
+        "LED blanco parpadeante durante la expulsión",
+        "Copia seca e impermeable al instante; no tocar durante el ciclo"
+      ],
+      [
+        "Alimentación y rango térmico",
+        "Batería Li-ion 620 mAh (3,7 V) / USB 5 V",
+        "Operación 15 °C–30 °C | Almacenaje 20 °C–25 °C",
+        "Evita caídas de voltaje de pilas NiMH 1,2 V; cargar si baja del 25 %"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Consumible 4PASS 60 hojas"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Híbrida 3×3 con 4PASS"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa cuadrada D2T2"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas fotos carnet caben en una sola hoja de la Kodak Mini 3 Retro?",
+      "a": "Puedes colocar hasta 4 fotos tamaño DNI español (26 × 32 mm) en rejilla 2 × 2 dejando 3 a 4 mm de margen de corte entre ellas, o 2 fotos de pasaporte/NIE (35 × 45 mm) en paralelo. Para visado estadounidense de 51 × 51 mm cabe 1 copia centrada por hoja de 76 × 76 mm."
+    },
+    {
+      "q": "¿Por qué la foto entra y sale cuatro veces y no se debe tocar hasta que termina?",
+      "a": "La impresión 4PASS deposita tres capas térmicas (amarillo, magenta y cian) más una cuarta lámina transparente protectora (overcoat). Si sujetas o tiras de la hoja mientras el LED blanco parpadea, desalineas los colores entre pasadas o provocas un atasco con error LED rojo."
+    },
+    {
+      "q": "¿Sirven las fotos carnet de la Kodak Mini 3 Retro para trámites oficiales?",
+      "a": "El acabado 4PASS es laminado brillante uniforme, ideal para carnets escolares, abonos de transporte y acreditaciones laborales. No obstante, para DNI o pasaporte en comisaría, verifica si la oficina admite papel laminado brillante sin reflejos o exige copia mate de estudio."
+    },
+    {
+      "q": "¿Qué significan los códigos LED blanco/rojo alterno y rojo parpadeante en la Kodak Mini 3 Retro?",
+      "a": "Parpadeos alternos blanco y rojo indican batería baja y requieren cargar por USB a 5 V antes de imprimir otro lote. Un LED rojo parpadeante rápido señala error de alimentación, cartucho agotado, compuerta mal cerrada o atasco; apaga el equipo y revisa el cartucho sin tirar del papel."
+    }
+  ],
+  "toc": [
+    {
+      "id": "especificaciones-4pass-de-la-kodak-mini-3-retro-y-preparacion-pr",
+      "text": "Especificaciones 4PASS de la Kodak Mini 3 Retro y preparación previa"
+    },
+    {
+      "id": "como-imprimir-marcos-tipo-polaroid-con-borde-blanco-y-proporcion",
+      "text": "Cómo imprimir marcos tipo Polaroid con borde blanco y proporciones reales"
+    },
+    {
+      "id": "como-disenar-collages-nitidos-de-2-a-4-fotos-en-76-76-mm",
+      "text": "Cómo diseñar collages nítidos de 2 a 4 fotos en 76 × 76 mm"
+    },
+    {
+      "id": "guia-exacta-para-imprimir-fotos-carnet-y-pasaporte-sin-errores-d",
+      "text": "Guía exacta para imprimir fotos carnet y pasaporte sin errores de medida"
+    },
+    {
+      "id": "tiempos-de-ciclo-temperaturas-optimas-y-codigos-led",
+      "text": "Tiempos de ciclo, temperaturas óptimas y códigos LED"
+    },
+    {
+      "id": "errores-comunes-al-imprimir-y-como-solucionarlos",
+      "text": "Errores comunes al imprimir y cómo solucionarlos"
+    }
+  ],
+  "html": "<h2 id=\"especificaciones-4pass-de-la-kodak-mini-3-retro-y-preparacion-pr\">Especificaciones 4PASS de la Kodak Mini 3 Retro y preparación previa</h2>\n<p>La Kodak Mini 3 Retro (modelo P300R) emplea sublimación térmica <strong>4PASS (D2T2)</strong> sobre papel cuadrado de <strong>76 × 76 mm</strong> (3 × 3 pulgadas) con una resolución de <strong>291 × 300 DPI</strong>. Dentro de su cuerpo de <strong>134 × 104 × 30 mm</strong> y 370 g, cada cartucho todo en uno agrupa el papel y la cinta de cuatro capas: amarillo, magenta, cian y laminado protector transparente.</p>\n<p>Antes de imprimir desde el móvil conviene controlar la sensibilidad de origen y el estado eléctrico. Aunque la impresora no usa película química con sensibilidad fija —como <strong>ISO 800</strong> en Instax o <strong>ISO 640</strong> en Polaroid—, las tomas capturadas entre <strong>ISO 100 e ISO 400</strong> producen degradados limpios, mientras que archivos por encima de <strong>ISO 1600</strong> generan ruido que el cabezal térmico acentúa en sombras.</p>\n<p>A diferencia de cámaras clásicas dependientes de <strong>pilas alcalinas AA de 1,5 V</strong> —que fallan o pierden par motor con celdas recargables <strong>NiMH de 1,2 V</strong>—, la Mini 3 Retro integra una <strong>batería Li-ion de 620 mAh (3,7 V nominales)</strong> con carga <strong>USB de 5 V</strong>. Aun así, imprime siempre por encima del 25 % de carga para evitar caídas de tracción. Si quieres comparar este sistema de cartucho integrado con otro modelo cuadrado de sublimación, consulta <a href=\"/impresoras-portatiles/papel-y-cartucho-compatible-canon-selphy-qx20/\">Qué Papel y Cartucho Exacto Usa la Canon SELPHY QX20 (y Costo por Copia)</a>.</p> <h2 id=\"como-imprimir-marcos-tipo-polaroid-con-borde-blanco-y-proporcion\">Cómo imprimir marcos tipo Polaroid con borde blanco y proporciones reales</h2>\n<p>El formato cuadrado de 76 × 76 mm resulta idóneo para replicar el acabado clásico con borde blanco y margen inferior para anotaciones desde la app <strong>KODAK Photo Printer</strong>.</p>\n<h3>Ajustes en la app para evitar recortes indeseados</h3>\n<ul>\n<li><strong>Activa el modo con borde (Border):</strong> al seleccionarlo frente al modo sin borde (<em>Borderless</em>), el área impresa útil se reduce aproximadamente a <strong>66 × 60 mm</strong> y deja un pie inferior de <strong>10 a 12 mm</strong> en las plantillas estilo instantáneo.</li>\n<li><strong>Ajusta la relación de aspecto:</strong> recorta previamente tus fotos de 16:9 o 4:3 a proporción <strong>1:1</strong> o <strong>4:5</strong> antes de importarlas, evitando que el encuadre automático corte sujetos en los bordes.</li>\n<li><strong>Compensa el brillo OLED:</strong> sube un +5 % la exposición en el editor de la app para compensar el brillo de la pantalla del teléfono y evita saturar rojos para no empastar tonos piel.</li>\n<li><strong>Rotulación limpia:</strong> el barniz overcoat sella la copia frente a huellas; usa rotulador permanente indeleble de punta fina (0,4 mm) y deja secar 15 segundos.</li>\n</ul>\n<p>Si alternas impresiones digitales con fotografía instantánea analógica y quieres prevenir fallos de expulsión o marco en película química, revisa <a href=\"/problemas-y-soluciones/errores-frecuentes-de-funcionamiento-en-camaras-polaroid/\">Errores Frecuentes de Funcionamiento en Cámaras Polaroid: Cómo Detectarlos y Solucionarlos</a>.</p> <h2 id=\"como-disenar-collages-nitidos-de-2-a-4-fotos-en-76-76-mm\">Cómo diseñar collages nítidos de 2 a 4 fotos en 76 × 76 mm</h2>\n<p>Reunir varias capturas en una sola lámina reduce el costo por copia y aprovecha mejor el lienzo de 57,7 cm², siempre que respetes la resolución mínima por cuadrante y el sangrado mecánico.</p>\n<ul>\n<li><strong>Resolución mínima por celda:</strong> a <strong>291 × 300 DPI</strong>, una copia entera equivale a unos <strong>875 × 890 píxeles</strong>. En un collage <strong>2 × 2</strong> (cuatro bloques de ~35 × 35 mm), cada foto debe aportar al menos <strong>450 × 450 píxeles</strong> limpios; descarta imágenes muy comprimidas de aplicaciones de mensajería.</li>\n<li><strong>Margen de sangrado:</strong> el arrastre de los rodillos introduce una tolerancia de corte de <strong>1 a 1,5 mm</strong> en los extremos. Deja aire alrededor de rostros o textos cuando uses plantillas de collage sin marco blanco exterior.</li>\n<li><strong>Coherencia de balance de blancos:</strong> combina capturas con temperatura de color cercana (por ejemplo, luz día a 5500 K) para evitar que una escena cálida a 3000 K desentone frente a otra fría en la misma hoja.</li>\n</ul>\n<p>Para decidir cuándo compensa este formato cuadrado 4PASS frente a impresoras térmicas ZINK o copias de 10 × 15 cm en proyectos de álbum, lee <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-liene-4x6-photo-printer/\">Instax Mini Link 2 vs Liene 4x6 Photo Printer: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"guia-exacta-para-imprimir-fotos-carnet-y-pasaporte-sin-errores-d\">Guía exacta para imprimir fotos carnet y pasaporte sin errores de medida</h2>\n<p>La función <strong>ID Photo</strong> de la app KODAK Photo Printer permite maquetar copias de documento dentro del papel de 76 × 76 mm listas para guillotinar en casa.</p>\n<h3>Medidas reglamentarias y captura correcta</h3>\n<ul>\n<li><strong>Capacidad por hoja:</strong> para DNI español (<strong>26 × 32 mm</strong>) caben <strong>4 copias</strong> en rejilla 2 × 2 con 3 a 4 mm de margen entre bordes para cortar sin invadir la foto. Para pasaporte europeo o NIE (<strong>35 × 45 mm</strong>) caben <strong>2 copias</strong> verticales en paralelo. El formato visa EE. UU. (<strong>51 × 51 mm</strong>) admite <strong>1 copia</strong> centrada por hoja.</li>\n<li><strong>Iluminación y óptica del móvil:</strong> coloca al sujeto a 60 cm de una pared blanca mate bajo luz frontal difusa (~5200 K), fija el sensor en <strong>ISO 100–200</strong> y aléjate 1,5 m usando la cámara teleobjetivo 2× o 3× para evitar distorsión facial del gran angular.</li>\n<li><strong>Acabado y corte:</strong> el laminado 4PASS tiene brillo uniforme; sirve perfectamente para carnets escolares, abonos o acreditaciones, aunque conviene verificar si tu oficina de pasaportes exige papel mate sin reflejos. Corta con cúter y regla metálica sobre base para no dejar rebabas.</li>\n</ul> <h2 id=\"tiempos-de-ciclo-temperaturas-optimas-y-codigos-led\">Tiempos de ciclo, temperaturas óptimas y códigos LED</h2>\n<p>Mientras que las películas instantáneas requieren unos <strong>90 segundos</strong> de revelado químico en Instax o <strong>10 a 15 minutos</strong> en Polaroid, el proceso 4PASS entrega cada copia seca en <strong>50 a 60 segundos</strong> (unos <strong>55 segundos</strong> de media) tras cuatro pasadas sucesivas.</p>\n<p>El rango operativo seguro oscila entre <strong>15 °C y 30 °C</strong>, con almacenaje ideal de cartuchos entre <strong>20 °C y 25 °C</strong>. Por debajo de 10 °C aumenta la viscosidad térmica y cae el rendimiento de la batería de litio; por encima de 35 °C o con humedad alta las hojas pueden adherirse dentro del cargador.</p>\n<ul>\n<li><strong>LED blanco parpadeante:</strong> recepción Bluetooth o impresión activa; no toques el papel.</li>\n<li><strong>LED rojo fijo:</strong> batería cargando mediante puerto USB.</li>\n<li><strong>LED verde fijo:</strong> carga completada al 100 %.</li>\n<li><strong>LED blanco y rojo alternos:</strong> batería baja; conecta alimentación de 5 V antes de imprimir.</li>\n<li><strong>LED rojo parpadeante:</strong> error de arrastre, cartucho vacío o tapa mal cerrada.</li>\n</ul> <h2 id=\"errores-comunes-al-imprimir-y-como-solucionarlos\">Errores comunes al imprimir y cómo solucionarlos</h2>\n<blockquote>Si la impresora se detiene a mitad de una pasada con el LED rojo parpadeante, nunca tires con fuerza de la hoja: podrías romper la cinta de tinta tricolor y perder el resto del cartucho.</blockquote>\n<ul>\n<li><strong>Tocar la foto durante las cuatro pasadas:</strong> provoca halos de color magenta o cian desplazados medio milímetro. Deja 10 cm libres frente a la ranura sobre una superficie plana hasta que finalice el ciclo.</li>\n<li><strong>Rayas longitudinales blancas:</strong> indican polvo en los rodillos o el cabezal térmico. Extrae el cartucho y limpia el rodillo suavemente con alcohol isopropílico al 99 %, dejando secar 3 minutos.</li>\n<li><strong>Atasco de papel o desajuste de color:</strong> apaga el equipo, abre la compuerta lateral, verifica que la primera hoja no esté doblada, encaja el cartucho hasta oír el clic y exporta siempre los archivos en espacio de color sRGB estándar.</li>\n</ul>",
+  "words": 1690,
+  "image": null
+}

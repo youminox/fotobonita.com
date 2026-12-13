@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-kodak-printomatic/",
+  "slug": "control-exposicion-ev-kodak-printomatic",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-27",
+  "datePublished": "2027-05-27",
+  "dateModified": "2027-05-27",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Kodak Printomatic",
+  "seoTitle": "Compensación de Exposición EV en la Kodak Printomatic",
+  "metaDescription": "Descubre si la Kodak Printomatic tiene ajuste +/- EV, cómo controlar la exposición con su flash, la calibración SmartSheet ZINK y códigos LED.",
+  "primaryKeyword": "compensacion exposicion kodak printomatic",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Printomatic no incluye botón ni dial manual de compensación (+/- EV); su sensor de 5 MP mide la luz automáticamente. Para controlar la exposición debes situar al sujeto dentro del alcance del flash (0,6 a 2,5 m), no tapar el sensor frontal, usar la hoja SmartSheet en cada carga e imprimir entre 15 °C y 32 °C.",
+  "keyPoints": [
+    "La Kodak Printomatic no dispone de dial ni botón +/- EV: su exposición es 100 % automática mediante un sensor CMOS de 5 MP y lente de 8 mm f/2.",
+    "El flash automático no se puede desactivar; su distancia óptima para evitar sobreexposición (+2 EV) o subexposición está entre 0,6 m y 2,5 m.",
+    "Cargar la hoja azul SmartSheet boca abajo en cada paquete ZINK de 50 × 76 mm evita copias oscuras o con tintes naranjas y azules.",
+    "El papel térmico ZINK requiere operar entre 15 °C y 32 °C para activar correctamente sus cristales de color en 45 a 50 segundos.",
+    "La batería interna Li-ion de 3,7 V evita las caídas de tensión típicas de pilas AA (1,5 V vs NiMH 1,2 V), aunque conviene vigilar los códigos LED y usar microSD para auditar tus tomas."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario / Síntoma",
+      "Causa técnica",
+      "Rango o dato clave",
+      "Ajuste práctico en Printomatic"
+    ],
+    "rows": [
+      [
+        "Rostro quemado o blanco (+2 EV)",
+        "Sujeto demasiado cerca del flash automático con lente f/2",
+        "< 0,6 m (60 cm)",
+        "Retrocede a 0,8–2,0 m y evita apuntar directo a espejos o cristales"
+      ],
+      [
+        "Foto oscura en interior o noche",
+        "Alcance insuficiente del flash integrado y caída lumínica",
+        "> 2,5 m – 3,0 m",
+        "Acércate al sujeto por debajo de 2,5 m o añade luz ambiental en la estancia"
+      ],
+      [
+        "Sujeto en silueta negra en exterior",
+        "Contraluz que engaña al sensor frontal de medición promediada",
+        "Cuerpo 123 × 79 × 25 mm",
+        "Coloca el sol a tu espalda a 45° y vigila no tapar el sensor con los dedos"
+      ],
+      [
+        "Copia lavada o con dominante naranja/azul",
+        "Falta de calibración del cabezal térmico o mezcla de paquetes ZINK",
+        "Papel ZINK 50 × 76 mm (10 hojas)",
+        "Inserta siempre la hoja azul SmartSheet boca abajo (código abajo) al fondo del pack"
+      ],
+      [
+        "Sombras empastadas o copias pálidas por clima",
+        "Activación térmica incompleta (< 15 °C) o sobrecalentamiento (> 32 °C)",
+        "15 °C a 32 °C (59 °F a 90 °F)",
+        "Templa la cámara bajo el abrigo en invierno o evita exposición directa al sol en verano"
+      ],
+      [
+        "Duda entre fallo óptico o térmico",
+        "Diferencia entre archivo digital del CMOS 5 MP y cabezal ZINK",
+        "Batería 3,7 V Li-ion / microSD",
+        "Revisa el JPEG en la microSD y recarga por micro-USB (~2 h) si parpadea blanco/rojo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-printomatic",
+      "role": "Cámara analizada (exposición automática ZINK)"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa analógica con control +/- EV físico"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Alternativa híbrida Kodak con pantalla LCD y ajustes manuales"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Tiene la Kodak Printomatic botón para aclarar u oscurecer las fotos (+/- EV)?",
+      "a": "No. La Kodak Printomatic es una cámara punto y disparo totalmente automática sin dial, botón ni menú de compensación (+/- EV). Su única selección manual de imagen es el interruptor físico superior para alternar entre modo Color y Blanco y Negro (B&W)."
+    },
+    {
+      "q": "¿Cómo evitar que el flash automático queme los rostros en interiores?",
+      "a": "Mantén siempre una distancia mínima de 0,6 metros (idealmente entre 0,8 y 2,0 m) respecto al sujeto. Como la lente gran angular tiene una apertura luminosa f/2 y el flash salta de forma automática en baja luz, disparar demasiado cerca sobreexpone la piel y borra los detalles faciales."
+    },
+    {
+      "q": "¿Por qué mis copias ZINK salen oscuras o con tono naranja si la luz era buena?",
+      "a": "Si el archivo digital guardado en la microSD se ve bien iluminado pero la copia sale oscura, lavada o anaranjada, se debe a que omitiste la hoja azul de calibración SmartSheet del paquete actual o a que estás imprimiendo fuera del rango térmico del papel ZINK (15 °C a 32 °C)."
+    },
+    {
+      "q": "¿Puedo desactivar el flash automático o previsualizar la exposición antes de imprimir?",
+      "a": "No permite apagar el flash ni previsualizar antes de imprimir, ya que imprime de forma automática tras cada disparo en unos 45 a 50 segundos. Si buscas pantalla LCD para revisar la exposición y ajustar brillo o filtros antes de gastar papel, te conviene un modelo híbrido como la Kodak Mini Shot 3 Retro."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-tiene-la-kodak-printomatic-boton-de-compensacion-ev-manual",
+      "text": "1. ¿Tiene la Kodak Printomatic botón de compensación (+/- EV) manual?"
+    },
+    {
+      "id": "2-como-controlar-la-exposicion-en-la-kodak-printomatic-paso-a-pa",
+      "text": "2. Cómo controlar la exposición en la Kodak Printomatic paso a paso"
+    },
+    {
+      "id": "3-calibracion-zink-temperatura-y-energia-factores-ocultos",
+      "text": "3. Calibración ZINK, temperatura y energía: factores ocultos"
+    },
+    {
+      "id": "4-codigos-led-de-la-kodak-printomatic-para-diagnosticar-fallos",
+      "text": "4. Códigos LED de la Kodak Printomatic para diagnosticar fallos"
+    },
+    {
+      "id": "5-errores-comunes-y-alternativas-si-necesitas-ev-real",
+      "text": "5. Errores comunes y alternativas si necesitas +/- EV real"
+    }
+  ],
+  "html": "<p>Quienes buscan cómo regular la <strong>compensación de exposición en la Kodak Printomatic</strong> suelen llevarse una sorpresa al revisar el cuerpo de la cámara: no existe ningún dial, menú digital ni botón +/- EV. A diferencia de modelos analógicos avanzados o híbridos, esta cámara instantánea automatiza la medición de luz y el disparo del flash, por lo que dominar tus copias exige controlar la distancia, la luz incidente y la calibración térmica ZINK.</p> <h2 id=\"1-tiene-la-kodak-printomatic-boton-de-compensacion-ev-manual\">1. ¿Tiene la Kodak Printomatic botón de compensación (+/- EV) manual?</h2>\n<p>No. La Kodak Printomatic apuesta por un diseño minimalista de <strong>123 × 79 × 25 mm</strong> y unos <strong>200 gramos</strong> pensado para disparar al instante sin menús. En su chasis solo integra el botón de encendido trasero, el disparador superior y un interruptor físico deslizante para alternar entre modo <strong>Color</strong> o <strong>Blanco y Negro (B&amp;W)</strong>. Toda la medición recae sobre su sensor CMOS de <strong>5 MP</strong> (10 MP en la versión Printomatic+) junto a una lente gran angular de enfoque fijo de <strong>8 mm f/2</strong>.</p>\n<p>Esta arquitectura difiere de las cámaras químicas tradicionales. Mientras una película Polaroid i-Type trabaja a <strong>ISO 640</strong> (10 a 15 minutos de revelado químico) y una Fujifilm Instax a <strong>ISO 800</strong> (unos 90 segundos), la Printomatic ajusta el ISO y la obturación digitalmente en milisegundos e imprime por calor en papel <strong>ZINK de 50 × 76 mm</strong> (2 × 3 pulgadas) en unos <strong>45 a 50 segundos</strong>. Si necesitas control físico de subexposición o sobreexposición sobre emulsión química, consulta nuestra guía sobre <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-now-gen-2/\">Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Now Gen 2</a>.</p> <h2 id=\"2-como-controlar-la-exposicion-en-la-kodak-printomatic-paso-a-pa\">2. Cómo controlar la exposición en la Kodak Printomatic paso a paso</h2>\n<p>Aunque no puedas seleccionar -1 EV o +1 EV, sí puedes guiar el fotómetro automático aplicando tres ajustes prácticos de disparo:</p> <h3>Gestión de la luz frontal y posición del sensor</h3>\n<p>El sensor de luz ambiental se ubica en el frontal, junto al objetivo y el flash. Si disparas a contraluz frente a una ventana o un cielo brillante, el fotómetro promediará hacia las altas luces y dejará los rostros oscuros. Sitúate con la fuente de luz a tu espalda en un ángulo de 45 grados y vigila que ningún dedo cubra el sensor frontal al sujetar la cámara. Puedes ampliar estas técnicas en <a href=\"/trucos/como-lograr-una-buena-exposicion-con-tu-camara-instantanea/\">Cómo Lograr una Buena Exposición con tu Cámara Instantánea: Guía Paso a Paso</a>.</p> <h3>Distancia efectiva del flash automático (0,6 m a 2,5 m)</h3>\n<p>El flash integrado tampoco permite apagado manual: salta automáticamente en interiores o sombra densa. Su alcance útil oscila entre <strong>0,6 metros y 2,5 metros</strong>:</p>\n<ul>\n<li><strong>Menos de 0,6 m:</strong> el destello satura el sensor a f/2 y quema rostros o superficies brillantes (efecto equivalente a +2 EV).</li>\n<li><strong>Entre 0,8 m y 2,0 m:</strong> distancia óptima para retratos definidos con contraste equilibrado.</li>\n<li><strong>Más de 2,5 m a 3,0 m:</strong> la caída lumínica deja al sujeto subexpuesto, con ruido digital y sombras empastadas.</li>\n</ul> <h3>Uso del selector Color / B&amp;W en alto contraste</h3>\n<p>En escenas con contraste severo —terrazas con sombra dura y sol directo—, el rango dinámico del sensor de 5 MP puede generar dominantes verdosas o anaranjadas. Deslizar el interruptor superior a <strong>B&amp;W</strong> elimina desviaciones cromáticas y ofrece una escala tonal más limpia.</p> <h2 id=\"3-calibracion-zink-temperatura-y-energia-factores-ocultos\">3. Calibración ZINK, temperatura y energía: factores ocultos</h2>\n<p>En la Printomatic, buena parte de lo que parece «mala exposición» ocurre en la impresora térmica y no en el sensor.</p> <h3>La hoja azul SmartSheet y la densidad cromática</h3>\n<p>Cada paquete de <strong>10 hojas Kodak ZINK</strong> incluye una lámina azul <strong>SmartSheet</strong>. Colócala siempre al fondo del compartimento con el <strong>código de barras hacia abajo</strong> y el papel encima con la cara brillante hacia arriba. Al imprimir la primera toma, el SmartSheet limpia los rodillos y calibra el cabezal térmico para ese lote exacto. Omitirla o mezclar paquetes antiguos produce copias oscuras, lavadas o con tinte naranja.</p> <h3>Ventana térmica operativa (15 °C a 32 °C)</h3>\n<p>El papel ZINK activa cristales cian, magenta y amarillo mediante calor entre <strong>15 °C y 32 °C</strong> (59 °F a 90 °F). Por debajo de 15 °C, el papel no desarrolla densidad suficiente y sale pálido; por encima de 32 °C, las sombras se oscurecen y los tonos cálidos se saturan.</p> <h3>Batería Li-ion interna frente a pilas AA y uso de microSD</h3>\n<p>A diferencia de cámaras que usan dos pilas <strong>AA alcalinas de 1,5 V</strong> —propensas a perder potencia frente a recargables <strong>NiMH de 1,2 V</strong>—, la Printomatic monta una batería interna <strong>Li-ion de 3,7 V</strong> recargable por micro-USB (2 horas de carga para <strong>20 a 25 impresiones</strong>). Aun así, disparar con batería baja reduce el rendimiento del cabezal térmico. Inserta una tarjeta <strong>microSD</strong> (hasta 32 GB o 256 GB según revisión): te permitirá revisar el archivo digital original y comprobar si el fallo fue exposición óptica o calor del papel.</p> <h2 id=\"4-codigos-led-de-la-kodak-printomatic-para-diagnosticar-fallos\">4. Códigos LED de la Kodak Printomatic para diagnosticar fallos</h2>\n<p>El indicador LED superior avisa de incidencias de energía o alimentación antes de malgastar papel:</p>\n<ul>\n<li><strong>Blanco fijo:</strong> cámara lista en espera para disparar.</li>\n<li><strong>Blanco parpadeante:</strong> impresión ZINK en curso (puedes encuadrar la siguiente toma pasados unos segundos).</li>\n<li><strong>Blanco y rojo parpadeantes:</strong> batería baja; parpadea 3 ciclos antes de apagarse.</li>\n<li><strong>Rojo fijo (cargando) / Verde fijo:</strong> batería cargándose por micro-USB / carga completa.</li>\n<li><strong>Rojo fijo (con microSD):</strong> tarjeta llena, dañada o incompatible.</li>\n<li><strong>Rojo parpadeante continuo o de 10 s:</strong> atasco o fallo de arrastre del papel. Apaga la cámara, abre la tapa trasera y reacomoda las hojas sin tirar desde la ranura de salida.</li>\n</ul> <h2 id=\"5-errores-comunes-y-alternativas-si-necesitas-ev-real\">5. Errores comunes y alternativas si necesitas +/- EV real</h2>\n<blockquote><strong>Regla práctica:</strong> si la copia guardada en la microSD tiene buena luz pero el papel sale oscuro o rojizo, el origen no es la exposición, sino falta de calibración SmartSheet o temperatura fuera de 15–32 °C.</blockquote>\n<p>Evita disparar retratos a menos de 60 cm, olvidar el error de paralaje del visor óptico en primeros planos o dejar la cámara en el coche al sol. Si tras aplicar estas pautas sigues echando en falta pantalla previa y ajuste manual de luminosidad antes de gastar papel, te conviene comparar opciones híbridas en <a href=\"/camaras-polaroid/kodak-mini-shot-3-retro-vs-instax-mini-evo/\">Kodak Mini Shot 3 Retro vs Instax Mini Evo: Sublimación 4PASS frente a Película</a>.</p>",
+  "words": 1561,
+  "image": null
+}

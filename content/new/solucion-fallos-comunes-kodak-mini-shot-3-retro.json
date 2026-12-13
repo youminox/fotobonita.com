@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-polaroid/solucion-fallos-comunes-kodak-mini-shot-3-retro/",
+  "slug": "solucion-fallos-comunes-kodak-mini-shot-3-retro",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-19",
+  "datePublished": "2027-05-19",
+  "dateModified": "2027-05-19",
+  "title": "Fallos Frecuentes de la Kodak Mini Shot 3 Retro: Diagnóstico Rápido y Arreglo",
+  "seoTitle": "Kodak Mini Shot 3 Retro: Fallos Comunes y Soluciones",
+  "metaDescription": "Resuelve atascos de papel, luces rojas, cortes Bluetooth y fallos de batería en la Kodak Mini Shot 3 Retro con esta guía técnica paso a paso.",
+  "primaryKeyword": "problemas soluciones kodak mini shot 3 retro",
+  "requiresImage": false,
+  "quickAnswer": "Si tu Kodak Mini Shot 3 Retro parpadea en rojo, atasca el papel o se apaga al imprimir, no tires de la foto. Apágala y enciéndela para expulsar la hoja, tensa manualmente la cinta del cartucho 4PASS, déjala enfriar 10 minutos si imprimiste en ráfaga y carga su batería Li-Po de 1250 mAh con un adaptador de 5 V/2 A.",
+  "keyPoints": [
+    "Nunca tires de la hoja durante los 50–60 s de las 4 pasadas 4PASS; reinicia el equipo para expulsar atascos sin dañar los rodillos.",
+    "Usa cartuchos oficiales 4PASS (MC / ICRG) de 76 × 76 mm y tensa suavemente la cinta si lleva semanas sin uso.",
+    "Carga la batería Li-Po de 1250 mAh con adaptadores de 5 V / 1 A o 2 A y utiliza el orificio Reset si el sistema se congela.",
+    "Respeta el rango térmico de 15 °C a 32 °C y deja enfriar la cámara 5–10 minutos tras 6 u 8 impresiones seguidas.",
+    "Empareja siempre el Bluetooth desde dentro de la app Kodak Photo Printer y nunca desde los ajustes nativos del teléfono."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma / Código LED",
+      "Causa técnica probable",
+      "Solución inmediata",
+      "Dato o tiempo clave"
+    ],
+    "rows": [
+      [
+        "LED rojo parpadeante al imprimir",
+        "Atasco de papel, cartucho ICRG vacío, cinta destensada o tapa abierta",
+        "Apagar 5 s, encender para autoexpulsar, tensar la cinta sin forzar y reinsertar hasta oír clic",
+        "Ciclo normal: 50–60 s en 4 pasadas"
+      ],
+      [
+        "Enciende LCD pero se apaga al imprimir",
+        "Caída de tensión de la batería Li-Po bajo pico de carga térmica",
+        "Cargar con adaptador estable de 5 V / 1 A o 2 A y usar botón oculto Reset si se bloquea",
+        "Li-Po 1250 mAh (corte ~3,4 V; carga 90 min)"
+      ],
+      [
+        "Detención en ráfaga o franjas blancas",
+        "Sobrecalentamiento del cabezal térmico o polvo en la ranura 4PASS",
+        "Pausar impresiones y soplar aire seco suave sin tocar resistencias ni usar alcohol agresivo",
+        "Enfriamiento: 5–10 min; óptimo 15–32 °C"
+      ],
+      [
+        "Error Bluetooth o carga bloqueada al 0 %",
+        "Emparejado desde ajustes del sistema en lugar de la app oficial",
+        "Olvidar dispositivo en ajustes del móvil y vincular solo dentro de Kodak Photo Printer",
+        "Distancia < 1 m y máximo 3–4 fotos por cola"
+      ],
+      [
+        "Copias blancas, quemadas o movidas",
+        "Exceso de luz solar o baja velocidad de obturación del sensor 10 MP sin flash",
+        "Previsualizar en pantalla LCD de 1,77\" y activar flash en interiores antes de imprimir",
+        "Formato cuadrado final: 76 × 76 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara 2 en 1 (76 × 76 mm)"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 4PASS (60 fotos)"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Alternativa de sobremesa 4PASS"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo reutilizar un cartucho 4PASS después de un atasco de papel en la Kodak Mini Shot 3 Retro?",
+      "a": "Sí, pero requiere cuidado. Si la película de tinta del cartucho 4PASS se arrugó o se soltó, apaga la cámara, extrae el casete y gira suavemente el engranaje lateral para tensar de nuevo la cinta sin avanzar al siguiente bloque de color. Nunca intentes pegar cinta rota ni tirar de una hoja bloqueada con los rodillos en marcha."
+    },
+    {
+      "q": "¿Qué cargador es seguro usar para no dañar la batería de la Mini Shot 3 Retro?",
+      "a": "Lo recomendable es un cargador estándar de 5 V / 1 A o 5 V / 2 A mediante cable USB-C (o Micro-USB en las primeras unidades). Aunque los cargadores Power Delivery de portátil deberían negociar 5 V automáticamente, algunos generan picos térmicos o fallos de carga en la controladora interna de la batería Li-Po de 1250 mAh."
+    },
+    {
+      "q": "¿Qué significa la luz verde fija frente a la luz verde parpadeante?",
+      "a": "Cuando el indicador permanece en verde fijo, la batería ha alcanzado el 100 % o la impresora está lista para trabajar. Si parpadea en verde, significa que está recibiendo datos por Bluetooth, ejecutando una de las cuatro pasadas de sublimación 4PASS o aplicando una actualización de firmware."
+    },
+    {
+      "q": "¿La Kodak Mini Shot 3 Retro guarda las fotos si se queda sin papel o cartucho?",
+      "a": "La cámara no incluye ranura para tarjetas microSD ni almacenamiento interno masivo. Si disparas sin tener papel en el cartucho o sin estar conectado a la app móvil, las capturas no se guardan de forma permanente; para conservar copias digitales debes imprimir en el momento o usar la aplicación Kodak Photo Printer."
+    }
+  ],
+  "toc": [
+    {
+      "id": "codigos-led-de-la-kodak-mini-shot-3-retro-y-diagnostico-rapido",
+      "text": "Códigos LED de la Kodak Mini Shot 3 Retro y diagnóstico rápido"
+    },
+    {
+      "id": "atasco-de-papel-error-de-cartucho-y-cinta-termica-bloqueada",
+      "text": "Atasco de papel, error de cartucho y cinta térmica bloqueada"
+    },
+    {
+      "id": "bateria-voltajes-de-carga-y-apagados-repentinos-al-imprimir",
+      "text": "Batería, voltajes de carga y apagados repentinos al imprimir"
+    },
+    {
+      "id": "temperatura-bandas-blancas-y-fallos-de-color-en-4pass",
+      "text": "Temperatura, bandas blancas y fallos de color en 4PASS"
+    },
+    {
+      "id": "cortes-de-bluetooth-con-la-app-kodak-photo-printer",
+      "text": "Cortes de Bluetooth con la app Kodak Photo Printer"
+    }
+  ],
+  "html": "<p>La <strong>Kodak Mini Shot 3 Retro (C300R)</strong> une un sensor digital de 10 MP y pantalla LCD de 1,77 pulgadas con una impresora térmica <strong>4PASS</strong> que produce copias cuadradas laminadas de <strong>76 × 76 mm</strong> en 50 a 60 segundos. Al depender de un cabezal de sublimación y cartuchos con cinta de tinte, sus averías habituales tienen causas mecánicas, térmicas o eléctricas muy distintas a las de la fotografía química.</p> <p>Esta guía técnica sobre <strong>problemas soluciones kodak mini shot 3 retro</strong> detalla los códigos LED, el desatasco seguro del cartucho, los voltajes de carga adecuados, los límites térmicos y la reparación del enlace Bluetooth.</p> <h2 id=\"codigos-led-de-la-kodak-mini-shot-3-retro-y-diagnostico-rapido\">Códigos LED de la Kodak Mini Shot 3 Retro y diagnóstico rápido</h2> <p>Antes de desmontar el consumible, observa el indicador luminoso del chasis. La controladora comunica el estado eléctrico y mecánico mediante cuatro señales clave:</p> <ul> <li><strong>LED verde fijo:</strong> batería al 100 % o equipo listo para disparar e imprimir.</li> <li><strong>LED verde parpadeante:</strong> transferencia Bluetooth en curso, impresión 4PASS activa o actualización de firmware.</li> <li><strong>LED rojo o ámbar fijo:</strong> batería por debajo del 15 % o carga activa mediante cable USB.</li> <li><strong>LED rojo parpadeante:</strong> atasco de papel, cartucho agotado, cinta destensada o compuerta lateral mal cerrada.</li>\n</ul> <blockquote>Regla básica del sistema 4PASS: durante los 50 a 60 segundos de ciclo, la lámina entra y sale cuatro veces (amarillo, magenta, cian y laminado). Nunca tires ni sujetes la foto en movimiento o romperás el arrastre.</blockquote> <h2 id=\"atasco-de-papel-error-de-cartucho-y-cinta-termica-bloqueada\">Atasco de papel, error de cartucho y cinta térmica bloqueada</h2> <h3>Por qué falla el cartucho o se bloquea la alimentación</h3> <p>Los cartuchos oficiales 4PASS de 30 o 60 copias (series MC e ICRG-330/360) integran papel y cinta PET en un solo casete. Tras semanas en ambientes húmedos o cálidos, la película de tinta pierde tensión o se adhiere ligeramente. Si el sensor óptico detecta resistencia, detiene el arrastre y parpadea en rojo.</p> <p>El atasco también aparece por usar papel curvado, dejar la compuerta entreabierta o emplear consumibles genéricos sin calibración exacta.</p> <h3>Protocolo de desatasco y tensado en cuatro pasos</h3> <ul> <li><strong>Expulsión automática:</strong> apaga la cámara, espera 5 segundos y enciéndela. El motor suele ejecutar un retroceso de calibración que libera la hoja sin forzar piezas.</li> <li><strong>Extracción limpia:</strong> si persiste el bloqueo, abre la tapa lateral, saca el cartucho y retira con suavidad el papel arrugado sin introducir objetos metálicos que dañen el cabezal.</li> <li><strong>Tensado manual de la cinta:</strong> si la película plástica está floja, gira con el dedo el engranaje lateral del carrete en el sentido de recogida hasta dejarla lisa, sin avanzar al siguiente panel de color.</li> <li><strong>Inserción firme:</strong> verifica que la pila quede plana con la cara brillante hacia arriba, empuja el cartucho hasta escuchar un «clic» y cierra la tapa al ras del cuerpo (134 × 104 × 30 mm).</li>\n</ul> <p>Este mantenimiento difiere del de una cámara química; puedes comparar ambos mecanismos en nuestra guía sobre qué hacer cuando una <a href=\"/problemas-y-soluciones/polaroid-no-imprime-como-solucionarlo/\">Polaroid no imprime</a> por atasco en sus rodillos reveladores.</p> <h2 id=\"bateria-voltajes-de-carga-y-apagados-repentinos-al-imprimir\">Batería, voltajes de carga y apagados repentinos al imprimir</h2> <p>La Mini Shot 3 Retro monta una batería interna Li-Po de <strong>1250 mAh</strong> (3,7 V nominales) para unas 20 a 25 fotos por carga, con recarga completa en 90 minutos. Un síntoma habitual es que encienda el LCD con normalidad y se apague al iniciar la primera pasada térmica.</p> <p>Sucede porque calentar el cabezal exige picos altos de amperaje. Con menos del 20 % de carga o celdas envejecidas, la tensión cae bajo carga por debajo de ~3,4 V y el circuito de protección corta la corriente.</p> <h3>Cargadores compatibles, pilas frente a Li-Po y Reset físico</h3> <ul> <li><strong>Adaptador estable de 5 V:</strong> usa USB-C (o Micro-USB en lotes antiguos) conectado a un cargador de <strong>5 V / 1 A o 5 V / 2 A</strong>. Evita cargadores rápidos de portátil con negociación Power Delivery agresiva que calientan la placa.</li> <li><strong>Diferencia frente a sistemas con pilas AA:</strong> en cámaras instantáneas clásicas a pilas AA, pasar de alcalinas de 1,5 V a recargables NiMH de 1,2 V reduce la tensión del condensador del flash; aquí, la clave es no almacenar la Li-Po descargada al 0 % durante meses.</li> <li><strong>Reinicio por botón oculto:</strong> si el sistema se congela, busca el orificio <strong>Reset</strong> en el lateral o la base del chasis (370 g) y presiona con un clip durante 3 segundos hasta notar el clic interno.</li>\n</ul> <h2 id=\"temperatura-bandas-blancas-y-fallos-de-color-en-4pass\">Temperatura, bandas blancas y fallos de color en 4PASS</h2> <p>Aunque 4PASS entrega copias secas al instante —frente a los 90 segundos a 15 minutos de revelado químico sensible al frío en película instantánea tradicional—, el cabezal sufre por exceso de calor. Su rango seguro va de <strong>0 °C a 40 °C</strong>, con óptimo entre <strong>15 °C y 32 °C</strong>.</p> <ul> <li><strong>Corte térmico en ráfaga:</strong> tras 6 u 8 copias seguidas, el cabezal se protege deteniendo la cola. Déjala enfriar de <strong>5 a 10 minutos</strong> a la sombra antes de continuar.</li> <li><strong>Líneas blancas verticales:</strong> delatan polvo sobre el cabezal térmico o cinta arrugada; sopla aire seco suave en la ranura sin tocar las resistencias.</li> <li><strong>Fotos quemadas o movidas:</strong> el sensor de 10 MP usa ISO automático y pierde nitidez en interiores sin flash o quema blancos a pleno sol. Revisa siempre la previsualización en la pantalla de 1,77 pulgadas, un enfoque distinto al ajuste manual que explicamos en <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-onestep-plus/\">cómo regular la compensación de exposición (+/- EV)</a>, o consulta <a href=\"/camaras-polaroid/polaroid-go-gen-2-vs-kodak-mini-shot-2-retro/\">Polaroid Go Gen 2 vs Kodak Mini Shot 2 Retro</a> para comparar óptica y coste por copia.</li>\n</ul> <h2 id=\"cortes-de-bluetooth-con-la-app-kodak-photo-printer\">Cortes de Bluetooth con la app Kodak Photo Printer</h2> <p>Si la impresora falla al conectar con el teléfono, casi siempre se debe a vincularla desde los ajustes Bluetooth nativos de iOS o Android, lo que bloquea el canal de datos de la aplicación oficial.</p> <ul> <li>Elimina la cámara en el menú Bluetooth del sistema operativo del móvil.</li> <li>Activa permisos de ubicación y dispositivos cercanos en <strong>Kodak Photo Printer</strong>, mantén más del 30 % de batería y vuelve a emparejar <strong>solo desde dentro de la app</strong> a menos de 1 metro.</li> <li>Envía como máximo 3 o 4 imágenes por cola para no saturar la memoria intermedia de impresión.</li>\n</ul>",
+  "words": 1556,
+  "image": null
+}

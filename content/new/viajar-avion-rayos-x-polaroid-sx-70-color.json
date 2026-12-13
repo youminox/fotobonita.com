@@ -1,0 +1,126 @@
+{
+  "path": "/peliculas-y-papel/viajar-avion-rayos-x-polaroid-sx-70-color/",
+  "slug": "viajar-avion-rayos-x-polaroid-sx-70-color",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-08",
+  "datePublished": "2027-06-08",
+  "dateModified": "2027-06-08",
+  "title": "Cómo Proteger Polaroid SX-70 Color de los Escáneres de Rayos X y CT en Aeropuertos",
+  "seoTitle": "Rayos X y CT en Aeropuertos: Proteger Polaroid SX-70 Color",
+  "metaDescription": "Evita veladuras en tu Polaroid SX-70 Color ante rayos X y escáneres CT de aeropuerto: límites ISO 160, inspección manual y protocolo técnico.",
+  "primaryKeyword": "rayos x aeropuerto polaroid sx-70 color",
+  "requiresImage": false,
+  "quickAnswer": "Nunca factures cartuchos Polaroid SX-70 Color ni los pases por escáneres CT 3D de aeropuerto: su alta radiación vela la emulsión ISO 160 en una sola pasada, provocando dominantes magenta y pérdida severa de contraste. Llévalos siempre en cabina, dentro de una bolsa transparente, y solicita inspección manual antes de pasar por la cinta.",
+  "keyPoints": [
+    "La Polaroid SX-70 Color (88 × 107 mm, ISO 160) soporta como máximo una pasada puntual por rayos X 2D antiguos, pero los escáneres CT 3D la velan en un solo pase.",
+    "Cada cartucho integra una batería de litio de 6 V y envoltorio metalizado que generan sombras densas en pantalla y suelen provocar revisiones o aumentos de potencia del escáner.",
+    "Lleva siempre los cartuchos sin abrir en equipaje de mano dentro de una bolsa transparente con la etiqueta \"DO NOT X-RAY\" visible y pide inspección manual (hand-check).",
+    "Evita bolsas plomadas y equipaje facturado: los escáneres modernos suben la radiación frente al plomo y las bodegas superan los límites térmicos de 13–28 °C.",
+    "Las copias reveladas y secas tras 10–15 minutos son inmunes a rayos X y CT; solo los paquetes sin exponer o recién disparados requieren protección."
+  ],
+  "comparison": {
+    "columns": [
+      "Escáner / Entorno",
+      "Dosis aproximada",
+      "Impacto en SX-70 Color (ISO 160)",
+      "Impacto en 600 / i-Type (ISO 640)",
+      "Protocolo recomendado"
+    ],
+    "rows": [
+      [
+        "Rayos X 2D (cabina)",
+        "0,001 – 0,005 mSv",
+        "Bajo en 1 pasada; velo magenta tras 2+ pasadas",
+        "Moderado desde la 1.ª pasada; pérdida de contraste",
+        "Solicitar hand-check; máx. 1 pasada si se deniega"
+      ],
+      [
+        "Escáner CT 3D (cabina)",
+        "0,1 – 0,5+ mSv",
+        "Velo severo y pérdida de contraste en 1 pasada",
+        "Inutilizable / fogging extremo en 1 pasada",
+        "Exigir inspección manual o comprar película en destino"
+      ],
+      [
+        "Escáner bodega (EDS/CTX)",
+        "Muy alta (> 1 mSv) + frío",
+        "Destrucción inmediata + congelación de reactivos",
+        "Destrucción inmediata + fallo químico",
+        "Prohibido facturar; llevar siempre en equipaje de mano"
+      ],
+      [
+        "Fotos ya reveladas (> 15 min)",
+        "Cualquier escáner",
+        "Nulo (emulsión ya estabilizada)",
+        "Nulo (emulsión ya estabilizada)",
+        "Pueden pasar por rayos X o CT sin riesgo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Alternativa ISO 640 (requiere filtro ND en SX-70)"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack doble sin batería 6 V para cámaras modernas"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Respaldo híbrido inmune a rayos X y CT"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo llevar cartuchos Polaroid SX-70 Color en la maleta facturada si van en una bolsa antirradiación?",
+      "a": "No. Los escáneres EDS/CTX de bodega emiten dosis altísimas que atraviesan o fuerzan el aumento de potencia en bolsas plomadas, velando la película ISO 160 al instante. Además, las temperaturas extremas de la bodega dañan los reactivos líquidos del cartucho (rango seguro de uso: 13 a 28 °C)."
+    },
+    {
+      "q": "¿Qué pasa si llevo un cartucho a medias dentro de mi cámara Polaroid SX-70 en el aeropuerto?",
+      "a": "Al abrir el compartimento a plena luz para sacar el paquete se velará la foto superior. La mejor práctica es terminar las 8 exposiciones antes de volar, usar una bolsa opaca para reinsertar el darkslide negro o solicitar inspección manual para la cámara completa asumiendo un frotis ETD."
+    },
+    {
+      "q": "¿Cómo sé si una película SX-70 Color ha sufrido daños por rayos X o CT durante el viaje?",
+      "a": "Dispara una foto de prueba en una escena contrastada y déjala revelar 10–15 minutos a 20 °C. El daño por radiación provoca un velo uniforme lechoso o violáceo/magenta en las sombras y menor contraste general, mientras que el fallo térmico o por caducidad produce tonos pardos y esquinas sin revelar."
+    },
+    {
+      "q": "¿Los escáneres de aeropuerto afectan a las Polaroid SX-70 ya disparadas y reveladas?",
+      "a": "No. Una vez expulsada la fotografía y completado el proceso químico de revelado durante 10 a 15 minutos, la imagen queda fijada y es completamente inmune tanto a los rayos X 2D como a los escáneres CT 3D de cabina o bodega."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-afectan-los-rayos-x-y-los-escaneres-ct-a-la-pelicula-polaro",
+      "text": "Cómo afectan los rayos X y los escáneres CT a la película Polaroid SX-70 Color"
+    },
+    {
+      "id": "diferencias-clave-frente-a-polaroid-600-i-type-e-instax-en-el-co",
+      "text": "Diferencias clave frente a Polaroid 600, i-Type e Instax en el control de seguridad"
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-pedir-inspeccion-manual-hand-check",
+      "text": "Protocolo paso a paso para pedir inspección manual (hand-check)"
+    },
+    {
+      "id": "errores-frecuentes-que-estropean-tus-cartuchos-al-volar",
+      "text": "Errores frecuentes que estropean tus cartuchos al volar"
+    },
+    {
+      "id": "que-hacer-si-el-agente-te-obliga-a-escanear-la-pelicula",
+      "text": "Qué hacer si el agente te obliga a escanear la película"
+    },
+    {
+      "id": "alternativas-seguras-para-rutas-con-escaneres-ct-obligatorios",
+      "text": "Alternativas seguras para rutas con escáneres CT obligatorios"
+    }
+  ],
+  "html": "<p>Viajar en avión con película instantánea exige planificación técnica desde que haces la maleta. La emulsión química de la <strong>Polaroid SX-70 Color</strong> reacciona a la radiación ionizante de los controles de seguridad igual que a la luz visible. Comprender cómo interactúan los <strong>rayos x aeropuerto polaroid sx-70 color</strong> con el cartucho evitará veladuras irreversibles en tus 8 exposiciones.</p> <h2 id=\"como-afectan-los-rayos-x-y-los-escaneres-ct-a-la-pelicula-polaro\">Cómo afectan los rayos X y los escáneres CT a la película Polaroid SX-70 Color</h2>\n<p>Cada cartucho Polaroid SX-70 Color mide <strong>88 × 107 mm</strong> (área de imagen de <strong>79 × 79 mm</strong>) y ofrece una sensibilidad nominal de <strong>ISO 160</strong>: dos pasos menos sensible que Polaroid 600 o i-Type (<strong>ISO 640</strong>) y algo más de dos pasos por debajo de Fujifilm Instax (<strong>ISO 800</strong>). Aunque su ISO 160 aporta algo más de margen que la película 600, el grosor de su emulsión integral y sus cápsulas alcalinas la hacen vulnerable en los filtros actuales, especialmente en rutas con varias escalas donde la radiación se acumula pasada tras pasada.</p> <h3>Escáneres 2D tradicionales frente a tomografía computarizada (CT 3D)</h3>\n<ul> <li><strong>Escáneres 2D de cabina:</strong> emiten dosis bajas (0,001–0,005 mSv por pasada). Una exposición puntual suele resultar tolerable en ISO 160, pero varias pasadas acumuladas entre ida, escalas y vuelta levantan los negros, reducen el contraste y dejan veladuras magenta o violeta.</li> <li><strong>Escáneres CT 3D:</strong> identificables por su túnel cilíndrico, aplican haces rotatorios de dosis alta (0,1–0,5 mSv o más) que velan la película en una sola pasada, empastando las sombras y arruinando la fidelidad cromática.</li> <li><strong>Escáneres de bodega (EDS/CTX):</strong> destruyen el cartucho de inmediato por radiación extrema, además de someter las cápsulas químicas a temperaturas fuera de su rango operativo seguro (<strong>13–28 °C</strong>).</li>\n</ul> <h2 id=\"diferencias-clave-frente-a-polaroid-600-i-type-e-instax-en-el-co\">Diferencias clave frente a Polaroid 600, i-Type e Instax en el control de seguridad</h2>\n<p>Cada cartucho Polaroid SX-70 Color integra en su base una <strong>batería plana de litio-manganeso de 6 V</strong> para alimentar el motor, el fotómetro y el obturador de la cámara. Al pasar por la cinta junto a una SX-70 plegada (<strong>175 × 100 × 25 mm</strong>), esa lámina metálica y el envoltorio aluminizado proyectan una silueta densa que suele activar alertas o aumentar la potencia del haz.</p>\n<p>En cambio, la película <strong>i-Type</strong> prescinde de esa batería de 6 V porque las cámaras actuales emplean celdas internas de ion-litio por USB-C. Si además viajas con equipo Fujifilm, consulta las especificaciones de emulsión en nuestra <a href=\"/peliculas-y-papel/guia-compra-pelicula-instax-mini/\">Guía de Compra de Papel Fotográfico para Instax Mini: Todo lo que Necesitas Saber</a>, recordando que su sensibilidad <strong>ISO 800</strong> sufre incluso más ante radiación acumulada.</p> <h2 id=\"protocolo-paso-a-paso-para-pedir-inspeccion-manual-hand-check\">Protocolo paso a paso para pedir inspección manual (hand-check)</h2>\n<p>La única protección real contra rayos X y escáneres CT es la revisión manual antes de introducir la mochila en el túnel:</p>\n<ul> <li><strong>1. Lleva los cartuchos en cabina dentro de una bolsa transparente:</strong> retira las cajas de cartón para ahorrar volumen, pero guarda un recorte con el aviso <em>\"DO NOT X-RAY\"</em> y mantén intacto el sellado aluminizado frente a la humedad.</li> <li><strong>2. No dejes película cargada en la cámara:</strong> abrir una SX-70 a medias vela el fotograma superior. Termina las 8 fotos antes de volar o usa una bolsa opaca para reinsertar el <em>darkslide</em> y escanear solo la cámara si te lo exigen.</li> <li><strong>3. Pide el hand-check con 15 minutos de margen:</strong> entrega la bolsa directamente al agente antes de la cinta; normalmente aplicará un frotis químico (ETD) sin abrir los paquetes sellados.</li> <li><strong>4. Cuida la temperatura al viajar:</strong> conserva los packs en frío antes del viaje según nuestra guía de <a href=\"/peliculas-y-papel/caducidad-y-conservacion-polaroid-sx-70-color/\">Fecha de Caducidad y Cómo Conservar en Nevera el Polaroid SX-70 Color</a> (<strong>4–18 °C</strong>). Al aterrizar, aclima el cartucho a <strong>13–28 °C</strong> durante 60 minutos y protege cada foto de la luz durante los <strong>10–15 minutos</strong> de revelado.</li>\n</ul> <h2 id=\"errores-frecuentes-que-estropean-tus-cartuchos-al-volar\">Errores frecuentes que estropean tus cartuchos al volar</h2>\n<ul> <li><strong>Usar bolsas plomadas antirradiación:</strong> los escáneres 2D y CT actuales detectan el escudo opaco, incrementan automáticamente la potencia del rayo para penetrarlo o fuerzan el reescaneado sin bolsa.</li> <li><strong>Sustituir pilas AA de 1,5 V por NiMH de 1,2 V en equipo auxiliar:</strong> aunque la SX-70 utiliza los <strong>6 V</strong> del cartucho, muchos fotógrafos llevan flashes externos o cámaras de respaldo con pilas AA. Cuatro celdas <strong>NiMH de 1,2 V</strong> entregan solo <strong>4,8 V</strong> frente a los <strong>6,0 V</strong> de las alcalinas o de litio de <strong>1,5 V</strong>, causando reciclados lentos, subexposición o atascos de expulsión bajo carga.</li> <li><strong>Confundir códigos LED térmicos con daño por radiación:</strong> en cámaras Polaroid modernas de respaldo o flashes con LED de estado, un parpadeo rojo o ámbar tras aterrizar suele indicar batería fría por debajo de <strong>10 °C</strong>, no película velada.</li>\n</ul> <h2 id=\"que-hacer-si-el-agente-te-obliga-a-escanear-la-pelicula\">Qué hacer si el agente te obliga a escanear la película</h2>\n<p>Si en un control rechazan la inspección manual, distingue de inmediato la máquina. En una cinta <strong>2D convencional</strong>, una sola pasada de película <strong>ISO 160</strong> suele producir un velo leve o imperceptible en escenas bien expuestas, pero nunca permitas múltiples pasadas. Ante un túnel <strong>CT 3D</strong>, solicita hablar con el supervisor o envía los paquetes por mensajería terrestre.</p>\n<p>Al llegar, realiza una prueba con una escena contrastada y revisa tras <strong>15 minutos</strong> de revelado el origen de cualquier fallo. El daño por rayos X provoca un velo uniforme lechoso o violáceo en las sombras sin afectar al reparto de químicos, mientras que el calor excesivo o la caducidad producen dominantes pardas y esquinas secas sin revelar. Recuerda además que las copias <strong>ya reveladas y secas</strong> son totalmente inmunes a rayos X y escáneres CT.</p>\n<blockquote>Checklist de vuelo: Polaroid SX-70 Color siempre en cabina, fuera de la cámara, en bolsa transparente y revelada entre 13 y 28 °C durante 10–15 minutos.</blockquote> <h2 id=\"alternativas-seguras-para-rutas-con-escaneres-ct-obligatorios\">Alternativas seguras para rutas con escáneres CT obligatorios</h2>\n<p>En itinerarios con varias escalas bajo tomografía CT, lo más prudente es comprar los cartuchos Polaroid SX-70 Color en destino verificando que su fecha de fabricación sea inferior a 12 meses. Si viajas en invierno o durante festivos con aeropuertos saturados —cuando el frío ralentiza el revelado y exige medidas térmicas como las de <a href=\"/trucos/como-tomar-instax-mini-en-navidad/\">Cómo Tomar Fotos Perfectas con Instax Mini en Navidad: Guía Completa</a>—, llevar una cámara híbrida o una impresora portátil asegura tus recuerdos en memoria digital sin arriesgar emulsión química.</p>",
+  "words": 1468,
+  "image": null
+}

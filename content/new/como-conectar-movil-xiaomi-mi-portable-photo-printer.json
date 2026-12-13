@@ -1,0 +1,122 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-xiaomi-mi-portable-photo-printer/",
+  "slug": "como-conectar-movil-xiaomi-mi-portable-photo-printer",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-25",
+  "datePublished": "2027-05-25",
+  "dateModified": "2027-05-25",
+  "title": "Cómo Conectar la Xiaomi Mi Portable Photo Printer a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Xiaomi Mi Portable Photo Printer: iPhone y Android",
+  "metaDescription": "Aprende a conectar tu Xiaomi Mi Portable Photo Printer a iPhone y Android por Bluetooth, qué pasa con el WiFi, códigos LED y soluciones a fallos reales.",
+  "primaryKeyword": "conectar xiaomi mi portable photo printer iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Xiaomi Mi Portable Photo Printer no integra chip Wi-Fi: se conecta a iPhone (iOS 9.0+) y Android mediante Bluetooth 5.0 directamente desde la app Xiaomi Home, nunca desde los ajustes del teléfono. Enciende la impresora hasta ver el LED naranja, activa Bluetooth y ubicación, elige tu región correcta en la app y vincula hasta tres móviles simultáneamente.",
+  "keyPoints": [
+    "Solo utiliza Bluetooth 5.0 BLE (2,4 GHz): no incluye Wi-Fi Direct ni AirPrint; el Wi-Fi del móvil solo descarga el plugin inicial y firmware en Xiaomi Home.",
+    "Emparejar siempre desde la app Xiaomi Home (nunca desde Ajustes > Bluetooth) con región coincidente (Europa para TEJ4018GL).",
+    "En Android exige Bluetooth, Ubicación (GPS) y permiso de Dispositivos cercanos; en iOS requiere acceso Bluetooth y Fotos activados en Ajustes.",
+    "Batería interna Li-Po de 7,4 V / 500 mAh (carga 5 V / 1 A Micro-USB), papel ZINK 50 × 76 mm en ~45 s y rango térmico óptimo de 15 °C a 35 °C.",
+    "Soporta hasta 3 móviles simultáneos; pulsar 6 veces el botón de encendido realiza el reset de fábrica y devuelve el LED Bluetooth a naranja."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario / Equipo",
+      "Protocolo real",
+      "Requisitos en el móvil",
+      "Tiempo y formato",
+      "Detalle técnico clave"
+    ],
+    "rows": [
+      [
+        "Android (Xiaomi Home)",
+        "Bluetooth 5.0 BLE (2,4 GHz)",
+        "Android 4.1+, GPS/Ubicación y Dispositivos cercanos activos",
+        "45 s por copia ZINK (50 × 76 mm, 313 × 400 ppp)",
+        "Emparejar siempre desde Xiaomi Home con la región correcta; falla desde Ajustes Bluetooth"
+      ],
+      [
+        "iPhone / iPad (iOS)",
+        "Bluetooth 5.0 BLE (2,4 GHz)",
+        "iOS 9.0+, permiso Bluetooth y acceso completo a Fotos",
+        "45 s por copia ZINK (JPEG y PNG)",
+        "No usa AirPrint nativo; requiere activar el interruptor Bluetooth dentro de Ajustes > Xiaomi Home"
+      ],
+      [
+        "Modo Multiusuario (hasta 3 móviles)",
+        "Bluetooth 5.0 compartido sin router",
+        "App Xiaomi Home instalada en cada iPhone o Android",
+        "Cola secuencial de 45 s por foto",
+        "Permite 3 dispositivos enlazados a la vez; pulsar 6 veces el botón de encendido borra la memoria"
+      ],
+      [
+        "Impresora Wi-Fi Direct (ej. SELPHY CP1500)",
+        "Wi-Fi Direct / Red local + AirPrint",
+        "iOS, Android o PC sin app obligatoria en AirPrint/Mopria",
+        "~41 s en sublimación 100 × 148 mm",
+        "Alternativa real si necesitas imprimir sin aplicación propietaria o desde un ordenador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Impresora ZINK Bluetooth 5.0 protagonista de la guía"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK portátil con USB-C y Bluetooth 5.0"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Alternativa con Wi-Fi Direct, AirPrint y sublimación"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede conectar la Xiaomi Mi Portable Photo Printer por Wi-Fi o AirPrint?",
+      "a": "No. La Xiaomi Mi Portable Photo Printer (TEJ4018GL) carece de chip Wi-Fi integrado y no es compatible con AirPrint ni Mopria. Se conecta únicamente mediante Bluetooth 5.0 BLE desde la app Xiaomi Home; el móvil solo usa Wi-Fi o datos para descargar el plugin inicial, actualizar firmware o subir clips de fotos AR."
+    },
+    {
+      "q": "¿Por qué mi Android no la empareja desde los ajustes Bluetooth o da error de PIN?",
+      "a": "El emparejamiento directo desde los ajustes del sistema falla con error de PIN porque el intercambio de claves BLE se gestiona dentro de Xiaomi Home. Para que la app la detecte en Android, activa Bluetooth, Ubicación (GPS) y el permiso de Dispositivos cercanos, y verifica que tu región coincide con la impresora."
+    },
+    {
+      "q": "¿Cómo borro los teléfonos anteriores si alcanzó el límite de 3 móviles vinculados?",
+      "a": "Con la impresora encendida, pulsa 6 veces seguidas el botón de encendido para ejecutar un restablecimiento de fábrica. Esto borra los tres dispositivos Bluetooth almacenados en memoria y devuelve el indicador de conexión a color naranja fijo para volver a vincularla desde cero."
+    },
+    {
+      "q": "¿Qué significa cuando la luz LED parpadea en naranja o se queda roja y no imprime?",
+      "a": "Un parpadeo naranja o una luz roja fija advierten un fallo físico o térmico: bandeja sin papel ZINK de 50 × 76 mm, tapa trasera mal cerrada, sobrecalentamiento fuera del rango de 15 °C a 35 °C o batería insuficiente (por debajo del 25 % de sus 500 mAh a 7,4 V)."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-frente-a-wi-fi-en-la-xiaomi-mi-portable-photo-printer",
+      "text": "Bluetooth frente a Wi-Fi en la Xiaomi Mi Portable Photo Printer"
+    },
+    {
+      "id": "preparacion-electrica-papel-zink-y-codigos-led",
+      "text": "Preparación eléctrica, papel ZINK y códigos LED"
+    },
+    {
+      "id": "como-conectar-la-impresora-en-android-paso-a-paso",
+      "text": "Cómo conectar la impresora en Android paso a paso"
+    },
+    {
+      "id": "como-conectar-la-xiaomi-mi-portable-photo-printer-a-iphone-ios",
+      "text": "Cómo conectar la Xiaomi Mi Portable Photo Printer a iPhone (iOS)"
+    },
+    {
+      "id": "errores-frecuentes-de-conexion-y-diagnostico-rapido",
+      "text": "Errores frecuentes de conexión y diagnóstico rápido"
+    }
+  ],
+  "html": "<p>Vincular la <strong>Xiaomi Mi Portable Photo Printer</strong> (modelo global TEJ4018GL / XMKDDYJ01HT) con un teléfono móvil suele generar dudas porque no aparece en el menú estándar de dispositivos Bluetooth del sistema ni admite AirPrint. Esta impresora portátil de 181 gramos y 124 × 85 × 24,6 mm utiliza papel térmico adhesivo ZINK de 50 × 76 mm a una resolución de 313 × 400 ppp y exige gestionar todo el emparejamiento desde Xiaomi Home.</p> <p>En esta guía técnica detallamos cómo realizar la vinculación en iPhone y Android, qué función cumple realmente el Wi-Fi frente al Bluetooth 5.0, cómo leer sus códigos LED y qué pasos resuelven los bloqueos de conexión.</p> <h2 id=\"bluetooth-frente-a-wi-fi-en-la-xiaomi-mi-portable-photo-printer\">Bluetooth frente a Wi-Fi en la Xiaomi Mi Portable Photo Printer</h2> <p>El error más habitual consiste en buscar una red Wi-Fi emitida por la impresora. A diferencia de otros modelos de sobremesa o viaje —como detallamos en <a href=\"/impresoras-portatiles/canon-selphy-cp1500-vs-kodak-mini-2-retro/\">Canon SELPHY CP1500 vs Kodak Mini 2 Retro: Comparativa de Calidad de Color y Costo por Copia</a>—, la Mi Portable Photo Printer no integra chip Wi-Fi Direct. El envío de archivos JPEG y PNG hacia su memoria se realiza íntegramente por <strong>Bluetooth 5.0 BLE</strong> a 2,4 GHz.</p> <p>La conexión Wi-Fi o de datos móviles en el smartphone solo interviene en tres tareas de apoyo:</p> <ul> <li><strong>Descarga del módulo de control:</strong> Al añadir la impresora por primera vez, Xiaomi Home descarga un complemento de unos 30 MB con el editor de marcos y filtros.</li> <li><strong>Actualizaciones de firmware:</strong> Imprescindibles para corregir curvas térmicas de color y mantener compatibilidad con versiones recientes de iOS y Android.</li> <li><strong>Fotos con realidad aumentada (AR):</strong> Si incrustas un vídeo de hasta 15 segundos o una nota de audio, la app lo aloja en la nube para reproducirlo al escanear la copia física.</li>\n</ul> <blockquote>Si necesitas imprimir desde un ordenador o directamente desde la galería de iOS mediante AirPrint sin app propietaria, deberás optar por un equipo con Wi-Fi Direct. Aquí, el Bluetooth 5.0 prioriza imprimir en exteriores sin router y compartir la cola entre hasta tres móviles.</blockquote> <h2 id=\"preparacion-electrica-papel-zink-y-codigos-led\">Preparación eléctrica, papel ZINK y códigos LED</h2> <p>Antes de emparejar conviene garantizar carga estable y papel bien posicionado. El equipo integra una batería Li-Po de <strong>7,4 V y 500 mAh</strong> (autonomía aproximada de 20 fotos) recargable por puerto Micro-USB a <strong>5 V / 1 A</strong>. Igual que en las cámaras instantáneas analógicas las caídas de tensión entre pilas alcalinas de 1,5 V y recargables NiMH de 1,2 V frenan el motor de expulsión, intentar vincular o actualizar el firmware por debajo del 25 % de carga provoca cortes Bluetooth cuando el cabezal térmico demanda corriente.</p> <p>Desliza la cubierta trasera y carga hasta 10 hojas ZINK de 50 × 76 mm con la cara brillante hacia arriba. Debajo del paquete coloca la lámina naranja de calibración con el código de barras hacia abajo. Cada copia se imprime en seco en unos <strong>45 segundos</strong> sin revelado químico posterior —frente a los 90 segundos a 15 minutos que exige la película instantánea ISO 800—. Opera siempre entre <strong>15 °C y 35 °C</strong> con humedad del 40 % al 60 %.</p> <h3>Interpretación rápida de las luces LED</h3> <ul> <li><strong>LED de estado blanco fijo:</strong> Impresora encendida en reposo o imprimiendo.</li> <li><strong>LED de estado blanco intermitente:</strong> Batería baja o carga activa por USB.</li> <li><strong>LED Bluetooth naranja fijo:</strong> Lista para vincular desde Xiaomi Home.</li> <li><strong>LED Bluetooth azul fijo:</strong> Conexión establecida con el smartphone.</li> <li><strong>Luz naranja rápida o roja fija:</strong> Falta papel, tapa abierta o sobrecalentamiento del cabezal.</li>\n</ul> <h2 id=\"como-conectar-la-impresora-en-android-paso-a-paso\">Cómo conectar la impresora en Android paso a paso</h2> <p>Emparejar desde los ajustes Bluetooth nativos de Android devuelve error de PIN o conexión rechazada. El protocolo BLE requiere iniciar el enlace dentro de Xiaomi Home con los permisos adecuados:</p> <ul> <li><strong>Enciende la impresora:</strong> Mantén pulsado el botón lateral 2 segundos hasta ver el LED blanco y el indicador Bluetooth en naranja.</li> <li><strong>Activa Bluetooth y Ubicación (GPS):</strong> Desde Android 10 en adelante, el sistema bloquea el escaneo BLE si la app carece de permiso de Ubicación y Dispositivos cercanos.</li> <li><strong>Verifica la región en Xiaomi Home:</strong> Abre Perfil, Ajustes y Región. Elige España o Europa para unidades globales TEJ4018GL; usa China continental solo en versiones de importación asiática.</li> <li><strong>Añade el dispositivo:</strong> Toca el signo más en la esquina superior derecha, pulsa Añadir dispositivo y selecciona Mi Portable Photo Printer cuando aparezca en pantalla.</li> <li><strong>Confirma el enlace:</strong> Tras unos 5 segundos, el LED Bluetooth cambiará de naranja a azul fijo y se abrirá el panel de impresión.</li>\n</ul> <h2 id=\"como-conectar-la-xiaomi-mi-portable-photo-printer-a-iphone-ios\">Cómo conectar la Xiaomi Mi Portable Photo Printer a iPhone (iOS)</h2> <p>Compatible desde iOS 9.0, el iPhone no exige activar el GPS para detectar periféricos BLE, pero sí requiere permisos de privacidad explícitos en el primer arranque.</p> <ul> <li><strong>Instala Xiaomi Home:</strong> Descárgala desde la App Store, inicia sesión y comprueba que la región coincide con la de tu impresora.</li> <li><strong>Concede permisos en Ajustes de iOS:</strong> Entra en Ajustes, Xiaomi Home y activa Bluetooth junto con acceso completo a Fotos para visualizar tu carrete completo al editar.</li> <li><strong>Vincula a menos de un metro:</strong> Con el LED Bluetooth en naranja, abre Xiaomi Home, pulsa el icono más y selecciona Añadir dispositivo.</li> <li><strong>Autoriza la ventana emergente:</strong> Acepta la solicitud de enlace Bluetooth de iOS; al pasar el indicador a azul fijo podrás enviar archivos JPEG o PNG.</li>\n</ul> <h3>Modo multiusuario para tres teléfonos simultáneos</h3> <p>La especificación Bluetooth 5.0 permite mantener hasta <strong>tres móviles vinculados a la vez</strong>. Basta con repetir el alta en un segundo o tercer iPhone o Android mediante Xiaomi Home. La impresora organiza una cola ordenada de trabajos de 45 segundos sin desconectar al usuario anterior ni depender de una red Wi-Fi.</p> <h2 id=\"errores-frecuentes-de-conexion-y-diagnostico-rapido\">Errores frecuentes de conexión y diagnóstico rápido</h2> <p>Cuando el escáner no detecta el equipo o la transferencia se congela al inicio, revisa estos cuatro puntos críticos antes de tramitar garantía:</p> <ul> <li><strong>Límite de tres dispositivos alcanzado o vínculo heredado:</strong> Con la impresora encendida, pulsa <strong>6 veces seguidas el botón de encendido</strong> para restaurar valores de fábrica, borrar memorias Bluetooth y devolver el LED a naranja.</li> <li><strong>Bloqueo de sistema o luz congelada:</strong> Inserta un alfiler en el orificio Reset junto al puerto Micro-USB para forzar un reinicio eléctrico seguro.</li> <li><strong>Región errónea en la cuenta:</strong> Si tu impresora procede de importación china y tu perfil marca Europa, nunca aparecerá en la búsqueda hasta cambiar temporalmente de servidor.</li> <li><strong>Desviación cromática o bandas tras vincular:</strong> Pasa de nuevo la tarjeta naranja de calibración y ajusta luces y contraste siguiendo nuestra guía <a href=\"/curiosidades/como-hacer-fotos-de-camara-instantanea/\">Guía Definitiva: ¿Cómo Hacer Fotos de Cámara Instantánea Perfectas?</a>. Si además buscas mayor resistencia frente a humedad y luz que la ofrecida por el papel ZINK, revisa el análisis en <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-kodak-dock-plus-4pass/\">Tecnología de Impresión de la Kodak Dock Plus 4PASS: Durabilidad Frente a Humedad y Luz</a>.</li>\n</ul>",
+  "words": 1596,
+  "image": null
+}

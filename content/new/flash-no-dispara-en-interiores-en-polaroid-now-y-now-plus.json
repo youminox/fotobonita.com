@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/flash-no-dispara-en-interiores-en-polaroid-now-y-now-plus/",
+  "slug": "flash-no-dispara-en-interiores-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-04",
+  "datePublished": "2027-06-04",
+  "dateModified": "2027-06-04",
+  "title": "El Flash No Salta en Interiores: Revisión de Condensador y Pilas en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Flash no dispara en interiores Polaroid Now y Now+",
+  "metaDescription": "¿El flash no dispara en interiores con tu Polaroid Now o Now+? Revisa batería Li-Ion, códigos LED, app Bluetooth y condensador paso a paso.",
+  "primaryKeyword": "flash no dispara en interiores polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "Si el flash no dispara en interiores con tu Polaroid Now o Now+, verifica que el LED del rayo esté encendido y que la app Bluetooth (en Now+) no lo haya anulado. Carga la batería Li-Ion de 3,7 V con un adaptador de 5 V/1 A, espera 4 segundos entre tomas y ejecuta un reinicio de 8 segundos con la puerta abierta.",
+  "keyPoints": [
+    "La Polaroid Now y Now+ no usan pilas AA ni la pila de 6 V del cartucho 600: dependen al 100 % de una batería interna Li-Ion de 3,7 V y 750 mAh.",
+    "Los códigos LED «b» (5 parpadeos) y «c» (sujeto a menos de 0,55 m) bloquean el flash antes de que actúe el obturador.",
+    "En la Polaroid Now+, los modos manuales y de apertura (f/11 a f/64) de la app Bluetooth pueden dejar anulado el disparo del flash.",
+    "Cargar con adaptadores rápidos PD o puertos USB de PC suele dejar la celda sin corriente pico para elevar el condensador a 300–400 V DC.",
+    "Un reinicio suave de 8 segundos con la puerta del cartucho abierta y una carga de 2 horas a 5 V / 1 A resuelven la mayoría de bloqueos sin abrir la cámara."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o código LED",
+      "Causa eléctrica o lógica",
+      "Voltaje o parámetro clave",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Botón de rayo apagado",
+        "Flash desactivado manualmente o por app Bluetooth (Now+)",
+        "Modo f/11 a f/64 en app",
+        "Pulsa el botón del rayo o desconecta el Bluetooth del móvil"
+      ],
+      [
+        "Código «b» (5 parpadeos) o LED rojo",
+        "Batería Li-Ion sin margen para el convertidor elevador",
+        "3,7 V / 750 mAh por debajo del umbral",
+        "Carga 2 horas con adaptador de pared estándar 5 V / 1 A"
+      ],
+      [
+        "Código «c» fijo o intermitente",
+        "Sujeto demasiado cerca o sensor óptico tapado",
+        "Distancia mínima de 0,55 m (550 mm)",
+        "Aléjate al menos 0,6 m y despeja el sensor junto a la lente"
+      ],
+      [
+        "Rayo encendido pero sin destello ni zumbido",
+        "Condensador seco, desformado o fallo de disparo",
+        "300–400 V DC en etapa estroboscópica",
+        "Aplica reinicio de 8 s a 20 °C; si persiste, envía a SAT"
+      ],
+      [
+        "Falla en interiores fríos (< 13 °C)",
+        "Aumento de resistencia interna en celda Li-Ion y electrolito",
+        "Ventana óptima de 13 °C a 28 °C",
+        "Aclimata cámara y película i-Type/600 antes de disparar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara i-Type estándar (USB-C)"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Cámara creativa con app Bluetooth"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack doble ISO 640 sin pila"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Polaroid Now o Now+ usa pilas AA o la pila del cartucho 600 para el flash?",
+      "a": "No. Tanto la Polaroid Now como la Now+ funcionan exclusivamente con una batería interna recargable Li-Ion de 3,7 V y 750 mAh. Aunque admiten cartuchos Polaroid 600 que incluyen una pila plana de 6 V, la cámara ignora esa batería y alimenta el flash y el motor desde su celda interna."
+    },
+    {
+      "q": "¿Qué cargador debo usar para que la batería cargue bien el condensador del flash?",
+      "a": "Debes usar un cargador USB estándar de 5 V / 1 A durante unas 2 horas hasta que el LED de carga se apague. Muchos cargadores rápidos USB-C Power Delivery (20 W–65 W) y puertos de ordenador no negocian bien la corriente y dejan la batería con carga incompleta."
+    },
+    {
+      "q": "¿Cómo hago un reinicio suave (soft reset) en la Polaroid Now y Now+?",
+      "a": "Con la cámara apagada, abre la compuerta del portacartuchos, mantén pulsado el botón de encendido durante 8 segundos y vuelve a cerrar la puerta. Este reinicio limpia bloqueos del firmware y recalibra los sensores de distancia y fotometría."
+    },
+    {
+      "q": "¿Puedo abrir la cámara para cambiar el condensador del flash por mi cuenta?",
+      "a": "No es seguro abrirla sin experiencia ni herramienta de descarga resistiva. El condensador de photoflash almacena entre 300 y 400 V DC incluso horas después de apagar la cámara; si tras cargar a 5 V/1 A y reiniciar no destella, conviene tramitar garantía o servicio técnico."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-flash-no-dispara-en-interiores-con-polaroid-now-y-now",
+      "text": "Por qué el flash no dispara en interiores con Polaroid Now y Now+"
+    },
+    {
+      "id": "codigos-led-y-ajustes-previos-antes-de-revisar-el-hardware",
+      "text": "Códigos LED y ajustes previos antes de revisar el hardware"
+    },
+    {
+      "id": "revision-de-bateria-y-voltaje-li-ion-3-7-v-frente-a-pilas-aa-1-5",
+      "text": "Revisión de batería y voltaje: Li-Ion 3,7 V frente a pilas AA 1,5 V, NiMH 1,2 V y cartuchos 600"
+    },
+    {
+      "id": "estado-del-condensador-de-alta-tension-y-efecto-de-la-temperatur",
+      "text": "Estado del condensador de alta tensión y efecto de la temperatura"
+    },
+    {
+      "id": "solucion-paso-a-paso-y-errores-comunes-a-evitar",
+      "text": "Solución paso a paso y errores comunes a evitar"
+    }
+  ],
+  "html": "<h2 id=\"por-que-el-flash-no-dispara-en-interiores-con-polaroid-now-y-now\">Por qué el flash no dispara en interiores con Polaroid Now y Now+</h2>\n<p>En interiores, un fallo del flash inutiliza cualquier fotografía instantánea. Tanto la <strong>Polaroid Now</strong> como la <strong>Polaroid Now+</strong> (Gen 1 y Gen 2) integran un sistema óptico dual automático con lentes de <strong>94,96 mm</strong> (primer plano, 0,55 m a 1,3 m) y <strong>102,35 mm</strong> (estándar, 0,6 m a infinito), con apertura base física de <strong>f/11</strong>. Con película <strong>Polaroid i-Type o 600 de ISO 640</strong> (107 × 88 mm totales y área de imagen de 79 × 79 mm), la iluminación doméstica de 50 a 250 lux exige el destello del tubo de xenón para evitar trepidación.</p>\n<p>Aunque el flash arranca activado por defecto, bloqueos de firmware, caídas de voltaje bajo carga o un condensador degradado impiden que salte. Diagnosticar la causa exacta antes de seguir disparando evita desperdiciar cartuchos de 8 fotos.</p> <h2 id=\"codigos-led-y-ajustes-previos-antes-de-revisar-el-hardware\">Códigos LED y ajustes previos antes de revisar el hardware</h2>\n<p>El panel LED trasero y el botón del rayo indican con precisión por qué se bloquea la etapa estroboscópica:</p>\n<ul> <li><strong>LED del rayo apagado:</strong> el flash fue desactivado manualmente para esa toma. Púlsalo una vez para que vuelva a iluminarse.</li> <li><strong>Control Bluetooth en Polaroid Now+:</strong> al usar modos como Prioridad de Apertura (<strong>f/11 a f/64</strong>), Manual o Pintura de Luz desde la app, el flash puede quedar anulado incluso tras cerrar la aplicación. Desconecta el Bluetooth del móvil para recuperar el comportamiento automático.</li> <li><strong>Código «b» parpadeando 5 veces o LED trasero rojo:</strong> batería insuficiente. La placa inhibe el flash para que el motor pueda expulsar la foto sin atascos.</li> <li><strong>Código «c» en pantalla:</strong> sujeto a menos de <strong>0,55 m (550 mm)</strong> o dedo obstruyendo el sensor óptico junto a la lente; la cámara bloquea el disparo por completo.</li>\n</ul>\n<p>Si la unidad ni siquiera enciende o el indicador trasero parpadea en rojo pese a cargarla, revisa nuestra guía <a href=\"/problemas-y-soluciones/mi-camara-instantanea-no-enciende-posibles-causas-y-soluciones/\">Mi Cámara Instantánea No Enciende: Principales Causas y Soluciones Efectivas</a>.</p> <h2 id=\"revision-de-bateria-y-voltaje-li-ion-3-7-v-frente-a-pilas-aa-1-5\">Revisión de batería y voltaje: Li-Ion 3,7 V frente a pilas AA 1,5 V, NiMH 1,2 V y cartuchos 600</h2>\n<p>Un error frecuente es buscar un compartimento de pilas convencionales. A diferencia de cámaras Instax que montan dos pilas AA en serie —donde las alcalinas de <strong>1,5 V</strong> suman <strong>3,0 V</strong> frente a los <strong>2,4 V</strong> de las recargables <strong>NiMH de 1,2 V</strong>, más sensibles a caídas de par—, la Polaroid Now y Now+ <strong>no utilizan pilas AA externas</strong>.</p>\n<p>Tampoco usan la pila plana de <strong>6 V</strong> integrada en los cartuchos Polaroid 600. Toda la alimentación depende de una <strong>celda interna Li-Ion de 3,7 V y 750 mAh (2,775 Wh)</strong>, recargable vía Micro-USB (Gen 1) o USB-C (Gen 2).</p>\n<h3>Por qué la caída de tensión bajo carga bloquea el tubo de xenón</h3>\n<p>Para encender el flash, un convertidor elevador sube esos <strong>3,7 V</strong> hasta unos <strong>300–400 V DC</strong> con picos de corriente elevados. Si la celda Li-Ion está fatigada o se cargó con un puerto USB de PC o un cargador rápido Power Delivery (9 V/12 V) que dispara la protección BMS, su voltaje cae bajo carga igual que ocurre con pilas AA de 1,5 V agotadas o NiMH de 1,2 V descargadas, abortando el destello. Esa misma falta de corriente bloquea mecanismos motorizados en otras cámaras compactas, como detallamos en <a href=\"/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-instax-mini-9-y-8/\">Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Instax Mini 9 y 8: Solución Paso a Paso</a> y en <a href=\"/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-kodak-mini-shot-4pass/\">Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Kodak Mini Shot 4PASS: Solución Paso a Paso</a>.</p> <h2 id=\"estado-del-condensador-de-alta-tension-y-efecto-de-la-temperatur\">Estado del condensador de alta tensión y efecto de la temperatura</h2>\n<p>Con la batería llena y el rayo encendido, la causa principal pasa al <strong>condensador electrolítico de flash</strong>. En condiciones normales tarda de <strong>2 a 4 segundos</strong> en cargarse hasta ~350 V DC (acompañado de un zumbido agudo muy tenue). Sin embargo, guardar la cámara de 6 a 12 meses sin uso altera la capa dieléctrica del electrolito, eleva su resistencia interna y le impide alcanzar la tensión de cebado.</p>\n<p>La temperatura ambiente también es crítica: Polaroid fija un rango operativo y de revelado óptimo de <strong>13 °C a 28 °C</strong> (con revelado completo en <strong>10 a 15 minutos</strong> para i-Type/600 a color y <strong>5 a 10 minutos</strong> en blanco y negro). Por debajo de 13 °C en interiores fríos, aumenta la resistencia de la batería Li-Ion y el condensador no completa la carga a tiempo.</p>\n<blockquote><strong>Advertencia de seguridad:</strong> el condensador de flash retiene entre 300 y 400 V DC incluso con la cámara apagada. No abras la carcasa para manipularlo sin una resistencia de descarga certificada; si el fallo persiste, acude al servicio técnico.</blockquote> <h2 id=\"solucion-paso-a-paso-y-errores-comunes-a-evitar\">Solución paso a paso y errores comunes a evitar</h2>\n<p>Aplica estas comprobaciones en orden antes de dar por dañado el módulo estroboscópico:</p>\n<ul> <li><strong>Paso 1 — Carga a 5 V / 1 A:</strong> usa un cargador de pared sencillo de <strong>5 V / 1 A</strong> durante unas <strong>2 horas</strong> hasta que se apague el LED de carga.</li> <li><strong>Paso 2 — Desvincula la app (Now+):</strong> apaga el Bluetooth del teléfono para descartar modos creativos que anulan el flash.</li> <li><strong>Paso 3 — Reinicio suave de 8 segundos:</strong> apaga la cámara, abre la puerta del portacartuchos, mantén pulsado el botón de encendido durante <strong>8 segundos</strong> y vuelve a cerrar la compuerta para recalibrar sensores y lógica.</li> <li><strong>Paso 4 — Prueba con margen de recarga:</strong> a unos <strong>20 °C</strong> y más de <strong>0,7 m</strong> del sujeto, enciende la cámara y espera <strong>5 segundos</strong> completos antes de apretar el disparador.</li>\n</ul>\n<h3>Errores frecuentes que impiden el disparo</h3>\n<ul> <li><strong>Disparar seguido sin esperar 4 segundos:</strong> el condensador necesita tiempo entre fotos para recuperar los 300–400 V necesarios.</li> <li><strong>Usar cargadores rápidos USB-C PD de 20 W a 65 W:</strong> suelen cortar la negociación de carga y dejan la batería por debajo de su capacidad real.</li> <li><strong>Almacenar la cámara al 0 % durante meses:</strong> degrada tanto la celda Li-Ion de 3,7 V como la estabilidad del condensador electrolítico.</li> <li><strong>Tapar el fotómetro con filtros o dedos:</strong> en Now+, un filtro mal encajado altera la lectura o activa el código «c».</li>\n</ul>\n<p>Si tras la carga a 5 V/1 A y el reinicio de 8 segundos no hay zumbido ni destello con el LED del rayo activo, existe fallo físico en el condensador, el tiristor de disparo o el transformador elevador.</p>",
+  "words": 1520,
+  "image": null
+}

@@ -1,0 +1,128 @@
+{
+  "path": "/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-instax-square-sq1-y-sq40/",
+  "slug": "lente-atascado-no-sale-ni-cierra-en-instax-square-sq1-y-sq40",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-13",
+  "datePublished": "2027-05-13",
+  "dateModified": "2027-05-13",
+  "title": "Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Instax Square SQ1 y SQ40: Solución Paso a Paso",
+  "seoTitle": "Lente Atascado en Instax Square SQ1 y SQ40: Solución",
+  "metaDescription": "Aprende cómo desatascar el objetivo de tu Instax Square SQ1 o SQ40 sin romper el anillo helicoidal. Diagnóstico LED, pilas CR2 y pasos seguros.",
+  "primaryKeyword": "lente atascado no sale ni cierra instax square sq1 sq40",
+  "requiresImage": false,
+  "quickAnswer": "Para desatascar el objetivo de una Instax Square SQ1 o SQ40, extrae las dos pilas CR2 de 3,0 V durante tres minutos e instala un par nuevo para descartar un bloqueo eléctrico. Si persiste, limpia la ranura del anillo giratorio con aire y una cartulina rígida, y aplica una presión axial mínima al girar hacia OFF sin forzar.",
+  "keyPoints": [
+    "Las Instax Square SQ1 y SQ40 comparten un objetivo retráctil de 65,75 mm f/12,6 accionado por anillo helicoidal y alimentado por dos pilas de litio CR2 de 3,0 V (6,0 V en serie).",
+    "El parpadeo rápido del LED indica caída de voltaje bajo ~5,2 V, cartucho mal asentado o bloqueo electrónico tras una expulsión interrumpida.",
+    "Nunca fuerces el giro ni apliques WD-40: limpia la junta de 0,5 mm con pera de aire y cartulina rígida, y reasienta el barrilete con presión axial suave.",
+    "Si notas cascabeleo interno o tope duro metálico, detente y recurre al servicio técnico para no partir el resto de los pines guía plásticos."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o parámetro",
+      "Instax Square SQ1",
+      "Instax Square SQ40",
+      "Causa probable y solución segura"
+    ],
+    "rows": [
+      [
+        "Dimensiones y peso del cuerpo",
+        "130,7 × 118,6 × 57,5 mm (390 g sin pilas)",
+        "134,2 × 120,2 × 60,5 mm (453 g sin pilas)",
+        "Mismo chasis óptico interno; usa funda rígida acorde a cada medida"
+      ],
+      [
+        "Óptica y posiciones del anillo",
+        "65,75 mm f/12,6 (OFF / 0,5 m–∞ / Selfie 0,3–0,5 m)",
+        "65,75 mm f/12,6 (OFF / 0,5 m–∞ / Selfie 0,3–0,5 m)",
+        "Si frena entre 0,5 m y Selfie, limpia la junta de 0,5 mm con cartulina"
+      ],
+      [
+        "Alimentación y voltaje crítico",
+        "2 pilas litio CR2 3,0 V (6,0 V en serie)",
+        "2 pilas litio CR2 3,0 V (6,0 V en serie)",
+        "Bajo ~5,2 V reales falla el flash (≤7,5 s) y bloquea el ciclo de disparo"
+      ],
+      [
+        "LED en parpadeo rápido continuo",
+        "Error de tensión, cartucho o interruptor de anillo",
+        "Error de tensión, cartucho o interruptor de anillo",
+        "Extrae las CR2 3 min, coloca par nuevo y revisa el asiento del cartucho"
+      ],
+      [
+        "Anillo torcido o cascabeleo interno",
+        "Pin plástico fuera de carril o fracturado",
+        "Pin plástico fuera de carril o fracturado",
+        "Presión axial suave sin forzar; si suena suelto, requiere servicio técnico"
+      ],
+      [
+        "Rango térmico y revelado",
+        "+5 °C a +40 °C | ~90 s (ISO 800, Lv 5,0–15,5)",
+        "+5 °C a +40 °C | ~90 s (ISO 800, Lv 5,0–15,5)",
+        "Bajo +5 °C la grasa endurece; atempera 15 min en interior antes de girar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq1",
+      "role": "Cámara Square analógica con objetivo retráctil giratorio"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Versión Square de estética clásica con idéntica mecánica óptica"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Película ISO 800 de 62 × 62 mm para verificar expulsión y revelado"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar pilas recargables en la Instax Square SQ1 o SQ40?",
+      "a": "No conviene. Ambas requieren dos pilas CR2 primarias de 3,0 V (6,0 V en serie). Las RCR2 recargables entregan 3,7 V o caen rápido bajo carga, causando parpadeo rápido del LED."
+    },
+    {
+      "q": "¿Es normal notar más resistencia al pasar de ON a Selfie?",
+      "a": "Sí, hay un tope táctil más firme entre ON (0,5 m–∞) y Selfie (0,3–0,5 m) porque el barrilete extiende más. Debe sentirse como un clic limpio, nunca arenoso."
+    },
+    {
+      "q": "¿Compensa reparar pines rotos en SQ1 o SQ40 fuera de garantía?",
+      "a": "Al tener módulo óptico sellado, la sustitución oficial cuesta entre el 60 % y el 80 % de una cámara nueva. Verifica la garantía antes de aceptar presupuesto."
+    },
+    {
+      "q": "¿El frío puede bloquear el anillo giratorio del objetivo?",
+      "a": "Sí. Por debajo de +5 °C se espesa la grasa interna y cae el voltaje útil. Atempera la cámara 15 minutos en interior antes de girar."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-se-atasca-el-objetivo-en-la-instax-square-sq1-y-sq40",
+      "text": "Por qué se atasca el objetivo en la Instax Square SQ1 y SQ40"
+    },
+    {
+      "id": "diagnostico-previo-codigos-led-voltajes-cr2-y-temperatura",
+      "text": "Diagnóstico previo: códigos LED, voltajes CR2 y temperatura"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-desatascar-el-barrilete-sin-romper-los",
+      "text": "Solución paso a paso para desatascar el barrilete sin romper los pines"
+    },
+    {
+      "id": "errores-comunes-que-destruyen-el-mecanismo-interno",
+      "text": "Errores comunes que destruyen el mecanismo interno"
+    },
+    {
+      "id": "cuando-acudir-al-servicio-tecnico-y-como-prevenir-bloqueos",
+      "text": "Cuándo acudir al servicio técnico y cómo prevenir bloqueos"
+    }
+  ],
+  "html": "<p>Cuando aparece un <strong>lente atascado no sale ni cierra instax square sq1 sq40</strong>, la reacción instintiva suele ser forzar el anillo giratorio. Ese gesto parte los pines internos del barrilete en segundos. Aunque la SQ1 y la SQ40 parezcan sencillas por fuera, comparten un mecanismo helicoidal de plástico con tolerancias muy estrechas que se bloquea tanto por golpes laterales como por caídas de tensión.</p> <h2 id=\"por-que-se-atasca-el-objetivo-en-la-instax-square-sq1-y-sq40\">Por qué se atasca el objetivo en la Instax Square SQ1 y SQ40</h2>\n<p>Tanto la Fujifilm Instax Square SQ1 (130,7 × 118,6 × 57,5 mm) como la SQ40 (134,2 × 120,2 × 60,5 mm) montan la misma óptica retráctil de 2 componentes y 2 elementos con focal de <strong>65,75 mm</strong> y apertura fija <strong>f/12,6</strong>. A diferencia de las cámaras Mini con botón de resorte, aquí el encendido y el enfoque cercano se accionan girando la corona del objetivo entre tres topes: apagado (OFF), modo normal (0,5 m a infinito) y Selfie (0,3 a 0,5 m).</p>\n<p>Para profundizar en ese segundo tramo de enfoque cercano, consulta nuestra comparativa de <a href=\"/guias-y-soluciones/camaras-instantaneas-con-mejor-enfoque-macro/\">Cámaras Instantáneas con Mejor Enfoque Macro y Retratos Cercanos</a>. Al rotar el anillo, unos pines plásticos deslizan por rampas helicoidales internas y pulsan dos microinterruptores en la placa. El atasco ocurre por tres causas principales:</p>\n<ul>\n<li><strong>Salto de guía por impacto:</strong> un golpe dentro de la mochila con el barrilete extendido saca un pin de su carril y deja el aro inclinado.</li>\n<li><strong>Suciedad en la junta de giro:</strong> arena fina o pelusa atrapadas en la ranura perimetral (~0,5 mm) frenan la rotación.</li>\n<li><strong>Frío o fallo eléctrico:</strong> fuera del rango operativo de <strong>+5 °C a +40 °C</strong>, la grasa del helicoidal se espesa y cualquier caída de voltaje detiene el ciclo de armado.</li>\n</ul> <h2 id=\"diagnostico-previo-codigos-led-voltajes-cr2-y-temperatura\">Diagnóstico previo: códigos LED, voltajes CR2 y temperatura</h2>\n<p>Antes de manipular el barrilete, revisa el LED junto al visor. A diferencia de modelos con pilas AA (donde alternar alcalinas de 1,5 V con NiMH de 1,2 V provoca caídas bajo carga), la SQ1 y la SQ40 usan <strong>dos pilas de litio CR2 de 3,0 V en serie (6,0 V nominales)</strong>. Si el voltaje cae por debajo de ~5,2 V bajo demanda, el condensador del flash (reciclado ≤7,5 s) no carga y la cámara bloquea la secuencia:</p>\n<ul>\n<li><strong>LED fijo:</strong> flash cargado y microinterruptor validado; lista para disparar entre 1/2 s y 1/400 s.</li>\n<li><strong>Parpadeo lento (3 a 10 segundos):</strong> flash cargando; el obturador espera hasta que la luz quede fija.</li>\n<li><strong>Parpadeo rápido constante:</strong> error por pilas CR2 agotadas, cartucho mal asentado o bloqueo tras expulsión fallida.</li>\n</ul>\n<p>La reacción electrónica ante fallos de energía cambia según el sistema; puedes contrastarlo en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-go-gen-2/\">Por Qué las Fotos Salen Completamente Negras en Polaroid Go Gen 2: Solución Paso a Paso</a>.</p> <h2 id=\"solucion-paso-a-paso-para-desatascar-el-barrilete-sin-romper-los\">Solución paso a paso para desatascar el barrilete sin romper los pines</h2>\n<p>Sigue estos pasos en orden dentro de una habitación templada (18 °C a 25 °C) para proteger el plástico y la emulsión <strong>ISO 800</strong>.</p> <h3>Paso 1: Reinicio eléctrico y comprobación de pilas CR2</h3>\n<p>Aunque el anillo sea mecánico, un error lógico en el motor de expulsión o el condensador puede inmovilizar el conjunto. Con el objetivo tal como quedó atascado, abre la tapa y retira las dos CR2 durante <strong>3 minutos</strong> para descargar la placa. Instala dos CR2 de litio primarias nuevas de 3,0 V respetando la polaridad —evita recargables RCR2 de 3,7 V— y comprueba si el aro gira sin esfuerzo hacia OFF y ON.</p> <h3>Paso 2: Limpieza perimetral de la ranura del anillo</h3>\n<p>Extrae otra vez las pilas. Coloca la cámara boca abajo y aplica ráfagas con una <strong>pera de aire manual</strong> alrededor de la unión móvil (no soples con la boca para evitar humedad). Pasa después la esquina de una cartulina rígida limpia (~250 g/m²) por la ranura de 0,5 mm en todo el perímetro para retirar granos de arena o fibras. Si hay restos adheridos, repasa solo el borde externo con un bastoncillo apenas humedecido en alcohol isopropílico al 99 %.</p> <h3>Paso 3: Realineación axial suave del helicoidal</h3>\n<p>Observa el barrilete de perfil: si la separación respecto al frontal es desigual, un pin saltó de su pista. Sujeta el anillo por lados opuestos para repartir la presión, empuja de forma <strong>suave y axial</strong> hacia el cuerpo de la cámara y acompaña el giro hacia OFF o ON sin tirones.</p>\n<blockquote><p><strong>Cuándo detenerse de inmediato:</strong> si notas un tope rígido o escuchas un cascabeleo interno al mover la cámara, para en seco. Una pestaña plástica ya se rompió y forzar el giro destrozará las guías restantes.</p></blockquote> <h3>Paso 4: Prueba de obturación, flash y revelado</h3>\n<p>Recuperado el giro limpio, enciende la cámara, verifica que el LED pasa a fijo en menos de 7,5 segundos y dispara una copia Instax Square (lámina de 86 × 72 mm; imagen de 62 × 62 mm). La expulsión debe ser fluida y el revelado completarse en unos <strong>90 segundos</strong> (exposición Lv 5,0 a 15,5).</p> <h2 id=\"errores-comunes-que-destruyen-el-mecanismo-interno\">Errores comunes que destruyen el mecanismo interno</h2>\n<ul>\n<li><strong>Usar alicates o aplicar fuerza bruta:</strong> multiplica el par sobre pines de apenas 2 mm y rompe la rampa helicoidal.</li>\n<li><strong>Rociar WD-40 o aceites multiusos:</strong> sus disolventes degradan el plástico ABS/policarbonato y empañan la óptica de 65,75 mm.</li>\n<li><strong>Abrir la puerta trasera con una copia atascada:</strong> vela el resto del cartucho ISO 800 y puede doblar la uña de expulsión.</li>\n<li><strong>Mezclar una CR2 usada con otra nueva:</strong> descompensa el voltaje y dispara el parpadeo rápido de error.</li>\n</ul> <h2 id=\"cuando-acudir-al-servicio-tecnico-y-como-prevenir-bloqueos\">Cuándo acudir al servicio técnico y cómo prevenir bloqueos</h2>\n<p>Si el objetivo sigue torcido o sin clic de retención tras limpiar y renovar pilas, abrir la carcasa exige descargar el condensador del flash y recalzar el helicoidal. Con garantía vigente y sin golpes externos, solicita revisión a Fujifilm antes de desmontar nada.</p>\n<p>Para evitar nuevos bloqueos, devuelve siempre el anillo a <strong>OFF</strong> antes de guardar la cámara, usa funda semirrígida y protege el barrilete extendido de empujones en eventos con mucha gente, como detallamos en nuestra <a href=\"/trucos/como-tomar-instax-mini-en-cumpleanos/\">Guía Definitiva: Cómo Tomar Fotos con Instax Mini en Cumpleaños para Capturar Momentos Inolvidables</a>.</p>",
+  "words": 1440,
+  "image": null
+}

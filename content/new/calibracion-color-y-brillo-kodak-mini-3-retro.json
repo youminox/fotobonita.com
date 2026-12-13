@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-kodak-mini-3-retro/",
+  "slug": "calibracion-color-y-brillo-kodak-mini-3-retro",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-01",
+  "datePublished": "2027-05-01",
+  "dateModified": "2027-05-01",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Kodak Mini 3 Retro",
+  "seoTitle": "Cómo ajustar color y bordes en app Kodak Mini 3 Retro",
+  "metaDescription": "Aprende a ajustar color, contraste, brillo y bordes en la app de Kodak Mini 3 Retro. Guía técnica 4PASS con valores exactos, formato 76x76 mm y trucos.",
+  "primaryKeyword": "ajustar color app kodak mini 3 retro",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color, contraste y bordes en la Kodak Mini 3 Retro, abre la app Kodak Photo Printer, carga tu foto y pulsa el icono de edición. Sube el brillo un 12% para compensar la transferencia térmica 4PASS en formato 76×76 mm, modera el contraste en sombras y selecciona marco blanco o impresión sin bordes antes de enviar por Bluetooth.",
+  "keyPoints": [
+    "Compensa la diferencia entre pantalla OLED y papel reflectivo de 76 × 76 mm subiendo el brillo entre +8% y +18% según el ISO original.",
+    "Reduce el contraste entre -5% y -10% en retratos e interiores oscuros para evitar sombras empastadas tras el laminado 4PASS.",
+    "Mantén un margen de seguridad de 1,5 a 2 mm al imprimir sin bordes o usa marco blanco de 4–6 mm para proteger el encuadre.",
+    "Opera el cabezal térmico entre 5 °C y 40 °C y vigila los códigos LED (blanco/azul en transmisión; rojo parpadeante ante atasco, tapa abierta o batería baja).",
+    "Evita tirar de la lámina durante los 45–55 segundos de las cuatro pasadas CMY + laminado y no apiles filtros externos con la mejora IA."
+  ],
+  "comparison": {
+    "columns": [
+      "Escena o perfil de foto",
+      "Brillo en la app",
+      "Contraste",
+      "Color / Saturación",
+      "Borde recomendado"
+    ],
+    "rows": [
+      [
+        "Retrato interior (ISO 800–3200)",
+        "+12% a +18%",
+        "-5% a -10%",
+        "0% a +5%",
+        "Borde blanco (4–6 mm)"
+      ],
+      [
+        "Paisaje diurno (ISO 50–200)",
+        "+8% a +12%",
+        "0% a +5%",
+        "+5% a +10%",
+        "Sin bordes (76 × 76 mm)"
+      ],
+      [
+        "Foto nocturna o subexpuesta",
+        "+15% a +20%",
+        "-10%",
+        "0%",
+        "Borde blanco (4–6 mm)"
+      ],
+      [
+        "Captura vertical 16:9 de móvil",
+        "+10%",
+        "-5%",
+        "+5%",
+        "Plantilla con bandas blancas"
+      ],
+      [
+        "Impresión con filtro IA activo",
+        "+5% a +8%",
+        "0% (no sumar)",
+        "0% (no sumar)",
+        "A elección (margen 2 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho 4PASS oficial 76×76 mm"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Híbrida con mismo motor 4PASS"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa sublimación cuadrada"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos salen más oscuras en la Kodak Mini 3 Retro que en la pantalla del móvil?",
+      "a": "Ocurre porque la pantalla OLED del móvil emite luz propia, mientras que el papel 4PASS de 76 × 76 mm refleja la luz ambiental y añade una capa de laminado. Para igualar ambos resultados, baja el brillo de tu teléfono al 50%–60% antes de editar y sube el deslizador de brillo en Kodak Photo Printer entre un +10% y un +15%."
+    },
+    {
+      "q": "¿Qué conviene más en la app: imprimir con borde blanco o sin bordes?",
+      "a": "Si el sujeto principal o el texto quedan cerca del borde, elige el marco blanco clásico (4 a 6 mm por lado), ya que protege el encuadre y facilita escribir notas. El modo sin bordes aprovecha los 76 × 76 mm completos, pero requiere dejar al menos 1,5 a 2 mm de margen de seguridad porque los rodillos recortan ligeramente el perímetro durante las cuatro pasadas."
+    },
+    {
+      "q": "¿Debo activar la mejora automática IA y subir la saturación manual al mismo tiempo?",
+      "a": "No es recomendable. La mejora automática con IA ya incrementa contraste, nitidez y calidez cromática; si además subes la saturación por encima del +15% o aplicas filtros de redes sociales previos, los canales rojo y magenta se saturan rápido y las pieles adquieren un tono anaranjado poco natural."
+    },
+    {
+      "q": "¿Qué significa la luz LED roja parpadeante al intentar imprimir?",
+      "a": "Un LED rojo parpadeante indica batería crítica (por debajo del 15%), tapa del compartimento mal cerrada, atasco de papel o cartucho 4PASS agotado. Comprueba que la puerta encaje con clic, verifica el recuento de copias restantes en el cartucho y recarga por USB a 5 V antes de reenviar la impresión."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-cambian-los-colores-entre-tu-movil-y-el-papel-4pass-de-7",
+      "text": "Por qué cambian los colores entre tu móvil y el papel 4PASS de 76 × 76 mm"
+    },
+    {
+      "id": "paso-a-paso-para-calibrar-brillo-contraste-y-color-en-kodak-phot",
+      "text": "Paso a paso para calibrar brillo, contraste y color en Kodak Photo Printer"
+    },
+    {
+      "id": "configuracion-de-bordes-blancos-formato-sin-margen-y-sangrado",
+      "text": "Configuración de bordes blancos, formato sin margen y sangrado"
+    },
+    {
+      "id": "temperatura-operativa-estabilidad-de-voltaje-y-codigos-led",
+      "text": "Temperatura operativa, estabilidad de voltaje y códigos LED"
+    },
+    {
+      "id": "errores-comunes-al-editar-e-imprimir-en-la-mini-3-retro",
+      "text": "Errores comunes al editar e imprimir en la Mini 3 Retro"
+    }
+  ],
+  "html": "<p>Lograr que una copia impresa coincida con la pantalla del teléfono exige entender cómo traduce los píxeles la impresora. Cuando buscas <strong>ajustar color app kodak mini 3 retro</strong>, el primer obstáculo no es un fallo del equipo, sino la diferencia física entre un panel OLED retroiluminado y una copia reflectiva de 76 × 76 mm generada por sublimación térmica 4PASS.</p> <p>A diferencia de las cámaras químicas instantáneas, el modelo P300R permite previsualizar y corregir cada parámetro antes de gastar un cartucho. Dominar brillo, contraste, saturación y márgenes en la app oficial Kodak Photo Printer evita copias empastadas, pieles anaranjadas o recortes accidentales.</p> <h2 id=\"por-que-cambian-los-colores-entre-tu-movil-y-el-papel-4pass-de-7\">Por qué cambian los colores entre tu móvil y el papel 4PASS de 76 × 76 mm</h2> <p>La Kodak Mini 3 Retro (134 × 104 × 30 mm) imprime a una resolución nativa de 291 × 300 ppp sobre papel cuadrado de 3 × 3 pulgadas (76 × 76 mm). En cada copia, el cabezal térmico transfiere cuatro capas secuenciales: amarillo, magenta, cian y un laminado transparente antihuellas e impermeable, completando el ciclo en 45 a 55 segundos.</p> <p>Mientras la pantalla del smartphone emite luz propia con amplio rango dinámico, el papel refleja la iluminación ambiental. Por ello, una imagen calibrada para verse bien en el móvil suele imprimirse medio paso más oscura y con sombras más densas. Este comportamiento difiere tanto de la tecnología sin tinta ZINK como de la exposición LED sobre película química, detallada en <a href=\"/impresoras-portatiles/instax-square-link-vs-kodak-step-instant/\">Instax Square Link vs Kodak Step Instant: Comparativa de Calidad de Color y Costo por Copia</a>. Si deseas contrastar la resistencia de este laminado frente a otros equipos portátiles de sublimación cuadrada, revisa también la <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-canon-selphy-qx20/\">Tecnología de Impresión de la Canon SELPHY QX20: Durabilidad Frente a Humedad y Luz</a>.</p> <h2 id=\"paso-a-paso-para-calibrar-brillo-contraste-y-color-en-kodak-phot\">Paso a paso para calibrar brillo, contraste y color en Kodak Photo Printer</h2> <p>Antes de editar, fija el brillo del móvil al 50%–60% bajo luz neutra; trabajar al 100% engaña al ojo y produce copias subexpuestas. Vincula la impresora por Bluetooth, carga la fotografía y aplica esta secuencia en el editor:</p> <h3>1. Brillo y compensación según el ISO de origen</h3> <p>El control de brillo es el ajuste clave en 4PASS. Para fotos exteriores tomadas a sensibilidad base (ISO 50 a ISO 200), un incremento de <strong>+8% a +12%</strong> equilibra los tonos medios. En escenas de interior capturadas a ISO 800, ISO 1600 o ISO 3200, conviene subir el brillo entre <strong>+12% y +18%</strong> para rescatar detalles en zonas oscuras sin quemar las altas luces del rostro.</p> <h3>2. Contraste, saturación y mejora automática</h3> <p>La curva nativa 4PASS acentúa ligeramente el contraste tras el laminado. En retratos o escenas con sombras densas, baja el contraste entre <strong>-5% y -10%</strong> para conservar textura en cabello y ropa oscura. Limita la saturación entre 0% y +10%: superar el +15% satura primero el rojo y vuelve artificiales los tonos de piel.</p> <ul> <li><strong>Usa archivos originales de buena resolución:</strong> evita imágenes comprimidas por mensajería por debajo de 900 × 900 píxeles, ya que perderán nitidez frente a los 291 × 300 ppp del cabezal.</li> <li><strong>No acumules la mejora IA con sliders agresivos:</strong> el botón de optimización automática ya refuerza contraste y calidez; si lo activas, corrige únicamente el brillo.</li> <li><strong>Imprime una copia de control por sesión:</strong> evalúa la primera prueba de 76 × 76 mm bajo luz natural y reutiliza esos valores en el resto del lote.</li>\n</ul> <blockquote>Regla práctica de calibración: ante la duda al imprimir retratos en papel 4PASS, elige siempre el punto de brillo ligeramente superior (+10% frente a 0%) y suaviza el contraste antes de imprimir.</blockquote> <h2 id=\"configuracion-de-bordes-blancos-formato-sin-margen-y-sangrado\">Configuración de bordes blancos, formato sin margen y sangrado</h2> <p>Desde la pestaña de marcos y plantillas de Kodak Photo Printer puedes alternar entre marco blanco clásico o impresión a sangre completa, modificando el encuadre efectivo:</p> <ul> <li><strong>Sin bordes (76 × 76 mm completos):</strong> aprovecha toda la lámina, pero los rodillos requieren un sangrado mecánico de <strong>1,5 a 2 mm por lado</strong> para alinear las cuatro pasadas. Mantén ojos, cabezas y textos alejados de ese margen perimetral para evitar cortes.</li> <li><strong>Con borde blanco (marco clásico):</strong> añade un marco de 4 a 6 mm alrededor, reduciendo el área impresa a unos 64–66 mm cuadrados. Protege frente a tolerancias de arrastre, facilita escribir fechas y disimula la microperforación lateral de la pestaña del cartucho.</li> <li><strong>Recorte de formatos 4:3 o 16:9 a 1:1:</strong> al importar fotos verticales de móvil, la app recorta al cuadrado central; reencuadra manualmente o usa marcos con bandas blancas para no perder los extremos laterales.</li>\n</ul> <h2 id=\"temperatura-operativa-estabilidad-de-voltaje-y-codigos-led\">Temperatura operativa, estabilidad de voltaje y códigos LED</h2> <p>La tecnología 4PASS entrega la copia seca en 45–55 segundos, sin los minutos de revelado químico ni las fuertes desviaciones térmicas explicadas en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-soft-lavender/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Soft Lavender</a>. Aun así, su cabezal opera entre <strong>5 °C y 40 °C</strong>: bajo 10 °C conviene subir un +5% el contraste por menor densidad de transferencia, y sobre 35 °C o tras diez copias seguidas el equipo puede pausarse para enfriarse y evitar bandas.</p> <p>Su batería interna de iones de litio (~620 mAh, carga USB a 5 V en unos 90 minutos para 20–25 copias) suministra tensión constante al cabezal térmico durante toda la tirada, a diferencia de las cámaras instantáneas alimentadas por pilas alcalinas AA de 1,5 V o NiMH de 1,2 V, donde la caída de voltaje ralentiza el arrastre o el reciclado del flash.</p> <ul> <li><strong>LED blanco o azul fijo / parpadeo lento:</strong> impresora encendida, en emparejamiento Bluetooth o recibiendo datos.</li> <li><strong>LED rojo parpadeante:</strong> batería baja, tapa abierta, atasco de lámina o cartucho agotado.</li> <li><strong>Indicador de carga USB:</strong> activo durante la recarga; evita imprimir por debajo del 15% de batería para prevenir cortes entre pasadas.</li>\n</ul> <h2 id=\"errores-comunes-al-editar-e-imprimir-en-la-mini-3-retro\">Errores comunes al editar e imprimir en la Mini 3 Retro</h2> <ul> <li><strong>Tirar de la foto antes de terminar:</strong> la hoja entra y sale cuatro veces; sujetarla desalinea las capas CMY y daña la cinta.</li> <li><strong>Aplicar filtros dobles:</strong> editar con nitidez extrema en apps externas y sumar filtros en Kodak Photo Printer genera halos y pieles empastadas.</li> <li><strong>Descuidar el polvo en la ranura:</strong> las partículas en el rodillo provocan finas líneas blancas; mantén la tapa cerrada y limpia la salida con aire seco.</li> <li><strong>Guardar cartuchos al sol o en humedad:</strong> consérvalos sellados por debajo de 30 °C para evitar manchas irregulares en la transferencia del tinte.</li>\n</ul>",
+  "words": 1477,
+  "image": null
+}

@@ -1,0 +1,116 @@
+{
+  "path": "/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-polaroid-now-y-now-plus/",
+  "slug": "lente-atascado-no-sale-ni-cierra-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-17",
+  "datePublished": "2027-05-17",
+  "dateModified": "2027-05-17",
+  "title": "Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Lente Atascado en Polaroid Now y Now+: Solución Paso a Paso",
+  "metaDescription": "¿Tu Polaroid Now o Now+ tiene el lente atascado? Diagnostica el enfoque dual, códigos LED, voltajes y filtros de bayoneta paso a paso sin dañarla.",
+  "primaryKeyword": "lente atascado no sale ni cierra polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "En las Polaroid Now y Now+ el barril exterior es fijo y no se extiende; el atasco afecta al selector interno de enfoque dual (95 mm y 103 mm), las láminas del obturador o el anillo de filtros. Recarga la batería Li-Ion de 3,7 V durante dos horas, limpia polvo con pera de aire y verifica el código LED L.",
+  "keyPoints": [
+    "El barril exterior de Polaroid Now (150,2 × 112,2 × 94 mm) y Now+ (95,5 mm de fondo) es fijo y nunca sale hacia fuera al encenderse.",
+    "El código LED \"L\" señala un bloqueo en el carro interno de enfoque dual (94,96 mm retrato / 102,35 mm estándar), mientras \"b\" indica batería crítica.",
+    "La cámara usa una celda Li-Ion interna de 3,7 V y 750 mAh (recarga 5 V / 1–2 A durante 2 horas), no pilas AA de 1,5 V o NiMH de 1,2 V.",
+    "Nunca presiones las láminas del obturador ni fuerces filtros de bayoneta con metal; usa una pera de aire, banda de goma y alcohol isopropílico al 99 % en juntas externas."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o Código LED",
+      "Pieza Afectada",
+      "Causa Técnica Habitual",
+      "Solución Segura Recomendada"
+    ],
+    "rows": [
+      [
+        "Código LED \"L\" fijo o parpadeando",
+        "Selector dual (94,96 mm / 102,35 mm)",
+        "Caída de tensión bajo 3,5 V o impacto en el carro paso a paso",
+        "Cargar 2 horas a 5 V (1–2 A) y reiniciar; si persiste, soporte técnico"
+      ],
+      [
+        "Código \"b\" parpadeando 5 veces",
+        "Batería Li-Ion interna (3,7 V / 750 mAh)",
+        "Carga insuficiente para accionar motor y condensador del flash",
+        "Conectar por USB-C o Micro-USB hasta luz verde fija antes de disparar"
+      ],
+      [
+        "Aro frontal inmóvil al encender",
+        "Barril exterior (150,2 × 112,2 × 94/95,5 mm)",
+        "Comportamiento normal: el frontal de Now/Now+ es rígido y no sale",
+        "No forzar; revisar solo filtros de bayoneta en la Now+ con banda de goma"
+      ],
+      [
+        "Láminas cerradas o foto negra/blanca",
+        "Obturador interno (1/200 s – 1 s)",
+        "Suciedad en juntas, temperatura < 13 °C o bloqueo de rodillos",
+        "Limpiar con pera de aire, templar entre 13–28 °C y revisar cartucho a oscuras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara i-Type con enfoque dual automático (USB-C)"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Modelo con control manual Bluetooth y kit de 5 filtros frontales"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack doble ISO 640 (107 × 88 mm) para pruebas tras la reparación"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El objetivo de la Polaroid Now y Now+ debe salir hacia fuera al encenderla?",
+      "a": "No. A diferencia de las cámaras instantáneas de barril telescópico, tanto la Polaroid Now como la Now+ tienen una carcasa frontal fija y su objetivo nunca se extiende ni se retrae al encender o apagar el equipo. Lo que se mueve internamente es el selector de enfoque dual (94,96 mm y 102,35 mm) y las láminas del obturador tras el cristal protector."
+    },
+    {
+      "q": "¿Qué significa el código LED \"L\" en la pantalla trasera de la Polaroid Now?",
+      "a": "El código L indica un fallo en la selección de lente: el sensor interno detecta que el motor paso a paso no ha podido desplazar el bloque óptico entre la lente de retrato (0,55–1,3 m) y la estándar (0,6 m–∞). Suele deberse a batería baja por debajo de 3,5 V, polvo en los carriles o un golpe previo."
+    },
+    {
+      "q": "¿Puedo solucionar un atasco cambiando las pilas AA como en otras cámaras instantáneas?",
+      "a": "No llevan pilas AA; integran una batería recargable de litio de 3,7 V y 750 mAh que se carga por USB a 5 V. Aunque uses cartuchos Polaroid 600 (que incluyen pila propia de 6 V) en lugar de i-Type, el motor del enfoque y el sistema de control siguen dependiendo de la carga de la batería interna de la cámara."
+    },
+    {
+      "q": "¿Cómo desatasco un filtro de colores encallado en la Polaroid Now+?",
+      "a": "En la Polaroid Now+ el aro frontal admite cinco filtros ópticos mediante pestañas de bayoneta. Si un filtro queda trabado, rodea el anillo con una banda de goma para mejorar el agarre, presiona suavemente de forma plana y gira unos milímetros en sentido antihorario sin usar herramientas metálicas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-parece-que-un-lente-atascado-no-sale-ni-cierra-en-polaro",
+      "text": "Por qué parece que un lente atascado no sale ni cierra en Polaroid Now"
+    },
+    {
+      "id": "codigos-led-y-diagnostico-electrico-voltajes-bateria-y-reinicio",
+      "text": "Códigos LED y diagnóstico eléctrico: voltajes, batería y reinicio"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-liberar-el-modulo-optico-y-el-anillo-n",
+      "text": "Solución paso a paso para liberar el módulo óptico y el anillo Now+"
+    },
+    {
+      "id": "temperatura-pelicula-iso-640-y-errores-comunes-que-bloquean-el-o",
+      "text": "Temperatura, película ISO 640 y errores comunes que bloquean el obturador"
+    },
+    {
+      "id": "cuando-acudir-a-soporte-tecnico-y-como-conservar-tus-tomas",
+      "text": "Cuándo acudir a soporte técnico y cómo conservar tus tomas"
+    }
+  ],
+  "html": "<h2 id=\"por-que-parece-que-un-lente-atascado-no-sale-ni-cierra-en-polaro\">Por qué parece que un lente atascado no sale ni cierra en Polaroid Now</h2>\n<p>Quien busca solución porque tiene un <strong>lente atascado no sale ni cierra polaroid now</strong> suele partir de una idea heredada de otras cámaras. A diferencia de los modelos telescópicos de Instax o de las clásicas Polaroid plegables, la Polaroid Now (150,2 × 112,2 × 94 mm) y la Now+ (150,2 × 112,2 × 95,5 mm) montan un barril frontal rígido que nunca avanza ni se retrae al encenderse.</p>\n<p>Lo que sí se mueve y puede bloquearse se oculta tras la ventana protectora o en su frontal. Esta serie emplea un autoenfoque de dos zonas con motor paso a paso que conmuta entre dos ópticas internas: una lente de retrato de <strong>94,96 mm</strong> (de 0,55 m a 1,3 m) y una estándar de <strong>102,35 mm</strong> (de 0,6 m a infinito).</p>\n<ul>\n<li><strong>Selector óptico interno trabado:</strong> el carro motorizado queda detenido entre ambas focales tras un golpe o caída de tensión.</li>\n<li><strong>Láminas del obturador cerradas:</strong> en reposo permanecen cerradas tras el cristal; solo abren de 1/200 s a 1 s (o hasta 30 s vía app en Now+) al disparar.</li>\n<li><strong>Anillo de filtros encallado en Now+:</strong> sus cinco filtros de bayoneta quedan bloqueados si se giran sin alinear las muescas frontales.</li>\n</ul>\n<p>Si alternas entre distintos formatos instantáneos, como puedes ver al revisar <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-wide-clasica/\">las medidas exactas y compatibilidades de Instax Wide clásica</a>, comprobarás que el chasis fijo de Polaroid protege la óptica sin desplazamiento externo.</p> <h2 id=\"codigos-led-y-diagnostico-electrico-voltajes-bateria-y-reinicio\">Códigos LED y diagnóstico eléctrico: voltajes, batería y reinicio</h2>\n<p>Antes de manipular el frontal, lee el contador LED trasero. La placa base bloquea el selector óptico cuando detecta tensión insuficiente o fallo mecánico:</p>\n<ul>\n<li><strong>Código L:</strong> fallo en la selección de lente; el motor paso a paso no alcanzó el tope de 94,96 mm o 102,35 mm.</li>\n<li><strong>Código b parpadeando 5 veces:</strong> batería agotada; la cámara impide el disparo para evitar un bloqueo intermedio.</li>\n<li><strong>Código c:</strong> sujeto por debajo de la distancia mínima de 0,55 m.</li>\n<li><strong>Aviso door o guion (-):</strong> puerta del cartucho mal cerrada o cartulina protectora aún dentro.</li>\n</ul>\n<p>Conviene distinguir esta arquitectura eléctrica de las cámaras instantáneas que usan dos pilas AA, donde pasar de alcalinas de 1,5 V a recargables NiMH de 1,2 V provoca una pérdida de 0,6 V capaz de frenar el motor del objetivo. Las Polaroid Now y Now+ integran una celda Li-Ion interna de <strong>3,7 V y 750 mAh</strong> (2,775 Wh) recargable a <strong>5 V (1 A–2 A)</strong> mediante USB-C (Gen 2) o Micro-USB (Gen 1). Incluso usando cartuchos 600 —con pila de 6 V integrada— frente a i-Type (sin pila, ISO 640), el enfoque y el flash exigen que la batería interna supere los 3,5 V bajo carga.</p> <h2 id=\"solucion-paso-a-paso-para-liberar-el-modulo-optico-y-el-anillo-n\">Solución paso a paso para liberar el módulo óptico y el anillo Now+</h2>\n<p>Si oyes un clic seco o el visor marca el código <strong>L</strong>, sigue este protocolo ordenado sin forzar ningún componente:</p>\n<h3>Paso 1: Carga completa y prueba de recorrido</h3>\n<p>Apaga el equipo y conéctalo a un adaptador de <strong>5 V / 1 A o 2 A</strong> durante <strong>2 horas</strong> hasta ver el LED verde fijo; evita cargadores rápidos de portátil que fallen al negociar 5 V en unidades Gen 1. Después, enciende la cámara apuntando primero a un sujeto a más de 1,5 m y luego a otro a 0,8 m para comprobar si el motor conmuta suavemente.</p>\n<h3>Paso 2: Liberar el filtro de bayoneta en Polaroid Now+</h3>\n<p>Si el bloqueo afecta al aro exterior de una Now+, no hagas palanca con metal sobre el policarbonato. Rodea el filtro con una banda de goma para ganar fricción, presiona de manera uniforme sin inclinarlo y gira suavemente en sentido antihorario unos milímetros hasta destrabar las pestañas.</p>\n<h3>Paso 3: Limpieza de polvo y residuos en juntas</h3>\n<p>Ilumina el borde frontal con una linterna. Un grano de arena o restos pegajosos frenan los microengranajes del motor paso a paso. Aplica ráfagas cortas con una <strong>pera de aire manual</strong> mientras enciendes y apagas la cámara. Si hay suciedad adherida en la ranura exterior, repasa el perímetro con un bastoncillo apenas humedecido en <strong>alcohol isopropílico al 99 %</strong>, sin rociar líquido directo.</p>\n<h3>Paso 4: Descartar bloqueo de rodillos</h3>\n<p>A veces el obturador queda inhabilitado por una lámina i-Type de <strong>107 × 88 mm</strong> (imagen de 79 × 79 mm) detenida a mitad de expulsión. En una habitación totalmente a oscuras, abre la compuerta frontal y retira el cartucho con suavidad, sin dar tirones que desalineen los rodillos.</p>\n<h3>Paso 5: Verificación mediante disparo de prueba</h3>\n<p>Realiza una foto de control con buena luz. Una copia totalmente negra confirma que las láminas siguen cerradas; una copia completamente blanca indica que quedaron abiertas en exceso, un problema similar al descrito en nuestra guía sobre <a href=\"/guias-y-soluciones/fotos-salen-totalmente-blancas-en-instax-mini-12-y-11/\">por qué las fotos salen totalmente blancas y cómo solucionarlo</a>.</p> <h2 id=\"temperatura-pelicula-iso-640-y-errores-comunes-que-bloquean-el-o\">Temperatura, película ISO 640 y errores comunes que bloquean el obturador</h2>\n<p>La película i-Type y 600 trabaja con sensibilidad <strong>ISO 640</strong> dentro de un rango óptimo de <strong>13 °C a 28 °C</strong>, completando el revelado en <strong>10 a 15 minutos</strong> en color (5 a 10 minutos en blanco y negro). Por debajo de 10 °C, la celda Li-Ion pierde entrega de corriente y el lubricante de los engranajes se espesa, disparando el código <strong>L</strong>.</p>\n<blockquote><strong>Error habitual a evitar:</strong> nunca presiones el cristal protector ni introduzcas pinzas para mover las láminas del obturador. Los piñones del motor paso a paso son de polímero de alta precisión y se descabezan al primer esfuerzo manual.</blockquote>\n<p>Tampoco abras la compuerta inferior con un cartucho i-Type a medias creyendo que así reinicias el equipo: velarás el fotograma superior ISO 640 al instante y desajustarás el contador de 8 exposiciones.</p> <h2 id=\"cuando-acudir-a-soporte-tecnico-y-como-conservar-tus-tomas\">Cuándo acudir a soporte técnico y cómo conservar tus tomas</h2>\n<p>Si tras cargar al 100 %, limpiar juntas y reiniciar persiste el error <strong>L</strong> con un zumbido de engranajes patinando, o si el fallo surgió tras una caída, el carro de 95 mm / 103 mm o su cable flex interno se ha soltado. Tramita la garantía oficial antes de abrir la carcasa: el desmontaje expone la batería Li-Ion y el condensador del flash.</p>\n<p>Cuando recuperes el enfoque desde 0,55 m, protege cada copia de la luz directa durante sus 15 minutos de revelado. Para archivar tus mejores instantáneas sin reflejos ni pérdida de nitidez, consulta nuestra comparativa de <a href=\"/guias-y-soluciones/mejores-escaneres-portatiles-para-digitalizar-fotos-instantaneas/\">escáneres portátiles y soportes para digitalizar fotos instantáneas sin reflejos</a>.</p>",
+  "words": 1560,
+  "image": null
+}

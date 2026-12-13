@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-polaroid/solucion-fallos-comunes-kodak-step-touch/",
+  "slug": "solucion-fallos-comunes-kodak-step-touch",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-22",
+  "datePublished": "2027-06-22",
+  "dateModified": "2027-06-22",
+  "title": "Fallos Frecuentes de la Kodak Step Touch: Diagnóstico Rápido y Arreglo",
+  "seoTitle": "Problemas y Soluciones Kodak Step Touch: Guía Técnica",
+  "metaDescription": "Resuelve atascos ZINK, líneas en copias, bloqueos táctiles y fallos de batería en la Kodak Step Touch con pasos técnicos, códigos LED y ajustes.",
+  "primaryKeyword": "problemas soluciones kodak step touch",
+  "requiresImage": false,
+  "quickAnswer": "La mayoría de fallos en la Kodak Step Touch se solucionan revisando cuatro puntos: cargar máximo 10 hojas ZINK (50×76 mm) sobre la SmartSheet azul con el código hacia abajo, limpiar el rodillo si aparecen líneas, recargar su batería de 1100 mAh a 5 V estables y usar el orificio Reset si la pantalla de 3,5 pulgadas se bloquea.",
+  "keyPoints": [
+    "Carga máxima de 10 hojas ZINK (50 × 76 mm) con cara brillante arriba y tarjeta azul SmartSheet debajo con código de barras hacia abajo.",
+    "El rango térmico ideal de impresión es 20 °C a 25 °C (límite operativo 15 °C–32 °C) para evitar subexposición magenta/cian o velado cálido.",
+    "La batería interna de ion-litio de 3,7 V / 1100 mAh requiere carga regulada de 5 V / 1 A–2 A (<15 W) por Micro-USB para evitar caídas al calentar el cabezal.",
+    "Las rayas verticales y manchas se corrigen pasando la SmartSheet azul en seco o limpiando el rodillo visible con alcohol isopropílico >90 %.",
+    "Ante congelamiento de la pantalla de 3,5 pulgadas, formatea la microSD (máximo 128 GB) en FAT32/exFAT o pulsa 2 segundos el orificio Reset inferior."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o Código",
+      "Causa Probable",
+      "Solución Técnica",
+      "Dato Clave"
+    ],
+    "rows": [
+      [
+        "LED rojo parpadea al imprimir",
+        "Caída de voltaje bajo carga térmica",
+        "Cargar 90 min con fuente 5 V / 1 A–2 A",
+        "Batería 3,7 V / 1100 mAh (<15 W)"
+      ],
+      [
+        "Aviso Door Latch Not Closed",
+        "Pestillo sin encajar o exceso de papel",
+        "Máximo 10 hojas + 1 SmartSheet y clic firme",
+        "Papel ZINK 50 × 76 mm (2×3 in)"
+      ],
+      [
+        "Líneas verticales o bandas",
+        "Polvo o residuo en rodillo/cabezal",
+        "Pasar SmartSheet azul o limpiar con alcohol >90 %",
+        "Secado mínimo de 3 minutos"
+      ],
+      [
+        "Colores apagados o fríos",
+        "Temperatura fuera de rango o subexposición",
+        "Imprimir entre 20 °C y 25 °C; subir brillo LCD",
+        "Ventana segura: 15 °C a 32 °C"
+      ],
+      [
+        "Pantalla táctil de 3,5\" congelada",
+        "Error de lectura microSD o bloqueo lógico",
+        "Pulsar botón Reset inferior 2 s y formatear SD",
+        "Soporte máximo: microSD 128 GB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-printomatic",
+      "role": "Alternativa ZINK compacta sin pantalla"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Salto a impresión 4PASS superior"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Híbrida con mejor rango dinámico"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi Kodak Step Touch se apaga justo al empezar a imprimir?",
+      "a": "El cabezal térmico ZINK demanda un pico de corriente elevado durante 45 a 60 segundos. Si la batería interna de 3,7 V y 1100 mAh tiene poca carga o alta resistencia interna, el voltaje cae por debajo del umbral de seguridad y la cámara se apaga. Carga 90 minutos con un adaptador regulado de 5 V / 1 A o 2 A."
+    },
+    {
+      "q": "¿Debo tirar la tarjeta azul SmartSheet después de la primera foto?",
+      "a": "No la deseches tras la calibración inicial hasta terminar las 10 hojas del paquete: además de calibrar el perfil de color de ese lote específico, sirve como hoja de limpieza en seco si aparecen rayas en el rodillo. Nunca uses una SmartSheet de otra marca ni de un paquete distinto."
+    },
+    {
+      "q": "¿Qué tarjetas microSD funcionan sin bloquear la pantalla táctil?",
+      "a": "Utiliza tarjetas microSD de marca reconocida entre 8 GB y 128 GB máximo, preferiblemente Clase 10 o U1, formateadas en FAT32 o exFAT limpio. Las tarjetas de 256 GB o extraídas en caliente corrompen la caché de miniaturas y congelan la pantalla de 3,5 pulgadas."
+    },
+    {
+      "q": "¿Dónde está el botón Reset de la Kodak Step Touch y cómo se usa?",
+      "a": "El orificio empotrado Reset se encuentra en la parte inferior del chasis, junto al puerto Micro-USB, la ranura microSD y la rosca de trípode. Con la cámara bloqueada, introduce suavemente un clip fino durante 2 segundos para cortar la alimentación de la placa y reiníciala levantando el visor."
+    }
+  ],
+  "toc": [
+    {
+      "id": "codigos-led-y-avisos-en-pantalla-diagnostico-inicial",
+      "text": "Códigos LED y avisos en pantalla: diagnóstico inicial"
+    },
+    {
+      "id": "atascos-de-papel-zink-error-de-tapa-y-calibracion-smartsheet",
+      "text": "Atascos de papel ZINK, error de tapa y calibración SmartSheet"
+    },
+    {
+      "id": "lineas-verticales-bandas-de-color-y-tintes-apagados",
+      "text": "Líneas verticales, bandas de color y tintes apagados"
+    },
+    {
+      "id": "bateria-de-1100-mah-carga-micro-usb-y-apagados-subitos",
+      "text": "Batería de 1100 mAh, carga Micro-USB y apagados súbitos"
+    },
+    {
+      "id": "pantalla-tactil-congelada-microsd-y-reinicio-fisico",
+      "text": "Pantalla táctil congelada, microSD y reinicio físico"
+    }
+  ],
+  "html": "<p>La <strong>Kodak Step Touch</strong> integra un sensor CMOS de 13 megapíxeles, pantalla táctil de 3,5 pulgadas, visor emergente que actúa como interruptor y un motor térmico ZINK sin tinta en un cuerpo de 123 × 79 × 21 mm. Esta arquitectura elimina fugas de químicos líquidos, pero concentra los <strong>problemas y soluciones de la Kodak Step Touch</strong> en cuatro subsistemas críticos: alimentación del papel de 50 × 76 mm, lectura de la tarjeta azul SmartSheet, entrega de corriente de su batería de 1100 mAh y estabilidad de la memoria microSD. Si quieres entender cómo cambia este planteamiento frente a una instantánea analógica clásica, consulta nuestra comparativa <a href=\"/camaras-polaroid/polaroid-600-vintage-vs-kodak-step-touch/\">Polaroid 600 Vintage vs Kodak Step Touch: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"codigos-led-y-avisos-en-pantalla-diagnostico-inicial\">Códigos LED y avisos en pantalla: diagnóstico inicial</h2>\n<p>Antes de abrir el compartimento o forzar un reinicio, interpreta el patrón de los indicadores LED y las alertas en la pantalla LCD de 3,5 pulgadas. La cámara separa los fallos eléctricos de los bloqueos mecánicos de arrastre:</p>\n<ul>\n<li><strong>LED de batería rojo fijo al enchufar:</strong> la celda interna de ion-litio de 3,7 V (1100 mAh) está cargando por el puerto Micro-USB; cambia a verde o se apaga al llegar al 100 %.</li>\n<li><strong>LED rojo intermitente rápido antes de imprimir:</strong> voltaje insuficiente bajo carga. El cabezal térmico exige un pico de corriente sostenido durante los 45 a 60 segundos de impresión; si cae bajo ~3,5 V reales, la placa aborta la expulsión.</li>\n<li><strong>LED de papel parpadeante o alerta <em>\"Door Latch is Not Fully Closed\"</em>:</strong> el pestillo de la compuerta no acciona el microinterruptor, falta papel o la pila está mal asentada.</li>\n</ul>\n<blockquote><strong>Precaución mecánica:</strong> nunca tires con fuerza de una hoja atascada mientras el motor siga girando. Baja el visor superior para cortar la corriente, espera 10 segundos y abre el pestillo del compartimento.</blockquote> <h2 id=\"atascos-de-papel-zink-error-de-tapa-y-calibracion-smartsheet\">Atascos de papel ZINK, error de tapa y calibración SmartSheet</h2>\n<h3>Carga correcta del paquete y lectura del código azul</h3>\n<p>El papel ZINK (2 × 3 pulgadas, 50 × 76 mm) contiene cristales de tinte amarillo, magenta y cian activados por pulsos de calor. Más del 60 % de los atascos ocurren por una carga errónea o por superar la tolerancia del carro:</p>\n<ul>\n<li>Introduce un máximo de <strong>10 hojas ZINK</strong> por carga junto con su tarjeta azul <strong>SmartSheet</strong>. Meter 11 o más hojas sobrecarga el muelle y frena el rodillo tractor.</li>\n<li>Sitúa la <strong>SmartSheet azul en la base</strong> con el código de barras hacia abajo, y apila las 10 hojas encima con la cara brillante hacia arriba.</li>\n<li>Cierra la compuerta trasera hasta oír el clic firme. Si persiste el aviso de tapa abierta, sopla con aire seco la ranura del cierre para retirar pelusa.</li>\n</ul>\n<h3>Rescate de una hoja atascada y recalibración</h3>\n<p>Si una copia queda retenida a mitad de salida, apaga bajando el visor, abre la compuerta y retira el bloque completo. Extrae la hoja atascada tirando recto; si resiste, gira un milímetro el rodillo de goma accesible con el dedo limpio, nunca con pinzas metálicas. Al recargar, pasa la SmartSheet azul original del paquete para reajustar tracción y calibración térmica.</p> <h2 id=\"lineas-verticales-bandas-de-color-y-tintes-apagados\">Líneas verticales, bandas de color y tintes apagados</h2>\n<h3>Limpieza del rodillo de arrastre y el cabezal térmico</h3>\n<p>Las rayas blancas verticales, bandas de color o motas repetitivas indican acumulación de polvo o residuos en el rodillo de goma o en la barra térmica:</p>\n<ul>\n<li><strong>Calibración en seco:</strong> inserta únicamente la <strong>SmartSheet azul</strong> del paquete actual (sin hojas encima) y ejecuta un ciclo de encendido o impresión para limpiar el paso térmico.</li>\n<li><strong>Limpieza puntual del rodillo:</strong> con la cámara apagada, pasa un bastoncillo sin pelusa apenas humedecido en alcohol isopropílico (&gt;90 %) por el rodillo visible y espera 3 minutos de secado antes de cargar papel.</li>\n</ul>\n<h3>Temperatura ambiente y contraste frente al papel químico</h3>\n<p>El papel ZINK requiere una temperatura ambiente óptima de <strong>20 °C a 25 °C</strong> (rango operativo de 15 °C a 32 °C). Bajo 15 °C, el cabezal no funde por igual las capas magenta y cian, dejando sombras grisáceas. Sobre 35 °C —por ejemplo dentro de un coche cerrado—, el papel puede prevelarse con un tinte anaranjado.</p>\n<p>A diferencia de la película química ISO 800 analizada en <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-instax-mini-clasica/\">Fidelidad de Color, Contraste y Acabado de Instax Mini Clásica en Exteriores e Interiores</a>, aquí manda primero el sensor de 13 MP. Con poca luz sube la ganancia digital y el cabezal aplana las sombras; ajusta brillo y contraste en la pantalla de 3,5 pulgadas antes de imprimir.</p> <h2 id=\"bateria-de-1100-mah-carga-micro-usb-y-apagados-subitos\">Batería de 1100 mAh, carga Micro-USB y apagados súbitos</h2>\n<p>Las cámaras con pilas AA fallan a menudo al usar recargables NiMH de 1,2 V en lugar de alcalinas de 1,5 V, un problema detallado en <a href=\"/curiosidades/cuanto-dura-la-instax-mini-11/\">Todo sobre la Instax Mini 11: ¿Cuánto Tiempo Dura?</a>. La Kodak Step Touch evita las AA gracias a su batería interna de <strong>3,7 V y 1100 mAh</strong> (hasta ~40 copias teóricas, unas 25 a 30 reales editando), pero presenta dos fallos eléctricos típicos:</p>\n<ul>\n<li><strong>Apagado al pulsar imprimir:</strong> la celda marca carga en pantalla pero su resistencia interna hunde el voltaje al encender la barra térmica. Recarga con un adaptador regulado de <strong>5 V / 1 A o 5 V / 2 A</strong> (menor de 15 W) durante 90 minutos.</li>\n<li><strong>No carga por Micro-USB:</strong> evita cargadores USB-C PD con adaptadores pasivos baratos que fallan al negociar los 5 V, y limpia pelusa del puerto con un palillo de madera seco.</li>\n</ul> <h2 id=\"pantalla-tactil-congelada-microsd-y-reinicio-fisico\">Pantalla táctil congelada, microSD y reinicio físico</h2>\n<h3>Fallos de lectura en tarjetas microSD</h3>\n<p>La ranura admite tarjetas <strong>microSD de hasta 128 GB</strong> (Clase 10 o U1 para vídeo 1080p). Insertar memorias de 256 GB, extraer la tarjeta mientras guarda miniaturas o arrastrar archivos corruptos bloquea la interfaz táctil. Apaga la cámara, respalda tus fotos en el ordenador y formatea la microSD en FAT32 o exFAT limpio.</p>\n<h3>Reinicio mediante orificio Reset y firmware</h3>\n<p>Si el panel táctil no responde tras bajar el visor o mantener encendido 8 segundos:</p>\n<ul>\n<li>Localiza el orificio empotrado <strong>Reset</strong> en la parte inferior del chasis, junto al Micro-USB, la rosca de trípode y la ranura microSD.</li>\n<li>Introduce suavemente la punta de un clip durante <strong>2 segundos</strong> para cortar la alimentación lógica.</li>\n<li>Levanta el visor y comprueba en Kodak Photo Plus si hay actualización de firmware para instalar mediante una microSD vacía.</li>\n</ul>\n<p>Si tras calibrar con SmartSheet, limpiar el rodillo y reiniciar persisten hojas en blanco o apagados, el fallo apunta a desgaste físico (flex del cabezal o celda agotada), un límite similar al descrito en <a href=\"/camaras-polaroid/solucion-fallos-comunes-polaroid-sx-70/\">Fallos Frecuentes de la Polaroid SX-70: Diagnóstico Rápido y Arreglo</a>.</p>",
+  "words": 1532,
+  "image": null
+}

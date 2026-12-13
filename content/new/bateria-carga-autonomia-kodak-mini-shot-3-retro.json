@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-kodak-mini-shot-3-retro/",
+  "slug": "bateria-carga-autonomia-kodak-mini-shot-3-retro",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-14",
+  "datePublished": "2027-05-14",
+  "dateModified": "2027-05-14",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Kodak Mini Shot 3 Retro",
+  "seoTitle": "Batería Kodak Mini Shot 3 Retro: Carga USB-C y Cuidado",
+  "metaDescription": "Autonomía real de la Kodak Mini Shot 3 Retro (1250 mAh): fotos por carga USB-C, tiempos de recarga, códigos LED y cuidados para prolongar su batería.",
+  "primaryKeyword": "bateria autonomia kodak mini shot 3 retro",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Mini Shot 3 Retro integra una batería Li-Po de 1250 mAh que rinde entre 15 y 22 fotos de 76x76 mm por carga completa. Tarda unos 90 minutos en recargarse por USB-C a 5 V y 1 A hasta iluminar el LED verde. Úsala entre 15 °C y 25 °C, evita descargas totales y guárdala al 50%.",
+  "keyPoints": [
+    "Batería integrada Li-Po de 1250 mAh (3,7 V) con rendimiento real de 15 a 22 fotos de 76 × 76 mm por carga.",
+    "Recarga completa en unos 90 minutos mediante puerto USB-C (Micro-USB en primeros lotes) a 5 V / 1 A.",
+    "Cada copia 4PASS tarda 50–60 segundos en completar cuatro pasadas térmicas (amarillo, magenta, cian y laminado).",
+    "Rango operativo oficial de 0 °C a 40 °C, con estabilidad óptima de celda y cabezal entre 15 °C y 25 °C.",
+    "Desconecta al encenderse el LED verde fijo, evita imprimir con LED rojo parpadeante y almacena al 40 %–60 %."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Escenario",
+      "Especificación o Indicador",
+      "Comportamiento Real",
+      "Recomendación Práctica"
+    ],
+    "rows": [
+      [
+        "Batería interna y voltaje",
+        "Li-Po 1250 mAh / 3,7 V nominales",
+        "15 a 22 copias 76 × 76 mm por carga",
+        "Planifica 1 recarga cada 2 cartuchos de 10 fotos"
+      ],
+      [
+        "Carga USB-C estándar",
+        "5 V / 1 A (~90 min de 0 % a 100 %)",
+        "LED rojo fijo cargando → verde fijo al 100 %",
+        "Desenchufa al ver LED verde; evita puertos de 500 mA"
+      ],
+      [
+        "Ciclo térmico 4PASS",
+        "50–60 s por foto (4 pasadas)",
+        "LED blanco parpadeante en impresión",
+        "Deja 2 minutos de pausa tras cada cartucho de 10 hojas"
+      ],
+      [
+        "Temperatura ambiental",
+        "Rango oficial: 0 °C a 40 °C",
+        "Debajo de 10 °C cae el voltaje útil",
+        "Opera y recarga siempre entre 15 °C y 25 °C"
+      ],
+      [
+        "Error / Batería crítica",
+        "LED rojo parpadeante",
+        "Riesgo de atasco en pasada de laminado",
+        "Recarga mínimo 30 minutos antes de volver a imprimir"
+      ],
+      [
+        "Almacenamiento prolongado",
+        "Sin uso durante más de 3 semanas",
+        "La descarga al 0 % degrada la celda Li-Po",
+        "Guarda al 40 %–60 % y revisa cada 60 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4PASS 76 × 76 mm"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Pack 60 hojas + cinta 4PASS"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Híbrida rival con carga USB"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas fotos imprime realmente la Kodak Mini Shot 3 Retro por carga completa?",
+      "a": "En condiciones normales entre 15 °C y 25 °C rinde entre 15 y 22 impresiones cuadradas de 76 × 76 mm. Si fotografías de noche con el flash integrado o editas mucho tiempo por Bluetooth, la autonomía suele rondar las 15 a 18 fotos, mientras que imprimiendo por lotes desde el móvil alcanza las 20 a 22 copias."
+    },
+    {
+      "q": "¿Cuánto tarda en cargarse por USB-C y admite cargadores de carga rápida?",
+      "a": "Los lotes recientes incorporan puerto USB-C y las primeras unidades usaron Micro-USB, pero en ambos casos la entrada está regulada a 5 V / 1 A y tarda unos 90 minutos. Los cargadores rápidos de 9 V o 12 V se limitan automáticamente a 5 V, por lo que no aceleran la recarga."
+    },
+    {
+      "q": "¿Qué significa el LED rojo parpadeante en la Kodak Mini Shot 3 Retro?",
+      "a": "El parpadeo rojo señala batería crítica insuficiente para completar las cuatro pasadas térmicas (50–60 segundos), cartucho ausente o cinta atascada. Conecta la cámara al cargador de 5 V durante al menos 30 minutos antes de reintentar la impresión."
+    },
+    {
+      "q": "¿Puedo imprimir con la Kodak Mini Shot 3 Retro conectada a un ordenador o power bank?",
+      "a": "No es recomendable: un puerto USB de ordenador entrega unos 500 mA y puede provocar caídas de tensión durante el laminado, arruinando la lámina. Para eventos fuera de casa, utiliza un power bank estable de 5 V / 2 A para recargar la cámara entre cartuchos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "autonomia-real-y-consumo-energetico-del-sistema-4pass",
+      "text": "Autonomía real y consumo energético del sistema 4PASS"
+    },
+    {
+      "id": "carga-usb-c-tiempos-voltajes-y-diferencias-frente-a-pilas-aa",
+      "text": "Carga USB-C, tiempos, voltajes y diferencias frente a pilas AA"
+    },
+    {
+      "id": "lectura-exacta-de-los-codigos-led-de-bateria-y-estado",
+      "text": "Lectura exacta de los códigos LED de batería y estado"
+    },
+    {
+      "id": "temperatura-de-trabajo-y-cuidados-para-prolongar-la-celda",
+      "text": "Temperatura de trabajo y cuidados para prolongar la celda"
+    },
+    {
+      "id": "errores-frecuentes-que-degradan-la-bateria-y-como-evitarlos",
+      "text": "Errores frecuentes que degradan la batería y cómo evitarlos"
+    }
+  ],
+  "html": "<p>La <strong>Kodak Mini Shot 3 Retro (C300R)</strong> reúne una cámara digital de 10 megapíxeles y una impresora térmica 4PASS en un cuerpo de <strong>134 × 104 × 30 mm</strong> y <strong>370 gramos</strong>. Al analizar la <strong>batería y autonomía de la Kodak Mini Shot 3 Retro</strong>, su celda interna de polímero de litio (Li-Po) de <strong>1250 mAh y 3,7 V nominales</strong> alimenta tanto el sensor y la pantalla LCD de 1,77 pulgadas como el cabezal térmico encargado de transferir cuatro capas sobre cada foto.</p> <h2 id=\"autonomia-real-y-consumo-energetico-del-sistema-4pass\">Autonomía real y consumo energético del sistema 4PASS</h2>\n<p>En condiciones templadas, una carga completa rinde entre <strong>15 y 22 impresiones cuadradas de 76 × 76 mm</strong> (3 × 3 pulgadas, con o sin borde blanco). Esto permite gastar <strong>dos cartuchos 4PASS de 10 láminas</strong> antes de que la placa limite nuevas copias para evitar una descarga profunda.</p>\n<p>Este comportamiento eléctrico difiere del de las cámaras químicas tradicionales. Una Fujifilm Instax de película ISO 800 solo consume energía para exponer y expulsar la lámina, completando su revelado químico en unos <strong>90 segundos</strong> sin gasto de batería; una Polaroid clásica ISO 640 tarda entre 10 y 15 minutos en revelar fuera del chasis. En cambio, la Mini Shot 3 Retro concentra su demanda energética en <strong>50 a 60 segundos de arrastre y calentamiento por foto</strong>.</p>\n<p>En ese minuto, la hoja atraviesa cuatro pasadas: amarillo, magenta, cian y laminado protector impermeable. Si repasas las <a href=\"/camaras-polaroid/polaroid-600-vintage-vs-kodak-mini-shot-2-retro/\">diferencias entre la Polaroid 600 Vintage y la Kodak Mini Shot 2 Retro</a>, comprobarás que la pantalla LCD permite descartar tomas fallidas antes de gastar batería y papel, algo imposible en una caja analógica pura.</p> <h3>Factores que bajan el rendimiento de 22 a menos de 15 copias</h3>\n<ul>\n<li><strong>Disparo frecuente con flash:</strong> en interiores oscuros, recargar el condensador del flash en cada toma resta entre 2 y 3 copias por ciclo.</li>\n<li><strong>Bluetooth activo en espera:</strong> mantener la cámara encendida mientras seleccionas y editas archivos en el teléfono drena carga sin imprimir.</li>\n<li><strong>Escenas oscuras o muy saturadas:</strong> los negros densos obligan al cabezal térmico a sostener picos de potencia más altos durante las tres pasadas de tinte.</li>\n<li><strong>Tandas continuas sin pausa:</strong> encadenar más de 10 impresiones seguidas eleva el calor interno y activa pausas automáticas de enfriamiento.</li>\n</ul> <h2 id=\"carga-usb-c-tiempos-voltajes-y-diferencias-frente-a-pilas-aa\">Carga USB-C, tiempos, voltajes y diferencias frente a pilas AA</h2>\n<p>Las unidades recientes de la Kodak Mini Shot 3 Retro equipan puerto lateral <strong>USB-C</strong> (los lotes iniciales utilizaron Micro-USB con la misma electrónica interna). La entrada regulada trabaja a <strong>5 V / 1 A</strong>, completando una recarga del 0 % al 100 % en unos <strong>90 minutos</strong>.</p>\n<p>El circuito no admite protocolos de carga rápida de 9 V o 12 V. Un cargador certificado de smartphone o portátil negociará la línea segura de 5 V sin acortar esos 90 minutos, mientras que adaptadores genéricos mal regulados pueden sobrecalentar el puerto USB-C.</p>\n<p>Frente a cámaras analógicas básicas con dos pilas AA —donde cambiar alcalinas de <strong>1,5 V</strong> por recargables NiMH de <strong>1,2 V</strong> (2,4 V totales frente a 3,0 V) provoca fallos de carga del flash—, la batería Li-Po de 3,7 V mantiene un voltaje estable hasta el tramo final. En viaje, un <em>power bank</em> de 5 V / 2 A ofrece cuatro o cinco recargas completas.</p> <blockquote><strong>Regla de taller:</strong> no imprimas conectada a un puerto USB de ordenador de 500 mA. La caída de tensión durante la cuarta pasada de laminado puede frenar el motor y arruinar la hoja.</blockquote> <h2 id=\"lectura-exacta-de-los-codigos-led-de-bateria-y-estado\">Lectura exacta de los códigos LED de batería y estado</h2>\n<p>Sin un porcentaje numérico exacto en pantalla, los diodos LED son tu referencia más precisa:</p>\n<ul>\n<li><strong>Rojo fijo (puerto USB-C):</strong> batería cargando activamente.</li>\n<li><strong>Verde fijo (puerto USB-C):</strong> carga al 100 % completada; desconecta el cable.</li>\n<li><strong>Blanco fijo:</strong> cámara encendida en espera o enfriando el cabezal tras varias copias.</li>\n<li><strong>Blanco parpadeante:</strong> procesamiento e impresión en curso durante el ciclo 4PASS.</li>\n<li><strong>Azul parpadeante o fijo:</strong> vinculación Bluetooth activa o conexión establecida con la app Kodak Photo Printer.</li>\n<li><strong>Rojo parpadeante:</strong> batería insuficiente para completar los 55 segundos del ciclo, falta de cartucho o atasco de lámina.</li>\n</ul> <h2 id=\"temperatura-de-trabajo-y-cuidados-para-prolongar-la-celda\">Temperatura de trabajo y cuidados para prolongar la celda</h2>\n<p>El margen operativo oficial abarca de <strong>0 °C a 40 °C</strong>, aunque el rendimiento ideal de la celda y del cabezal se logra entre <strong>15 °C y 25 °C</strong>. Por debajo de 10 °C aumenta la resistencia interna del litio y la cámara puede apagarse en plena impresión aunque marque media carga; en invierno, llévala en un bolsillo interior veinte minutos antes de disparar.</p>\n<ul>\n<li><strong>Recarga al 15 %–20 %:</strong> enchúfala tras gastar dos cartuchos (20 fotos) antes de llegar al apagado automático.</li>\n<li><strong>Pausas de 2 minutos entre cartuchos:</strong> al cambiar el cartucho cada 10 hojas, deja disipar el calor residual del rodillo.</li>\n<li><strong>Almacenamiento al 40 %–60 %:</strong> si estará guardada más de tres semanas, déjala a media carga en un lugar seco y revísala cada 60 días.</li>\n<li><strong>Edita con el equipo apagado:</strong> ajusta encuadre, brillo y contraste en el móvil antes de encenderla, igual que conviene ajustar la exposición en modelos analógicos como detallamos en <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-flip/\">cómo regular la compensación de exposición (+/- EV) en la Polaroid Flip</a>.</li>\n</ul> <h2 id=\"errores-frecuentes-que-degradan-la-bateria-y-como-evitarlos\">Errores frecuentes que degradan la batería y cómo evitarlos</h2>\n<p>Dejar la cámara enchufada toda la noche tras iluminarse el LED verde fijo somete la celda de 1250 mAh a estrés de tensión prolongado y reduce su capacidad útil en pocos meses. También es un error insistir en imprimir cuando parpadea el LED rojo: si la batería cae durante el laminado, la cinta puede pegarse al papel y atascar los rodillos.</p>\n<p>Cuando compares formatos cuadrados —como al revisar las medidas de <a href=\"/peliculas-y-papel/instax-square-sunset-vs-instax-wide-clasica/\">Instax Square Sunset frente a Instax Wide Clásica</a> respecto a las copias de 76 × 76 mm—, ten presente que cada impresión Kodak fallida desperdicia papel y un 5 % de batería. Vigila además el contador de hojas restantes del cartucho para no abrir la tapa a mitad de carga y jamás dejes la cámara al sol dentro del coche ni lances actualizaciones de firmware desde la app con menos del 50 % de carga.</p>",
+  "words": 1487,
+  "image": null
+}

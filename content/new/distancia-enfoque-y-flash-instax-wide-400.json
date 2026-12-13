@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-instax/distancia-enfoque-y-flash-instax-wide-400/",
+  "slug": "distancia-enfoque-y-flash-instax-wide-400",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-12",
+  "datePublished": "2027-06-12",
+  "dateModified": "2027-06-12",
+  "title": "Distancia Mínima de Enfoque y Alcance del Flash en la Instax Wide 400",
+  "seoTitle": "Distancia mínima de enfoque y flash: Instax Wide 400",
+  "metaDescription": "Descubre la distancia mínima de enfoque (40 cm con lente macro y 0,9 m normal) y el alcance del flash (0,9-3 m) en la Instax Wide 400 paso a paso.",
+  "primaryKeyword": "distancia enfoque flash instax wide 400",
+  "requiresImage": false,
+  "quickAnswer": "La Instax Wide 400 enfoca desde 0,9 a 3 metros en modo Normal y de 3 metros a infinito en Paisaje, bajando a 40-50 cm con su lente macro incluida. Su flash automático (sin apagado manual) cubre entre 0,9 y 3 metros con reciclado máximo de 7 segundos usando 4 pilas alcalinas AA de 1,5V para película ISO 800.",
+  "keyPoints": [
+    "Enfoque mecánico de dos tramos: Normal (0,9 a 3 m) y Paisaje (3 m a infinito), más lente macro incluida para 0,4 a 0,5 m.",
+    "Flash electrónico automático con alcance útil de 0,9 a 3 m y exposición acoplada de Lv 10,5 a Lv 15 a ISO 800, sin interruptor manual.",
+    "La lente macro a 40-50 cm requiere corregir el paralaje con la marca del visor y evitar interiores oscuros para no quemar la toma con el flash.",
+    "Usa 4 pilas alcalinas AA LR6 de 1,5V para lograr un reciclado de 7 s o menos; las NiMH de 1,2V pueden provocar avisos LED de baja tensión.",
+    "La película Instax Wide (99 × 62 mm) tarda unos 90 segundos en revelar dentro de un rango térmico seguro de 5 °C a 40 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Modo / Configuración",
+      "Distancia de enfoque",
+      "Alcance / Respuesta del flash",
+      "Uso recomendado",
+      "Fallo habitual a evitar"
+    ],
+    "rows": [
+      [
+        "Lente macro acoplable (con espejo)",
+        "0,4 m – 0,5 m (400 – 500 mm)",
+        "Riesgo de sobreexposición en interiores oscuros",
+        "Primeros planos y selfis a brazo medio",
+        "Cortar el encuadre por error de paralaje en visor"
+      ],
+      [
+        "Anillo en modo Normal",
+        "0,9 m – 3 m (900 – 3.000 mm)",
+        "Óptimo: 0,9 m – 3 m con ajuste automático",
+        "Retratos de medio cuerpo, grupos cercanos e interiores",
+        "Disparar por debajo de 90 cm sin lente macro"
+      ],
+      [
+        "Anillo en modo Paisaje",
+        "3 m – ∞ (3.000 mm a infinito)",
+        "Sin alcance útil más allá de 3 m (solo luz ambiente)",
+        "Paisajes diurnos, arquitectura y grupos amplios",
+        "Sujetos oscuros en exteriores nocturnos > 3 m"
+      ],
+      [
+        "4× pilas alcalinas AA (LR6 1,5V)",
+        "No modifica el enfoque",
+        "Reciclado ≤ 7 s; hasta ~10 cartuchos (6,0V totales)",
+        "Alimentación estándar recomendada por Fujifilm",
+        "Mezclar pilas usadas con nuevas o de distinta marca"
+      ],
+      [
+        "4× pilas recargables NiMH (1,2V)",
+        "No modifica el enfoque",
+        "Reciclado > 7 s; posibles falsos avisos LED (4,8V totales)",
+        "Uso puntual solo con celdas de alta descarga recién cargadas",
+        "Bloqueo del obturador por caída de tensión bajo carga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-400",
+      "role": "Cámara analizada"
+    },
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película oficial ISO 800"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Alternativa de impresión Wide"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede apagar manualmente el flash de la Instax Wide 400?",
+      "a": "No. El flash es completamente automático mediante lectura ambiental (Lv 10,5 a 15): se apaga solo bajo luz solar intensa y dispara en interiores o sombras, pero no incluye botón para forzarlo ni desactivarlo. Si necesitas evitarlo en planos macro a 40-50 cm, fotografía con luz natural diurna o usa un difusor traslúcido sin tapar el sensor de luz."
+    },
+    {
+      "q": "¿Cuál es la distancia mínima real para hacer selfis con la Instax Wide 400?",
+      "a": "Con la lente macro acoplable colocada debes situar la cámara entre 40 y 50 cm (0,4 a 0,5 m) de tu rostro, usando el espejo integrado para encuadrar. Sin esa lente auxiliar, el enfoque mínimo de la cámara sube a 0,9 metros (90 cm) en modo Normal y las caras saldrán borrosas si te acercas más."
+    },
+    {
+      "q": "¿Puedo usar pilas recargables NiMH de 1,2V en lugar de alcalinas de 1,5V?",
+      "a": "Pueden funcionar temporalmente si son celdas NiMH de alta capacidad recién cargadas e idénticas, pero su voltaje nominal de 1,2V (4,8V totales frente a 6,0V en alcalinas LR6) alarga el reciclado por encima de 7 segundos y suele activar avisos LED de batería baja o bloqueos al expulsar. Fujifilm recomienda exclusivamente 4 alcalinas AA LR6 nuevas."
+    },
+    {
+      "q": "¿Por qué parpadea rápido el LED de la Instax Wide 400 y no me deja disparar?",
+      "a": "Un parpadeo rápido continuo indica un error de alimentación, cartucho atascado o anillo del objetivo mal encajado entre dos posiciones. Gira el aro hasta notar el clic de Normal o Paisaje, comprueba que las cuatro pilas AA sean nuevas y del mismo lote y, si persiste con el objetivo extendido, extrae y reinserta las pilas para reiniciar la placa."
+    }
+  ],
+  "toc": [
+    {
+      "id": "distancia-minima-de-enfoque-y-tramos-opticos-de-la-instax-wide-4",
+      "text": "Distancia mínima de enfoque y tramos ópticos de la Instax Wide 400"
+    },
+    {
+      "id": "alcance-del-flash-automatico-y-exposicion-lv-10-5-a-15",
+      "text": "Alcance del flash automático y exposición (Lv 10,5 a 15)"
+    },
+    {
+      "id": "alimentacion-aa-1-5v-vs-nimh-1-2v-reciclado-y-codigos-led",
+      "text": "Alimentación (AA 1,5V vs NiMH 1,2V), reciclado y códigos LED"
+    },
+    {
+      "id": "tiempos-de-revelado-y-temperatura-ambiente-en-pelicula-iso-800",
+      "text": "Tiempos de revelado y temperatura ambiente en película ISO 800"
+    },
+    {
+      "id": "errores-habituales-con-el-enfoque-y-el-flash-y-como-evitarlos",
+      "text": "Errores habituales con el enfoque y el flash (y cómo evitarlos)"
+    }
+  ],
+  "html": "<p>Controlar la <strong>distancia de enfoque y el flash en la Instax Wide 400</strong> marca la diferencia entre conseguir copias panorámicas nítidas de 99 × 62 mm o desperdiciar película ISO 800 en retratos borrosos y fondos oscuros. A diferencia de los modelos automáticos compactos, esta cámara incorpora un objetivo retráctil de 95 mm f/14 con anillo selector mecánico de dos zonas y una lente de aproximación acoplable.</p>\n<p>Entender cómo se coordinan la distancia real al sujeto, la medición automática entre Lv 10,5 y Lv 15 y el alcance efectivo del destello evita la mayoría de fallos en interiores y viajes.</p> <h2 id=\"distancia-minima-de-enfoque-y-tramos-opticos-de-la-instax-wide-4\">Distancia mínima de enfoque y tramos ópticos de la Instax Wide 400</h2>\n<p>La óptica de 2 componentes y 2 elementos de la Instax Wide 400 ofrece una focal de 95 mm (equivalente aproximado a un 35 mm sobre la lámina de 108 × 86 mm) y apertura fija f/14. Al carecer de autoenfoque, debes elegir manualmente el rango en el barril antes de encuadrar.</p> <h3>Modo Normal (0,9 a 3 m) y modo Paisaje (3 m a infinito)</h3>\n<p>El primer giro del anillo enciende la cámara en modo Normal, calibrado entre <strong>900 mm y 3.000 mm</strong> (0,9 a 3 metros) para retratos de medio cuerpo e interiores. El segundo giro activa Paisaje, desplazando la nitidez desde <strong>3 metros hasta infinito</strong> para arquitectura, grupos amplios y exteriores. Frente al mecanismo retráctil analizado en <a href=\"/camaras-instax/distancia-enfoque-y-flash-instax-mini-12/\">Distancia Mínima de Enfoque y Alcance del Flash en la Instax Mini 12</a>, aquí sí dispones de separación física para planos lejanos.</p> <h3>Lente macro de 40-50 cm y error de paralaje</h3>\n<p>Sin accesorios, la distancia mínima es de 0,9 metros; acercarte más produce desenfoque inevitable. Para enfocar entre <strong>400 y 500 mm (0,4 a 0,5 m)</strong> hay que acoplar la lente macro incluida, que integra espejo selfie. Como el visor óptico real de 0,37× queda desplazado respecto al objetivo, a 45 cm el paralaje es acusado: centra al sujeto sobre la marca auxiliar de encuadre del visor para no recortar la escena.</p> <h2 id=\"alcance-del-flash-automatico-y-exposicion-lv-10-5-a-15\">Alcance del flash automático y exposición (Lv 10,5 a 15)</h2>\n<p>El obturador electrónico programado trabaja entre <strong>1/64 s y 1/200 s</strong> dentro de un rango de exposición automática de <strong>Lv 10,5 a Lv 15</strong> (ISO 800). Su flash electrónico ofrece un alcance efectivo de <strong>0,9 a 3 metros</strong> con ajuste automático de salida luminosa. Como ocurre en las cámaras revisadas en <a href=\"/camaras-instax/instax-mini-12-vs-instax-square-sq1-comparativa/\">Instax Mini 12 vs Instax Square SQ1: Comparativa Técnica, Formato y Cuál Comprar</a>, carece de selector manual para forzar o apagar el destello; no obstante, su célula ambiental sí inhibe el disparo bajo sol directo brillante.</p> <h3>Riesgo de sobreexposición a 40-50 cm y límite nocturno a más de 3 m</h3>\n<p>Al disparar en interiores oscuros con la lente macro a 0,4-0,5 metros, el flash suele activarse y quemar los tonos de piel. Por la ley del cuadrado inverso, reducir la distancia mínima nominal de 90 cm a 45 cm cuadruplica la energía que impacta sobre la emulsión ISO 800, superando la regulación automática del tubo.</p>\n<blockquote>Consejo de campo: utiliza la lente macro preferiblemente en exteriores luminosos para evitar el disparo del flash, o coloca un difusor traslúcido sobre la ventana del destello sin obstruir el sensor fotométrico contiguo al objetivo.</blockquote>\n<p>A la inversa, fotografiar grupos a más de 3 metros de noche en modo Paisaje deja los rostros subexpuestos: el destello no alcanza más allá de 3.000 mm y la velocidad más lenta de 1/64 s resulta insuficiente por debajo de Lv 10,5.</p> <h2 id=\"alimentacion-aa-1-5v-vs-nimh-1-2v-reciclado-y-codigos-led\">Alimentación (AA 1,5V vs NiMH 1,2V), reciclado y códigos LED</h2>\n<p>Cargar el condensador y accionar los rodillos en un chasis de 616 g exige alta entrega instantánea. Fujifilm recomienda <strong>cuatro pilas alcalinas AA (LR6) de 1,5V</strong> (6,0V totales), logrando un reciclado máximo de <strong>7 segundos</strong> y autonomía para unos <strong>10 cartuchos</strong> (100 fotos). Las pilas de manganeso quedan prohibidas por su baja corriente de descarga.</p>\n<p>Con baterías recargables NiMH de 1,2V (4,8V en serie), el menor voltaje nominal ralentiza la recarga del flash por encima de los 8 segundos y puede disparar falsas alertas de agotamiento salvo que uses celdas recién cargadas de baja autodescarga. Quienes prefieren evitar las pilas desechables suelen comparar esta autonomía con cámaras de batería de litio integrada detalladas en <a href=\"/curiosidades/cuanto-dura-la-bateria-de-la-instax-mini-evo/\">¿Cuánto Dura la Batería de la Instax Mini Evo? - Duración y Consejos de Carga</a>.</p> <h3>Diagnóstico rápido de luces LED y temporizador</h3>\n<ul>\n<li><strong>Parpadeo al encender:</strong> flash cargando; el obturador queda bloqueado hasta completarse.</li>\n<li><strong>LED fijo encendido:</strong> condensador listo para disparar.</li>\n<li><strong>Parpadeo lento continuo:</strong> tensión baja; reemplaza las cuatro pilas AA a la vez sin mezclar marcas ni cargas.</li>\n<li><strong>Parpadeo rápido continuo:</strong> error operativo por atasco del cartucho, anillo detenido entre posiciones o caída súbita de voltaje durante el disparo.</li>\n<li><strong>LED frontales secuenciales:</strong> la palanca del temporizador ajusta <strong>4, 6, 8 o 10 segundos</strong> con apagado progresivo y tic sonoro previo a la obturación.</li>\n</ul> <h2 id=\"tiempos-de-revelado-y-temperatura-ambiente-en-pelicula-iso-800\">Tiempos de revelado y temperatura ambiente en película ISO 800</h2>\n<p>La exposición no termina cuando el motor expulsa la copia: la emulsión química Instax Wide (ISO 800, área útil de 99 × 62 mm) necesita unos <strong>90 segundos</strong> para completar el revelado visible a temperatura templada, aunque la estabilización cromática fina se extiende varios minutos más.</p>\n<p>El margen térmico oficial de trabajo oscila entre <strong>5 °C y 40 °C</strong>. Por debajo de 10 °C, la reacción química se ralentiza, los negros pierden densidad y aparecen dominantes verdosas o azuladas; por encima de 35 °C, el revelado se acelera en exceso reduciendo el contraste. Para comprender en detalle cómo proteger tus copias en climas extremos conviene revisar <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-macaron/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Macaron</a>, cuya química comparte exactamente la misma sensibilidad térmica: en invierno guarda la foto en un bolsillo interior nada más salir de la ranura.</p> <h2 id=\"errores-habituales-con-el-enfoque-y-el-flash-y-como-evitarlos\">Errores habituales con el enfoque y el flash (y cómo evitarlos)</h2>\n<p>Antes de presionar el disparador en una sesión real, repasa estos cinco fallos frecuentes que explican la mayoría de copias defectuosas en formato panorámico:</p>\n<ul>\n<li><strong>Disparar a menos de 90 cm sin la lente macro:</strong> el rostro quedará blando y fuera de plano focal; coloca siempre el adaptador frontal entre 40 y 50 cm.</li>\n<li><strong>Olvidar el anillo en Paisaje tras fotografiar un edificio:</strong> al volver a un retrato a 1,5 m perderás nitidez en primer plano.</li>\n<li><strong>Confiar en el flash para paisajes nocturnos:</strong> más allá de 3 metros el destello no ilumina al sujeto y solo obtendrás siluetas oscuras.</li>\n<li><strong>Mezclar pilas AA viejas y nuevas:</strong> provoca parpadeo rápido del LED, corte del disparo o expulsiones interrumpidas a mitad del cartucho.</li>\n<li><strong>Agitar la fotografía al salir:</strong> no acelera los 90 segundos de revelado y puede generar manchas o desprendimiento interno en los bordes de la emulsión.</li>\n</ul>",
+  "words": 1641,
+  "image": null
+}

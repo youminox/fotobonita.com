@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-kodak-mini-shot-3-retro/",
+  "slug": "control-exposicion-ev-kodak-mini-shot-3-retro",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-10",
+  "datePublished": "2027-05-10",
+  "dateModified": "2027-05-10",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Kodak Mini Shot 3 Retro",
+  "seoTitle": "Cómo Regular la Exposición (EV) en Kodak Mini Shot 3 Retro",
+  "metaDescription": "Aprende a regular la exposición en la Kodak Mini Shot 3 Retro: uso del flash, ajustes de brillo en la app KODAK 4Pass, temperatura y códigos LED.",
+  "primaryKeyword": "compensacion exposicion kodak mini shot 3 retro",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Mini Shot 3 Retro (C300R) carece de dial físico o menú (+/- EV); su sensor de 10 MP ajusta automáticamente la exposición (ISO 100-1600). Para compensar la luz debes controlar el flash (On, Off, Auto), respetar la distancia de 0,8 a 2,2 metros y regular brillo y contraste en la app KODAK Photo Printer antes de imprimir.",
+  "keyPoints": [
+    "La Kodak Mini Shot 3 Retro (C300R) mide la exposición automáticamente (ISO 100–1600) y carece de dial físico +/- EV en el cuerpo.",
+    "El visor LCD de 1,77\" (45 mm) permite revisar cada captura antes de imprimir en papel 4Pass de 76 × 76 mm y evitar copias quemadas.",
+    "Subir entre +10 % y +18 % el brillo en la app KODAK Photo Printer compensa la menor reflectancia del papel frente a la pantalla del móvil.",
+    "La temperatura operativa óptima del cabezal 4Pass es de 18 °C a 28 °C (rango límite 10 °C–40 °C) para evitar pausas por LED rojo/blanco.",
+    "Su batería integrada de 1250 mAh (carga en ~90 min) evita las caídas de potencia propias de pilas NiMH de 1,2 V frente a alcalinas de 1,5 V."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de luz",
+      "Ajuste de flash en cámara",
+      "Compensación recomendada en app KODAK",
+      "Resultado esperado en copia 76×76 mm"
+    ],
+    "rows": [
+      [
+        "Interior con poca luz (1–2 m)",
+        "Flash ON (forzado)",
+        "Brillo +10 % a +15 % / Contraste +5 %",
+        "Piel bien expuesta sin empastar sombras"
+      ],
+      [
+        "Contraluz fuerte o ventana detrás",
+        "Flash ON (relleno)",
+        "Brillo +15 % / Saturación +5 %",
+        "Recupera detalle en el sujeto principal"
+      ],
+      [
+        "Exterior a pleno sol (mediodía)",
+        "Flash OFF",
+        "Brillo -10 % a -15 % / Contraste 0 %",
+        "Evita cielos y blancos quemados en 4Pass"
+      ],
+      [
+        "Primer plano cercano (< 0,6 m)",
+        "Flash OFF obligatorio",
+        "Brillo +5 % si hay sombra",
+        "Sin destellos blancos ni sobreexposición"
+      ],
+      [
+        "Ambiente nocturno / luces festivas",
+        "Auto o Flash ON (< 2 m)",
+        "Brillo +12 % / Filtro cálido suave",
+        "Conserva color ambiental sin subexponer"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4Pass 76×76 mm"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 4Pass (60 fotos)"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Alternativa con dial físico ±2 EV"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Tiene la Kodak Mini Shot 3 Retro un botón o menú oculto para ajustar +/- EV?",
+      "a": "No. El firmware de la C300R gestiona la exposición, el balance de blancos y el ISO (100–1600) de forma automática. La compensación real se realiza controlando el flash en cámara y editando brillo, contraste y saturación desde la app KODAK Photo Printer antes de imprimir."
+    },
+    {
+      "q": "¿Por qué mis fotos impresas salen más oscuras que en la pantalla del LCD o del móvil?",
+      "a": "Las pantallas retroiluminadas emiten luz propia y exageran el brillo percibido frente a una copia física 4Pass de 76 × 76 mm que refleja luz ambiental. Como regla práctica, sube el brillo entre un +10 % y +15 % en la app antes de lanzar la impresión."
+    },
+    {
+      "q": "¿Qué significa cuando el LED parpadea en rojo y blanco durante una impresión?",
+      "a": "Indica una pausa de protección térmica del cabezal 4Pass (fuera del rango de 10 °C a 40 °C o tras varias copias seguidas) o un fallo de arrastre del papel. Deja reposar la cámara 10–15 minutos o retira el cartucho para tensar suavemente la cinta."
+    },
+    {
+      "q": "¿Cuántas fotos puedo imprimir por carga sin perder estabilidad en la impresión?",
+      "a": "La batería integrada de litio de 1250 mAh ofrece entre 15 y 22 impresiones completas tras una carga de unos 90 minutos. Conviene recargar antes de bajar del 15 % para evitar caídas térmicas o cortes de transmisión Bluetooth."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-mide-la-luz-la-mini-shot-3-retro-y-por-que-engana-el-visor",
+      "text": "Cómo mide la luz la Mini Shot 3 Retro y por qué engaña el visor"
+    },
+    {
+      "id": "controlar-la-exposicion-al-disparar-flash-distancia-y-encuadre",
+      "text": "Controlar la exposición al disparar: flash, distancia y encuadre"
+    },
+    {
+      "id": "compensar-brillo-y-densidad-con-la-app-kodak-photo-printer",
+      "text": "Compensar brillo y densidad con la app KODAK Photo Printer"
+    },
+    {
+      "id": "voltaje-bateria-y-temperatura-factores-fisicos-en-la-exposicion",
+      "text": "Voltaje, batería y temperatura: factores físicos en la exposición"
+    },
+    {
+      "id": "errores-comunes-al-corregir-la-exposicion",
+      "text": "Errores comunes al corregir la exposición"
+    }
+  ],
+  "html": "<p>Dominar la <strong>compensación de exposición en la Kodak Mini Shot 3 Retro</strong> (modelo C300R) exige conocer primero la arquitectura de esta cámara híbrida de 134 × 104 × 30 mm y 370 gramos. Muchos usuarios buscan una escala clásica de -2 a +2 EV al ver que sus copias cuadradas de 76 × 76 mm (3 × 3 pulgadas) salen oscuras en interiores o quemadas al sol. Sin embargo, su firmware prioriza la simplicidad: el sensor CMOS de 10 megapíxeles calcula automáticamente obturación, balance de blancos y sensibilidad ISO entre 100 y 1600, sin dial físico ni deslizador EV en el visor LCD de 1,77 pulgadas (45 mm).</p> <p>Aunque no exista un botón dedicado, puedes regular con precisión el resultado final. Combinando el modo de flash, la distancia de disparo, la revisión en pantalla y los controles de preimpresión en la app <strong>KODAK Photo Printer</strong>, obtendrás copias 4Pass equilibradas sin desperdiciar papel.</p> <h2 id=\"como-mide-la-luz-la-mini-shot-3-retro-y-por-que-engana-el-visor\">Cómo mide la luz la Mini Shot 3 Retro y por qué engaña el visor</h2> <p>El fotómetro interno de la C300R usa una medición promedio ponderada para escenas estándar. Si apuntas a una ventana brillante o un cielo despejado, la cámara cierra la exposición para proteger esas altas luces y deja el primer plano subexpuesto (equivalente a -1 EV). En fondos oscuros ocurre lo contrario: eleva el ISO hacia 1600, añadiendo ruido digital y sombras lavadas.</p> <h3>Desfase entre pantalla retroiluminada y copia física 4Pass</h3> <p>La diferencia entre lo que ves en pantalla y el papel impreso responde a la física de la luz. El visor de 45 mm y la pantalla de tu móvil emiten luz propia, mientras que la impresión por sublimación térmica 4Pass refleja la luz ambiente. Ese contraste provoca una pérdida aparente de entre 0,3 y 0,7 pasos de exposición si imprimes el archivo directo sin compensar.</p> <p>A diferencia de cuerpos analógicos donde el control pasa por trucos mecánicos —como en <a href=\"/camaras-polaroid/doble-exposicion-y-temporizador-polaroid-600-vintage/\">Cómo Hacer Doble Exposición y Usar el Temporizador en la Polaroid 600 Vintage</a>— o cámaras híbridas con dial físico ±2 EV como la Fujifilm Instax Mini Evo, la C300R delega el ajuste fino en su conexión Bluetooth.</p> <h2 id=\"controlar-la-exposicion-al-disparar-flash-distancia-y-encuadre\">Controlar la exposición al disparar: flash, distancia y encuadre</h2> <p>La primera corrección empieza antes de imprimir. Como la Mini Shot 3 Retro permite revisar la foto en el LCD antes de enviarla al cabezal térmico, nunca debes disparar a ciegas ni confirmar copias subexpuestas.</p> <h3>Modos de flash (Auto, On y Off) y alcance óptimo</h3> <ul> <li><strong>Flash forzado (On) para relleno:</strong> Actívalo en el menú al retratar sujetos a contraluz o bajo sombras intensas. Su alcance efectivo óptimo va de <strong>0,8 a 2,2 metros</strong>.</li> <li><strong>Flash apagado (Off) en primer plano:</strong> Por debajo de <strong>0,5 o 0,6 metros</strong> el destello satura el sensor y quema la piel (+2 EV). Apágalo también frente a espejos, cristales o escaparates.</li> <li><strong>Modo Auto en exteriores nublados:</strong> Trabaja bien con luz difusa, pero más allá de <strong>2,5 metros</strong> el destello no alcanza el fondo y recorta al sujeto sobre negro.</li>\n</ul> <h3>Iluminación mixta e interiores nocturnos</h3> <p>En salas con bombillas cálidas o guirnaldas luminosas, el automatismo tiende a oscurecer el rostro si los puntos de luz quedan en el centro. Sitúa al sujeto a 1,2 metros, descentra las fuentes brillantes y aplica las pautas de equilibrio entre destello y luz ambiente de <a href=\"/trucos/como-tomar-instax-mini-en-navidad/\">Cómo Tomar Fotos Perfectas con Instax Mini en Navidad: Guía Completa</a>.</p> <h2 id=\"compensar-brillo-y-densidad-con-la-app-kodak-photo-printer\">Compensar brillo y densidad con la app KODAK Photo Printer</h2> <p>Para aplicar una compensación real sobre tus capturas —o sobre fotos tomadas con tu teléfono, que ofrecen mayor rango dinámico— utiliza la aplicación gratuita <strong>KODAK Photo Printer</strong> (iOS y Android):</p> <ul> <li><strong>Paso 1:</strong> Enciende la cámara (LED blanco fijo) y enlázala por Bluetooth directamente desde la aplicación.</li> <li><strong>Paso 2:</strong> Abre la imagen en la galería y pulsa el icono de edición antes de imprimir.</li> <li><strong>Paso 3:</strong> En escenas oscuras o de interior, sube el deslizador de <strong>Brillo entre +10 % y +18 %</strong> (equivalente visual a +0,3 o +0,7 EV) y limita el <strong>Contraste a +5 %</strong> para no empastar las sombras.</li> <li><strong>Paso 4:</strong> Con sol duro o cielos claros, reduce el <strong>Brillo entre -8 % y -15 %</strong> para conservar textura sin saturar los tintes amarillo y cian.</li> <li><strong>Paso 5:</strong> Selecciona formato con borde blanco o sin bordes (76 × 76 mm) e imprime. El ciclo 4Pass aplica amarillo, magenta, cian y laminado protector en <strong>50 a 60 segundos</strong>, saliendo la foto seca al instante.</li>\n</ul> <blockquote>Consejo técnico: ajusta el brillo de tu móvil al 50–60 % al editar. Hacerlo al 100 % engaña a la vista y produce copias 4Pass más oscuras de lo esperado.</blockquote> <h2 id=\"voltaje-bateria-y-temperatura-factores-fisicos-en-la-exposicion\">Voltaje, batería y temperatura: factores físicos en la exposición</h2> <p>La consistencia tonal en fotografía instantánea también depende de la alimentación eléctrica y la temperatura de trabajo del cabezal.</p> <h3>Batería Li-ion 1250 mAh frente a pilas AA de 1,5 V y NiMH de 1,2 V</h3> <p>Las cámaras instantáneas alimentadas por pilas AA sufren diferencias claras entre alcalinas de <strong>1,5 V</strong> y recargables NiMH de <strong>1,2 V</strong>: ese menor voltaje nominal ralentiza el reciclado del condensador del flash y reduce su potencia en ráfagas. La Mini Shot 3 Retro evita este problema mediante su batería interna de ion-litio de <strong>1250 mAh</strong>, con carga USB en unos <strong>90 minutos</strong> y autonomía de <strong>15 a 22 copias</strong>. Conviene recargar antes de bajar del 15 % para evitar caídas térmicas y cortes Bluetooth; puedes ampliar sobre gestión energética en <a href=\"/camaras-polaroid/bateria-carga-autonomia-polaroid-600-vintage/\">Autonomía, Carga USB-C y Cuidado de Batería de la Polaroid 600 Vintage</a>.</p> <h3>Rango térmico (10 °C a 40 °C) y códigos LED de diagnóstico</h3> <p>Frente a las películas químicas que tardan entre 90 segundos y 15 minutos en revelar y cambian de color con el frío —algo detallado en <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-wide-clasica/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Wide Clásica</a>—, el sistema 4Pass trabaja por microcalentamiento entre <strong>10 °C y 40 °C</strong> (óptimo de <strong>18 °C a 28 °C</strong>). Bajo 10 °C el tinte transfiere menos densidad y la copia sale oscura; sobre 35–40 °C continuos activa protección térmica.</p> <ul> <li><strong>LED blanco o azul fijo:</strong> Cámara lista o vinculada por Bluetooth.</li> <li><strong>Parpadeo alterno rojo y blanco:</strong> Pausa térmica por temperatura extrema o atasco en el cartucho. Espera 10–15 minutos a temperatura ambiente o retira el cartucho para tensar suavemente la cinta sin tocar la hoja.</li> <li><strong>LED rojo fijo en carga:</strong> Batería recargándose durante el ciclo de hora y media.</li>\n</ul> <h2 id=\"errores-comunes-al-corregir-la-exposicion\">Errores comunes al corregir la exposición</h2> <ul> <li><strong>Aplicar filtros Retro o Sepia sobre fotos oscuras:</strong> Comprimen el rango dinámico; corrige primero el brillo lineal en la app.</li> <li><strong>Imprimir más de cinco o seis copias seguidas en verano:</strong> El calor acumulado deriva hacia tonos cálidos y bloquea el LED en rojo/blanco.</li> <li><strong>Tocar la superficie del papel o dejar la cinta floja:</strong> La grasa altera los sensores ópticos y genera falsos avisos de cartucho vacío; ante bloqueos de software, pulsa con un clip el botón pinhole de reset durante tres segundos.</li> <li><strong>Usar flash en paisajes nocturnos:</strong> Más allá de 2,5 metros no ilumina la escena y solo sobreexpone elementos cercanos.</li>\n</ul>",
+  "words": 1580,
+  "image": null
+}

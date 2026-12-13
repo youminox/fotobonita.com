@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-hp-sprocket-select/",
+  "slug": "como-conectar-movil-hp-sprocket-select",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-21",
+  "datePublished": "2027-06-21",
+  "dateModified": "2027-06-21",
+  "title": "Cómo Conectar la HP Sprocket Select a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar HP Sprocket Select a iPhone y Android: Paso a Paso",
+  "metaDescription": "Aprende a conectar la HP Sprocket Select a iPhone y Android por Bluetooth, aclara dudas sobre WiFi, códigos LED, papel 58x87 mm y errores comunes.",
+  "primaryKeyword": "conectar hp sprocket select iphone android",
+  "requiresImage": false,
+  "quickAnswer": "Para conectar la HP Sprocket Select a iPhone o Android debes usar únicamente Bluetooth 5.0, ya que este modelo no integra WiFi. Enciende la impresora cargada, activa el Bluetooth del teléfono (y el permiso de ubicación en Android) y vincula el equipo directamente dentro de la app HP Sprocket, evitando emparejarlo primero desde los ajustes nativos de iOS.",
+  "keyPoints": [
+    "La HP Sprocket Select se conecta únicamente por Bluetooth 5.0 (BLE) y no cuenta con WiFi ni WiFi Direct.",
+    "En iPhone (iOS 10.0.2+) y Android (5.1+) debe emparejarse desde la app HP Sprocket y nunca antes desde los ajustes nativos de iOS.",
+    "Integra batería Li-ion de 7,4 V (700 mAh), carga Micro-USB 5 V / 1 A en 120 minutos y rango térmico óptimo de 15 °C a 32 °C.",
+    "Usa exclusivamente papel ZINK de 58 x 87 mm (321 x 600 ppp, ~68 s/copia) calibrado con la hoja azul SmartSheet.",
+    "El orificio de reinicio junto al puerto Micro-USB (5 segundos con un clip) borra vínculos Bluetooth corruptos al instante."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "iPhone (iOS 10.0.2+)",
+      "Android (5.1+)",
+      "Detalle o diagnóstico"
+    ],
+    "rows": [
+      [
+        "Protocolo de conexión",
+        "Bluetooth 5.0 / BLE",
+        "Bluetooth 5.0 / BLE",
+        "Sin módulo WiFi ni WiFi Direct"
+      ],
+      [
+        "Método de emparejamiento",
+        "Solo desde app HP Sprocket",
+        "App HP Sprocket + permiso BLE",
+        "Evitar Ajustes > Bluetooth en iOS"
+      ],
+      [
+        "Permisos obligatorios",
+        "Bluetooth local y Fotos",
+        "Bluetooth, Ubicación y Cercanos",
+        "Evitar ahorro agresivo de batería"
+      ],
+      [
+        "Papel y resolución",
+        "ZINK 58 x 87 mm (321 x 600 ppp)",
+        "ZINK 58 x 87 mm (321 x 600 ppp)",
+        "Incompatible con papel 50 x 76 mm"
+      ],
+      [
+        "Energía y temperatura",
+        "Li-ion 7,4 V / 700 mAh (Micro-USB 5 V 1 A)",
+        "Li-ion 7,4 V / 700 mAh (Micro-USB 5 V 1 A)",
+        "Carga en 120 min; óptimo 15–32 °C"
+      ],
+      [
+        "Velocidad y modo grupo",
+        "~68 s/foto (búfer 64 MB)",
+        "~68 s/foto (búfer 64 MB)",
+        "Hasta 3 móviles con 6 colores LED"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK Bluetooth"
+    },
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Impresora WiFi de sobremesa"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa Bluetooth ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede conectar la HP Sprocket Select por WiFi o WiFi Direct?",
+      "a": "No. La HP Sprocket Select funciona únicamente mediante Bluetooth 5.0 (BLE) y no integra antena WiFi, WiFi Direct ni soporte AirPrint. Toda la gestión de colas e impresión de fotografías se ejecuta de forma local desde la aplicación móvil HP Sprocket."
+    },
+    {
+      "q": "¿Por qué mi iPhone dice «Conexión fallida» al emparejar la HP Sprocket Select?",
+      "a": "Ocurre cuando intentas emparejar la impresora primero desde Ajustes > Bluetooth de iOS en lugar de hacerlo dentro de la app HP Sprocket. Para solucionarlo, pulsa «Olvidar este dispositivo» en los ajustes del iPhone, reinicia la impresora y repite la vinculación únicamente desde el menú de la aplicación."
+    },
+    {
+      "q": "¿Qué significa el LED rojo parpadeante en la HP Sprocket Select?",
+      "a": "Depende de cuál de los dos diodos parpadee: si es el LED izquierdo indica batería muy baja (4 % a 15 %), con riesgo de corte durante el calentamiento; si es el LED derecho señala tapa abierta, ausencia de papel, hoja de 50 x 76 mm incorrecta, atasco o alerta térmica."
+    },
+    {
+      "q": "¿Sirve el papel ZINK de 50 x 76 mm en la HP Sprocket Select?",
+      "a": "No. La HP Sprocket Select requiere exclusivamente papel ZINK de 58 x 87 mm (2,3 x 3,4 pulgadas). Introducir el formato pequeño de 50 x 76 mm provoca desalineación del cabezal, errores de lectura óptica y bloqueo por LED rojo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-o-wifi-conectividad-real-de-la-hp-sprocket-select",
+      "text": "¿Bluetooth o WiFi? Conectividad real de la HP Sprocket Select"
+    },
+    {
+      "id": "requisitos-de-energia-temperatura-y-papel-antes-de-vincular",
+      "text": "Requisitos de energía, temperatura y papel antes de vincular"
+    },
+    {
+      "id": "paso-a-paso-para-conectar-la-hp-sprocket-select-a-iphone-y-andro",
+      "text": "Paso a paso para conectar la HP Sprocket Select a iPhone y Android"
+    },
+    {
+      "id": "codigos-led-y-mantenimiento-del-cabezal-termico",
+      "text": "Códigos LED y mantenimiento del cabezal térmico"
+    },
+    {
+      "id": "errores-frecuentes-al-vincular-y-reinicio-fisico",
+      "text": "Errores frecuentes al vincular y reinicio físico"
+    }
+  ],
+  "html": "<p>Al intentar <strong>conectar HP Sprocket Select iPhone Android</strong> por primera vez, la duda más habitual surge al buscar una red inalámbrica que nunca aparece. A diferencia de las impresoras de sobremesa, la HP Sprocket Select opera únicamente mediante <strong>Bluetooth 5.0</strong> y carece de módulo WiFi. Entender cómo gestiona la transferencia de datos, qué exige su batería para calentar el cabezal térmico y por qué falla el emparejamiento desde los ajustes del sistema evita bucles de error desde la primera copia.</p> <h2 id=\"bluetooth-o-wifi-conectividad-real-de-la-hp-sprocket-select\">¿Bluetooth o WiFi? Conectividad real de la HP Sprocket Select</h2>\n<p>La HP Sprocket Select integra una radio <strong>Bluetooth 5.0 con soporte BLE (Bluetooth Low Energy)</strong> y una memoria intermedia de <strong>64 MB</strong> para recibir fotografías sin cortes. No incluye antena WiFi, WiFi Direct ni compatibilidad con AirPrint o impresión en red local. HP omitió el chip WiFi para mantener unas dimensiones de <strong>88,0 x 130,4 x 17,5 mm</strong> y un peso de <strong>180 gramos</strong>.</p>\n<p>Si necesitas enviar trabajos desde un ordenador o imprimir por red doméstica, requieres una impresora WiFi dedicada como las evaluadas en <a href=\"/impresoras-portatiles/canon-selphy-cp1500-vs-hp-sprocket-panorama/\">Canon SELPHY CP1500 vs HP Sprocket Panorama: Comparativa de Calidad de Color y Costo por Copia</a>. En la Sprocket Select, el Bluetooth 5.0 prioriza la movilidad y permite conectar hasta tres teléfonos de forma simultánea mediante la aplicación, diferenciando la cola de impresión gracias a la personalización cromática de su LED derecho en seis tonos distintos.</p> <h2 id=\"requisitos-de-energia-temperatura-y-papel-antes-de-vincular\">Requisitos de energía, temperatura y papel antes de vincular</h2>\n<p>Una causa frecuente de desconexión es la caída de voltaje durante el pico térmico de impresión. Este modelo monta una <strong>batería interna de ion-litio de 7,4 V (2 celdas, 700 mAh)</strong> recargable vía Micro-USB a <strong>5 V / 1 A</strong> en unos <strong>120 minutos</strong>. A diferencia de equipos instantáneos antiguos alimentados por pilas <strong>AA de 1,5 V alcalinas</strong> o recargables <strong>NiMH de 1,2 V</strong> —donde la menor tensión nominal de las NiMH provoca fallos bajo carga alta—, la celda de 7,4 V mantiene estable el cabezal ZINK siempre que supere el 15 % de batería.</p>\n<p>Conviene también distinguir esta tecnología térmica de la película química tradicional. Mientras los carretes instantáneos clásicos usan emulsiones de <strong>ISO 800</strong> (Instax) o <strong>ISO 640</strong> (Polaroid i-Type) con revelados de 90 segundos a 15 minutos, el papel ZINK de la Sprocket Select mide <strong>58 x 87 mm (2,3 x 3,4 pulgadas)</strong>, no tiene sensibilidad ISO y forma la imagen a <strong>321 x 600 ppp</strong> en unos <strong>68 segundos por foto</strong>. Su rango operativo abarca de <strong>5 °C a 40 °C</strong>, aunque la fidelidad cromática óptima exige trabajar entre <strong>15 °C y 32 °C</strong>; como explicamos en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-monochrome-b-n/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Monochrome B&N</a>, el frío extremo altera la respuesta térmica de los tintes.</p>\n<ul>\n<li><strong>Carga de papel:</strong> coloca hasta <strong>10 hojas adhesivas de 58 x 87 mm</strong> con la cara brillante hacia arriba y sin forzar las guías laterales.</li>\n<li><strong>Hoja azul SmartSheet:</strong> sitúala abajo del paquete con el código de barras hacia abajo para calibrar el sensor óptico y ajustar la temperatura del cabezal antes de imprimir.</li>\n</ul> <h2 id=\"paso-a-paso-para-conectar-la-hp-sprocket-select-a-iphone-y-andro\">Paso a paso para conectar la HP Sprocket Select a iPhone y Android</h2>\n<p>El fallo más común al configurar esta impresora ocurre al vincularla primero desde el menú Bluetooth del teléfono como si fuera un altavoz, lo que bloquea el canal de datos de la aplicación.</p>\n<blockquote><strong>Regla técnica clave:</strong> en iPhone nunca vincules la HP Sprocket Select desde <em>Ajustes &gt; Bluetooth</em> antes de abrir la app oficial. De lo contrario, iOS negociará un perfil genérico incompatible y mostrará el aviso «Conexión fallida».</blockquote> <h3>Cómo conectar a iPhone (iOS 10.0.2 o superior)</h3>\n<ul>\n<li><strong>Enciende la impresora:</strong> mantén pulsado el botón lateral 3 segundos hasta ver el LED de estado en blanco sólido.</li>\n<li><strong>Activa el Bluetooth:</strong> habilítalo en Ajustes sin pulsar el nombre de la impresora en la lista del sistema.</li>\n<li><strong>Vincula desde HP Sprocket:</strong> abre la aplicación (compatible desde iOS 10.0.2), concede el permiso de Bluetooth local y entra al menú (☰).</li>\n<li><strong>Elige la unidad:</strong> abre <em>Configuración de impresora</em> y selecciona <strong>HP Sprocket Select</strong>; en segundos el LED derecho confirmará el enlace BLE y podrás comprobar si hay actualizaciones de firmware pendientes.</li>\n</ul> <h3>Cómo conectar a Android (Android 5.1 o superior)</h3>\n<ul>\n<li><strong>Bluetooth y Ubicación activos:</strong> desde Android 5.1 (y con el permiso de <em>Dispositivos cercanos</em> en Android 12+), el escaneo BLE exige activar ambos ajustes en el sistema.</li>\n<li><strong>Permisos en la app:</strong> instala HP Sprocket y autoriza el acceso a galería, ubicación y dispositivos cercanos; desactiva además el ahorro agresivo de batería sobre la app si las transferencias largas se interrumpen.</li>\n<li><strong>Emparejamiento guiado:</strong> entra en <em>Configuración de impresora</em>, selecciona el dispositivo y acepta el diálogo de vinculación para habilitar el envío hacia el búfer de 64 MB.</li>\n</ul> <h2 id=\"codigos-led-y-mantenimiento-del-cabezal-termico\">Códigos LED y mantenimiento del cabezal térmico</h2>\n<p>Dos diodos frontales informan el estado eléctrico y operativo del equipo:</p>\n<ul>\n<li><strong>LED izquierdo (carga):</strong> sin cable muestra <strong>verde</strong> (90 %–100 %), <strong>ámbar</strong> (16 %–89 %) o <strong>rojo parpadeante</strong> (4 %–15 %, riesgo de desconexión al calentar). Enchufada, el rojo fijo señala carga crítica inicial hasta pasar a ámbar y verde.</li>\n<li><strong>LED derecho (estado):</strong> <strong>blanco fijo</strong> indica lista (personalizable en 6 colores dentro de la app para distinguir usuarios); <strong>blanco parpadeante</strong> muestra encendido o transmisión de datos; <strong>rojo parpadeante</strong> alerta de tapa mal cerrada, falta de papel, atasco o fallo térmico.</li>\n</ul>\n<p>Si tras vincular aparecen rayas o la hoja se frena durante los 68 segundos de impresión, limpia los rodillos siguiendo pautas similares a <a href=\"/impresoras-portatiles/solucion-rayas-y-atascos-kodak-mini-2-retro/\">Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Kodak Mini 2 Retro</a>.</p> <h2 id=\"errores-frecuentes-al-vincular-y-reinicio-fisico\">Errores frecuentes al vincular y reinicio físico</h2>\n<p>Cuando el teléfono no detecta la impresora o la transferencia se congela a mitad de envío, aplica estas comprobaciones:</p>\n<ul>\n<li><strong>Elimina vínculos previos:</strong> en iPhone pulsa <em>Olvidar este dispositivo</em> en <em>Ajustes &gt; Bluetooth</em>; en Android elige <em>Desvincular</em> y reinicia el Bluetooth.</li>\n<li><strong>Comprueba el formato ZINK:</strong> cargar papel de <strong>50 x 76 mm</strong> (Sprocket clásica) en lugar de <strong>58 x 87 mm</strong> dispara el error LED rojo por desajuste de ancho.</li>\n<li><strong>Hard reset por pin:</strong> con el equipo encendido, presiona con un clip durante <strong>5 segundos</strong> el orificio junto al puerto Micro-USB para vaciar la tabla Bluetooth y restablecer la comunicación limpia con iOS o Android.</li>\n</ul>",
+  "words": 1458,
+  "image": null
+}

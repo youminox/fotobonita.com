@@ -1,0 +1,122 @@
+{
+  "path": "/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-kodak-mini-shot-4pass/",
+  "slug": "lente-atascado-no-sale-ni-cierra-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-22",
+  "datePublished": "2027-05-22",
+  "dateModified": "2027-05-22",
+  "title": "Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Lente atascado en Kodak Mini Shot 4PASS: solución técnica",
+  "metaDescription": "Resuelve el lente atascado que no sale ni cierra en Kodak Mini Shot 4PASS. Guía con reset, voltajes, códigos LED y revisión del cartucho paso a paso.",
+  "primaryKeyword": "lente atascado no sale ni cierra kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Para desatascar el conjunto óptico o bloqueo de encendido en una Kodak Mini Shot 4PASS, apaga la cámara, pulsa el botón Reset con un clip durante 5 segundos y cárgala 90 minutos con un adaptador de 5 V / 1 A. Si persiste el LED rojo, retira y reasienta el cartucho 4PASS y limpia el anillo frontal con alcohol isopropílico.",
+  "keyPoints": [
+    "La Kodak Mini Shot 4PASS monta una lente fija de 3,7 mm (f/2.8), no un barril extensible; el bloqueo suele venir del bisel frontal, voltaje LiPo (<3,4 V) o el cartucho 4PASS.",
+    "Un reinicio por hardware de 5 segundos en el orificio Reset (0,8 mm) resuelve la mayoría de congelaciones de firmware y pantalla LCD negra.",
+    "Cargar entre 90 y 120 minutos con un adaptador estabilizado de 5 V / 1 A evita cortes de tensión durante la calibración ISO y el disparo del flash.",
+    "El sistema 4PASS tarda 50 a 57 segundos por foto en 4 pasadas y se bloquea fuera de 0 °C a 40 °C; nunca tires del papel ni fuerces el aro con metal."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma / Estado LED",
+      "Causa técnica probable",
+      "Dato o umbral clave",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Objetivo no sale ni cierra / Aro trabado",
+        "Bisel de 3,7 mm descentrado o suciedad en ranura",
+        "Holgura de 0,2 a 0,5 mm sin barril telescópico",
+        "Limpiar con alcohol isopropílico al 99 % y asentar con golpes suaves en palma"
+      ],
+      [
+        "LED rojo fijo o parpadeante al encender",
+        "Batería LiPo baja, puerta abierta o papel trabado",
+        "Batería <10 % (<3,4 V) o cartucho 54×86 / 76×76 mm",
+        "Cargar 90-120 min a 5 V / 1 A y reasentar el cartucho 4PASS hasta el clic"
+      ],
+      [
+        "LED blanco parpadeante sin imagen LCD",
+        "Bloqueo de firmware o fallo de calibración CMOS/ISO",
+        "Pulsador Reset de 0,8 mm (ISO 100-800 auto)",
+        "Mantener pulsado el botón Reset 5 segundos y actualizar vía app Kodak"
+      ],
+      [
+        "LED blanco con pulsación lenta o paro total",
+        "Protección térmica del cabezal 4PASS tras copias seguidas",
+        "Rango 0 °C a 40 °C; ciclo de 50-57 s en 4 pasadas",
+        "Dejar reposar 10-15 minutos en ambiente templado antes de volver a imprimir"
+      ],
+      [
+        "Falta de fuerza frente a sistemas con pilas AA",
+        "Comparativa de entrega de voltaje bajo carga motora",
+        "LiPo 3,7 V integrada vs AA 1,5 V alcalina / 1,2 V NiMH",
+        "No usar cargadores USB-PD agresivos; usar fuente estabilizada de 5 V / 1 A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara híbrida 4PASS 76×76 mm"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Cartucho oficial 4PASS 60 hojas"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora 4PASS de repuesto"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El objetivo de la Kodak Mini Shot 4PASS debería extenderse hacia afuera al encenderla?",
+      "a": "No. A diferencia de las compactas con zoom telescópico o de las Instax de barril retráctil, la Kodak Mini Shot 4PASS integra una lente digital fija de 3,7 mm (25,4 mm equivalente) f/2.8 que permanece enrasada. Si notas que «no sale ni cierra», suele tratarse de un bloqueo del bisel exterior, una tapa protectora trabada o un fallo de arranque electrónico."
+    },
+    {
+      "q": "¿Cómo se hace correctamente el reinicio de hardware si la cámara se queda congelada?",
+      "a": "Introduce un clip o extractor SIM de unos 0,8 mm en el orificio Reset situado junto al puerto de carga o dentro del compartimento del cartucho y mantenlo presionado durante 5 segundos hasta notar el clic. Suelta, espera 10 segundos y pulsa el botón de encendido."
+    },
+    {
+      "q": "¿Un atasco en el cartucho 4PASS puede impedir que la cámara dispare o abra la pantalla?",
+      "a": "Sí. Si la lámina térmica o una hoja 4PASS queda trabada en el recorrido de las cuatro pasadas (50 a 57 segundos), o si la compuerta lateral no presiona el microinterruptor de cierre, el firmware bloquea por seguridad tanto la impresión como el módulo de cámara y enciende el LED rojo."
+    },
+    {
+      "q": "¿Qué cargador conviene usar para evitar fallos de voltaje en la Kodak Mini Shot 4PASS?",
+      "a": "Lo más seguro es usar un cargador USB estándar de 5 V / 1 A (o 5 V / 2 A como máximo) durante 90 a 120 minutos. Muchos cargadores rápidos USB-PD de alto voltaje no negocian bien con placas Micro-USB o USB-C básicas y provocan cortes de carga o calentamiento en la celda LiPo de 3,7 V."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-se-bloquea-el-conjunto-optico-en-la-kodak-mini-shot-4pas",
+      "text": "Por qué se bloquea el conjunto óptico en la Kodak Mini Shot 4PASS"
+    },
+    {
+      "id": "diagnostico-rapido-segun-los-codigos-led-de-estado",
+      "text": "Diagnóstico rápido según los códigos LED de estado"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-desatascar-el-objetivo-y-reiniciar-el-",
+      "text": "Solución paso a paso para desatascar el objetivo y reiniciar el sistema"
+    },
+    {
+      "id": "temperatura-operativa-tiempos-4pass-y-comparacion-con-pelicula-q",
+      "text": "Temperatura operativa, tiempos 4PASS y comparación con película química"
+    },
+    {
+      "id": "errores-comunes-que-agravan-la-averia-y-cuando-acudir-al-taller",
+      "text": "Errores comunes que agravan la avería y cuándo acudir al taller"
+    }
+  ],
+  "html": "<p>Cuando aparece un <strong>lente atascado que no sale ni cierra en una Kodak Mini Shot 4PASS</strong> (Mini Shot 2 Retro C210R, Mini Shot 3 Retro C300R o versiones Era), conviene analizar primero su arquitectura óptica real. A diferencia de las compactas con zoom telescópico o de las analógicas de fuelle retráctil, la serie 4PASS integra un módulo digital fijo de <strong>3,7 mm de distancia focal real</strong> (equivalente a 25,4 mm en 35 mm), apertura fija <strong>f/2.8</strong> y sensor CMOS de 10 megapíxeles con enfoque desde 30 cm hasta infinito.</p> <p>Como el objetivo no despliega un barril motorizado de varios centímetros hacia afuera, la sensación de «objetivo trabado» procede en la práctica de tres fallos concretos: atasco físico en el bisel o cubierta frontal, caída de voltaje en la batería interna que congela el obturador electrónico y la pantalla LCD de 1,7 pulgadas, o enclavamiento de seguridad disparado por un atasco del cartucho 4PASS.</p> <h2 id=\"por-que-se-bloquea-el-conjunto-optico-en-la-kodak-mini-shot-4pas\">Por qué se bloquea el conjunto óptico en la Kodak Mini Shot 4PASS</h2> <p>Alrededor de la lente de 3,7 mm existen holguras de apenas <strong>0,2 a 0,5 mm</strong> entre el aro decorativo, la cubierta protectora y el chasis. Un golpe lateral en el bolso, granos de arena o restos pegajosos descentran ese bisel e impiden la apertura del protector o el accionamiento limpio del disparador. Si comparas este diseño con cámaras de tubo extensible, puedes ver las diferencias mecánicas en <a href=\"/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-instax-mini-9-y-8/\">Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Instax Mini 9 y 8: Solución Paso a Paso</a>.</p> <p>El segundo factor es la alimentación eléctrica. Mientras los modelos analógicos con dos pilas AA pierden par motor al usar recargables NiMH de <strong>1,2 V</strong> frente a alcalinas de <strong>1,5 V</strong>, la Kodak Mini Shot 4PASS emplea una batería interna <strong>LiPo de 3,7 V</strong> (entre 620 y 1100 mAh según generación). Si la tensión en reposo cae por debajo de <strong>3,4 V</strong>, el controlador detiene la inicialización del sensor y la gestión automática de exposición (ISO 100 a 800 más flash frontal), dejando el equipo bloqueado sin respuesta óptica.</p> <h2 id=\"diagnostico-rapido-segun-los-codigos-led-de-estado\">Diagnóstico rápido según los códigos LED de estado</h2> <p>Antes de manipular el chasis, observa el patrón de los diodos indicadores junto al puerto USB y el botón de encendido para identificar si el bloqueo es eléctrico, óptico o del carro térmico:</p> <ul>\n<li><strong>LED rojo fijo o parpadeo rápido:</strong> batería por debajo del 10 % de capacidad, puerta lateral mal cerrada o atasco de papel/cinta 4PASS que bloquea por firmware tanto la cámara como la impresora.</li>\n<li><strong>LED blanco parpadeante sin imagen en la LCD:</strong> bucle de software tras pulsar el disparador o fallo durante la calibración del sensor y el enlace Bluetooth.</li>\n<li><strong>LED blanco con pulsación lenta:</strong> pausa térmica de protección tras encadenar varias copias seguidas sin dejar enfriar el cabezal.</li>\n<li><strong>LED verde o azul fijo con aro trabado:</strong> la electrónica arranca con normalidad, pero el bisel exterior, una tapa protectora añadida o la cortinilla están físicamente atascados.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-para-desatascar-el-objetivo-y-reiniciar-el-\">Solución paso a paso para desatascar el objetivo y reiniciar el sistema</h2> <h3>1. Reinicio de hardware mediante el orificio Reset</h3>\n<p>Desconecta cualquier cable USB y localiza el pequeño orificio <strong>Reset</strong> junto al puerto de carga o dentro de la bahía lateral. Introduce con suavidad un extractor SIM o un clip metálico de <strong>0,8 mm</strong> hasta notar el clic del microinterruptor y mantenlo pulsado <strong>5 segundos</strong>. Retira el clip, espera 10 segundos para descargar los condensadores de la placa y vuelve a encender.</p> <h3>2. Carga regulada a 5 V / 1 A durante 90 a 120 minutos</h3>\n<p>Evita cargadores rápidos USB-PD de alto vataje que no negocian bien con puertos Micro-USB o USB-C básicos y recalientan la celda LiPo. Utiliza un adaptador estándar de <strong>5 V / 1 A</strong> durante <strong>90 a 120 minutos</strong> sin interrupciones hasta que el LED de carga pase de rojo sólido a verde y prueba el encendido todavía conectada.</p> <h3>3. Limpieza de guías y alineación del aro frontal</h3>\n<p>Con la cámara apagada, inspecciona la ranura perimetral con una linterna y limpia el contorno con un bastoncillo apenas humedecido en <strong>alcohol isopropílico al 99 %</strong> para disolver grasa o residuos secos. Si el bisel se descentró tras una caída, sujeta la cámara boca abajo sobre tu palma y da ligeros toques en el lateral opuesto hasta que recupere su asiento sin forzar plásticos.</p> <h3>4. Revisión del cartucho 4PASS y actualización desde la app</h3>\n<p>Abre la compuerta lateral, extrae el cartucho 4PASS (<strong>54 × 86 mm</strong> en Mini Shot 2 o <strong>76 × 76 mm</strong> en Mini Shot 3) y comprueba que la cinta térmica y el papel no estén doblados. Insértalo hasta oír el clic, cierra firmemente para liberar el microinterruptor de puerta y, una vez encienda la pantalla, vincula la aplicación Kodak Photo Printer para comprobar si existe actualización de firmware pendiente.</p> <h2 id=\"temperatura-operativa-tiempos-4pass-y-comparacion-con-pelicula-q\">Temperatura operativa, tiempos 4PASS y comparación con película química</h2> <p>En la tecnología 4PASS cada copia realiza <strong>cuatro pasadas térmicas</strong> (amarillo, magenta, cian y laminado protector) en <strong>50 a 57 segundos</strong>. Frente a la película instantánea química —donde el frío alarga el revelado a 90 o 120 segundos, como explicamos en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-square-white/\">Cómo Afecta el Frío o Calor al Revelado de Instax Square White</a>—, la foto 4PASS sale seca al instante, pero exige operar entre <strong>0 °C y 40 °C</strong>. Fuera de esa ventana térmica, el firmware bloquea el cabezal y el disparo.</p> <p>Si una hoja queda atrapada a mitad del recorrido y paraliza la cámara, ocurre un enclavamiento equivalente al analizado en <a href=\"/problemas-y-soluciones/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones/\">Polaroid Las Fotos No Salen: Problemas Comunes y Soluciones Efectivas</a>: nunca tires de la lámina mientras los rodillos de arrastre están engranados.</p> <h2 id=\"errores-comunes-que-agravan-la-averia-y-cuando-acudir-al-taller\">Errores comunes que agravan la avería y cuándo acudir al taller</h2> <ul>\n<li><strong>Forzar el bisel con herramientas metálicas:</strong> parte las pestañas del conjunto de 3,7 mm y descentra el plano focal.</li>\n<li><strong>Tirar de la foto durante las cuatro pasadas:</strong> rasga la cinta de color y bloquea los engranajes internos del carro.</li>\n<li><strong>Aplicar aire comprimido directo sobre la lente:</strong> introduce polvo dentro del grupo óptico sellado y genera motas permanentes.</li>\n<li><strong>Confundir bloqueos digitales con contadores mecánicos:</strong> en cámaras tradicionales como las tratadas en <a href=\"/guias-y-soluciones/contador-marcado-en-s-no-baja-en-instax-wide-300-y-400/\">El Contador de Fotos Se Queda en S y No Avanza en Instax Wide 300 y 400: Solución Paso a Paso</a> intervienen levas mecánicas; aquí manda la placa base y la batería LiPo.</li>\n</ul> <blockquote>Si tras el Reset de 5 segundos, carga completa a 5 V / 1 A y cartucho nuevo entre 0 °C y 40 °C persiste el LED rojo intermitente con chasquidos internos, el cable flex óptico o el motor paso a paso requiere revisión en servicio técnico.</blockquote>",
+  "words": 1634,
+  "image": null
+}

@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-polaroid-go-gen-2/",
+  "slug": "lente-atascado-no-sale-ni-cierra-en-polaroid-go-gen-2",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-19",
+  "datePublished": "2027-05-19",
+  "dateModified": "2027-05-19",
+  "title": "Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Polaroid Go Gen 2: Solución Paso a Paso",
+  "seoTitle": "Lente Atascado en Polaroid Go Gen 2: Solución Paso a Paso",
+  "metaDescription": "¿Lente atascado que no sale ni cierra en Polaroid Go Gen 2? Guía técnica con códigos LED, voltajes, desbloqueo del obturador y errores a evitar.",
+  "primaryKeyword": "lente atascado no sale ni cierra polaroid go",
+  "requiresImage": false,
+  "quickAnswer": "La Polaroid Go Gen 2 monta un objetivo fijo de 51,1 mm que no se extiende, por lo que un lente atascado suele indicar bloqueo del obturador interno o del ciclo de arrastre. Carga la batería por USB-C hasta ver el LED verde fijo, limpia el aro frontal en seco y, si hay atasco de película, abre la puerta únicamente en oscuridad total.",
+  "keyPoints": [
+    "La Polaroid Go Gen 2 monta un objetivo fijo de 51,1 mm que no se extiende; el bloqueo ocurre en las láminas del obturador (f/9–f/42) o en el ciclo de arrastre.",
+    "Carga la batería interna de 750 mAh (3,7 V) por USB-C hasta ver el LED verde fijo; el LED rojo fijo inhabilita el disparo igual que ocurre al usar pilas AA NiMH de 1,2 V en otros modelos.",
+    "Un «0» parpadeante o el aviso «door» en el visor trasero indican fallo de cartucho, atasco en rodillos o puerta mal encajada.",
+    "Si necesitas retirar una hoja ISO 640 de 66,6 × 53,9 mm atascada, abre la puerta trasera exclusivamente en oscuridad total y limpia los rodillos sin alcohol sobre la lente.",
+    "Respeta la ventana térmica de 4 °C a 38 °C y el tiempo de revelado de 10–15 minutos para evitar falsos bloqueos y fallos de expulsión."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o indicador LED",
+      "Causa técnica probable",
+      "Dato o umbral clave",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "LED rojo fijo junto al USB-C",
+        "Batería Li-ion 750 mAh (3,7 V) por debajo del umbral de disparo",
+        "< 3,4 V aprox. bajo carga del flash",
+        "Cargar por USB-C (5 V) hasta ver LED verde fijo y reiniciar 15 s"
+      ],
+      [
+        "Dígito 0 parpadeante tras intentar disparar",
+        "Error de lectura del cartucho o hoja ISO 640 trabada en rodillos",
+        "Formato 66,6 × 53,9 mm (ISO 640)",
+        "Abrir la puerta solo en oscuridad total, revisar rodillos y reinsertar cartucho"
+      ],
+      [
+        "Texto \"door\" en el visor trasero",
+        "Puerta trasera mal encajada o pestillo sin cerrar del todo",
+        "Bloqueo total del obturador 1/300–1 s",
+        "Presionar la tapa hasta oír el clic firme y confirmar desaparición de \"door\""
+      ],
+      [
+        "Chasquido seco y láminas f/9–f/42 detenidas",
+        "Arena o residuo en el aro de 51,1 mm o micro-motor bloqueado",
+        "Óptica fija 51,1 mm (48,1° × 49,1°)",
+        "Limpiar en seco con pera de aire y microfibra sin tirar del aro frontal"
+      ],
+      [
+        "Paro repentino en exteriores fríos",
+        "Caída de tensión térmica y espesamiento de pasta química",
+        "Rango seguro: 4 °C a 38 °C (revelado 10–15 min)",
+        "Aclimatar 25 minutos a ~20 °C antes de volver a disparar"
+      ],
+      [
+        "Comparativa de fallo eléctrico en otras instantáneas",
+        "Uso de pilas AA NiMH frente a alcalinas o litio de 1,5 V",
+        "1,2 V NiMH vs 1,5 V alcalina (2,4 V vs 3,0 V)",
+        "La Go Gen 2 usa USB-C 3,7 V; en cámaras AA usar alcalinas/litio 1,5 V nuevas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara analizada"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa formato i-Type"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Compacta con barril retráctil AA"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El objetivo de la Polaroid Go Gen 2 debe salir hacia fuera al encender la cámara?",
+      "a": "No. A diferencia de otras cámaras instantáneas con barril retráctil, la Polaroid Go Gen 2 equipa una lente fija de resina de policarbonato de 51,1 mm integrada a ras del cuerpo de 105 × 84 × 62 mm. Si ves que no sobresale al pulsar el encendido, es su diseño normal; el bloqueo suele estar en las láminas internas del obturador (f/9–f/42) o en un paro electrónico de seguridad."
+    },
+    {
+      "q": "¿Qué significa el número 0 parpadeante o la palabra «door» en la pantalla trasera?",
+      "a": "El 0 parpadeante señala que la cámara no detecta película válida o que el ciclo de arrastre quedó interrumpido al inicio. Por su parte, el mensaje «door» indica que la puerta trasera está abierta o mal cerrada, lo que bloquea automáticamente el obturador hasta que encajes el pestillo por completo."
+    },
+    {
+      "q": "¿Puedo cambiar pilas AA o abrir la tapa con luz para desatascar una foto?",
+      "a": "No uses pilas ni abras la tapa con luz. La Polaroid Go Gen 2 lleva batería interna de iones de litio de 750 mAh recargable por USB-C (no admite pilas AA de 1,5 V ni NiMH de 1,2 V). Además, su película es ISO 640: si abres el compartimento fuera de un cuarto completamente oscuro, la luz velará todo el paquete restante."
+    },
+    {
+      "q": "¿Cuánto tarda en cargar la batería USB-C y cuánto dura el revelado de la Polaroid Go Gen 2?",
+      "a": "Una carga completa con adaptador USB-C de 5 V tarda alrededor de 1,5 a 2 horas hasta mostrar el LED verde fijo y rinde para unos 15 cartuchos. Una vez disparada cada toma de 66,6 × 53,9 mm, el revelado completo requiere entre 10 y 15 minutos protegida de la luz directa y dentro de un rango térmico de 4 °C a 38 °C."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-obturador-o-el-aro-frontal-se-quedan-bloqueados-en-la",
+      "text": "Por qué el obturador o el aro frontal se quedan bloqueados en la Polaroid Go Gen 2"
+    },
+    {
+      "id": "diagnostico-electrico-voltajes-y-lectura-de-codigos-led",
+      "text": "Diagnóstico eléctrico: voltajes y lectura de códigos LED"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-desbloquear-la-polaroid-go-gen-2",
+      "text": "Solución paso a paso para desbloquear la Polaroid Go Gen 2"
+    },
+    {
+      "id": "errores-comunes-que-agravan-el-bloqueo",
+      "text": "Errores comunes que agravan el bloqueo"
+    },
+    {
+      "id": "cuando-acudir-al-servicio-tecnico-y-prevencion",
+      "text": "Cuándo acudir al servicio técnico y prevención"
+    }
+  ],
+  "html": "<p>Cuando aparece el problema de un <strong>lente atascado que no sale ni cierra en Polaroid Go Gen 2</strong>, lo primero que conviene aclarar es un detalle constructivo clave: este modelo no incorpora un barril telescópico motorizado que sobresalga al encenderse. Su óptica de resina de policarbonato de <strong>51,1 mm</strong> es de foco fijo y permanece siempre a ras del chasis de 105 × 84 × 62 mm y 239 gramos.</p> <p>Por ese motivo, la sensación de objetivo bloqueado suele corresponder a una de estas tres causas: las láminas internas del obturador (entre <strong>f/9 y f/42</strong>) han quedado detenidas a mitad de ciclo, suciedad adherida traba el aro frontal o la electrónica ha activado un bloqueo de seguridad tras un fallo eléctrico o de arrastre. Si utilizas un cuerpo mayor con sistema de doble lente, el comportamiento mecánico cambia bastante; puedes consultarlo en <a href=\"/guias-y-soluciones/lente-atascado-no-sale-ni-cierra-en-polaroid-now-y-now-plus/\">Cómo Desatascar un Objetivo que No Sale ni Se Cierra en Polaroid Now y Now+: Solución Paso a Paso</a>.</p> <h2 id=\"por-que-el-obturador-o-el-aro-frontal-se-quedan-bloqueados-en-la\">Por qué el obturador o el aro frontal se quedan bloqueados en la Polaroid Go Gen 2</h2> <h3>Láminas internas del obturador frente a atasco mecánico externo</h3>\n<p>A diferencia de las compactas con zoom retráctil, la Polaroid Go Gen 2 emplea un conjunto óptico fijo con campo de visión de 48,1° horizontal y 49,1° vertical. Dentro de ese módulo operan las cortinillas electromecánicas capaces de exponer entre <strong>1/300 y 1 segundo</strong>. Si el micro-motor pierde corriente durante la captura o tras un golpe leve, las láminas quedan trabadas por dentro sin que el barril exterior se desplace.</p> <p>El segundo escenario surge en la junta entre el aro frontal, la carcasa de ABS/PC y el espejo para autorretratos. Arena fina, pelusa o restos pegajosos se introducen en esa ranura perimetral e impiden el movimiento suave de las piezas próximas.</p> <h3>Bloqueo en cascada desde el ciclo de expulsión</h3>\n<p>El motor principal no habilita el disparo del obturador si detecta que el cartón protector inicial o la foto anterior no completaron la salida por los rodillos. La película Polaroid Go trabaja con sensibilidad <strong>ISO 640</strong> y un formato diminuto de <strong>66,6 × 53,9 mm</strong> (área de imagen de 47 × 46 mm), mucho menor que otros formatos cuadrados, como detallamos en <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-square-black-frame/\">Medidas Exactas en mm y Cámaras Compatibles con Instax Square Black Frame</a>. Basta una esquina doblada en la ranura para congelar todo el conjunto óptico.</p> <h2 id=\"diagnostico-electrico-voltajes-y-lectura-de-codigos-led\">Diagnóstico eléctrico: voltajes y lectura de códigos LED</h2> <h3>Batería USB-C de 3,7 V frente a cámaras con pilas AA de 1,5 V y 1,2 V</h3>\n<p>Quienes vienen de cámaras instantáneas con pilas AA asocian enseguida un lente inmóvil al clásico descenso de voltaje entre pilas alcalinas de <strong>1,5 V</strong> y recargables NiMH de <strong>1,2 V</strong>, donde 2,4 V totales frente a 3,0 V dejan sin fuerza al motor. La Polaroid Go Gen 2 prescinde de pilas AA e integra una <strong>batería de iones de litio de 750 mAh (3,7 V nominales)</strong> recargable por <strong>USB-C</strong>, válida para unos 15 cartuchos.</p> <p>Aunque cambie el formato energético, el principio es idéntico: si la celda cae por debajo del umbral mínimo o intenta cargar el flash sin reserva estable, la placa corta el paso al obturador para evitar ciclos incompletos.</p> <h3>Lectura rápida de los LED y del contador trasero</h3>\n<ul> <li><strong>LED rojo fijo junto al puerto USB-C:</strong> batería crítica; la cámara enciende el panel pero bloquea el disparo y los rodillos.</li> <li><strong>LED naranja fijo:</strong> carga media suficiente para sesiones breves con temperatura templada.</li> <li><strong>LED verde parpadeante / verde fijo:</strong> proceso de carga activo / batería al 100 %.</li> <li><strong>Dígito 0 parpadeante en pantalla:</strong> error de lectura del cartucho o atasco al iniciar la expulsión.</li> <li><strong>Aviso door en el visor trasero:</strong> puerta mal cerrada o pestillo forzado; inhabilita el obturador.</li> <li><strong>Punto junto a los números 1–8:</strong> flash activado (pulsa menos de 1 s para desactivarlo; más de 2 s activa el temporizador y doble toque activa la doble exposición).</li>\n</ul> <h2 id=\"solucion-paso-a-paso-para-desbloquear-la-polaroid-go-gen-2\">Solución paso a paso para desbloquear la Polaroid Go Gen 2</h2> <h3>Paso 1: Carga completa USB-C y reinicio lógico</h3>\n<p>Conecta la cámara con un cable USB-C fiable a un cargador de pared de 5 V estable, evitando puertos de portátil con poca entrega de corriente. Espera hasta que el LED pase a <strong>verde fijo</strong>. Desenchufa, apaga la cámara desde el botón superior, aguarda 15 segundos y vuelve a encenderla. Si el bloqueo respondía a una caída de tensión, el obturador recuperará su recorrido.</p> <h3>Paso 2: Limpieza externa del aro de 51,1 mm sin forzar</h3>\n<p>Aplica aire con una pera manual alrededor del borde de la óptica para expulsar polvo o arena sin empujarlos hacia dentro. Repasa después la lente de policarbonato con una microfibra totalmente seca. Rayar o desalinear esta lente fija compromete la nitidez global, como explicamos en <a href=\"/problemas-y-soluciones/como-solucionar-fotos-borrosas-en-camaras-instantaneas/\">Cómo Solucionar Fotos Borrosas en Cámaras Instantáneas: Guía Paso a Paso</a>.</p> <h3>Paso 3: Revisión de película y rodillos en oscuridad total</h3>\n<p>Si el panel parpadea en 0 o escuchaste un zumbido antes del fallo, entra en un cuarto totalmente a oscuras, sin pantallas ni luz exterior. Abre la puerta trasera, retira el cartucho con suavidad y comprueba con el tacto si una hoja ISO 640 trabó los rodillos. Limpia restos secos de pasta química con un paño ligeramente humedecido, espera a que sequen por completo, inserta el paquete hasta el tope y cierra hasta apagar el mensaje door.</p> <h3>Paso 4: Aclimatación térmica antes de disparar</h3>\n<p>Polaroid fija el rango operativo seguro entre <strong>4 °C y 38 °C</strong> (5 % a 90 % de humedad relativa). Por debajo de 4 °C la batería pierde entrega de corriente y la emulsión —cuyo revelado tarda entre <strong>10 y 15 minutos</strong>— se espesa, provocando bloqueos. Reposa la cámara 25 minutos a unos 20 °C antes de probarla.</p> <h2 id=\"errores-comunes-que-agravan-el-bloqueo\">Errores comunes que agravan el bloqueo</h2> <blockquote>Nunca tires del aro frontal ni hagas palanca con tarjetas o destornilladores: el objetivo de la Polaroid Go Gen 2 es fijo y forzarlo fisura la carcasa de ABS/PC o rompe el obturador interno.</blockquote> <ul> <li><strong>Abrir la puerta trasera con luz ambiental:</strong> la película ISO 640 queda velada al instante y las copias saldrán blancas.</li> <li><strong>Usar alcohol o disolventes sobre la lente:</strong> pueden opacar o agrietar la resina de policarbonato.</li> <li><strong>Pulsar repetidamente el disparador con el LED del flash parpadeando:</strong> con carga baja o LED rojo, solo prolonga el bloqueo electrónico.</li> <li><strong>Doblar fotos recién expulsadas:</strong> rompe la bolsa química antes de completar sus 10–15 minutos de revelado y mancha los rodillos.</li>\n</ul> <h2 id=\"cuando-acudir-al-servicio-tecnico-y-prevencion\">Cuándo acudir al servicio técnico y prevención</h2> <p>Si tras completar la carga verde fija, estabilizar la temperatura entre 20 °C y 25 °C y verificar los rodillos con un cartucho vacío el obturador continúa cerrado o emite chasquidos metálicos, existe un fallo interno de engranajes o cable flex tras un impacto. Acude al soporte oficial de Polaroid sin desmontar el chasis.</p> <p>Para prevenir futuros bloqueos, transporta la cámara en funda acolchada, limpia los rodillos cada dos o tres paquetes y evita guardar la batería de 750 mAh descargada durante largos periodos.</p>",
+  "words": 1769,
+  "image": null
+}

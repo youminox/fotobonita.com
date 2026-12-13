@@ -1,0 +1,129 @@
+{
+  "path": "/peliculas-y-papel/medidas-y-compatibilidad-polaroid-600-b-n/",
+  "slug": "medidas-y-compatibilidad-polaroid-600-b-n",
+  "category": "peliculas-y-papel",
+  "cluster": "peliculas-y-papel",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-24",
+  "datePublished": "2027-05-24",
+  "dateModified": "2027-05-24",
+  "title": "Medidas Exactas en mm y Cámaras Compatibles con Polaroid 600 B&N",
+  "seoTitle": "Medidas en mm y Compatibilidad Polaroid 600 B&N (Guía)",
+  "metaDescription": "Descubre las medidas exactas en mm de Polaroid 600 B&N, cámaras compatibles, voltaje 6V, tiempos de revelado y códigos LED para evitar errores.",
+  "primaryKeyword": "medidas compatibilidad polaroid 600 b&n",
+  "requiresImage": false,
+  "quickAnswer": "La película Polaroid 600 B&N mide 107 x 88 mm en formato total y 79 x 77 mm de imagen útil, con ISO 640 y batería interna de 6V. Funciona de forma nativa en todas las cámaras vintage Polaroid 600 y en modelos i-Type como Now Gen 2, Now+ Gen 2 y Polaroid I-2; en SX-70 requiere filtro ND de dos pasos.",
+  "keyPoints": [
+    "Medidas exactas: 107 × 88 mm en formato total y 79 × 77 mm de área útil (faldón químico inferior de 23,5 mm).",
+    "Sensibilidad ISO 640 y batería plana integrada de 6,0V para alimentar cámaras clásicas serie 600.",
+    "Compatible nativamente con todas las Polaroid 600 vintage y modelos i-Type (Now Gen 2, Now+ Gen 2, I-2, Lab); en SX-70 exige filtro ND4 de 2 pasos.",
+    "En adaptadores externos, 4 pilas alcalinas AA (1,5V = 6,0V) igualan el cartucho, mientras que 4 NiMH (1,2V = 4,8V) fallan al cargar el flash.",
+    "Revelado monocromo en 5 a 10 minutos con temperatura óptima entre 13 °C y 28 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Cámara o sistema",
+      "Compatibilidad 600 B&N",
+      "Alimentación y voltaje",
+      "Ajuste ISO 640 / Exposición",
+      "Medidas y notas clave"
+    ],
+    "rows": [
+      [
+        "Polaroid 600 Vintage (Sun, OneStep, Impulse, SLR 680)",
+        "Nativa al 100%",
+        "Batería 6,0V integrada en cartucho",
+        "Lectura nativa ISO 640",
+        "Cartucho 107 x 88 mm; LED rojo/verde en visor"
+      ],
+      [
+        "Polaroid Now Gen 2 / Now+ Gen 2",
+        "Nativa (física e ISO)",
+        "Batería Li-Ion USB-C interna (ignora pila 6V)",
+        "Automático ISO 640 + trim EV ±½ paso",
+        "Pantalla LED trasera con códigos (-, door, c, L, b)"
+      ],
+      [
+        "Polaroid I-2 y Polaroid Lab",
+        "Nativa (física e ISO)",
+        "Batería Li-Ion USB-C interna",
+        "Nativo ISO 640 (I-2 permite modo manual)",
+        "I-2 admite además SX-70 e i-Type por menú interno"
+      ],
+      [
+        "Polaroid SX-70 clásica (plegable / box)",
+        "Solo con filtro ND o mod",
+        "Batería 6,0V integrada en cartucho",
+        "Requiere filtro ND4 (2 pasos) sobre lente/pack",
+        "Sin filtro ND sobreexpone 4x (ISO 160 vs 640)"
+      ],
+      [
+        "Polaroid Go Gen 2 / Fujifilm Instax Square",
+        "Incompatible",
+        "Li-Ion (Go) o 2x CR2 / AA (según modelo Instax)",
+        "No admite chasis ni química 600",
+        "Go: 66,6 x 53,9 mm; Instax Square: 86 x 72 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara i-Type compatible con 600"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara pro compatible (600, i-Type y SX-70)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Cartucho 600 equivalente (107x88 mm y 6V)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuáles son las medidas exactas en milímetros de una foto Polaroid 600 B&N?",
+      "a": "Mide exactamente 107 mm de alto por 88 mm de ancho en formato total (con marco), y 79 mm por 77 mm de área de imagen útil. Incluye bordes laterales de 4,5 mm, un margen superior de unos 6,5 mm y un faldón inferior de 23,5 mm donde va sellada la cápsula química."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid 600 B&N en una Polaroid Now Gen 2 o I-2?",
+      "a": "Sí. Tanto la Polaroid Now Gen 2 como la Now+ Gen 2, la Polaroid I-2 y la impresora Polaroid Lab aceptan cartuchos Polaroid 600 B&N sin adaptadores, porque comparten el mismo tamaño exterior y sensibilidad ISO 640. Simplemente no utilizarán la batería de 6V del cartucho al contar con batería interna recargable."
+    },
+    {
+      "q": "¿Por qué fallan 4 pilas AA NiMH de 1,2V frente a pilas alcalinas de 1,5V en adaptadores 600?",
+      "a": "Una pila alcalina AA entrega 1,5V (4 en serie = 6,0V), igualando la batería original del cartucho 600. En cambio, 4 recargables NiMH de 1,2V solo suman 4,8V; esa caída de 1,2V retrasa la carga del condensador del flash por encima de 15 segundos y puede frenar los rodillos causando atascos."
+    },
+    {
+      "q": "¿Cuánto tarda en revelar Polaroid 600 B&N y a qué temperatura trabaja mejor?",
+      "a": "La Polaroid 600 B&N tarda entre 5 y 10 minutos en revelar por completo, más rápido que la versión en color (10 a 15 minutos). Para obtener negros profundos sin velos ni tintes sepia, el revelado debe hacerse entre 13 °C y 28 °C."
+    }
+  ],
+  "toc": [
+    {
+      "id": "medidas-exactas-en-mm-de-polaroid-600-b-amp-n-y-anatomia-del-car",
+      "text": "Medidas exactas en mm de Polaroid 600 B&amp;N y anatomía del cartucho"
+    },
+    {
+      "id": "camaras-compatibles-con-polaroid-600-b-amp-n-y-modelos-excluidos",
+      "text": "Cámaras compatibles con Polaroid 600 B&amp;N (y modelos excluidos)"
+    },
+    {
+      "id": "voltaje-del-cartucho-6v-frente-a-pilas-aa-de-1-5v-y-nimh-de-1-2v",
+      "text": "Voltaje del cartucho 6V frente a pilas AA de 1,5V y NiMH de 1,2V"
+    },
+    {
+      "id": "tiempos-de-revelado-rango-termico-y-conservacion-en-nevera",
+      "text": "Tiempos de revelado, rango térmico y conservación en nevera"
+    },
+    {
+      "id": "codigos-led-de-diagnostico-y-errores-frecuentes-a-evitar",
+      "text": "Códigos LED de diagnóstico y errores frecuentes a evitar"
+    }
+  ],
+  "html": "<p>Elegir la película adecuada para una cámara instantánea exige revisar tres parámetros técnicos: el tamaño físico en milímetros, la sensibilidad ISO de la emulsión y el sistema eléctrico. Con <strong>Polaroid 600 B&amp;N</strong>, cualquier confusión provoca copias completamente blancas, tonos grises lavados o una cámara que ni siquiera enciende.</p> <p>Esta guía técnica reúne las medidas exactas en milímetros, la compatibilidad real por modelos, el comportamiento frente a pilas AA de 1,5V y NiMH de 1,2V, los tiempos de revelado monocromo y los códigos LED de diagnóstico.</p> <h2 id=\"medidas-exactas-en-mm-de-polaroid-600-b-amp-n-y-anatomia-del-car\">Medidas exactas en mm de Polaroid 600 B&amp;N y anatomía del cartucho</h2> <p>Las <strong>medidas de la película Polaroid 600 B&amp;N</strong> corresponden al formato integral cuadrado clásico de la marca. Conocer sus cotas resulta indispensable para verificar si encajan en álbumes, respaldos o escáneres:</p> <ul> <li><strong>Formato exterior total (con marco):</strong> 107 mm de alto &times; 88 mm de ancho (4,2 &times; 3,5 pulgadas).</li> <li><strong>Área de imagen útil:</strong> 79 mm de ancho &times; 77 mm de alto en las especificaciones vigentes de Polaroid (citado históricamente como 79 &times; 79 mm).</li> <li><strong>Márgenes del marco:</strong> 4,5 mm en cada lateral, unos 6,5 mm arriba y 23,5 mm en el faldón inferior.</li> <li><strong>Capacidad por paquete:</strong> 8 exposiciones monocromas más una lámina opaca superior (darkslide) protectora.</li>\n</ul> <p>El faldón inferior de 23,5 mm aloja la cápsula sellada con el reactivo revelador alcalino. Al disparar, los rodillos aplastan esa bolsa y extienden la pasta química por los 79 &times; 77 mm de la emulsión. Los cartuchos actuales cargan 8 hojas en vez de 10 porque el soporte moderno es más grueso para garantizar estabilidad.</p> <p>No conviene confundir estas cotas con otros formatos cuadrados: <strong>Polaroid Go</strong> mide 66,6 &times; 53,9 mm (imagen de 47 &times; 46 mm) y <strong>Fujifilm Instax Square</strong> mide 86 &times; 72 mm (imagen de 62 &times; 62 mm). Sus chasis nunca son intercambiables.</p> <h2 id=\"camaras-compatibles-con-polaroid-600-b-amp-n-y-modelos-excluidos\">Cámaras compatibles con Polaroid 600 B&amp;N (y modelos excluidos)</h2> <p>La compatibilidad de <strong>Polaroid 600 B&amp;N</strong> depende de su sensibilidad nominal de <strong>ISO 640</strong> y de la batería integrada en el cartucho.</p> <h3>Cámaras vintage serie 600 (compatibilidad nativa)</h3>\n<p>Todos los modelos clásicos de caja y plegables de esta línea funcionan de forma nativa: <strong>Polaroid Sun 600, OneStep 600, 636 Close Up, Impulse AF, Cool Cam y SLR 680</strong>. Ninguna incorpora compartimento para pilas en el cuerpo; toda su energía proviene del cartucho.</p> <h3>Cámaras modernas i-Type y Polaroid Lab</h3>\n<p>Las cámaras actuales i-Type &mdash;<strong>Polaroid Now Gen 2, Polaroid Now+ Gen 2, Polaroid I-2</strong> y la impresora <strong>Polaroid Lab</strong>&mdash; admiten Polaroid 600 B&amp;N sin ajustes. Comparten cotas externas e ISO 640; simplemente ignoran la pila interna del cartucho porque usan su propia batería USB-C.</p> <h3>Cámaras SX-70 y equipos incompatibles</h3>\n<p>Las <strong>Polaroid SX-70</strong> originales comparten chasis externo, pero miden luz para <strong>ISO 160</strong> (dos pasos menos sensible). Cargar 600 B&amp;N directamente en una SX-70 sin modificar deja entrar cuatro veces más luz y quema la copia en blanco. Para usarla necesitas acoplar un <strong>filtro ND de 2 pasos (ND4)</strong> o una cámara convertida electrónicamente.</p> <blockquote> <strong>Equipos incompatibles:</strong> Polaroid Go Gen 2, Polaroid Hi-Print y toda la gama Fujifilm Instax (Mini, Square y Wide) no admiten cartuchos Polaroid 600 B&amp;N.\n</blockquote> <h2 id=\"voltaje-del-cartucho-6v-frente-a-pilas-aa-de-1-5v-y-nimh-de-1-2v\">Voltaje del cartucho 6V frente a pilas AA de 1,5V y NiMH de 1,2V</h2> <p>Cada cartucho Polaroid 600 B&amp;N integra en su base una batería plana de <strong>6,0V nominales</strong> (hasta 6,2V&ndash;6,4V en vacío recién fabricada). Alimenta el motor de arrastre, el obturador electrónico y el condensador del flash.</p> <p>La diferencia entre <strong>pilas AA alcalinas de 1,5V y recargables NiMH de 1,2V</strong> es decisiva al usar adaptadores externos de 4 pilas AA para disparar película i-Type en cámaras 600:</p> <ul> <li><strong>4 pilas alcalinas AA de 1,5V en serie (6,0V nominales):</strong> igualan el voltaje original del cartucho. El flash recarga en 3 a 5 segundos y los rodillos expulsan la hoja de 107 &times; 88 mm con par constante.</li> <li><strong>4 pilas recargables NiMH AA de 1,2V en serie (4,8V nominales):</strong> sufren una caída de 1,2V. El flash supera los 15 segundos de carga o no dispara, y el motor puede detenerse a mitad de eyección causando atascos.</li>\n</ul> <p>Cualquier adaptador externo o flash auxiliar clásico debe usar alcalinas de 1,5V, litio AA de 1,5V o módulos regulados a 6,0V reales.</p> <h2 id=\"tiempos-de-revelado-rango-termico-y-conservacion-en-nevera\">Tiempos de revelado, rango térmico y conservación en nevera</h2> <p>La emulsión monocroma de <strong>Polaroid 600 B&amp;N</strong> revela en <strong>5 a 10 minutos</strong>, frente a los 10&ndash;15 minutos de la película en color. El rango térmico determina el contraste final:</p> <ul> <li><strong>Temperatura óptima (13 &deg;C a 28 &deg;C):</strong> ofrece negros densos, grises suaves y altas luces limpias.</li> <li><strong>Frío (&lt;13 &deg;C):</strong> ralentiza la química y produce copias lavadas. En invierno protege la foto bajo la lengüeta unos segundos y guárdala en un bolsillo interior sin doblarla.</li> <li><strong>Calor (&gt;28 &deg;C):</strong> acelera demasiado el revelado y genera tonos sepia o amarillentos.</li>\n</ul> <p>La emulsión B&amp;N comparte comportamiento térmico con su hermana sin batería, detallado en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-polaroid-i-type-b-n/\">Cómo Afecta el Frío o Calor al Revelado de Polaroid i-Type B&amp;N</a>. Almacena los paquetes cerrados en horizontal en la nevera entre 4 &deg;C y 10 &deg;C (nunca congelados) y atempéralos una hora antes de usarlos según <a href=\"/peliculas-y-papel/caducidad-y-conservacion-polaroid-i-type-color-frames/\">Fecha de Caducidad y Cómo Conservar en Nevera el Polaroid i-Type Color Frames</a>.</p> <h2 id=\"codigos-led-de-diagnostico-y-errores-frecuentes-a-evitar\">Códigos LED de diagnóstico y errores frecuentes a evitar</h2> <p>Las señales luminosas advierten fallos de carga, distancia o alimentación antes de perder exposiciones.</p> <h3>Indicadores LED en Polaroid 600 clásicas y Now Gen 2</h3>\n<p>En las <strong>Polaroid 600 vintage</strong>, el LED <strong>rojo fijo o parpadeante</strong> indica carga del flash (3&ndash;6 segundos); el LED <strong>verde fijo</strong> confirma disparo listo. Si el rojo no cambia tras 15 segundos, la pila de 6V del cartucho está agotada o el condensador de la cámara falla.</p> <p>En <strong>Polaroid Now Gen 2 y Now+ Gen 2</strong>, la pantalla LED trasera muestra:</p> <ul> <li><strong>Guion (-):</strong> darkslide aún dentro del cartucho.</li> <li><strong>Números 8 a 1 y 0:</strong> fotos restantes; 1 o 2 parpadeando indica doble exposición.</li> <li><strong>door:</strong> puerta de rodillos abierta.</li> <li><strong>c:</strong> sujeto por debajo de la distancia mínima de enfoque.</li> <li><strong>L:</strong> fallo mecánico al conmutar la lente.</li> <li><strong>b parpadeando 5 veces:</strong> batería interna USB-C baja.</li>\n</ul> <h3>Errores habituales que inutilizan el cartucho</h3>\n<p>Nunca abras la tapa frontal antes de llegar a 0: la entrada de luz vela la hoja superior al instante, un accidente equivalente al analizado en <a href=\"/curiosidades/que-pasa-si-abro-el-rollo-de-mi-instax/\">Guía Completa: ¿Qué Pasa Si Abro el Rollo de Mi Instax? Consecuencias y Soluciones</a>. Tampoco agites ni dobles la copia recién expulsada sobre sus 79 &times; 77 mm de imagen, y limpia los rodillos metálicos con agua destilada cada tres paquetes para evitar marcas periódicas.</p>",
+  "words": 1568,
+  "image": null
+}

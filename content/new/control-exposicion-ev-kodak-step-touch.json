@@ -1,0 +1,133 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-kodak-step-touch/",
+  "slug": "control-exposicion-ev-kodak-step-touch",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-13",
+  "datePublished": "2027-06-13",
+  "dateModified": "2027-06-13",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Kodak Step Touch",
+  "seoTitle": "Compensación de exposición (+/- EV) en Kodak Step Touch",
+  "metaDescription": "¿Buscas el ajuste +/- EV en la Kodak Step Touch? Aprende a controlar la exposición real con HDR, enfoque táctil, balance de blancos y calibración ZINK.",
+  "primaryKeyword": "compensacion exposicion kodak step touch",
+  "requiresImage": false,
+  "quickAnswer": "La Kodak Step Touch carece de dial manual de compensación de exposición (+/- EV) porque su sensor de 13 MP mide la luz automáticamente. Para corregir escenas oscuras o quemadas, activa HDR en Ajustes de captura, mantén pulsada la pantalla táctil de 3,5 pulgadas sobre el sujeto, elige el balance de blancos adecuado y ajusta el resultado vía Bluetooth antes de imprimir.",
+  "keyPoints": [
+    "La Kodak Step Touch no posee dial manual de compensación de exposición (+/- EV) ni ajuste fijo de ISO; su sensor de 13 MP mide la luz automáticamente.",
+    "El ajuste Screen Brightness (incrementos del 5 %) solo modifica el brillo de la pantalla LCD de 3,5 pulgadas y no afecta a la copia impresa.",
+    "El control real de la luz en cámara se logra combinando enfoque táctil sostenido (Tap-and-Hold), flash forzado, modo HDR, balance de blancos y frecuencia de 50/60 Hz.",
+    "Guardar la foto en microSD (hasta 256 GB) permite editar brillo y sombras desde el móvil vía Bluetooth con Kodak Step Prints antes de gastar papel ZINK.",
+    "La hoja azul SmartSheet, la temperatura de trabajo (15–32 °C) y mantener la batería Li-ion de 3,7 V cargada garantizan una densidad de color estable en cada copia de 50,8 × 76,2 mm."
+  ],
+  "comparison": {
+    "columns": [
+      "Ajuste o factor técnico",
+      "Valor o rango en Kodak Step Touch",
+      "Impacto en exposición o copia ZINK",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Compensación (+/- EV) en cámara",
+        "No disponible (medición automática en sensor de 13 MP)",
+        "No permite variar ISO ni obturación manualmente desde menú",
+        "Escenas de luz uniforme y frontal"
+      ],
+      [
+        "Modo HDR (Capture Settings)",
+        "Activado / Desactivado",
+        "Equilibra altas luces y sombras en escenas contrastadas",
+        "Contraluces, nieve o interiores con ventana"
+      ],
+      [
+        "Enfoque táctil (Tap-and-Hold)",
+        "Pulsación sostenida en pantalla LCD de 3,5\" (88,9 mm)",
+        "Reajusta foco y lectura lumínica sobre el punto tocado",
+        "Retratos frente a fondos muy brillantes"
+      ],
+      [
+        "Balance de blancos (White Balance)",
+        "AWB, Incandescent, Fluorescent, Sunny, Cloudy, Shade",
+        "Evita dominantes cromáticas que alteran la densidad impresa",
+        "Luz de tungsteno, fluorescente o sombra abierta"
+      ],
+      [
+        "Brillo de pantalla (Screen Brightness)",
+        "Pasos del 5 % en Device Settings",
+        "Solo regula la retroiluminación LCD; no cambia la foto ni la copia",
+        "Ver el encuadre bajo sol intenso sin subexponer"
+      ],
+      [
+        "Hoja azul ZINK (SmartSheet) y temp.",
+        "Papel 50,8 × 76,2 mm; < 60 s de ciclo entre 15 y 32 °C",
+        "Calibra el cabezal térmico y estabiliza contraste y negros",
+        "Cargar siempre al fondo de cada pack de 10 hojas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-printomatic",
+      "role": "Alternativa ZINK automática sin pantalla"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Híbrida con dial +/- 2 EV manual"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Híbrida Kodak 4PASS con mayor control tonal"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Kodak Step Touch tiene un menú oculto para ajustar la compensación +/- EV?",
+      "a": "No. Su firmware gestiona la exposición de forma automática sobre el sensor de 13 MP y carece de dial +/- EV o control manual de ISO. El ajuste de brillo disponible en Device Settings (en pasos del 5 %) solo modifica la iluminación de la pantalla LCD."
+    },
+    {
+      "q": "¿Cuál es la forma más efectiva de evitar fotos quemadas o muy oscuras antes de gastar papel ZINK?",
+      "a": "Mantén pulsado el dedo sobre el sujeto en la pantalla LCD de 3,5 pulgadas para priorizar esa zona, activa HDR en Capture Settings y selecciona manualmente el balance de blancos acorde a la luz real; si aún queda oscura o clara, edítala en el móvil vía Bluetooth con la app Kodak Step Prints antes de imprimir."
+    },
+    {
+      "q": "¿Por qué mis copias impresas salen más apagadas o rojizas que lo que veo en la pantalla?",
+      "a": "Cargar el paquete de papel ZINK sin la hoja azul SmartSheet (o colocarla al revés), imprimir con la batería interna de 3,7 V casi agotada o hacer más de cuatro copias seguidas por encima de 32 °C provoca dominantes cálidas, pérdida de contraste y negros saturados."
+    },
+    {
+      "q": "¿Qué cámara instantánea elegir si necesito control manual real de +/- EV?",
+      "a": "Si necesitas un dial físico de compensación de exposición (-2,0 a +2,0 EV en tercios de paso) manteniendo pantalla de previsualización e impresión instantánea bajo demanda, una cámara híbrida como la Fujifilm Instax Mini Evo cubre directamente esa carencia."
+    }
+  ],
+  "toc": [
+    {
+      "id": "tiene-compensacion-de-exposicion-ev-la-kodak-step-touch",
+      "text": "¿Tiene compensación de exposición (+/- EV) la Kodak Step Touch?"
+    },
+    {
+      "id": "como-controlar-la-exposicion-desde-los-menus-reales-de-la-camara",
+      "text": "Cómo controlar la exposición desde los menús reales de la cámara"
+    },
+    {
+      "id": "edicion-previa-a-la-impresion-microsd-y-app-kodak-step-prints",
+      "text": "Edición previa a la impresión: microSD y app Kodak Step Prints"
+    },
+    {
+      "id": "calibracion-zink-temperatura-ambiente-y-tiempos-de-copia",
+      "text": "Calibración ZINK, temperatura ambiente y tiempos de copia"
+    },
+    {
+      "id": "alimentacion-electrica-voltajes-y-codigos-led-de-diagnostico",
+      "text": "Alimentación eléctrica, voltajes y códigos LED de diagnóstico"
+    },
+    {
+      "id": "cuatro-errores-comunes-al-regular-la-luz-en-la-kodak-step-touch",
+      "text": "Cuatro errores comunes al regular la luz en la Kodak Step Touch"
+    }
+  ],
+  "html": "<h2 id=\"tiene-compensacion-de-exposicion-ev-la-kodak-step-touch\">¿Tiene compensación de exposición (+/- EV) la Kodak Step Touch?</h2>\n<p>Quien busca el menú de <strong>compensación de exposición en la Kodak Step Touch</strong> descubre rápido una particularidad técnica: este modelo híbrido de bolsillo (154 × 130 × 51 mm y unos 450 g) no incluye dial físico ni deslizador digital de pasos <strong>+/- EV</strong>, ni tampoco controles manuales de velocidad de obturación o ISO fija en su firmware estándar. Su sensor CMOS de 13 megapíxeles ejecuta una medición automática continua apoyada por el flash integrado.</p>\n<p>Esa filosofía prioriza la rapidez frente a equipos con selector físico de -2,0 a +2,0 EV o película química con compensación directa. Para entender cómo gestionan la exposición otras opciones de la marca frente al formato instantáneo tradicional, consulta esta <a href=\"/camaras-polaroid/polaroid-onestep-plus-vs-kodak-mini-shot-2-retro/\">Polaroid OneStep+ vs Kodak Mini Shot 2 Retro: Comparativa de Óptica, Película y Costo por Foto</a>.</p>\n<blockquote><p><strong>Aclaración clave:</strong> el ajuste <em>Screen Brightness</em> en <em>Device Settings</em> (graduable en pasos del 5 %) solo modifica la retroiluminación de la pantalla LCD de 3,5 pulgadas. Subirlo o bajarlo no altera la exposición capturada ni la densidad de impresión.</p></blockquote> <h2 id=\"como-controlar-la-exposicion-desde-los-menus-reales-de-la-camara\">Cómo controlar la exposición desde los menús reales de la cámara</h2>\n<p>Aunque no exista una escala +/- EV clásica, dispones de cuatro ajustes táctiles y de captura para evitar cielos quemados o sujetos subexpuestos antes de disparar.</p> <h3>1. Enfoque táctil (Tap-and-Hold) y control del flash</h3>\n<p>Usa la pantalla táctil de 3,5 pulgadas (88,9 mm) como referencia fotométrica antes del disparo:</p>\n<ul>\n<li><strong>Mantén pulsado sobre el sujeto principal:</strong> al presionar de forma sostenida la zona clave en el visor, la cámara reajusta el foco y prioriza esa área frente a ventanas o fondos muy luminosos.</li>\n<li><strong>Fuerza el flash en contraluces:</strong> si el sujeto está entre 0,8 y 2 metros con luz intensa detrás, pasa el flash de <em>Auto</em> a encendido fijo para rellenar sombras sin que el sensor oscurezca el rostro.</li>\n<li><strong>Apaga el flash frente a cristales o nieve:</strong> evitarás destellos puntuales que engañan al exposímetro automático.</li>\n</ul> <h3>2. Modo HDR, balance de blancos y frecuencia de red (50 Hz / 60 Hz)</h3>\n<p>Pulsa el icono de engranaje para abrir <strong>Capture Settings</strong> y configura estos tres parámetros:</p>\n<ul>\n<li><strong>HDR (High Dynamic Range):</strong> actívalo en escenas de alto contraste. Fusiona lecturas para contener altas luces sin empastar las sombras.</li>\n<li><strong>Balance de blancos (White Balance):</strong> cambia <em>AWB</em> según la fuente luminosa entre <em>Incandescent</em>, <em>Fluorescent</em>, <em>Sunny</em>, <em>Cloudy</em> o <em>Shade</em>. Evitar dominantes cromáticas mejora la lectura tonal al imprimir.</li>\n<li><strong>Frecuencia de luz (50 Hz / 60 Hz):</strong> selecciona 50 Hz en Europa o 60 Hz en América para eliminar bandas de parpadeo bajo luminarias LED o fluorescentes.</li>\n</ul> <h2 id=\"edicion-previa-a-la-impresion-microsd-y-app-kodak-step-prints\">Edición previa a la impresión: microSD y app Kodak Step Prints</h2>\n<p>Frente a una cámara instantánea puramente química, la Kodak Step Touch guarda el archivo digital en memoria o tarjeta <strong>microSD de hasta 256 GB</strong> antes de imprimir. Si una toma queda 0,5 o 1 paso oscura, no la envíes todavía al cabezal térmico.</p>\n<p>Puedes aplicar filtros en galería o transferir la imagen por <strong>Bluetooth</strong> a la app <em>Kodak Step Prints</em>. Corregir sombras y altas luces en el móvil antes de mandar la orden ofrece una compensación efectiva más fina que un dial básico. Si quieres comparar este soporte térmico con otros papeles instantáneos, revisa la <a href=\"/curiosidades/como-se-llama-el-papel-para-camara-instantanea/\">Guía Completa: ¿Cómo se llama el papel para cámara instantánea?</a>.</p> <h2 id=\"calibracion-zink-temperatura-ambiente-y-tiempos-de-copia\">Calibración ZINK, temperatura ambiente y tiempos de copia</h2>\n<p>Una captura bien expuesta puede degradarse en papel si falla la fase térmica. La Step Touch imprime sin tinta sobre papel adhesivo <strong>ZINK de 2×3 pulgadas (50,8 × 76,2 mm)</strong> en menos de <strong>60 segundos</strong>. Frente a la película integral ISO 640 u 800 —que exige entre 90 segundos y 15 minutos de revelado químico—, aquí el calor activa capas cian, magenta y amarillo al instante.</p>\n<p>Para estabilizar la densidad tonal, coloca siempre la <strong>hoja azul de calibración (SmartSheet)</strong> al fondo del paquete de 10 hojas, con el código de barras hacia abajo y el lado brillante del papel hacia arriba. Esta tarjeta limpia el cabezal y calibra la curva de energía del lote.</p>\n<p>Respeta el rango térmico recomendado de <strong>15 °C a 32 °C</strong> (óptimo entre 20 y 25 °C). Por debajo de 12 °C las copias salen apagadas; por encima de 35 °C tras cuatro o cinco impresiones seguidas, el calor acumulado satura los negros. La sensibilidad térmica varía mucho según la química usada, como explicamos en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-polaroid-600-b-n/\">Cómo Afecta el Frío o Calor al Revelado de Polaroid 600 B&amp;N</a>.</p> <h2 id=\"alimentacion-electrica-voltajes-y-codigos-led-de-diagnostico\">Alimentación eléctrica, voltajes y códigos LED de diagnóstico</h2>\n<p>La estabilidad energética condiciona el destello del flash y la precisión térmica. Muchas cámaras instantáneas clásicas emplean pilas <strong>AA alcalinas de 1,5 V</strong> o recargables <strong>NiMH de 1,2 V</strong>, cuya menor tensión nominal ralentiza la recarga del condensador y puede subexponer ráfagas. La Kodak Step Touch utiliza una <strong>batería interna de iones de litio de 3,7 V</strong> (~1.100 mAh, carga micro-USB de 5 V inferior a 15 W) con autonomía para unas <strong>40 copias</strong>.</p>\n<p>Evita imprimir por debajo del 15 % de carga y vigila sus códigos LED:</p>\n<ul>\n<li><strong>LED rojo fijo (carga):</strong> batería cargándose.</li>\n<li><strong>LED verde fijo (carga):</strong> carga completa al 100 %.</li>\n<li><strong>LED rojo trasero junto al icono de papel:</strong> última hoja consumida; toca recargar paquete con su hoja azul.</li>\n<li><strong>LED rojo parpadeante:</strong> atasco de papel ZINK, bandeja vacía o pestillo lateral de la compuerta mal cerrado.</li>\n<li><strong>Orificio Reset:</strong> ante un bloqueo de pantalla, presiona suavemente con un clip durante dos segundos para reiniciar sin borrar la microSD.</li>\n</ul> <h2 id=\"cuatro-errores-comunes-al-regular-la-luz-en-la-kodak-step-touch\">Cuatro errores comunes al regular la luz en la Kodak Step Touch</h2>\n<ul>\n<li><strong>Confundir el brillo LCD (5 %) con la exposición:</strong> atenuar la pantalla bajo sol fuerte hace creer que la toma está oscura, cuando el archivo está bien expuesto.</li>\n<li><strong>Tirar la hoja azul SmartSheet:</strong> sin calibrar el lote, las copias pierden contraste y muestran dominantes cálidas.</li>\n<li><strong>Imprimir cinco copias seguidas sin pausa:</strong> espera 30–45 segundos entre tandas para que el cabezal térmico disipe calor.</li>\n<li><strong>Dejar AWB bajo luz interior mixta:</strong> seleccionar <em>Incandescent</em> o <em>Fluorescent</em> junto con 50/60 Hz evita tonos apagados difíciles de corregir después.</li>\n</ul>",
+  "words": 1495,
+  "image": null
+}

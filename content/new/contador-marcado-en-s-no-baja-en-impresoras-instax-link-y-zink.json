@@ -1,0 +1,127 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-impresoras-instax-link-y-zink/",
+  "slug": "contador-marcado-en-s-no-baja-en-impresoras-instax-link-y-zink",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-05",
+  "datePublished": "2027-05-05",
+  "dateModified": "2027-05-05",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Impresoras Instax Link y ZINK: Solución Paso a Paso",
+  "seoTitle": "Contador en S no avanza en Instax Link y ZINK: Solución",
+  "metaDescription": "¿El contador sigue en S y tu impresora Instax Link o ZINK no avanza? Aprende a diagnosticar códigos LED, batería, lámina negra y atascos paso a paso.",
+  "primaryKeyword": "contador marcado en s no baja impresora instax link zink",
+  "requiresImage": false,
+  "quickAnswer": "Si el contador queda en S o no avanza en tu impresora Instax Link o ZINK, el fallo suele deberse a batería bajo 3,4 V, tapa mal encajada, lámina negra o SmartSheet mal colocada o suciedad en los rodillos. Carga por USB-C al 100 %, revisa la muesca amarilla y reinicia el equipo antes de abrirlo.",
+  "keyPoints": [
+    "El estado en S o bloqueo inicial ocurre cuando la Instax Link no expulsa la lámina negra protectora o la impresora ZINK no lee la SmartSheet azul.",
+    "Una batería Li-ion de 3,7 V por debajo de 3,4 V bajo carga (picos de 1,2–1,8 A) aborta el arranque del motor y congela el contador.",
+    "Opera siempre entre 5 °C y 40 °C (óptimo 15 °C–30 °C) para evitar viscosidad química en Instax ISO 800 o bloqueo térmico sobre 45 °C en ZINK.",
+    "En Instax Link verifica la guía amarilla y el clic de cierre en oscuridad total antes de usar el botón Reset o limpiar rodillos con alcohol isopropílico.",
+    "En impresoras ZINK coloca máximo 10 hojas boca arriba y la SmartSheet azul al fondo con el código de barras mirando hacia abajo."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Instax Link (Mini / Wide)",
+      "Impresoras ZINK (2×3\")",
+      "Impacto en el contador"
+    ],
+    "rows": [
+      [
+        "Formato y medidas",
+        "Mini 86×54 mm / Wide 86×108 mm",
+        "50 × 76 mm (grosor ~0,29 mm)",
+        "Un papel curvado o sobrecargado traba el arrastre inicial"
+      ],
+      [
+        "Tecnología e ISO",
+        "Haluro de plata ISO 800 (cartucho 10)",
+        "Cristales térmicos ZINK (sin tinta)",
+        "Instax requiere expulsar lámina negra; ZINK leer SmartSheet"
+      ],
+      [
+        "Alimentación y voltaje",
+        "Li-ion 3,7 V (corte <3,4 V, USB-C 5 V)",
+        "Li-ion 3,7 V (corte <3,4 V, USB-C 5 V)",
+        "Batería baja aborta picos de 1,2–1,8 A y deja el conteo en S"
+      ],
+      [
+        "Tiempo y temperatura",
+        "~12 s expulsión / 90 s revelado (5–40 °C)",
+        "~45 s impresión a 200–300 °C (máx. 45 °C)",
+        "Fuera de rango bloquea el cabezal o frena los rodillos"
+      ],
+      [
+        "Señal LED de bloqueo",
+        "Rojo/naranja parpadeante o blanco fijo",
+        "Rojo/ámbar parpadeante o rojo/blanco",
+        "Indica tapa abierta, falta SmartSheet o fallo de voltaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora Instax Mini USB-C"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora Instax gran formato"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora portátil ZINK 2×3\""
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo abrir la impresora Instax Link si el contador sigue en S para revisar la lámina negra?",
+      "a": "Solo debes abrirla dentro de una habitación completamente a oscuras o una bolsa opaca. Si la lámina negra no salió, la primera hoja sigue cubierta, pero si se desplazó unos milímetros la luz directa velará entre 1 y 3 copias superiores."
+    },
+    {
+      "q": "¿Por qué mi impresora ZINK parpadea en rojo y no avanza aunque tiene 10 hojas nuevas?",
+      "a": "En el 90 % de los casos falta la tarjeta azul SmartSheet en la base de la pila, está colocada con el código de barras hacia arriba o cargaste más de 10 hojas juntas, lo que comprime el muelle e impide que el rodillo traccione."
+    },
+    {
+      "q": "¿Sirve cualquier cargador USB-C para desbloquear el error de voltaje en Instax Link y ZINK?",
+      "a": "Se recomienda un adaptador estable de 5 V y 1 A a 2 A con cable USB-C certificado. Cargar desde puertos USB antiguos de 0,5 A mientras intentas imprimir provoca caídas por debajo de 3,4 V y detiene la expulsión."
+    },
+    {
+      "q": "¿Qué hago si el cabezal de mi impresora ZINK se bloquea por temperatura tras varias fotos?",
+      "a": "Apaga el equipo y déjalo reposar 10 a 15 minutos sobre una superficie fría y ventilada. Los cabezales térmicos trabajan entre 200 °C y 300 °C por pulso y cortan el avance de papel automáticamente si la carcasa interna supera los 45 °C."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-el-contador-se-queda-en-s-y-no-avanza-en-instax-link-y-z",
+      "text": "Por qué el contador se queda en S y no avanza en Instax Link y ZINK"
+    },
+    {
+      "id": "diagnostico-por-codigos-led-voltajes-de-bateria-y-temperatura",
+      "text": "Diagnóstico por códigos LED, voltajes de batería y temperatura"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-impresoras-instax-link-mini-square-y-w",
+      "text": "Solución paso a paso para impresoras Instax Link (Mini, Square y Wide)"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-impresoras-termicas-zink",
+      "text": "Solución paso a paso para impresoras térmicas ZINK"
+    },
+    {
+      "id": "errores-comunes-que-bloquean-el-contador-y-estropean-el-papel",
+      "text": "Errores comunes que bloquean el contador y estropean el papel"
+    },
+    {
+      "id": "mantenimiento-preventivo-para-evitar-fallos-en-futuras-cargas",
+      "text": "Mantenimiento preventivo para evitar fallos en futuras cargas"
+    }
+  ],
+  "html": "<h2 id=\"por-que-el-contador-se-queda-en-s-y-no-avanza-en-instax-link-y-z\">Por qué el contador se queda en S y no avanza en Instax Link y ZINK</h2>\n<p>Aunque muchos asocien la letra <strong>S (Start)</strong> a la ventanilla trasera de las cámaras analógicas, las impresoras portátiles muestran el mismo bloqueo digital cuando falla la secuencia inicial de carga. En modelos de haluro de plata como <strong>Instax Mini Link 3</strong>, Square Link o Link Wide, la app mantiene el indicador inicial o congelado en 10 si el motor no logra expulsar la lámina negra protectora (<em>dark slide</em>) al cerrar la compuerta.</p>\n<p>En cambio, las impresoras térmicas ZINK (Canon Zoemini 2, Xiaomi Pocket Photo Printer o HP Sprocket) carecen de cartucho rígido, pero detienen el conteo cuando el sensor óptico inferior no lee la <strong>SmartSheet azul</strong> de calibración. Si el atasco ocurre en una cámara con dial mecánico, revisa <a href=\"/guias-y-soluciones/contador-marcado-en-s-no-baja-en-instax-square-sq1-y-sq40/\">El Contador de Fotos Se Queda en S y No Avanza en Instax Square SQ1 y SQ40: Solución Paso a Paso</a>.</p>\n<p>Conocer cada mecanismo evita daños irreversibles. Un cartucho Instax Mini (86 × 54 mm exteriores; imagen de 62 × 46 mm e ISO 800) usa un brazo empujador (<em>pick-arm</em>) y rodillos de acero que expulsan la lámina en ~12 segundos antes del revelado de 90 segundos. El papel ZINK de 2 × 3 pulgadas (50 × 76 mm y 0,29 mm de grosor) utiliza un rodillo de goma bajo un cabezal térmico a 200 °C–300 °C durante ~45 segundos.</p> <h2 id=\"diagnostico-por-codigos-led-voltajes-de-bateria-y-temperatura\">Diagnóstico por códigos LED, voltajes de batería y temperatura</h2>\n<p>Antes de abrir la bandeja y arriesgar el material, interpreta la señal luminosa y verifica alimentación eléctrica y ambiente.</p> <h3>Códigos LED frecuentes en Instax Link y ZINK</h3>\n<ul>\n<li><strong>Parpadeo rojo o naranja rápido en Instax Link:</strong> caída de tensión en batería, puerta mal cerrada que no activa el microinterruptor o atasco en los rodillos reveladores.</li>\n<li><strong>Luz blanca o cian intermitente sin expulsión:</strong> desajuste de Bluetooth entre la aplicación y el búfer de impresión; el contador permanece congelado.</li>\n<li><strong>LED rojo o ámbar parpadeante en ZINK:</strong> falta la hoja SmartSheet azul, código de barras invertido, bandeja sobrecargada o cabezal térmico por encima de 45 °C.</li>\n<li><strong>Alternancia rojo/blanco en ZINK:</strong> voltaje insuficiente para sostener simultáneamente el motor de arrastre y los pulsos térmicos de las capas cian, magenta y amarillo.</li>\n</ul> <h3>Voltaje de batería: Li-ion 3,7 V frente a pilas AA de 1,5 V y NiMH de 1,2 V</h3>\n<p>Las impresoras Instax Link y ZINK integran celdas internas Li-ion de <strong>3,7 V nominales</strong> con carga USB-C (5 V / 1 A–2 A). Durante el arranque del motor y la compresión del reactivo químico, el pico de corriente alcanza entre 1,2 A y 1,8 A. Si la batería desciende de <strong>3,4 V</strong> bajo carga, la placa aborta la expulsión y el contador no avanza.</p>\n<p>Esta caída de tensión es idéntica a la de cámaras con dos pilas AA: dos alcalinas de 1,5 V entregan 3,0 V, mientras que dos NiMH de 1,2 V parten de 2,4 V y se hunden rápido ante picos altos. Por ello, imprimir con menos del 30 % de batería en modelos USB-C suele bloquear la lámina negra.</p> <h3>Rango térmico operativo (5 °C a 40 °C) y tiempos de revelado</h3>\n<p>La química Instax ISO 800 y los cristales ZINK operan entre <strong>5 °C y 40 °C</strong> (óptimo de <strong>15 °C a 30 °C</strong> y humedad bajo 70 %). Bajo 10 °C aumenta la resistencia interna de la batería y se espesa la pasta reveladora; sobre 40 °C el cabezal ZINK activa un bloqueo térmico preventivo.</p> <h2 id=\"solucion-paso-a-paso-para-impresoras-instax-link-mini-square-y-w\">Solución paso a paso para impresoras Instax Link (Mini, Square y Wide)</h2>\n<p>Para desbloquear una Instax Mini Link, Square Link o Link Wide (formato ancho de 86 × 108 mm e imagen de 62 × 99 mm), ejecuta este orden:</p>\n<ul>\n<li><strong>Paso 1. Carga real por USB-C:</strong> conecta a un adaptador de 5 V / 2 A durante 40 minutos hasta superar el 50 % antes de enviar datos.</li>\n<li><strong>Paso 2. Alineación y microinterruptor:</strong> en oscuridad total o dentro de una bolsa opaca, abre la puerta, alinea la pestaña amarilla del cartucho con la muesca amarilla del chasis y cierra presionando en el centro hasta oír el clic.</li>\n<li><strong>Paso 3. Reinicio por hardware:</strong> mantén pulsado el botón de encendido 10 segundos o presiona el orificio <em>Reset</em> 3 segundos con un clip hasta apagar el LED.</li>\n<li><strong>Paso 4. Desatasco y limpieza de rodillos:</strong> si la lámina asoma unos milímetros, apaga el equipo y retírala recta sin doblarla. Limpia los rodillos metálicos con un bastoncillo apenas humedecido en alcohol isopropílico al 70–99 %. Para comparar este fallo en cartuchos compactos, consulta <a href=\"/guias-y-soluciones/cartucho-no-expulsa-lamina-negra-en-polaroid-go-gen-2/\">El Cartucho No Expulsa la Lámina Negra Protectora (Dark Slide) en Polaroid Go Gen 2: Solución Paso a Paso</a>.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-para-impresoras-termicas-zink\">Solución paso a paso para impresoras térmicas ZINK</h2>\n<p>Cuando una impresora ZINK de 50 × 76 mm no descuenta copias ni tracciona hojas, corrige estos cuatro puntos:</p>\n<ul>\n<li><strong>Paso 1. Enfriamiento y carga completa:</strong> espera 10 minutos si el cabezal superó los 45 °C tras tandas largas y asegura al menos 60 % de batería.</li>\n<li><strong>Paso 2. Posición de la SmartSheet azul:</strong> retira el paquete entero. Coloca la tarjeta azul abajo del todo con el código de barras mirando hacia el fondo de la bandeja y las 10 hojas fotográficas arriba con la cara brillante mirando al cabezal.</li>\n<li><strong>Paso 3. Tope de 10 hojas:</strong> añadir 15 o 20 láminas comprime demasiado el muelle superior y frena el rodillo de goma.</li>\n<li><strong>Paso 4. Limpieza óptica y reinicio de cola:</strong> limpia el sensor inferior y el rodillo de goma con un paño sin pelusa, borra la cola pendiente en la app y envía una nueva copia.</li>\n</ul> <h2 id=\"errores-comunes-que-bloquean-el-contador-y-estropean-el-papel\">Errores comunes que bloquean el contador y estropean el papel</h2>\n<blockquote>Abrir la compuerta de una Instax Link con un cartucho empezado vela de inmediato las 1 a 3 hojas superiores y desincroniza el conteo en la aplicación.</blockquote>\n<p>Evita mezclar papel ZINK de terceros sin su propia SmartSheet, ya que cada lote calibra la temperatura del cabezal mediante ese código de barras; usar tarjetas cruzadas genera atascos o tonos desviados. Tampoco forces con pinzas metálicas una hoja bloqueada: doblarás el brazo empujador de Instax o rayarás el cabezal térmico.</p>\n<p>Finalmente, no almacenes cargas en baños ni vehículos al sol. La humedad superior al 75 % deforma el revestimiento ZINK y humedece los sellos químicos, un daño similar al explicado en <a href=\"/curiosidades/que-pasa-si-se-moja-un-rollo-fotografico/\">Consecuencias de Mojar un Rollo Fotográfico: Todo lo Que Necesitas Saber</a>.</p> <h2 id=\"mantenimiento-preventivo-para-evitar-fallos-en-futuras-cargas\">Mantenimiento preventivo para evitar fallos en futuras cargas</h2>\n<p>Conserva los cartuchos Instax cerrados en horizontal entre 15 °C y 25 °C verificando su caducidad. En ZINK, mantén el papel sobrante dentro del sobre sellado y pasa una SmartSheet limpia cada 20 o 30 impresiones para retirar polvo del rodillo. Si guardarás la impresora más de un mes, déjala entre 50 % y 70 % de carga.</p>",
+  "words": 1556,
+  "image": null
+}

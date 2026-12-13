@@ -1,0 +1,127 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-xiaomi-mi-portable-photo-printer/",
+  "slug": "calibracion-color-y-brillo-xiaomi-mi-portable-photo-printer",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-27",
+  "datePublished": "2027-05-27",
+  "dateModified": "2027-05-27",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Xiaomi Mi Portable Photo Printer",
+  "seoTitle": "Ajustar Color y Bordes en Xiaomi Mi Portable Printer",
+  "metaDescription": "Aprende a ajustar color, contraste y bordes en la app de Xiaomi Mi Portable Photo Printer para evitar tonos apagados y aprovechar el papel ZINK 50×76 mm.",
+  "primaryKeyword": "ajustar color app xiaomi mi portable photo printer",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color, contraste y bordes en la app Xiaomi Home para la Mi Portable Photo Printer, desactiva el filtro de luz azul del móvil, carga la tarjeta azul Smart Sheet en cada paquete, sube el brillo entre +10 % y +15 %, modera el contraste y aplica márgenes uniformes de 2 a 4 mm en proporción 3:2.",
+  "keyPoints": [
+    "Desactiva True Tone, Night Shift o filtros cálidos del móvil antes de abrir Xiaomi Home para evitar dominantes azuladas.",
+    "Carga siempre la tarjeta azul Smart Sheet boca abajo al fondo del paquete de 10 hojas ZINK (50 × 76 mm) para calibrar el cabezal térmico.",
+    "Aplica brillo entre +10 % y +15 % y mantén el contraste entre -5 % y 0 % en retratos para compensar la compresión de sombras del papel térmico.",
+    "Usa bordes blancos de 2 a 4 mm en proporción 3:2 (mínimo 1200 × 1800 px) para absorber la tolerancia mecánica de ±0,5 mm de los rodillos.",
+    "Deja enfriar el cabezal 90 segundos entre copias por encima de 28 °C o 5 minutos si aparece el LED naranja de protección térmica."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario o Síntoma",
+      "Ajuste en App Xiaomi Home",
+      "Causa Técnica ZINK (50 × 76 mm)",
+      "Acción Preventiva"
+    ],
+    "rows": [
+      [
+        "Copias oscuras o sombras empastadas",
+        "Brillo +10 % a +15 %; sombras +15 en galería",
+        "El papel reflejado comprime luminancias bajo el 15 %",
+        "Fijar brillo móvil al 75 % y evitar filtros oscuros"
+      ],
+      [
+        "Retratos con piel naranja o rojiza",
+        "Contraste -5 % a 0 %; Saturación +5 %",
+        "Exceso térmico satura el canal magenta/amarillo",
+        "Esperar 90 s entre copias si supera 28 °C"
+      ],
+      [
+        "Tonos azulados o verdosos fríos",
+        "Temperatura de color +5 %; revisar pantalla",
+        "True Tone o Night Shift engañan el balance visual",
+        "Desactivar filtros de luz azul antes de editar"
+      ],
+      [
+        "Rostros o textos cortados en el filo",
+        "Márgenes blancos de 2 a 4 mm en proporción 3:2",
+        "Tolerancia de arrastre ±0,5 mm y sensores 4:3 o 16:9",
+        "Reencuadrar a 3:2 (mín. 1200 × 1800 px)"
+      ],
+      [
+        "Bandas horizontales o LED naranja",
+        "Pausar cola y recalibrar con Smart Sheet",
+        "Cabezal sobrecalentado o curva térmica desajustada",
+        "Cargar siempre tarjeta azul boca abajo; reposar 5 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Impresora protagonista ZINK 50×76 mm"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK con perfil cálido calibrado"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa de película química ISO 800"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos salen más oscuras o rojizas que en la pantalla del móvil?",
+      "a": "La pantalla OLED o IPS del móvil emite luz y muestra un rango dinámico mayor, mientras el papel ZINK de 50 × 76 mm funciona por luz reflejada y pulsos térmicos de 100 °C a 200 °C. Además, si imprimes más de cuatro copias seguidas por encima de 28 °C, el calor acumulado en el cabezal enrojece las pieles. Sube el brillo entre +10 % y +15 %, mantén el contraste en 0 % o -5 % y espera 90 segundos entre impresiones."
+    },
+    {
+      "q": "¿Es obligatorio usar la tarjeta azul Smart Sheet en cada paquete de papel ZINK?",
+      "a": "Sí. La lámina azul lleva un código de barras específico del lote químico que el sensor óptico lee al iniciar el cartucho de 10 hojas para calibrar los voltajes del cabezal térmico y limpiar residuos del rodillo. Sin ella, aumentan las desviaciones de color y las bandas horizontales."
+    },
+    {
+      "q": "¿Cómo pongo bordes blancos estilo instantáneo sin recortar la foto en la app de Xiaomi?",
+      "a": "En el editor de Xiaomi Home selecciona una plantilla o herramienta de marco con margen uniforme de 2 a 4 mm (o 3 mm superiores/laterales y 10–12 mm de pie inferior si buscas estilo instantáneo) y ajusta manualmente el encuadre a proporción 3:2 antes de confirmar la impresión."
+    },
+    {
+      "q": "¿Qué significan las luces LED blanca, azul y naranja en la Mi Portable Photo Printer?",
+      "a": "Blanco fijo indica lista; blanco parpadeante señala arranque, impresión (~45 s) o actualización; azul parpadeante o fijo corresponde al emparejamiento y conexión Bluetooth; naranja fijo o intermitente avisa de tapa abierta, atasco, batería por debajo del 10 % o sobrecalentamiento del cabezal; y el indicador rojo/verde refleja el estado de carga USB."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-pantalla-del-movil-engana-frente-al-papel-zink-de-50-",
+      "text": "Por qué la pantalla del móvil engaña frente al papel ZINK de 50 × 76 mm"
+    },
+    {
+      "id": "preparacion-obligatoria-antes-de-editar-en-xiaomi-home",
+      "text": "Preparación obligatoria antes de editar en Xiaomi Home"
+    },
+    {
+      "id": "calibracion-de-brillo-contraste-saturacion-y-temperatura",
+      "text": "Calibración de brillo, contraste, saturación y temperatura"
+    },
+    {
+      "id": "relacion-de-aspecto-3-2-resolucion-y-bordes-limpios",
+      "text": "Relación de aspecto 3:2, resolución y bordes limpios"
+    },
+    {
+      "id": "codigos-led-de-estado-y-diagnostico-termico",
+      "text": "Códigos LED de estado y diagnóstico térmico"
+    },
+    {
+      "id": "errores-comunes-con-papel-zink-y-conservacion",
+      "text": "Errores comunes con papel ZINK y conservación"
+    }
+  ],
+  "html": "<h2 id=\"por-que-la-pantalla-del-movil-engana-frente-al-papel-zink-de-50-\">Por qué la pantalla del móvil engaña frente al papel ZINK de 50 × 76 mm</h2>\n<p>Al <strong>ajustar el color en la app de Xiaomi Mi Portable Photo Printer</strong>, el primer límite es puramente físico. Tu teléfono emite luz RGB desde un panel OLED o IPS calibrado cerca de 6500 K, mientras la impresora (124 × 85 × 24,6 mm y 181 gramos) imprime sobre papel térmico <strong>ZINK (Zero Ink)</strong> de 50 × 76 mm (exactamente 2 × 3 pulgadas y 0,29 mm de grosor con reverso adhesivo) a una resolución de 313 × 400 ppp.</p>\n<p>Su cabezal térmico aplica pulsos controlados de 100 °C a 200 °C durante unos 45 segundos para revelar cristales leuco de color amarillo, magenta y cian incrustados en tres capas del papel. Al trabajar con luz reflejada y no emitida, el soporte comprime el rango dinámico y empasta sombras por debajo del 15 % de luminancia.</p>\n<p>Frente a la película instantánea química ISO 800 —que tarda 90 segundos en revelarse a 20 °C y cuyas cámaras usan pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V sensibles a caídas de tensión—, la Xiaomi monta una batería Li-Po de 500 mAh a 7,4 V y exige operar entre 15 °C y 30 °C con una humedad relativa del 20 % al 70 %. Puedes ampliar cómo responde esta emulsión ante la humedad y la radiación en nuestro análisis sobre la <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-kodak-step-instant/\">Tecnología de Impresión de la Kodak Step Instant: Durabilidad Frente a Humedad y Luz</a>.</p> <h2 id=\"preparacion-obligatoria-antes-de-editar-en-xiaomi-home\">Preparación obligatoria antes de editar en Xiaomi Home</h2>\n<p>Mover deslizadores sin alinear antes la pantalla del teléfono y la calibración física del cartucho provoca copias erráticas. Completa estas tres comprobaciones previas:</p>\n<ul>\n<li><strong>Desactiva True Tone, Night Shift o Modo Lectura:</strong> los filtros cálidos desplazan el punto blanco hacia 4500 K y te inducen a enfriar la imagen en exceso hasta sacar tonos azulados o verdosos.</li>\n<li><strong>Carga la tarjeta azul Smart Sheet en cada sobre:</strong> coloca las 10 hojas brillantes hacia arriba con la lámina azul mirando hacia abajo en el fondo. El sensor óptico lee ese código de barras para calibrar el voltaje térmico al lote químico y limpiar residuos del cabezal.</li>\n<li><strong>Revisa batería y enlace Bluetooth 5.0:</strong> imprime por encima del 20 % de carga (la recarga USB a 5 V / 1 A completa en unos 50 minutos) para evitar caídas térmicas durante el barrido.</li>\n</ul> <h2 id=\"calibracion-de-brillo-contraste-saturacion-y-temperatura\">Calibración de brillo, contraste, saturación y temperatura</h2>\n<p>En el editor de Xiaomi Home conviene evitar los filtros preestablecidos de contraste extremo y aplicar correcciones manuales contenidas para compensar la menor reflectancia del papel ZINK sin saturar los canales térmicos.</p> <h3>Brillo y recuperación de sombras</h3>\n<p>Una toma equilibrada en pantalla suele salir entre un tercio y medio paso oscura sobre papel de 50 × 76 mm. Sube el <strong>Brillo entre +10 % y +15 %</strong> como ajuste base. En escenas de interior o contraluz, levanta ligeramente las sombras en tu galería antes de importar la foto para conservar detalle en cabello y prendas oscuras.</p> <h3>Contraste, saturación y nitidez</h3>\n<p>Evita superar +5 % de contraste en retratos para no virar pieles claras a naranja ladrillo. Usa <strong>Contraste entre -5 % y 0 %</strong> con <strong>Saturación en +5 %</strong> para personas, y súbela a <strong>+8 % o +12 %</strong> en paisajes diurnos. Añade además un toque de <strong>Nitidez (+10 % a +15 %)</strong> para compensar la ligera difusión térmica de los 313 × 400 ppp.</p> <h3>Compensación por temperatura ambiente</h3>\n<p>Por encima de 28 °C o tras cuatro impresiones seguidas, el cabezal acumula calor residual y genera dominantes cálidas o magentas; enfría la temperatura de color (-5 % a -8 %) y espera 90 segundos entre copias. Bajo 12 °C los tintes pierden intensidad; templa el equipo en un bolsillo interior antes de imprimir. Para comparar perfiles frente a otras tecnologías portátiles, consulta <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-canon-selphy-qx20-vs-zoemini/\">Instax Mini Link 3 vs Canon SELPHY QX20 vs Zoemini 2: ¿Cuál Imprime Mejor?</a>.</p> <blockquote>Ajuste base recomendado: pantalla del móvil al 75 % sin filtro nocturno, brillo +12 %, contraste -5 % en retratos y una copia de prueba antes de imprimir lotes completos.</blockquote> <h2 id=\"relacion-de-aspecto-3-2-resolucion-y-bordes-limpios\">Relación de aspecto 3:2, resolución y bordes limpios</h2>\n<p>El papel ZINK de 50 × 76 mm tiene proporción exacta <strong>3:2 (1,50:1)</strong>, mientras el móvil suele disparar en 4:3 (1,33:1) o 16:9 (1,78:1). Imprimir a sangre sin reencuadrar recorta automáticamente alrededor de un 11 % en fotos 4:3 y hasta un 16 % en fotos 16:9.</p>\n<ul>\n<li><strong>Márgenes de seguridad de 2 a 4 mm:</strong> los rodillos de arrastre tienen una tolerancia mecánica de ±0,5 mm. Configurar un borde blanco uniforme protege rostros cercanos al filo y eleva el contraste percibido. En collages dobles, deja al menos 2 mm de separación central para evitar cortes asimétricos.</li>\n<li><strong>Pie estilo instantáneo:</strong> para anotar fechas con rotulador fino permanente, selecciona una plantilla con 3 mm laterales y superiores y un faldón inferior de 10 a 12 mm.</li>\n<li><strong>Resolución mínima y realidad aumentada:</strong> envía originales de al menos 1200 × 1800 px (evita imágenes comprimidas de mensajería por debajo de 640 × 960 px) y deja libres los 5 mm perimetrales si incrustas funciones de foto con vídeo o audio en AR.</li>\n</ul> <h2 id=\"codigos-led-de-estado-y-diagnostico-termico\">Códigos LED de estado y diagnóstico térmico</h2>\n<p>Interpretar los indicadores luminosos de la impresora evita desperdiciar hojas por bloqueos de alimentación o sobrecalentamiento:</p>\n<ul>\n<li><strong>LED blanco fijo o parpadeante:</strong> fijo indica unidad lista; parpadeante señala arranque, transferencia, impresión activa (~45 s) o actualización de firmware.</li>\n<li><strong>LED Bluetooth azul:</strong> parpadea al buscar emparejamiento y queda fijo cuando el teléfono está conectado.</li>\n<li><strong>LED naranja fijo o intermitente:</strong> tapa mal cerrada, atasco de papel, batería inferior al 10 % o cabezal sobrecalentado; apaga el equipo entre 3 y 5 minutos en un lugar ventilado antes de reanudar.</li>\n<li><strong>LED de carga rojo o verde:</strong> rojo durante la carga por cable USB y verde al completar los 500 mAh.</li>\n</ul> <h2 id=\"errores-comunes-con-papel-zink-y-conservacion\">Errores comunes con papel ZINK y conservación</h2>\n<p>Evita cuatro hábitos cotidianos que arruinan la consistencia cromática entre la primera y la décima hoja:</p>\n<ul>\n<li><strong>Tirar la Smart Sheet antes de acabar el sobre:</strong> guárdala por si necesitas recalibrar tras un atasco y nunca mezcles láminas azules de otro fabricante.</li>\n<li><strong>Aplicar presets con viñetas negras:</strong> los negros comprimidos por debajo de RGB 20 generan bandas horizontales visibles en cielos y fondos lisos.</li>\n<li><strong>Tocar la superficie al salir:</strong> aunque el papel sale seco, espera 10 segundos sujetando solo los bordes antes de retirar el adhesivo trasero para no dejar huellas grasas.</li>\n<li><strong>Guardar sobres abiertos con humedad:</strong> conserva el papel ZINK sellado en un lugar fresco y seco. Si combinas este equipo con película química, revisa nuestras pautas sobre <a href=\"/peliculas-y-papel/caducidad-y-conservacion-instax-mini-contact-sheet/\">Fecha de Caducidad y Cómo Conservar en Nevera el Instax Mini Contact Sheet</a> (recuerda que el papel ZINK nunca debe refrigerarse tras abrirse para evitar condensación).</li>\n</ul>",
+  "words": 1628,
+  "image": null
+}

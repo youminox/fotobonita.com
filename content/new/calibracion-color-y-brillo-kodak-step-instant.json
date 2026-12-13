@@ -1,0 +1,129 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-kodak-step-instant/",
+  "slug": "calibracion-color-y-brillo-kodak-step-instant",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-14",
+  "datePublished": "2027-05-14",
+  "dateModified": "2027-05-14",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Kodak Step Instant",
+  "seoTitle": "Ajustar Color, Brillo y Bordes en App Kodak Step Instant",
+  "metaDescription": "Aprende a calibrar color, contraste y bordes en la app Kodak Step Instant. Datos ZINK 50x76 mm, códigos LED, temperatura óptima y solución de fallos.",
+  "primaryKeyword": "ajustar color app kodak step instant",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar el color en la app KODAK STEP Prints sobre papel ZINK de 50 x 76 mm, carga primero la tarjeta azul de calibración, sube el brillo entre +10 % y +15 %, baja el contraste (-5 %) para proteger las sombras y deja un margen de 2 a 3 mm en bordes, imprimiendo entre 15 °C y 32 °C.",
+  "keyPoints": [
+    "Inserta la tarjeta azul Smart Sheet boca abajo al iniciar cada paquete de 10 hojas ZINK para calibrar el cabezal térmico y limpiar el rodillo.",
+    "Compensa el menor rango dinámico del papel de 50,8 x 76,2 mm subiendo el brillo (+10 % a +15 %) y bajando ligeramente el contraste (-5 % a -10 %) en la app KODAK STEP Prints.",
+    "Recorta a proporción nativa 2:3 antes de añadir marcos y deja un margen de seguridad de 2 a 3 mm frente a la tolerancia mecánica de ±1,5 mm.",
+    "Imprime siempre entre 15 °C y 32 °C con la batería de 7,4 V por encima del 15 % para evitar dominantes magenta o apagados térmicos.",
+    "Interpreta los códigos LED: blanco fijo (lista), blanco parpadeante (imprimiendo en 45-60 s) y rojo parpadeante (atasco o falta de papel)."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro o escenario",
+      "Ajuste recomendado en app / equipo",
+      "Valor o rango técnico exacto",
+      "Efecto directo en papel ZINK (50,8 x 76,2 mm)"
+    ],
+    "rows": [
+      [
+        "Calibración inicial de lote",
+        "Cargar hoja azul Smart Sheet boca abajo",
+        "1 hoja por cada paquete de 10 impresiones",
+        "Limpia rodillos y fija la curva térmica del lote"
+      ],
+      [
+        "Exposición y sombras cerradas",
+        "Subir Brillo y moderar Contraste",
+        "Brillo +10 % a +15 %; Contraste -5 % a -10 %",
+        "Evita empastado en zonas bajo 10 % de luminancia"
+      ],
+      [
+        "Tonos de piel rojizos o cálidos",
+        "Reducir Saturación antes de imprimir",
+        "Saturación -5 % a -10 % (modo sRGB sin True Tone)",
+        "Controla el exceso de activación magenta/amarilla"
+      ],
+      [
+        "Bordes, textos y relación 2:3",
+        "Encuadrar a 2:3 y dejar margen de seguridad",
+        "2 a 3 mm libres (tolerancia mecánica ±1,5 mm)",
+        "Impide cortes asimétricos en marcos blancos o retro"
+      ],
+      [
+        "Temperatura ambiente de uso",
+        "Aclimatar impresora y papel 15 min antes",
+        "Óptimo: 15 °C a 32 °C (límite: 5 °C a 40 °C)",
+        "Previene tonos fríos/magenta o sobrecalentamiento"
+      ],
+      [
+        "Alimentación y estabilidad térmica",
+        "Mantener batería Li-Po cargada vía Micro-USB",
+        "7,4 V / 700 mAh (~25 copias; recargar al 15 %)",
+        "Evita caídas de voltaje frente a pilas AA NiMH de 1,2 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK 50x76 mm con perfil de color equilibrado"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa química ISO 800 de mayor rango dinámico"
+    },
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Alternativa de sublimación 4PASS más fiel en pieles"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos de Kodak Step Instant salen más oscuras o rojizas que en el móvil?",
+      "a": "Porque la pantalla del teléfono emite luz propia en sRGB o Display P3, mientras que el papel ZINK de 50,8 x 76,2 mm refleja la luz ambiental y comprime los negros por debajo del 10 % de luminancia. Subir el brillo entre +10 % y +15 % y atenuar ligeramente la saturación cálida compensa ese desvío antes de la pasada térmica de 45 a 60 segundos."
+    },
+    {
+      "q": "¿Es obligatorio meter la hoja azul Smart Sheet con cada paquete de papel ZINK?",
+      "a": "Sí. Cada paquete de 10 hojas ZINK incluye su propia hoja azul con código de barras que debe colocarse boca abajo en la base de la bandeja. Al expulsarse limpia el cabezal térmico y calibra los pulsos de calor según el lote concreto de cristales de tinte; usar la tarjeta de otro paquete desajusta el balance de blancos."
+    },
+    {
+      "q": "¿Qué significan los códigos LED blanco y rojo en la Kodak Step Instant?",
+      "a": "En el LED de estado, el blanco fijo indica impresora lista y conectada; el blanco parpadeante señala envío por Bluetooth o impresión en curso; y el rojo parpadeante avisa de atasco, bandeja sin papel o tapa mal encajada. En el LED de carga Micro-USB, el rojo fijo muestra carga activa y el verde fijo carga completa."
+    },
+    {
+      "q": "¿Cómo evito que los bordes blancos o marcos se corten descentrados al imprimir?",
+      "a": "Recorta primero la foto a proporción nativa 2:3 en lugar de dejar que la app recorte un archivo 4:3 o 16:9 automáticamente. Después, aplica el marco y mantén al menos 2 a 3 mm de margen libre respecto a rostros, textos o líneas finas para absorber la tolerancia de ±1 a 1,5 mm de los rodillos de arrastre."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-los-colores-cambian-entre-la-pantalla-y-el-papel-zink",
+      "text": "Por qué los colores cambian entre la pantalla y el papel ZINK"
+    },
+    {
+      "id": "calibracion-paso-a-paso-en-la-app-kodak-step-prints",
+      "text": "Calibración paso a paso en la app KODAK STEP Prints"
+    },
+    {
+      "id": "como-ajustar-bordes-proporcion-2-3-y-margenes-de-seguridad",
+      "text": "Cómo ajustar bordes, proporción 2:3 y márgenes de seguridad"
+    },
+    {
+      "id": "temperatura-ambiente-bateria-y-codigos-led-que-afectan-al-color",
+      "text": "Temperatura ambiente, batería y códigos LED que afectan al color"
+    },
+    {
+      "id": "errores-comunes-que-arruinan-tus-copias-zink",
+      "text": "Errores comunes que arruinan tus copias ZINK"
+    }
+  ],
+  "html": "<p>Conseguir copias fieles al <strong>ajustar el color en la app de Kodak Step Instant</strong> exige entender una diferencia óptica fundamental: la pantalla OLED o LCD de tu teléfono emite luz propia en espacio sRGB o Display P3, mientras que el papel adhesivo ZINK de 2 x 3 pulgadas (50,8 x 76,2 mm) refleja la luz ambiental mediante cristales térmicos sin tinta. Si envías una fotografía tal como la ves en el móvil, el resultado habitual será una copia subexpuesta, con sombras cerradas y un marcado subtono rojizo o magenta en los tonos de piel.</p> <h2 id=\"por-que-los-colores-cambian-entre-la-pantalla-y-el-papel-zink\">Por qué los colores cambian entre la pantalla y el papel ZINK</h2>\n<p>A diferencia de las impresoras portátiles de película química como Instax (ISO 800, con revelado fotoquímico de unos 90 segundos a 20 °C) o Polaroid (ISO 640 y entre 10 y 15 minutos de estabilización), la Kodak Step emplea tecnología térmica Zero Ink. Su cabezal aplica pulsos de calor modulados durante una pasada de 45 a 60 segundos a una resolución nativa aproximada de 313 x 400 ppp para activar capas cristalinas de tinte amarillo, magenta y cian integradas en el propio papel.</p>\n<p>Como el sustrato ZINK carece de tinta líquida y posee un rango dinámico más estrecho que el haluro de plata, cualquier zona por debajo del 10 % de luminancia tiende a fundirse en negro sólido. Si quieres profundizar en cómo rinde este sistema frente a la química instantánea tradicional, puedes consultar nuestra comparativa <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-kodak-step-instant/\">Instax Mini Link 2 vs Kodak Step Instant: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"calibracion-paso-a-paso-en-la-app-kodak-step-prints\">Calibración paso a paso en la app KODAK STEP Prints</h2>\n<p>El editor integrado en <strong>KODAK STEP Prints</strong> (disponible para iOS y Android mediante Bluetooth y NFC en dispositivos compatibles) ofrece controles directos para compensar las desviaciones del cabezal térmico antes de gastar hojas.</p> <h3>1. Calibración física previa con la tarjeta azul Smart Sheet</h3>\n<p>Cada paquete de 10 hojas ZINK incluye una tarjeta azul con código de barras. Antes de tocar ningún deslizador en la aplicación, carga el paquete con la tarjeta azul boca abajo en la base de la bandeja. Al iniciar la primera impresión, la impresora expulsa esta lámina en unos segundos para limpiar residuos del rodillo y cargar la curva térmica exacta de ese lote de fabricación.</p> <h3>2. Valores de partida para brillo, contraste y saturación</h3>\n<p>Desactiva temporalmente los modos <em>True Tone</em>, <em>Night Shift</em> o lectura nocturna de tu móvil y sitúa el brillo de la pantalla alrededor del 60 % para juzgar la exposición con realismo. Dentro del menú de edición de la app, aplica estos ajustes base:</p>\n<ul> <li><strong>Brillo (+10 % a +15 %):</strong> levanta los medios tonos y evita que el pelo oscuro, la ropa negra o los interiores con poca luz salgan empastados.</li> <li><strong>Contraste (-5 % a -10 % en escenas duras):</strong> suaviza la transición entre luces altas y sombras; en días muy nublados y planos puedes subirlo +5 % para recuperar volumen.</li> <li><strong>Saturación y balance cálido (-5 % a 0 %):</strong> los cristales ZINK suelen enfatizar rojos y naranjas. Si fotografías retratos, modera la saturación o enfría ligeramente la imagen en una app previa como Snapseed o Lightroom móvil antes de importarla.</li> <li><strong>Previsualización de impresión:</strong> revisa siempre la vista previa final tras aplicar filtros integrados, ya que los filtros tipo <em>vintage</em> suman densidad oscura adicional.</li>\n</ul> <h2 id=\"como-ajustar-bordes-proporcion-2-3-y-margenes-de-seguridad\">Cómo ajustar bordes, proporción 2:3 y márgenes de seguridad</h2>\n<p>La mayoría de smartphones capturan por defecto en relación 4:3 o 16:9, mientras que el papel ZINK de Kodak mide exactamente 50,8 x 76,2 mm (proporción 2:3). Cuando abres una foto 4:3 sin encuadrar, la app recorta automáticamente los extremos laterales o verticales para llenar el lienzo.</p>\n<p>Para trabajar con precisión desde la pestaña de bordes y marcos decorativos de la app:</p>\n<ul> <li><strong>Encuadra antes de poner el marco:</strong> pellizca y desplaza la fotografía hasta definir el recorte 2:3 definitivo antes de seleccionar un borde blanco clásico, temático o con texto.</li> <li><strong>Respeta un margen de seguridad de 2 a 3 mm:</strong> los rodillos de arrastre tienen una tolerancia mecánica de ±1 a 1,5 mm. Si colocas texto, fechas o bordes ultrafinos pegados al perímetro, uno de los lados puede quedar asimétrico tras la expulsión.</li> <li><strong>Evita reescalados agresivos en collages:</strong> si vas a montar composiciones multipanel o formatos específicos de álbum, conviene cuidar la alineación de bordes igual que hacemos al <a href=\"/impresoras-portatiles/imprimir-fotos-carnet-y-collage-instax-link-wide/\">Imprimir Collages, Marcos Polaroid y Fotos Carnet en Instax Link Wide</a>.</li>\n</ul> <h2 id=\"temperatura-ambiente-bateria-y-codigos-led-que-afectan-al-color\">Temperatura ambiente, batería y códigos LED que afectan al color</h2>\n<p>Aunque el ajuste en la app sea impecable, las variables físicas de la impresora condicionan la respuesta cromática del papel térmico:</p>\n<ul> <li><strong>Ventana térmica de trabajo:</strong> el fabricante especifica un rango operativo absoluto de 5 °C a 40 °C, pero la estabilidad de color óptima solo se logra entre <strong>15 °C y 32 °C</strong>. Por debajo de 15 °C el cabezal tarda más en alcanzar la temperatura de activación del amarillo y las copias tienden al magenta; por encima de 32 °C se produce sobreexposición térmica y riesgo de apagado de seguridad. De forma análoga a lo que ocurre en química instantánea —como explicamos en <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-mermaid-tail/\">Cómo Afecta el Frío o Calor al Revelado de Instax Mini Mermaid Tail</a>—, aclimatar el equipo 15 minutos antes de imprimir estabiliza el tono.</li> <li><strong>Estabilidad eléctrica de la batería:</strong> la Kodak Step integra una batería de polímero de litio de 7,4 V (hasta 700 mAh, cargada por Micro-USB a 5 V) capaz de entregar unas 25 impresiones por ciclo. A diferencia de cámaras portátiles que dependen de pilas AA —donde las recargables NiMH de 1,2 V ofrecen menor tensión nominal que las alcalinas de 1,5 V y provocan caídas tempranas de potencia—, la celda interna de 7,4 V mantiene pulsos térmicos uniformes hasta que baja del 15 % de carga. Por debajo de ese umbral, recárgala antes de seguir imprimiendo.</li> <li><strong>Diagnóstico por códigos LED:</strong> el indicador de estado en <strong>blanco fijo</strong> confirma conexión lista; <strong>blanco parpadeante</strong> señala transferencia Bluetooth o impresión activa; <strong>rojo parpadeante</strong> alerta de atasco, bandeja vacía o tapa mal encajada. En el LED de carga, <strong>rojo fijo</strong> indica carga en curso y <strong>verde fijo</strong> batería al 100 %.</li>\n</ul> <h2 id=\"errores-comunes-que-arruinan-tus-copias-zink\">Errores comunes que arruinan tus copias ZINK</h2>\n<p>Evita estos fallos habituales en el flujo diario con la aplicación:</p>\n<ul> <li><strong>Imprimir capturas reenviadas por mensajería:</strong> la compresión de WhatsApp reduce la nitidez real por debajo de los 300 ppp efectivos y genera bandas visibles en cielos azules o degradados suaves.</li> <li><strong>Mezclar la tarjeta azul de otro paquete:</strong> cada lote químico de cristales ZINK requiere su propia Smart Sheet para no descalibrar el balance de blancos.</li> <li><strong>Almacenar las copias bajo calor o sol directo:</strong> al ser un papel termosensible, dejar las fotos en el salpicadero del coche o en ambientes húmedos acelera la pérdida de contraste. Para prolongar su vida útil, sigue estas pautas sobre <a href=\"/trucos/como-evitar-que-tus-fotos-instantaneas-se-arruinen-con-el-tiempo/\">Cómo Evitar que tus Fotos Instantáneas se Arruinen con el Tiempo: Consejos Prácticos y Efectivos</a>.</li>\n</ul>",
+  "words": 1680,
+  "image": null
+}

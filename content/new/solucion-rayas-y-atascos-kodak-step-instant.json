@@ -1,0 +1,127 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-kodak-step-instant/",
+  "slug": "solucion-rayas-y-atascos-kodak-step-instant",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-18",
+  "datePublished": "2027-05-18",
+  "dateModified": "2027-05-18",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Kodak Step Instant",
+  "seoTitle": "Limpiar Cabezal, Rayas y Atascos: Kodak Step Instant",
+  "metaDescription": "Aprende a limpiar el cabezal térmico de tu Kodak Step Instant, usar la hoja azul SmartSheet y eliminar rayas, bandas y atascos de papel ZINK.",
+  "primaryKeyword": "solucionar rayas atascos kodak step instant",
+  "requiresImage": false,
+  "quickAnswer": "Para solucionar rayas y atascos en Kodak Step Instant, pasa primero la hoja azul SmartSheet con el código de barras hacia abajo al cargar un máximo de 10 hojas ZINK de 50x76 mm. Si las bandas persisten, apaga la impresora, limpia el cabezal térmico y los rodillos con alcohol isopropílico al 99%, deja secar dos minutos y comprueba el nivel de batería.",
+  "keyPoints": [
+    "La Kodak Step Instant utiliza papel térmico ZINK de 50 × 76 mm (313 × 400 ppp) y no requiere tintas ni tiempo de revelado posterior.",
+    "Coloca siempre la hoja azul SmartSheet al fondo de la pila con el código de barras hacia abajo al estrenar cada paquete de 10 hojas.",
+    "Limpia el cabezal térmico en frío con un bastoncillo sin pelusa y alcohol isopropílico al 99 % en una sola dirección, dejando secar 3 minutos.",
+    "Mantén el equipo entre 15 °C y 32 °C (40–55 % HR) y carga su batería Li-Po de 7,4 V con un adaptador de 5 V / 1 A para evitar bandas por caída de tensión.",
+    "Ante un atasco (LED rojo parpadeante), nunca tires a la fuerza desde la ranura frontal; apaga el equipo y extrae la hoja en línea recta."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o Código LED",
+      "Causa Técnica Probable",
+      "Solución Recomendada",
+      "Parámetro Clave"
+    ],
+    "rows": [
+      [
+        "Raya vertical fija en todas las copias",
+        "Polvo o resto adhesivo pegado al cabezal térmico",
+        "Limpiar cabezal con alcohol isopropílico al 99 % y secar 3 min",
+        "Cabezal frío (<35 °C) sin pelusa"
+      ],
+      [
+        "Bandas horizontales o copia deslavada",
+        "Batería Li-Po 7,4 V por debajo del 20 % o cargador débil",
+        "Cargar al 100 % con adaptador USB 5 V / 1 A o 2 A",
+        "Li-Po 7,4 V · 700 mAh (~25 fotos)"
+      ],
+      [
+        "Tonos verdosos o colores desviados",
+        "Hoja azul SmartSheet omitida o invertida",
+        "Cargar SmartSheet abajo con código de barras hacia abajo",
+        "10 hojas ZINK 50 × 76 mm máx."
+      ],
+      [
+        "LED rojo parpadeante y hoja trabada",
+        "Más de 10 hojas en bandeja o humedad >70 % HR",
+        "Apagar, retirar exceso y extraer hoja recta sin tirar fuerte",
+        "Humedad ideal 40–55 % HR"
+      ],
+      [
+        "LED rojo parpadeante tras 8-10 fotos",
+        "Sobrecalentamiento de la barra térmica (>150 °C en pulso)",
+        "Pausar 5 minutos entre tandas en ambiente estable",
+        "Rango óptimo 15 °C a 32 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-zoemini-2",
+      "role": "Alternativa ZINK 2×3 compacta"
+    },
+    {
+      "id": "kodak-printomatic",
+      "role": "Cámara instantánea ZINK 50×76 mm"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa sublimación sin bandas"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Con qué frecuencia hay que limpiar el cabezal de la Kodak Step Instant?",
+      "a": "En condiciones normales basta con dejar que la hoja azul SmartSheet limpie y calibre los rodillos cada vez que abres un paquete nuevo de 10 hojas. Solo realiza la limpieza manual con alcohol isopropílico al 99 % si aparecen rayas verticales persistentes o tras imprimir en entornos con polvo o humedad alta."
+    },
+    {
+      "q": "¿Puedo usar papel ZINK de HP Sprocket o Canon Zoemini en la Kodak Step Instant?",
+      "a": "Aunque las hojas de 50 × 76 mm comparten dimensiones físicas, no es recomendable mezclar marcas. Cada fabricante programa su propia tarjeta azul de calibración con curvas térmicas específicas; usar una SmartSheet ajena suele activar el LED rojo parpadeante o generar desviaciones de color y bandas."
+    },
+    {
+      "q": "¿Por qué la Kodak Step Instant parpadea en rojo aunque tenga papel cargado?",
+      "a": "El parpadeo rojo indica un bloqueo en el sensor: puede deberse a que cargaste más de 10 hojas, a que falta o está invertida la hoja azul SmartSheet, a un atasco leve en los rodillos de goma o a protección por sobrecalentamiento tras varias copias consecutivas."
+    },
+    {
+      "q": "¿Es seguro usar alcohol sanitario del 70 % o toallitas húmedas para limpiar el cabezal?",
+      "a": "No. El alcohol de farmacia al 70 % contiene un 30 % de agua y a veces aceites o glicerina que dejan película sobre la cerámica térmica y corroen los contactos. Utiliza únicamente alcohol isopropílico al 99 % aplicado en poca cantidad sobre un bastoncillo sin pelusa."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-rayas-bandas-y-atascos-en-la-kodak-step-instant",
+      "text": "Por qué aparecen rayas, bandas y atascos en la Kodak Step Instant"
+    },
+    {
+      "id": "diagnostico-rapido-mediante-codigos-led-y-sintomas-de-impresion",
+      "text": "Diagnóstico rápido mediante códigos LED y síntomas de impresión"
+    },
+    {
+      "id": "como-usar-la-hoja-azul-smartsheet-para-calibrar-y-limpiar-los-ro",
+      "text": "Cómo usar la hoja azul SmartSheet para calibrar y limpiar los rodillos"
+    },
+    {
+      "id": "limpieza-manual-del-cabezal-termico-paso-a-paso",
+      "text": "Limpieza manual del cabezal térmico paso a paso"
+    },
+    {
+      "id": "como-desatascar-papel-zink-sin-danar-los-engranajes-internos",
+      "text": "Cómo desatascar papel ZINK sin dañar los engranajes internos"
+    },
+    {
+      "id": "mantenimiento-preventivo-y-alternativas-si-buscas-cero-bandas",
+      "text": "Mantenimiento preventivo y alternativas si buscas cero bandas"
+    }
+  ],
+  "html": "<h2 id=\"por-que-aparecen-rayas-bandas-y-atascos-en-la-kodak-step-instant\">Por qué aparecen rayas, bandas y atascos en la Kodak Step Instant</h2>\n<p>La impresora portátil Kodak Step Instant emplea tecnología térmica ZINK (Zero Ink) sobre papel adhesivo de 50 × 76 mm dentro de un chasis de 122 × 78 × 29,85 mm. A diferencia de las películas Fujifilm Instax —que tardan entre 90 segundos y 2 minutos en empezar a revelarse— o de Polaroid i-Type, con 10 a 15 minutos de revelado químico, el papel ZINK prescinde de tintas líquidas y sale completamente seco.</p>\n<p>Cada lámina oculta capas de cristales cian, magenta y amarillo activadas por pulsos de calor a 313 × 400 ppp durante unos 60 segundos por copia. Además, a diferencia de la película instantánea de haluro de plata, la copia no necesita protegerse de la luz tras salir, pero sí exige un paso mecánico limpio. Por esta mecánica térmica directa, cualquier partícula de polvo, resto de pegamento o caída de tensión eléctrica genera líneas verticales fijas, bandas horizontales irregulares o bloqueos de arrastre.</p> <h2 id=\"diagnostico-rapido-mediante-codigos-led-y-sintomas-de-impresion\">Diagnóstico rápido mediante códigos LED y síntomas de impresión</h2>\n<p>Antes de abrir la bandeja o tirar del papel, conviene leer el indicador LED de estado. Su patrón señala si la falla proviene de la alimentación eléctrica —gestionada por una batería interna Li-Po de 7,4 V y 700 mAh para unas 25 copias por carga— o de un obstáculo físico.</p>\n<ul>\n<li><strong>Blanco fijo:</strong> equipo en espera activa, listo para recibir archivos por Bluetooth.</li>\n<li><strong>Blanco parpadeante:</strong> procesamiento e impresión térmica en curso (~60 segundos por hoja).</li>\n<li><strong>Rojo fijo:</strong> compartimento vacío, tapa mal cerrada o batería por debajo del voltaje mínimo de calentamiento.</li>\n<li><strong>Rojo parpadeante:</strong> atasco en los rodillos, SmartSheet incompatible o pausa de protección por sobrecalentamiento.</li>\n<li><strong>Carga rojo a verde:</strong> recarga USB de 5 V / 1 A activa hasta alcanzar carga completa en verde fijo.</li>\n</ul>\n<p>Con menos del 20 % de batería, el cabezal pierde estabilidad térmica y produce franjas pálidas. Ocurre algo similar a las cámaras portátiles con pilas externas, donde unas alcalinas de 1,5 V entregan un pico distinto al de unas NiMH recargables de 1,2 V bajo carga de motor.</p> <h2 id=\"como-usar-la-hoja-azul-smartsheet-para-calibrar-y-limpiar-los-ro\">Cómo usar la hoja azul SmartSheet para calibrar y limpiar los rodillos</h2>\n<p>Cada paquete de 10 hojas ZINK de 50 × 76 mm incluye una tarjeta azul con código de barras llamada SmartSheet. Desecharla o colocarla al revés provoca dominantes verdosas, atascos y suciedad acumulada. Esta lámina ajusta el perfil térmico del lote y barre microresiduos del cabezal y los rodillos.</p>\n<ul>\n<li><strong>Posición en la pila:</strong> coloca la SmartSheet al fondo del paquete, con el código de barras hacia abajo.</li>\n<li><strong>Orientación del papel:</strong> apila un máximo de 10 hojas encima con la cara brillante hacia arriba y el adhesivo abajo.</li>\n<li><strong>Pasada inicial:</strong> cierra la tapa hasta el clic y lanza una impresión; la impresora expulsará primero la tarjeta azul de forma automática.</li>\n</ul>\n<p>No excedas las 10 hojas ni reutilices tarjetas arrugadas de lotes anteriores. Si tras calibrar notas desviaciones leves de contraste, los ajustes digitales ayudan tanto como la limpieza física, tal como detallamos en <a href=\"/impresoras-portatiles/calibracion-color-y-brillo-kodak-mini-3-retro/\">Cómo Ajustar Color, Contraste y Bordes en la App de Kodak Mini 3 Retro</a>.</p> <h2 id=\"limpieza-manual-del-cabezal-termico-paso-a-paso\">Limpieza manual del cabezal térmico paso a paso</h2>\n<p>Cuando una raya vertical se repite en el mismo milímetro tras pasar la SmartSheet, hay suciedad adherida en la barra térmica o grasa en los rodillos. Realiza esta limpieza segura con alcohol isopropílico al 99 % y bastoncillos sin pelusa.</p>\n<h3>1. Apagado y enfriamiento</h3>\n<p>Apaga la Kodak Step Instant, desconecta el cable USB de 5 V y espera 10 minutos si acabas de imprimir. La barra térmica supera los 150 °C durante los pulsos y evaporaría el alcohol al instante.</p>\n<h3>2. Inspección del compartimento</h3>\n<p>Abre la tapa superior, retira las hojas de 50 × 76 mm y guárdalas en su sobre para protegerlas del polvo. Revisa con una linterna la tira térmica junto a la salida y los rodillos negros de goma.</p>\n<h3>3. Limpieza unidireccional y secado</h3>\n<p>Humedece ligeramente un bastoncillo con alcohol isopropílico al 99 % —jamás uses agua ni alcohol del 70 % con aditivos— y deslízalo suavemente en una sola dirección sobre la franja térmica. Limpia los rodillos girándolos a mano con otro bastoncillo y deja secar 3 minutos con la tapa abierta antes de recargar.</p>\n<blockquote>Nunca introduzcas pinzas metálicas, palillos ni papeles abrasivos en la ranura de 50 mm; un microarañazo en la cerámica del cabezal daña esa línea de impresión de forma permanente.</blockquote> <h2 id=\"como-desatascar-papel-zink-sin-danar-los-engranajes-internos\">Cómo desatascar papel ZINK sin dañar los engranajes internos</h2>\n<p>Los atascos suelen ocurrir cuando una esquina entra doblada o la humedad supera el 70 % HR y reblandece el respaldo adhesivo. La Kodak Step Instant funciona entre 5 °C y 40 °C, pero su rango óptimo se ubica entre 15 °C y 32 °C con un 40 % a 55 % de humedad relativa.</p>\n<p>Si una lámina queda a medio salir y el LED parpadea en rojo, nunca tires con fuerza desde la ranura frontal porque podrías romper los dientes del engranaje. Apaga la impresora, abre la tapa trasera y verifica si la hoja desliza hacia delante al liberar la presión. Si sigue trabada bajo el rodillo, cierra la tapa y enciende el equipo unos segundos para forzar una expulsión controlada; si persiste, extráela en línea recta sin retorcerla.</p>\n<p>Cuidar la exposición previa y el entorno térmico también reduce repeticiones innecesarias, como explicamos en la <a href=\"/curiosidades/como-hacer-fotos-de-camara-instantanea/\">Guía Definitiva: ¿Cómo Hacer Fotos de Cámara Instantánea Perfectas?</a>.</p> <h2 id=\"mantenimiento-preventivo-y-alternativas-si-buscas-cero-bandas\">Mantenimiento preventivo y alternativas si buscas cero bandas</h2>\n<p>Para evitar fallos recurrentes, carga la batería con un adaptador estable de 5 V / 1 A o 5 V / 2 A, espera entre 30 y 60 segundos cada 5 impresiones seguidas para disipar calor y guarda los paquetes ZINK sellados por debajo de 30 °C.</p>\n<h3>Errores frecuentes que acortan la vida del cabezal</h3>\n<ul>\n<li><strong>Mezclar paquetes y SmartSheets de otras marcas:</strong> aunque el papel ZINK de 50 × 76 mm comparte medidas entre fabricantes, el código de barras azul varía su curva térmica y provoca bandas de color o errores de lectura.</li>\n<li><strong>Imprimir con cambios bruscos de temperatura:</strong> pasar de un exterior por debajo de 5 °C a una sala cálida genera microcondensación sobre los rodillos y atasca el papel al primer giro.</li>\n<li><strong>Tocar la zona imprimible con los dedos:</strong> la grasa natural de la piel se transfiere al cabezal caliente y crea manchas verticales repetitivas en las siguientes copias.</li>\n</ul>\n<p>Ten presente que los cabezales ZINK son más sensibles al polvo que la sublimación térmica de cinta en tres pasadas. Si imprimes grandes tiradas y quieres olvidarte de rayas térmicas en formatos compactos, compara ambos sistemas en <a href=\"/impresoras-portatiles/canon-selphy-qx20-vs-canon-zoemini-2/\">Canon SELPHY QX20 vs Canon Zoemini 2: Comparativa de Calidad de Color y Costo por Copia</a>.</p>",
+  "words": 1583,
+  "image": null
+}

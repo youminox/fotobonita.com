@@ -1,0 +1,139 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-kodak-mini-3-retro/",
+  "slug": "como-conectar-movil-kodak-mini-3-retro",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-29",
+  "datePublished": "2027-04-29",
+  "dateModified": "2027-04-29",
+  "title": "Cómo Conectar la Kodak Mini 3 Retro a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Kodak Mini 3 Retro a iPhone y Android: Guía",
+  "metaDescription": "Guía paso a paso para conectar la Kodak Mini 3 Retro a iPhone y Android por Bluetooth, su límite sin WiFi, códigos LED y soluciones reales.",
+  "primaryKeyword": "conectar kodak mini 3 retro iphone android",
+  "requiresImage": false,
+  "quickAnswer": "Para conectar la Kodak Mini 3 Retro a iPhone o Android debes usar Bluetooth desde la app oficial KODAK Photo Printer, ya que este modelo no integra módulo WiFi. Enciende la impresora hasta ver el LED blanco fijo y verde parpadeante, activa Bluetooth y ubicación en el móvil, y selecciona la dirección MAC impresa dentro de la compuerta del cartucho.",
+  "keyPoints": [
+    "La Kodak Mini 3 Retro (P300R) se conecta exclusivamente por Bluetooth; no incorpora módulo WiFi ni NFC.",
+    "El emparejamiento debe hacerse dentro de la app KODAK Photo Printer seleccionando la dirección MAC impresa dentro de la compuerta del cartucho.",
+    "En Android 12+ es obligatorio activar Ubicación y Dispositivos cercanos para escanear el enlace BLE, además de quitar restricciones de batería a la app.",
+    "Su batería Li-Po integrada de 620 mAh (carga 5 V / 1 A) rinde ~20 copias de 76 × 76 mm a 291 × 300 ppp en 50-60 s por impresión.",
+    "El LED verde parpadeante indica búsqueda Bluetooth, el verde fijo conexión activa y el rojo parpadeante error de cartucho o atasco."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "iPhone (iOS)",
+      "Android",
+      "Especificación Kodak Mini 3 Retro (P300R)"
+    ],
+    "rows": [
+      [
+        "Protocolo inalámbrico",
+        "Bluetooth directo desde la app",
+        "Bluetooth / BLE desde la app",
+        "Solo Bluetooth integrado (sin módulo WiFi ni NFC)"
+      ],
+      [
+        "Aplicación compatible",
+        "KODAK Photo Printer (App Store)",
+        "KODAK Photo Printer (Google Play)",
+        "Incompatible con KODAK STEP Prints (ZINK)"
+      ],
+      [
+        "Identificador de emparejamiento",
+        "Dirección MAC (XX:XX:XX:XX:XX:XX)",
+        "Dirección MAC en pegatina interna",
+        "Etiqueta blanca dentro de la compuerta del cartucho"
+      ],
+      [
+        "Permisos del sistema requeridos",
+        "Ajustes > KODAK Photo Printer > Bluetooth",
+        "Bluetooth + Ubicación + Dispositivos cercanos",
+        "Sin GPS propio; Android exige Ubicación para escaneo BLE"
+      ],
+      [
+        "Alimentación y voltaje",
+        "Recomendado >20 % carga en impresora",
+        "Desactivar ahorro de batería en la app",
+        "Batería Li-Po 620 mAh (carga USB 5 V / 1 A en 60-90 min; ~20 copias)"
+      ],
+      [
+        "Formato, resolución y tiempo",
+        "Recorte 1:1 en JPEG sRGB (~1200 × 1200 px)",
+        "Recorte 1:1 en JPEG sRGB (~1200 × 1200 px)",
+        "76 × 76 mm (134 × 104 × 30 mm chasis), 291 × 300 ppp, 50-60 s en 4 pasadas"
+      ],
+      [
+        "Rango térmico de trabajo",
+        "Evitar transferencias >1,5 m de distancia",
+        "Evitar interferencias de audio/relojes BLE",
+        "0 °C a 40 °C nominal (óptimo cromático entre 15 °C y 30 °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Consumible oficial 4PASS 76 × 76 mm (60 fotos)"
+    },
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Modelo 2 en 1 con cámara y mismo Bluetooth 4PASS"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Base de sobremesa con carga directa y USB"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Kodak Mini 3 Retro se puede conectar por WiFi sin usar Bluetooth?",
+      "a": "No. La Kodak Mini 3 Retro (P300R) carece de módulo WiFi, WiFi Direct y NFC. Toda impresión desde iPhone o Android se envía por Bluetooth mediante la app KODAK Photo Printer; el teléfono solo usa WiFi o datos para descargas de firmware o acceso a fotos en la nube."
+    },
+    {
+      "q": "¿Por qué Android pide activar la ubicación para conectar la Kodak Mini 3 Retro?",
+      "a": "El sistema operativo Android agrupa el escaneo Bluetooth Low Energy (BLE) bajo el permiso de Ubicación y Dispositivos cercanos para evitar rastreos en segundo plano. Aunque la impresora no tiene GPS, la app KODAK Photo Printer no detectará la dirección MAC si bloqueas ese permiso."
+    },
+    {
+      "q": "¿Qué hago si ya emparejé la impresora en los ajustes Bluetooth de iPhone y la app no la reconoce?",
+      "a": "Debes entrar en Ajustes > Bluetooth de tu iPhone, pulsar el icono de información junto al dispositivo Kodak o su dirección MAC y elegir «Omitir este dispositivo». Después abre la app KODAK Photo Printer y realiza la vinculación únicamente desde el flujo interno de impresión."
+    },
+    {
+      "q": "¿Puedo imprimir fotos mientras la Kodak Mini 3 Retro está conectada al cargador?",
+      "a": "No es recomendable si la batería está muy descargada. La subida de corriente del cabezal térmico durante las cuatro pasadas supera lo que entrega un puerto USB de 5 V / 1 A en tiempo real; carga al menos hasta el 30 % o 40 % (LED verde fijo al llegar al 100 %) antes de imprimir."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-vs-wifi-en-la-kodak-mini-3-retro-como-se-comunica-real",
+      "text": "Bluetooth vs. WiFi en la Kodak Mini 3 Retro: cómo se comunica realmente"
+    },
+    {
+      "id": "preparacion-previa-bateria-voltajes-cartucho-4pass-y-formato-de-",
+      "text": "Preparación previa: batería, voltajes, cartucho 4PASS y formato de imagen"
+    },
+    {
+      "id": "como-conectar-la-kodak-mini-3-retro-a-iphone-ios-paso-a-paso",
+      "text": "Cómo conectar la Kodak Mini 3 Retro a iPhone (iOS) paso a paso"
+    },
+    {
+      "id": "como-conectar-la-kodak-mini-3-retro-a-android-paso-a-paso",
+      "text": "Cómo conectar la Kodak Mini 3 Retro a Android paso a paso"
+    },
+    {
+      "id": "guia-de-codigos-led-temperaturas-operativas-y-viajes",
+      "text": "Guía de códigos LED, temperaturas operativas y viajes"
+    },
+    {
+      "id": "errores-comunes-que-impiden-el-emparejamiento",
+      "text": "Errores comunes que impiden el emparejamiento"
+    }
+  ],
+  "html": "<h2 id=\"bluetooth-vs-wifi-en-la-kodak-mini-3-retro-como-se-comunica-real\">Bluetooth vs. WiFi en la Kodak Mini 3 Retro: cómo se comunica realmente</h2>\n<p>Al estrenar la <strong>Kodak Mini 3 Retro (modelo P300R)</strong>, muchos usuarios buscan conectarla tanto por Bluetooth como a la red WiFi doméstica. La especificación técnica es rotunda: este chasis portátil de <strong>134 × 104 × 30 mm</strong> y <strong>370 g</strong> solo integra transceptor <strong>Bluetooth</strong>. No incluye chip WiFi, WiFi Direct ni enlace NFC.</p>\n<p>La confusión nace porque la aplicación oficial requiere internet en el móvil (WiFi o datos) para validar actualizaciones de firmware o cargar álbumes en la nube. Sin embargo, cada fotografía se envía directamente desde el teléfono hasta la impresora por Bluetooth local a menos de <strong>1,5 metros</strong> de distancia.</p>\n<blockquote><p><strong>Nota técnica:</strong> si necesitas impresión mediante red local o base física con carga directa para el smartphone, consulta <a href=\"/impresoras-portatiles/instax-link-wide-vs-kodak-dock-plus-4pass/\">Instax Link Wide vs Kodak Dock Plus 4PASS: Comparativa de Calidad de Color y Costo por Copia</a>.</p></blockquote> <h2 id=\"preparacion-previa-bateria-voltajes-cartucho-4pass-y-formato-de-\">Preparación previa: batería, voltajes, cartucho 4PASS y formato de imagen</h2>\n<p>Antes de emparejar conviene verificar la estabilidad energética del equipo. Frente a cámaras instantáneas alimentadas por <strong>pilas alcalinas AA de 1,5 V</strong> o recargables <strong>NiMH de 1,2 V</strong> —propensas a caídas de tensión—, la Mini 3 Retro monta una <strong>batería Li-Po integrada de 620 mAh</strong>. Carga por USB a <strong>5 V / 1 A</strong> en <strong>60 a 90 minutos</strong> para rendir unas <strong>20 copias</strong>.</p>\n<p>No imprimas con menos del <strong>20 % de carga</strong>: el cabezal térmico 4PASS demanda picos de corriente elevados y una caída brusca de voltaje corta el enlace Bluetooth a mitad de copia.</p>\n<h3>Tiempos 4PASS frente al revelado químico y ajuste de archivo</h3>\n<ul>\n<li><strong>Medidas y salida térmica:</strong> produce copias cuadradas de <strong>76 × 76 mm (3 × 3 pulgadas)</strong> a <strong>291 × 300 ppp</strong>. Aplica cuatro pasadas (amarillo, magenta, cian y laminado protector) en <strong>50 a 60 segundos</strong>, frente a los <strong>90 segundos a 15 minutos</strong> de revelado químico en película instantánea tradicional.</li>\n<li><strong>Sensibilidad ISO y compresión:</strong> la película instantánea clásica fija la sensibilidad en <strong>ISO 800</strong>, mientras aquí envías archivos digitales sin límite de ISO. Aun así, fotos nocturnas sobre <strong>ISO 1600</strong> añaden ruido; recorta en <strong>1:1 sRGB</strong> cerca de <strong>1200 × 1200 píxeles</strong> para agilizar el Bluetooth.</li>\n<li><strong>Enfoque de origen:</strong> evita imprimir tomas trepidadas siguiendo <a href=\"/problemas-y-soluciones/como-solucionar-fotos-borrosas-en-camaras-instantaneas/\">Cómo Solucionar Fotos Borrosas en Cámaras Instantáneas: Guía Paso a Paso</a>.</li>\n</ul> <h2 id=\"como-conectar-la-kodak-mini-3-retro-a-iphone-ios-paso-a-paso\">Cómo conectar la Kodak Mini 3 Retro a iPhone (iOS) paso a paso</h2>\n<p>En iPhone el bloqueo habitual ocurre al intentar vincular la impresora desde el menú nativo del sistema antes de abrir su aplicación.</p>\n<ul>\n<li><strong>Limpia emparejamientos fallidos:</strong> entra en <strong>Ajustes &gt; Bluetooth</strong>; si aparece un dispositivo Kodak o una clave hexadecimal sin respuesta, pulsa en su icono informativo y toca <strong>Omitir este dispositivo</strong>.</li>\n<li><strong>Instala la aplicación exacta:</strong> descarga <strong>KODAK Photo Printer</strong> en App Store. Evita KODAK STEP Prints, incompatible con cartuchos 4PASS.</li>\n<li><strong>Concede permiso de Bluetooth:</strong> revisa <strong>Ajustes &gt; KODAK Photo Printer</strong> y activa el permiso de <strong>Bluetooth</strong>.</li>\n<li><strong>Anota la dirección MAC:</strong> abre la compuerta lateral del cartucho y localiza la etiqueta blanca con la <strong>dirección MAC</strong> (formato XX:XX:XX:XX:XX:XX), ya que muchos iOS muestran ese código en lugar del nombre comercial.</li>\n<li><strong>Vincula dentro de la app:</strong> mantén pulsado el encendido hasta ver el <strong>LED blanco fijo</strong> y <strong>verde parpadeante</strong>. Selecciona la foto en la app, pulsa imprimir y elige la dirección MAC coincidente.</li>\n</ul> <h2 id=\"como-conectar-la-kodak-mini-3-retro-a-android-paso-a-paso\">Cómo conectar la Kodak Mini 3 Retro a Android paso a paso</h2>\n<p>Android exige permisos adicionales de descubrimiento Bluetooth Low Energy (BLE) aunque la impresora carezca de GPS.</p>\n<ul>\n<li><strong>Activa Bluetooth, Ubicación y Dispositivos cercanos:</strong> habilita ambos ajustes rápidos y, en Android 12 o posterior, concede <strong>Dispositivos cercanos</strong> y <strong>Ubicación</strong> dentro de <strong>Ajustes &gt; Aplicaciones &gt; KODAK Photo Printer &gt; Permisos</strong>.</li>\n<li><strong>Libera la gestión energética:</strong> configura la batería de la app en <strong>Sin restricciones</strong> (especialmente en Xiaomi, Samsung u OPPO) para impedir cortes en segundo plano durante la transferencia.</li>\n<li><strong>Empareja al imprimir:</strong> con el LED verde parpadeando, abre <strong>KODAK Photo Printer</strong>, pulsa el icono de impresión y selecciona la <strong>dirección MAC</strong> de la compuerta hasta confirmar el <strong>LED verde fijo</strong>.</li>\n</ul>\n<p>Si evalúas la estabilidad de conexión frente a otras impresoras portátiles compactas, consulta <a href=\"/impresoras-portatiles/instax-link-wide-vs-xiaomi-mi-portable-photo-printer/\">Instax Link Wide vs Xiaomi Mi Portable Photo Printer: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"guia-de-codigos-led-temperaturas-operativas-y-viajes\">Guía de códigos LED, temperaturas operativas y viajes</h2>\n<p>Los testigos luminosos permiten diagnosticar en segundos cualquier detención:</p>\n<ul>\n<li><strong>LED blanco fijo:</strong> equipo encendido en espera o enfriando el cabezal térmico.</li>\n<li><strong>LED blanco parpadeante:</strong> impresión 4PASS en marcha o actualización de firmware; nunca sujetes el papel durante las cuatro pasadas.</li>\n<li><strong>LED verde parpadeante:</strong> búsqueda activa de enlace Bluetooth.</li>\n<li><strong>LED verde fijo:</strong> Bluetooth conectado o carga completa al 100 %.</li>\n<li><strong>LED rojo fijo:</strong> batería cargando por puerto USB de 5 V.</li>\n<li><strong>LED rojo parpadeante:</strong> falta el cartucho, puerta abierta, cinta térmica destensada o atasco.</li>\n</ul>\n<p>El margen térmico oficial va de <strong>0 °C a 40 °C</strong>, con sublimación óptima entre <strong>15 °C y 30 °C</strong>. Bajo <strong>5 °C</strong> la batería Li-Po pierde entrega de corriente; sobre <strong>35 °C</strong> se activan pausas de enfriamiento. Además, a diferencia del material químico sensible descrito en <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-wide-clasica/\">Cómo Proteger Instax Wide Clásica de los Escáneres de Rayos X y CT en Aeropuertos</a>, los cartuchos 4PASS resisten escáneres de equipaje sin velarse.</p> <h2 id=\"errores-comunes-que-impiden-el-emparejamiento\">Errores comunes que impiden el emparejamiento</h2>\n<h3>1. No aparece el nombre comercial en el Bluetooth del teléfono</h3>\n<p>Varias revisiones de firmware transmiten únicamente la <strong>dirección MAC</strong> de fábrica. Usa la pegatina interior de la compuerta para identificar el código exacto siempre desde dentro de <strong>KODAK Photo Printer</strong>.</p>\n<h3>2. La copia se interrumpe al 30 % o 50 % del envío</h3>\n<p>Suele deberse a archivos HEIC/RAW pesados, interferencias con auriculares o tensión baja. Convierte la imagen a <strong>JPEG sRGB</strong> y conecta la impresora a un cargador fiable de <strong>5 V / 1 A</strong>.</p>\n<h3>3. LED rojo parpadeante tras enlazar correctamente</h3>\n<p>El Bluetooth ya está operativo, pero hay error mecánico en el cartucho. Retíralo, tensa suavemente la cinta sin tocar la superficie, insértalo hasta escuchar el clic y reinicia manteniendo 3 segundos el botón de encendido.</p>",
+  "words": 1516,
+  "image": null
+}

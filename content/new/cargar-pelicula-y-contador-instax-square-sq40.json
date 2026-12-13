@@ -1,0 +1,135 @@
+{
+  "path": "/camaras-instax/cargar-pelicula-y-contador-instax-square-sq40/",
+  "slug": "cargar-pelicula-y-contador-instax-square-sq40",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-02",
+  "datePublished": "2027-05-02",
+  "dateModified": "2027-05-02",
+  "title": "Cómo Cargar el Cartucho y Leer el Contador de la Instax Square SQ40",
+  "seoTitle": "Cómo Cargar Cartucho y Leer Contador Instax Square SQ40",
+  "metaDescription": "Aprende a cargar el cartucho de la Instax Square SQ40 paso a paso, interpretar el contador de fotos (S a 0), los códigos LED y evitar fallos comunes.",
+  "primaryKeyword": "cargar cartucho contador instax square sq40",
+  "requiresImage": false,
+  "quickAnswer": "Para cargar el cartucho en la Instax Square SQ40, abre la tapa trasera, alinea la pestaña amarilla de la película Instax Square (ISO 800) con la marca amarilla del chasis sin presionar el dorso y cierra. El contador marcará «S». Enciende el objetivo, dispara una vez para expulsar la lámina protectora negra y el visor bajará a «10» fotos disponibles.",
+  "keyPoints": [
+    "Alineación amarilla obligatoria: encaja la pestaña del cartucho Instax Square (86 × 72 mm, ISO 800) sin presionar el dorso para no dañar las cápsulas de revelado.",
+    "De «S» a «10»: la letra S indica que la lámina protectora negra sigue dentro; realiza un primer disparo con la LED fija para expulsarla.",
+    "Alimentación exclusiva CR2: la SQ40 requiere dos pilas de litio CR2 de 3 V (6 V en total) con reciclaje de flash ≤ 7,5 s y autonomía de ~30 cartuchos.",
+    "Diagnóstico por luz LED: parpadeo lento significa carga de flash; parpadeo rápido indica error de voltaje o atasco y exige reinicio sin abrir la puerta trasera.",
+    "Revelado y clima: espera ~90 segundos sin agitar la copia y opera entre +5 °C y +40 °C para evitar subexposición térmica."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador o parámetro",
+      "Valor o estado en SQ40",
+      "Significado técnico",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Contador en «S»",
+        "Start (inicio mecánico)",
+        "Cámara vacía o cartucho nuevo aún con lámina protectora negra dentro",
+        "Gira el objetivo a ON y dispara una vez para expulsar la lámina y pasar a «10»"
+      ],
+      [
+        "Contador «10» a «1»",
+        "Cuenta regresiva mecánica",
+        "Número exacto de fotografías ISO 800 disponibles en el cartucho",
+        "Mantén la compuerta trasera cerrada para evitar el velado por luz ambiente"
+      ],
+      [
+        "Contador en «0»",
+        "Cartucho agotado",
+        "Se han expuesto las 10 hojas del paquete de 86 × 72 mm",
+        "Abre la compuerta trasera de forma segura y retira el chasis vacío"
+      ],
+      [
+        "Luz LED encendida fija",
+        "Condensador cargado",
+        "Flash listo (alcance 0,3–2,2 m) y obturador desbloqueado",
+        "Encuadra a más de 0,3 m y presiona el botón disparador"
+      ],
+      [
+        "Luz LED parpadeo lento",
+        "Ciclo de carga (≤ 7,5 s)",
+        "El condensador está acumulando energía de las pilas CR2",
+        "Espera unos segundos sin forzar el disparador hasta que quede fija"
+      ],
+      [
+        "Luz LED parpadeo rápido",
+        "Código de error crítico",
+        "Caída de voltaje en CR2 o atasco de película en rodillos",
+        "No abras la puerta de película; retira y sustituye ambas CR2 con el objetivo en ON"
+      ],
+      [
+        "Alimentación eléctrica",
+        "2 × CR2 Litio (3 V c/u)",
+        "6 V nominales para alto par y reciclaje rápido (frente a 1,5 V AA o 1,2 V NiMH)",
+        "Cambia siempre las dos CR2 a la vez; evita RCR2 de 3,7 V sin regular"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq40",
+      "role": "Cámara analógica protagonista"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Cartucho compatible (20 fotos)"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Almacenamiento tras revelado"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué el contador de mi Instax Square SQ40 marca una «S» después de poner película nueva?",
+      "a": "La letra «S» significa «Start» (inicio) e indica que el cartucho nuevo aún conserva la lámina protectora negra sobre la primera fotografía. Enciende la cámara girando el objetivo, espera a que la luz LED quede fija y dispara una vez sin miedo: la cámara expulsará el protector plástico y el contador bajará automáticamente a «10»."
+    },
+    {
+      "q": "¿Qué pilas usa la Instax Square SQ40 y sirven las recargables?",
+      "a": "La Instax Square SQ40 funciona exclusivamente con dos pilas de litio CR2 de 3 V (6 V en total). No admite pilas AA alcalinas ni recargables NiMH de 1,2 V, y tampoco debes usar baterías RCR2 de 3,7 V sin regulador de voltaje para no dañar el circuito de exposición ni provocar parpadeos de error."
+    },
+    {
+      "q": "¿Qué hago si la luz LED de la SQ40 parpadea rápido y no dispara?",
+      "a": "El parpadeo rápido continuo indica un fallo de tensión en las pilas CR2 o un atasco en el arrastre. No abras la puerta trasera o velarás el cartucho. Con el objetivo en ON, abre la tapa inferior, saca ambas CR2, pulsa el disparador 10 segundos para descargar el condensador, vuelve a OFF e instala dos CR2 nuevas."
+    },
+    {
+      "q": "¿Puedo abrir la tapa trasera antes de que el contador llegue a «0»?",
+      "a": "No. Aunque solo falte una foto, abrir la compuerta trasera con el contador entre «10» y «1» deja entrar luz directa sobre las hojas ISO 800 restantes (que saldrán totalmente blancas) y libera el resorte mecánico devolviendo el contador a «S». Espera siempre a que marque «0»."
+    }
+  ],
+  "toc": [
+    {
+      "id": "preparacion-previa-alimentacion-cr2-y-arquitectura-de-la-sq40",
+      "text": "Preparación previa: alimentación CR2 y arquitectura de la SQ40"
+    },
+    {
+      "id": "como-cargar-el-cartucho-de-pelicula-instax-square-paso-a-paso",
+      "text": "Cómo cargar el cartucho de película Instax Square paso a paso"
+    },
+    {
+      "id": "como-leer-el-contador-mecanico-de-la-sq40-de-la-s-al-0",
+      "text": "Cómo leer el contador mecánico de la SQ40: de la «S» al «0»"
+    },
+    {
+      "id": "codigos-de-la-luz-led-del-flash-y-diagnostico-de-errores",
+      "text": "Códigos de la luz LED del flash y diagnóstico de errores"
+    },
+    {
+      "id": "revelado-rango-termico-y-errores-frecuentes-que-debes-evitar",
+      "text": "Revelado, rango térmico y errores frecuentes que debes evitar"
+    }
+  ],
+  "html": "<p>Dominar cómo <strong>cargar el cartucho y leer el contador de la Instax Square SQ40</strong> evita perder exposiciones por velado accidental y te permite diagnosticar cualquier bloqueo eléctrico en segundos. Aunque su estética recuerda a las cámaras analógicas clásicas, la SQ40 integra un obturador electrónico programado (1/2 a 1/400 s), exposición automática calibrada para película ISO 800 y un contador mecánico de retorno por resorte sincronizado con la compuerta trasera.</p> <h2 id=\"preparacion-previa-alimentacion-cr2-y-arquitectura-de-la-sq40\">Preparación previa: alimentación CR2 y arquitectura de la SQ40</h2>\n<p>Antes de abrir un cartucho nuevo, revisa el estado energético de la cámara. Con unas dimensiones de 134,2 × 120,2 × 60,5 mm y un peso de 453 g en vacío, la Instax Square SQ40 aloja un motor de arrastre de alto par y un flash automático de disparo constante cuyo alcance efectivo abarca de 0,3 a 2,2 metros.</p>\n<p>A diferencia de modelos básicos como los analizados en <a href=\"/camaras-instax/instax-mini-40-vs-instax-pal-comparativa/\">Instax Mini 40 vs Instax Pal: Comparativa Técnica, Formato y Cuál Comprar</a> —donde las cámaras Mini emplean dos pilas AA de 1,5 V alcalinas y sufren caídas de tensión con recargables NiMH de 1,2 V—, la Instax Square SQ40 requiere <strong>dos pilas de litio CR2 de 3 V</strong> en serie (6 V nominales). Esta configuración garantiza un reciclaje del flash igual o inferior a 7,5 segundos y autonomía para unos 30 cartuchos de 10 fotos.</p>\n<ul> <li><strong>Sustitución simultánea:</strong> cambia ambas pilas CR2 a la vez; mezclar una celda nueva con otra gastada provoca caídas de tensión al expulsar la lámina.</li> <li><strong>Evita celdas sin regular:</strong> no uses baterías RCR2 de 3,7 V sin regulador de voltaje, pues el exceso de tensión daña el circuito de exposición (Lv 5,0 a 15,5).</li> <li><strong>Polaridad correcta:</strong> alinea los polos + y − con el diagrama del compartimento inferior antes de cerrar la tapa.</li>\n</ul> <h2 id=\"como-cargar-el-cartucho-de-pelicula-instax-square-paso-a-paso\">Cómo cargar el cartucho de película Instax Square paso a paso</h2>\n<p>La SQ40 admite únicamente película instantánea Instax Square de sensibilidad <strong>ISO 800</strong>, con láminas de 86 × 72 mm y área útil cuadrada de 62 × 62 mm. Tanto en película estándar blanca como en marcos especiales —detallados en <a href=\"/peliculas-y-papel/instax-square-black-frame-vs-instax-square-sunset/\">Instax Square Black Frame vs Instax Square Sunset: Diferencias en Color, Medidas y Costo por Foto</a>—, el montaje sigue cinco pasos precisos:</p>\n<ul> <li><strong>1. Verifica el contador antes de abrir:</strong> confirma que la mirilla trasera muestre «0» o «S». Si marca entre 1 y 10, quedan hojas sin exponer.</li> <li><strong>2. Abre la compuerta trasera:</strong> desliza hacia abajo el pestillo superior derecho y abate la puerta con suavidad.</li> <li><strong>3. Sujeta solo los bordes rígidos:</strong> al sacar el cartucho de su bolsa de aluminio, tómalo por los laterales. No presiones las dos ventanas traseras cubiertas con lámina negra; detrás están las hojas fotosensibles y las cápsulas de pasta alcalina.</li> <li><strong>4. Alinea las marcas amarillas:</strong> haz coincidir la pestaña amarilla superior del cartucho con la muesca amarilla pintada en el marco interno de la cámara.</li> <li><strong>5. Cierra hasta el clic:</strong> asienta el cartucho plano sin empujar el centro y cierra la compuerta hasta bloquear el pestillo.</li>\n</ul> <blockquote><strong>Dato técnico:</strong> si notas resistencia al cerrar la compuerta, no la fuerces. Retira el cartucho y comprueba que la pestaña amarilla encaje en su guía; de lo contrario, los palpadores internos bloquearán el motor.</blockquote> <h2 id=\"como-leer-el-contador-mecanico-de-la-sq40-de-la-s-al-0\">Cómo leer el contador mecánico de la SQ40: de la «S» al «0»</h2>\n<p>En la parte inferior derecha del respaldo se sitúa una mirilla circular con disco numérico mecánico. Este indicador no consume batería: avanza mediante un trinquete conectado al motor de expulsión y se reinicia por resorte al abrir la tapa trasera.</p> <h3>Qué significa la letra «S» tras insertar un cartucho nuevo</h3>\n<p>Al cerrar la puerta con un paquete nuevo, el visor marcará la letra <strong>«S» (Start)</strong>. Esta indicación señala que la lámina protectora negra sigue dentro cubriendo la primera copia. Si quieres conocer el origen de esta señal en distintas marcas, lee <a href=\"/curiosidades/que-significa-la-s-en-la-camara-instantanea/\">Descubre ¿Qué Significa la S en las Cámaras Instantáneas? | Guía</a>.</p>\n<p>Para avanzar de «S» a «10», gira el anillo del objetivo (f = 65,75 mm, f/12,6) hasta la posición de encendido —el primer clic enfoca desde 0,3 m a infinito y un segundo giro activa el modo Selfie de 0,3 a 0,5 m—, aguarda a que la luz LED quede fija y pulsa el disparador una vez. La cámara expulsará el protector negro y el contador bajará a <strong>10</strong>.</p> <h3>Cuenta regresiva y el peligro de abrir antes del «0»</h3>\n<p>Cada fotografía resta una unidad (10, 9, 8... hasta 1). Tras disparar la décima exposición, el dial muestra <strong>«0»</strong>; solo entonces es seguro abrir el respaldo y retirar la carcasa vacía. Si abres la compuerta con el visor entre «10» y «1», la luz ambiente velará las hojas restantes dejándolas blancas y el resorte devolverá el contador a «S», perdiendo la referencia real.</p> <h2 id=\"codigos-de-la-luz-led-del-flash-y-diagnostico-de-errores\">Códigos de la luz LED del flash y diagnóstico de errores</h2>\n<p>Junto al visor Galileano inverso (0,4×) se encuentra la lámpara de carga del flash, clave para distinguir entre espera normal y fallo eléctrico:</p>\n<ul> <li><strong>Apagada:</strong> equipo desconectado (incluye autoapagado tras 5 minutos sin uso) o pilas CR2 agotadas.</li> <li><strong>Parpadeo lento:</strong> condensador del flash cargando (hasta 7,5 s con pilas nuevas). Mientras parpadea, el disparador permanece bloqueado.</li> <li><strong>Encendida fija:</strong> condensador listo; la cámara puede medir la escena y disparar.</li> <li><strong>Parpadeo rápido continuo:</strong> código de error por caída de voltaje en las CR2 bajo carga o atasco mecánico de película.</li>\n</ul> <h3>Reinicio seguro (hard reset) ante bloqueos de expulsión</h3>\n<p>Ante un parpadeo rápido, <strong>jamás abras la tapa trasera de película</strong>. Mantén el objetivo extendido en ON, abre la tapa inferior de baterías y extrae ambas CR2. Pulsa el disparador durante 10 segundos para descargar el condensador (o espera 30 a 60 segundos), gira el objetivo a OFF, coloca dos CR2 de 3 V nuevas respetando la polaridad y vuelve a encender para liberar el mecanismo.</p> <h2 id=\"revelado-rango-termico-y-errores-frecuentes-que-debes-evitar\">Revelado, rango térmico y errores frecuentes que debes evitar</h2>\n<p>Tras la expulsión, el revelado químico tarda unos <strong>90 segundos</strong> a temperatura ambiente. Coloca la copia boca abajo sobre una superficie plana; agitarla o doblarla fragmenta la emulsión y genera manchas en el marco de 62 × 62 mm.</p>\n<p>La ventana térmica operativa de la SQ40 oscila entre <strong>+5 °C y +40 °C</strong>. Por debajo de +5 °C la pasta reveladora se vuelve espesa y produce tonos azulados o subexpuestos (guarda la copia en un bolsillo interior junto al calor corporal durante esos 90 segundos). Por encima de +40 °C aumenta el riesgo de velado térmico. Evita también tapar los dos sensores frontales de exposición junto al flash, disparar a menos de 0,3 m o tirar con pinzas de una lámina atascada.</p>",
+  "words": 1651,
+  "image": null
+}

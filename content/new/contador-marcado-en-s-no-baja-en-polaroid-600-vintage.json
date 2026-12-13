@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/contador-marcado-en-s-no-baja-en-polaroid-600-vintage/",
+  "slug": "contador-marcado-en-s-no-baja-en-polaroid-600-vintage",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-02",
+  "datePublished": "2027-05-02",
+  "dateModified": "2027-05-02",
+  "title": "El Contador de Fotos Se Queda en S y No Avanza en Polaroid 600 Vintage: Solución Paso a Paso",
+  "seoTitle": "Contador en S no baja en Polaroid 600 vintage: solución",
+  "metaDescription": "¿El contador marcado en S no baja en tu Polaroid 600 vintage? Aprende a revisar batería de 6V, pestaña de puerta, rodillos y engranajes paso a paso.",
+  "primaryKeyword": "contador marcado en s no baja polaroid 600 vintage",
+  "requiresImage": false,
+  "quickAnswer": "Si el contador marcado en S no baja en tu Polaroid 600 vintage, revisa primero que uses película 600 con batería interna de 6 V (no i-Type sin pila) y que su voltaje supere los 5,4 V. Limpia los contactos traseros con alcohol isopropílico, asegúrate de que la puerta cierre sin holgura y desbloquea la pestaña mecánica del contador.",
+  "keyPoints": [
+    "La «S» (Start) significa que la cámara espera completar el ciclo de expulsión de la lámina protectora negra (darkslide) tras cerrar la puerta.",
+    "Las Polaroid 600 vintage requieren película ISO 640 tipo 600 con pila integrada de 6 V; los cartuchos i-Type (0 V) no mueven el motor.",
+    "Un voltaje inferior a 5,4 V bajo carga o pilas AA NiMH de 1,2 V en adaptadores externos impide que la rueda avance de S a 10.",
+    "La pasta reveladora seca en los rodillos de acero de 79 mm y la holgura de 1–2 mm en la puerta bloquean el mecanismo de reinicio.",
+    "Con cartuchos actuales de 8 tomas en visores vintage de 10, es completamente normal que el contador se pare en el número 2 al terminarse."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma observado",
+      "Estado LED / Motor",
+      "Causa técnica probable",
+      "Medición o dato clave",
+      "Acción correctiva"
+    ],
+    "rows": [
+      [
+        "Contador en S y no expulsa darkslide",
+        "Sin luz LED ni ruido de motor",
+        "Cartucho i-Type sin pila, batería 600 agotada o contactos sulfatados",
+        "Tensión < 5,2 V (óptima 5,8–6,2 V)",
+        "Instalar Polaroid 600 nueva y limpiar lengüetas de latón"
+      ],
+      [
+        "Contador en S, motor débil y se detiene",
+        "LED verde parpadea > 15 s o se apaga",
+        "Batería débil por frío o caducidad; rodillos frenados por pasta seca",
+        "Temperatura < 13 °C o carga > 15 s",
+        "Templar cámara a 20–25 °C y limpiar rodillos de 79 mm"
+      ],
+      [
+        "Expulsa darkslide y fotos, pero sigue en S",
+        "LED verde fijo en 3–8 s; disparo normal",
+        "Pestaña de reinicio de puerta atascada o trinquete del visor trabado",
+        "Holgura puerta > 1 mm o grasa reseca",
+        "Ajustar cierre de puerta y liberar rueda contadora sin forzar"
+      ],
+      [
+        "Contador baja de 10 a 2 y se para",
+        "Flash carga normal y expulsa sin fallos",
+        "Comportamiento normal con cartuchos modernos de 8 fotos en visor de 10",
+        "Cartucho actual: 8 tomas (107 × 88 mm, ISO 640)",
+        "Calcular 8 disparos reales y no forzar el dial"
+      ],
+      [
+        "Fallo con adaptador externo de pilas AA",
+        "Parpadeo errático o bloqueo de avance",
+        "Uso de pilas AA NiMH de menor voltaje nominal en lugar de 1,5 V",
+        "4 × AA 1,2 V (4,8 V) frente a 1,5 V (6,0 V)",
+        "Emplear alcalinas o litio de 1,5 V o cartucho 600 original"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película original con batería de 6 V integrada"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa moderna recargable por USB-C compatible con 600"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara instantánea avanzada con control manual completo"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi Polaroid 600 expulsa el darkslide pero el contador sigue marcado en S?",
+      "a": "Cuando la cámara realiza el ciclo eléctrico normal pero el visor no pasa de S a 10, la avería es puramente mecánica. Suele deberse a una holgura de 1 o 2 mm en la compuerta que impide retraer la pestaña de reinicio, o a grasa envejecida que pega el trinquete plástico de la rueda contadora. Limpia el borde de cierre y ejercita la pestaña suavemente con una espátula de nailon antes de acudir a taller."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid i-Type en una Polaroid 600 vintage?",
+      "a": "No de forma directa. Aunque ambos formatos miden 107 × 88 mm y tienen sensibilidad ISO 640, los cartuchos i-Type no incluyen la batería plana de 6 V en su base. Sin esa pila, una Polaroid 600 vintage no encenderá el LED, no expulsará la lámina negra y el contador nunca bajará de la S."
+    },
+    {
+      "q": "¿Es normal que el contador se detenga en el número 2 cuando se acaba el cartucho?",
+      "a": "Sí, es completamente normal. Las cámaras vintage fueron fabricadas cuando los cartuchos Polaroid 600 traían 10 fotografías, por lo que su rueda cuenta del 10 al 1. Los paquetes actuales traen 8 exposiciones; al avanzar de la S al 10 y realizar 8 disparos, la ventanilla marcará el número 2 cuando el cartucho quede vacío."
+    },
+    {
+      "q": "¿Cómo mido si la batería del cartucho Polaroid 600 tiene fuerza suficiente?",
+      "a": "Coloca un multímetro en escala de corriente continua sobre los dos contactos metálicos rectangulares de la base del cartucho. Una batería nueva debe arrojar entre 5,8 V y 6,2 V. Si mide menos de 5,4 V, perderá demasiada tensión bajo la demanda del motor y bloqueará el avance en la letra S."
+    }
+  ],
+  "toc": [
+    {
+      "id": "que-significa-la-s-y-como-avanza-el-contador-de-la-polaroid-600",
+      "text": "Qué significa la «S» y cómo avanza el contador de la Polaroid 600"
+    },
+    {
+      "id": "diagnostico-inicial-fallo-de-alimentacion-frente-a-atasco-mecani",
+      "text": "Diagnóstico inicial: fallo de alimentación frente a atasco mecánico"
+    },
+    {
+      "id": "solucion-paso-a-paso-cuando-el-contador-en-s-no-avanza",
+      "text": "Solución paso a paso cuando el contador en S no avanza"
+    },
+    {
+      "id": "temperatura-revelado-y-errores-comunes-a-evitar",
+      "text": "Temperatura, revelado y errores comunes a evitar"
+    },
+    {
+      "id": "cuando-acudir-al-taller-o-elegir-una-alternativa-moderna",
+      "text": "Cuándo acudir al taller o elegir una alternativa moderna"
+    }
+  ],
+  "html": "<p>Ver que el <strong>contador marcado en S no baja en una Polaroid 600 vintage</strong> (como los modelos Sun 600 LMS, Impulse, OneStep 600 o 636) es una avería habitual al rescatar estas cámaras de los años ochenta y noventa. Antes de abrir la carcasa, distingue dos escenarios: el bloqueo eléctrico —ni siquiera expulsa la lámina protectora negra— y el bloqueo mecánico del visor, donde disparas normalmente pero el dial permanece en «S».</p> <h2 id=\"que-significa-la-s-y-como-avanza-el-contador-de-la-polaroid-600\">Qué significa la «S» y cómo avanza el contador de la Polaroid 600</h2>\n<p>En la serie Polaroid 600 clásica, la letra <strong>S (Start)</strong> indica posición de carga inicial. Al abrir la compuerta frontal, una leva libera el trinquete del visor y un muelle devuelve la rueda a «S».</p>\n<p>Cuando introduces un cartucho 600 —de <strong>107 × 88 mm</strong> exteriores, imagen de <strong>79 × 79 mm</strong> e <strong>ISO 640</strong>— y cierras la puerta, un microinterruptor activa el motor. Este mueve el brazo selector (<em>pick arm</em>) para expulsar la lámina protectora oscura (<em>darkslide</em>) y gira el tren de engranajes un ciclo completo, empujando la rueda de la <strong>S al número 10</strong>.</p>\n<blockquote><p><strong>Dato clave:</strong> las Polaroid 600 vintage llevan rueda del 10 al 1 porque los cartuchos originales traían 10 fotos. Los paquetes actuales traen <strong>8 exposiciones</strong>; por eso el contador se detendrá en el <strong>2</strong> al agotarse, una diferencia notable frente a cómo <a href=\"/curiosidades/cuantas-fotos-tiene-un-rollo-de-instax/\">cada rollo Instax mantiene sus 10 tomas completas</a>.</p></blockquote> <h2 id=\"diagnostico-inicial-fallo-de-alimentacion-frente-a-atasco-mecani\">Diagnóstico inicial: fallo de alimentación frente a atasco mecánico</h2>\n<p>Observa el motor y el piloto trasero tras cerrar la puerta para identificar la causa exacta:</p> <h3>1. Película 600 con pila (6 V) frente a cartucho i-Type (0 V)</h3>\n<p>El error más común es cargar película Polaroid i-Type. Aunque mide exactamente <strong>107 × 88 mm</strong> y tiene <strong>ISO 640</strong>, la i-Type carece de batería interna porque está pensada para cámaras modernas recargables. Una Polaroid 600 vintage depende totalmente de la batería plana de <strong>6 V</strong> integrada en la base del cartucho 600.</p>\n<p>Con película 600 caducada, la tensión cae. En vacío debe marcar entre <strong>5,8 V y 6,2 V</strong>; por debajo de <strong>5,3 V – 5,4 V</strong> bajo carga, el motor se frena antes de completar el ciclo y el contador no abandona la «S».</p> <h3>2. Códigos LED y voltajes en adaptadores (1,5 V frente a NiMH 1,2 V)</h3>\n<ul>\n<li><strong>LED apagado por completo al abrir el flash o presionar a medias el disparador:</strong> ausencia total de 6 V en placa (cartucho i-Type, batería muerta o contactos doblados).</li>\n<li><strong>LED rojo, ámbar o verde parpadeante más de 15 segundos:</strong> el condensador del flash (<strong>280–330 V</strong>) no logra cargarse por caída de tensión. Con pila sana pasa a <strong>verde fijo en 3 a 8 segundos</strong>.</li>\n<li><strong>Adaptadores externos con pilas AA:</strong> si usas un soporte de 4 pilas AA para adaptar película i-Type o flashes externos, evita recargables NiMH de <strong>1,2 V</strong> (4 × 1,2 V = <strong>4,8 V</strong>), insuficientes para arrancar el motor. Usa alcalinas o litio de <strong>1,5 V</strong> (<strong>6,0 V</strong>) o cartuchos 600 originales.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-cuando-el-contador-en-s-no-avanza\">Solución paso a paso cuando el contador en S no avanza</h2> <h3>Paso 1: Limpia y eleva los contactos traseros de latón</h3>\n<p>Abre la compuerta vacía y localiza en el fondo inferior izquierdo las dos lengüetas de latón que hacen contacto con el cartucho. Limpia cualquier óxido verdoso con un bastoncillo y <strong>alcohol isopropílico al 99 %</strong> —nunca lija ni agua—. Verifica que sobresalgan <strong>2 a 3 mm</strong> sobre el plástico; si están aplastadas, álzalas 1 mm con pinzas no conductoras.</p> <h3>Paso 2: Desengrasa los rodillos de acero de 79 mm</h3>\n<p>Los dos rodillos de la puerta distribuyen la pasta reveladora alcalina. El reactivo cristalizado en sus extremos frena el <em>darkslide</em> y provoca una parada del motor antes de accionar el contador. Límpialos girando el engranaje lateral blanco con un paño sin pelusas humedecido en alcohol isopropílico o agua tibia hasta dejarlos brillantes. Mantenerlos impecables evita también defectos repetitivos, igual que al <a href=\"/guias-y-soluciones/fotos-con-lineas-verticales-repetitivas-en-instax-square-sq1-y-sq40/\">eliminar marcas de rodillo en cámaras Instax Square</a>.</p> <h3>Paso 3: Revisa la puerta, la pestaña de reinicio y el brazo selector</h3>\n<p>Examina el borde superior izquierdo de la compuerta: ahí se ubica la pequeña pestaña mecánica de reinicio que libera la rueda al cerrar. Una holgura de apenas <strong>1 a 2 mm</strong> por pestillo cedido o por una lámina antiluz (<em>frog tongue</em>) mal encajada impide que la rueda engrane. Revisa también en la esquina trasera izquierda que el gancho del brazo selector (<em>pick arm</em>) no esté doblado hacia abajo.</p> <h3>Paso 4: Libera la rueda contadora si la cámara sí dispara</h3>\n<p>Si la cámara expulsa la lámina y dispara las 8 fotos pero el visor sigue en «S», el problema es grasa reseca de hace décadas en los dientes del trinquete o un muelle suelto. Con la cámara vacía, presiona suavemente la pestaña de reinicio con una espátula de nailon mientras abres y cierras la puerta 8 veces. Nunca uses aerosoles tipo WD-40 (dañan el plástico ABS y velan la emulsión). Si persiste, un técnico debe abrir el chasis —descargando primero el condensador de más de <strong>300 V</strong>— para lubricar el eje con grasa de silicona.</p> <h2 id=\"temperatura-revelado-y-errores-comunes-a-evitar\">Temperatura, revelado y errores comunes a evitar</h2>\n<p>El rango operativo ideal de la película Polaroid 600 es de <strong>13 °C a 28 °C</strong>. Por debajo de <strong>13 °C</strong>, la resistencia interna de la batería sube bruscamente, el voltaje cae bajo carga del motor y el ciclo se bloquea en «S», además de exigir entre <strong>10 y 15 minutos</strong> de revelado protegido a 21 °C para evitar tonos azulados.</p>\n<ul>\n<li><strong>Abrir la puerta a mitad de cartucho sin cuarto oscuro:</strong> vela la foto superior y resetea el contador a «S», haciendo que al cerrar expulse una foto buena creyendo que es el <em>darkslide</em>.</li>\n<li><strong>Probar con cartones finos:</strong> se doblan en la ranura de salida de <strong>0,4 mm</strong> y atascan los rodillos.</li>\n<li><strong>Usar carretes caducados hace más de 3 años:</strong> la pasta seca agrieta las bolsas y bloquea el arrastre.</li>\n<li><strong>Forzar la rueda desde fuera:</strong> rompe los dientes plásticos del trinquete.</li>\n</ul> <h2 id=\"cuando-acudir-al-taller-o-elegir-una-alternativa-moderna\">Cuándo acudir al taller o elegir una alternativa moderna</h2>\n<p>Si con un cartucho 600 nuevo, contactos limpios y rodillos desengrasados el motor zumba sin arrastrar o emite chasquidos metálicos, habrá un engranaje mellado o un interruptor S3/S5 sulfatado en el chasis interior. En modelos exclusivos como Impulse AF o Sun 660 con enfoque por sonar merece la pena una revisión técnica; para uso diario sin imprevistos resulta más práctico dar el salto a cámaras modernas con batería USB-C o apoyar tus salidas con <a href=\"/guias-y-soluciones/mejores-impresoras-fotos-bluetooth-para-iphone/\">impresoras fotográficas portátiles compatibles con iPhone</a>.</p>",
+  "words": 1676,
+  "image": null
+}
