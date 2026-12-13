@@ -1,0 +1,119 @@
+{
+  "path": "/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-now-y-now-plus/",
+  "slug": "fotos-salen-completamente-negras-en-polaroid-now-y-now-plus",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Por Qué las Fotos Salen Completamente Negras en Polaroid Now y Now+: Solución Paso a Paso",
+  "seoTitle": "Fotos Negras en Polaroid Now y Now+: Causas y Solución",
+  "metaDescription": "¿Tus fotos salen completamente negras en Polaroid Now o Now+? Revisa fallos de flash, ISO 640, códigos LED, obturador y cómo resolverlo paso a paso.",
+  "primaryKeyword": "fotos salen completamente negras polaroid now",
+  "requiresImage": false,
+  "quickAnswer": "Las fotos completamente negras en Polaroid Now y Now+ se deben casi siempre a subexposición severa: disparar en interiores sin flash con película ISO 640, contraluces que engañan al fotómetro o ajustes erróneos en el Modo Manual de la app (f/32–f/64). Activa el flash, ilumina frontalmente al sujeto, usa el botón +/- en +1/2 EV y comprueba si el obturador abre.",
+  "keyPoints": [
+    "La película Polaroid i-Type y 600 trabaja a ISO 640 con aperturas de f/11 a f/64, por lo que interiores o sombras sin flash producen copias negras.",
+    "El flash efectivo cubre de 0,6 a 2,5 metros y necesita de 5 a 8 segundos para recargar el condensador entre disparos.",
+    "En la Polaroid Now+, el Modo Manual en la app (f/32–f/64 con velocidad rápida) o filtros frontales sin compensar provocan subexposición severa.",
+    "La batería interna de litio de 3,7 V y 750 mAh (USB-C) avisa con el código «b» parpadeando 5 veces cuando no tiene potencia para el flash.",
+    "Revelar por debajo de 13 °C ralentiza la química durante los 10–15 minutos del revelado y oscurece la fotografía."
+  ],
+  "comparison": {
+    "columns": [
+      "Causa técnica",
+      "Síntoma en copia (107 × 88 mm) / LED",
+      "Parámetro crítico afectado",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Disparo interior sin flash",
+        "Copia negra total o solo foco brillante; LED del rayo apagado",
+        "ISO 640 + apertura f/11 + 1/200–1 s",
+        "Activa el flash y sitúate entre 0,6 y 2,5 m del sujeto"
+      ],
+      [
+        "Modo Manual o filtro en Now+",
+        "Subexposición severa incluso de día; LED Bluetooth azul activo",
+        "Diafragma f/32–f/64 o filtro frontal (-2 pasos)",
+        "Cierra la app, reinicia la cámara y usa f/11 o +1/2 EV"
+      ],
+      [
+        "Contraluz o sensor tapado",
+        "Fondo grisáceo y sujeto negro; sin aviso LED de error",
+        "Medición frontal de luz engañada",
+        "Coloca el sol o foco detrás de ti y libera el sensor frontal"
+      ],
+      [
+        "Batería interna agotada",
+        "Flash débil o sin disparo; código «b» parpadeando 5 veces",
+        "Batería Li-ion 3,7 V / 750 mAh bajo umbral",
+        "Carga por USB-C (5 V / 1 A) unas 2 horas hasta LED verde"
+      ],
+      [
+        "Obturador bloqueado o frío extremo",
+        "Negro uniforme bajo sol directo o tonos muy oscuros azulados",
+        "Láminas del obturador o revelado < 13 °C",
+        "Verifica apertura con cartucho vacío o revela entre 13 y 28 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara estándar (i-Type / 600)"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Cámara Bluetooth con Modo Manual"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película oficial ISO 640 (16 fotos)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo hacer fotos en interiores sin flash con la Polaroid Now sin que salgan negras?",
+      "a": "No. La película Polaroid i-Type y 600 tiene sensibilidad ISO 640 y el objetivo parte de f/11. En habitaciones con luz doméstica, la cámara necesita casi siempre el destello del flash (alcance óptimo de 0,6 a 2,5 metros) para exponer la emulsión correctamente. Solo puedes desactivarlo al sol directo o usando tiempos largos en trípode desde el Modo Manual de la Polaroid Now+."
+    },
+    {
+      "q": "¿Qué significan las letras «b», «L» y «c» en el contador LED trasero?",
+      "a": "El código «b» parpadeando cinco veces indica batería baja (batería interna de 3,7 V y 750 mAh), lo que impide cargar el condensador del flash. El código «L» señala un fallo en la conmutación de las lentes duales (94,96 mm y 102,35 mm), y «c» avisa de que el sujeto está a menos de 0,55 metros del sensor infrarrojo."
+    },
+    {
+      "q": "Si toda una serie de fotos sale negra, ¿el cartucho de película i-Type está estropeado?",
+      "a": "Solo si el obturador mecánico falla o si el cartucho estuvo almacenado muy por encima de 28 °C y caducó hace años. Si una foto sale negra pero las demás de otro pack con flash y luz frontal salen bien, la causa fue subexposición o ajuste en la app, no un defecto de fábrica de la película."
+    },
+    {
+      "q": "¿Cómo compruebo si el obturador de mi Polaroid Now o Now+ está atascado?",
+      "a": "Espera a terminar el cartucho actual, retira filtros del frontal y cierra la compuerta con el cartucho vacío para reactivar el ciclo. Apunta el objetivo hacia una linterna suave (con el flash apagado) y pulsa el disparador mientras miras por la lente frontal: si las láminas internas no se abren brevemente, hay un atasco de obturador."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-la-pelicula-iso-640-exige-mucha-mas-luz-de-la-esperada",
+      "text": "Por qué la película ISO 640 exige mucha más luz de la esperada"
+    },
+    {
+      "id": "diagnostico-paso-a-paso-causas-de-una-polaroid-negra",
+      "text": "Diagnóstico paso a paso: causas de una Polaroid negra"
+    },
+    {
+      "id": "como-comprobar-si-el-obturador-esta-atascado",
+      "text": "Cómo comprobar si el obturador está atascado"
+    },
+    {
+      "id": "temperatura-de-revelado-y-errores-frecuentes-de-manejo",
+      "text": "Temperatura de revelado y errores frecuentes de manejo"
+    }
+  ],
+  "html": "<p>Sacar una copia instantánea de <strong>107 × 88 mm</strong> (con un área de imagen útil de <strong>79 × 77 mm</strong>) y comprobar tras 15 minutos que el marco blanco rodea un rectángulo totalmente negro es uno de los fallos más frecuentes al estrenar una <strong>Polaroid Now o Polaroid Now+</strong>. Al contrario de lo que sucede cuando las <a href=\"/guias-y-soluciones/fotos-salen-totalmente-blancas-en-polaroid-now-y-now-plus/\">fotos salen totalmente blancas en Polaroid Now y Now+</a> por sobreexposición o velado accidental, una imagen negra indica que los haluros de plata de la emulsión apenas han recibido luz durante el disparo.</p> <p>Aunque el primer impulso suele ser culpar a un cartucho defectuoso, en la mayoría de los casos la cámara ha disparado dentro de sus parámetros electrónicos, pero en un entorno incompatible con la película instantánea. Analizar su fotómetro, el sistema óptico dual y el tubo de descarga del flash permite distinguir en minutos entre un fallo de exposición, un ajuste bloqueado en la app Bluetooth o un problema mecánico del obturador.</p> <h2 id=\"por-que-la-pelicula-iso-640-exige-mucha-mas-luz-de-la-esperada\">Por qué la película ISO 640 exige mucha más luz de la esperada</h2> <p>Tanto la película <strong>Polaroid i-Type</strong> (sin batería interna) como la <strong>Polaroid 600</strong> (que integra una pila de 6 V en el cartucho) tienen una sensibilidad nominal de <strong>ISO 640</strong>. Quien está acostumbrado a un smartphone moderno —capaz de subir a ISO 3200 con ópticas f/1.8— asume que una sala iluminada con lámparas LED ofrece luz suficiente. Sin embargo, el bloque óptico de las Polaroid Now y Now+ parte de una apertura máxima de <strong>f/11</strong> y cierra hasta <strong>f/64</strong>.</p> <p>En modo automático, el obturador electrónico trabaja entre <strong>1/200 s y 1 segundo</strong>. Disparar a f/11 e ISO 640 en un salón doméstico sin flash deja la emulsión entre 4 y 6 pasos EV por debajo de la exposición correcta, generando un cuadro negro absoluto o solo un punto tenue sobre una bombilla.</p> <blockquote>Regla práctica de luz: en Polaroid Now y Now+, solo el sol directo o una iluminación de estudio potente permiten apagar el flash. En interiores, sombra cerrada o atardecer, el destello es obligatorio.</blockquote> <h3>Lentes duales, distancia del flash y enfoque mínimo</h3> <p>Ambas cámaras alternan automáticamente entre dos lentes fijas: una de primer plano de <strong>94,96 mm</strong> y otra estándar de <strong>102,35 mm</strong>, con enfoque mínimo entre <strong>0,40 y 0,55 metros</strong> según la generación. El flash de descarga alcanza de forma efectiva entre <strong>0,6 y 2,5 metros</strong>. Si lo desactivas de noche o disparas en interior a alguien situado a 5 metros, la luz no regresa al objetivo y la copia sale negra. Si además obtienes tomas trepidadas al acercarte demasiado, consulta nuestra guía sobre <a href=\"/problemas-y-soluciones/como-solucionar-fotos-borrosas-en-camaras-instantaneas/\">cómo solucionar fotos borrosas en cámaras instantáneas</a>.</p> <h2 id=\"diagnostico-paso-a-paso-causas-de-una-polaroid-negra\">Diagnóstico paso a paso: causas de una Polaroid negra</h2> <p>Antes de gastar más fotogramas, comprueba estos cuatro puntos por orden de probabilidad:</p> <h3>1. Flash desactivado o condensador sin recarga</h3> <p>Al encender la cámara, el flash se activa por defecto, pero pulsar sin querer el botón trasero del rayo lo apaga hasta el siguiente reinicio. Además, disparar dos fotos seguidas en menos de 4 segundos impide que el condensador complete su carga y reduce o anula el destello.</p> <ul>\n<li><strong>Verificación:</strong> confirma que el LED del flash permanece encendido sin parpadear antes de pulsar el disparador rojo.</li>\n<li><strong>Solución:</strong> espera de <strong>5 a 8 segundos</strong> entre disparos para que el tubo de xenón recargue al 100 %.</li>\n</ul> <h3>2. Ajustes de la app Polaroid en la Now+</h3> <p>La <strong>Polaroid Now+</strong> añade enlace Bluetooth con modos manuales en la aplicación oficial. Un error clásico es seleccionar en el <strong>Modo Manual</strong> una apertura cerrada como <strong>f/32 o f/64</strong> junto a una velocidad rápida de 1/125 s o 1/200 s: incluso al aire libre, esa combinación subexpone la toma hasta volverla negra. También restan luz la compensación en <strong>-1/2 EV</strong> y los filtros creativos acoplados al frontal (como el naranja o el de viñeta roja) usados en interiores.</p> <ul>\n<li><strong>Solución:</strong> cierra la app, apaga y vuelve a encender la Now+ para volver al modo automático, o ajusta manualmente a <strong>f/11</strong> con compensación <strong>+1/2 EV</strong> si disparas en sombra.</li>\n</ul> <h3>3. Contraluces intensos que engañan al fotómetro</h3> <p>El sensor de luz situado en el frontal mide el brillo general de la escena. Si encuadras a alguien frente a una ventana soleada, un escaparate o el cielo brillante, el fotómetro cierra el diafragma hacia f/32–f/64 y acelera a 1/200 s para proteger las altas luces, dejando al sujeto completamente negro.</p> <h3>4. Voltaje, batería interna y códigos LED de error</h3> <p>A diferencia de modelos Fujifilm alimentados por dos pilas AA —donde una alcalina de <strong>1,5 V</strong> mantiene mejor el voltaje inicial que una recargable NiMH de <strong>1,2 V</strong>— o por pilas CR2 de litio de 3 V como las de la guía de <a href=\"/guias-y-soluciones/mejores-pilas-cr2-para-instax-square/\">mejores pilas CR2 de litio para Instax Square</a>, las Polaroid Now y Now+ dependen de una batería interna de iones de litio de <strong>750 mAh y 3,7 V</strong> (2,775 Wh) recargable por USB-C a 5 V / 1 A.</p> <p>Si la carga cae por debajo del umbral operativo, el flash no ceba y el obturador pierde respuesta. Vigila estos códigos en el contador trasero LED:</p> <ul>\n<li><strong>«b» parpadeando 5 veces:</strong> batería agotada; cárgala unas 2 horas hasta que el LED lateral pase de rojo o naranja a verde.</li>\n<li><strong>«L» fija:</strong> fallo en la conmutación entre las lentes de 94,96 mm y 102,35 mm.</li>\n<li><strong>«c»:</strong> objeto a menos de 0,55 m, fuera del rango del sensor infrarrojo.</li>\n<li><strong>«-» o «0»:</strong> protector oscuro aún insertado o cartucho terminado.</li>\n</ul> <h2 id=\"como-comprobar-si-el-obturador-esta-atascado\">Cómo comprobar si el obturador está atascado</h2> <p>Si disparaste al sol de mediodía con el flash activo, sin filtros y sin tapar el sensor, pero la foto salió negra absoluta, el obturador electrónico podría estar bloqueado. Compruébalo sin perder película nueva:</p> <ul>\n<li>Espera a terminar el cartucho actual (contador en <strong>0</strong>), abre la compuerta frontal y retira cualquier filtro acoplado.</li>\n<li>Con un cartucho vacío dentro, cierra la compuerta para que la cámara reinicie el ciclo y apunta la lente hacia una linterna suave mientras miras frontalmente el objetivo.</li>\n<li>Pulsa el disparador rojo con el flash desactivado para no deslumbrarte: debes ver abrirse momentáneamente las láminas internas del obturador tras el cristal.</li>\n<li>Si escuchas el motor de expulsión pero las láminas permanecen inmóviles y cerradas, existe un bloqueo mecánico o electrónico que requiere soporte técnico o garantía.</li>\n</ul> <h2 id=\"temperatura-de-revelado-y-errores-frecuentes-de-manejo\">Temperatura de revelado y errores frecuentes de manejo</h2> <p>Incluso con una exposición correcta, la química instantánea es muy sensible al frío. Polaroid recomienda disparar y revelar entre <strong>13 °C y 28 °C</strong>. Por debajo de 10 °C, la pasta reveladora se espesa y frena la migración de tintes durante los <strong>10 a 15 minutos</strong> del proceso en color (5 a 10 minutos en blanco y negro), dejando copias muy oscuras y azuladas. En invierno, guarda la foto recién salida en un bolsillo interior tibio tras protegerla bajo la lengüeta negra.</p> <p>Por último, evita tres descuidos habituales: <strong>tapar el sensor frontal del fotómetro con el dedo índice</strong> al sujetar la cámara, almacenar los paquetes cerca de radiadores o coches calientes por encima de 25 °C, y agitar la copia recién expulsada, práctica que separa las capas internas de emulsión y provoca manchas oscuras.</p>",
+  "words": 1714,
+  "image": null
+}

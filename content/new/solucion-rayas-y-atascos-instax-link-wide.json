@@ -1,0 +1,128 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-instax-link-wide/",
+  "slug": "solucion-rayas-y-atascos-instax-link-wide",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-16",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Instax Link Wide",
+  "seoTitle": "Cómo Limpiar el Cabezal y Quitar Rayas Instax Link Wide",
+  "metaDescription": "Aprende a limpiar los rodillos y ventana OLED de tu Instax Link Wide para eliminar rayas, resolver atascos y evitar errores de revelado paso a paso.",
+  "primaryKeyword": "solucionar rayas atascos instax link wide",
+  "requiresImage": false,
+  "quickAnswer": "Para eliminar rayas y atascos en la Instax Link Wide, apaga la impresora, retira el cartucho vacío y sopla el polvo de la barra OLED con una pera de aire. Después, limpia los rodillos de salida con un bastoncillo sin pelusa humedecido en alcohol isopropílico, deja evaporar diez minutos y revisa la lengüeta negra de la ranura.",
+  "keyPoints": [
+    "La Instax Link Wide usa una barra de exposición OLED RGB (318 ppp) y rodillos mecánicos, no un cabezal térmico ni tarjetas Zink.",
+    "Las rayas rectas continuas suelen indicar polvo en la ventana OLED; las marcas cada 25–30 mm señalan pasta química seca en los rodillos.",
+    "Limpia la ranura OLED en seco con pera de aire y los rodillos con alcohol isopropílico al 70 %–99 %, dejando secar 10 minutos.",
+    "Opera entre +5 °C y +40 °C y evita abrir la puerta trasera con fotos restantes fuera de un cuarto oscuro."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o parámetro",
+      "Elemento implicado",
+      "Dato técnico o causa probable",
+      "Acción correctiva recomendada"
+    ],
+    "rows": [
+      [
+        "Raya recta vertical continua (negra o RGB)",
+        "Ventana de exposición OLED",
+        "Polvo o pelusa sobre la barra OLED (800 × 1260 px, 318 ppp / 12,5 puntos/mm)",
+        "Apagar el equipo, retirar el cartucho vacío y soplar la barra OLED con pera de aire en seco"
+      ],
+      [
+        "Manchas repetitivas cada 25–30 mm o bordes sin revelar",
+        "Rodillos de presión de 86 mm",
+        "Pasta alcalina seca o arena adherida en el perímetro de los rodillos de salida",
+        "Limpiar con bastoncillo sin pelusa e isopropílico al 70 %–99 % y dejar secar 10 minutos"
+      ],
+      [
+        "Parpadeo rojo del LED frontal y hoja bloqueada",
+        "Mecanismo de arrastre y compuerta",
+        "Lámina protectora negra torcida, tapa abierta o batería crítica tras expulsión",
+        "Apagar 5 s y reiniciar; si persiste, extraer la copia a oscuras y revisar la lengüeta negra"
+      ],
+      [
+        "Revelado lento (>3 min) y franjas en los bordes",
+        "Emulsión ISO 800 (62 × 99 mm útil)",
+        "Temperatura inferior a +12 °C fuera del rango seguro (+5 °C a +40 °C; 90 s a 20 °C)",
+        "Atemperar impresora y película a 18–25 °C antes de imprimir y no agitar la copia al salir"
+      ],
+      [
+        "Alimentación: Link Wide frente a Wide 400",
+        "Batería y motor de expulsión",
+        "Link Wide: Li-ion (~3,7 V, ~100 copias, Micro-USB 5 V en 80–120 min). Wide 400: 4× AA (1,5 V = 6,0 V vs NiMH 1,2 V = 4,8 V)",
+        "En Link Wide cargar con adaptador de al menos 1 A; en cámaras AA usar alcalinas de 1,5 V o NiMH cargadas"
+      ],
+      [
+        "Compatibilidad de consumibles y formato",
+        "Cartucho de película instantánea",
+        "Película FUJIFILM INSTAX WIDE ISO 800 de 86 × 108 mm; incompatible con papel o láminas Zink",
+        "No introducir tarjetas limpiadoras Zink ni papel térmico; sujetar el cartucho solo por los bordes rígidos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora protagonista"
+    },
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película compatible ISO 800"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Alternativa analógica Wide"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cada cuántas copias conviene limpiar los rodillos de la Instax Link Wide?",
+      "a": "Inspecciona la boca de salida y usa la pera de aire cada 5 o 10 cartuchos (50 a 100 copias), o de inmediato si una lámina derrama pasta."
+    },
+    {
+      "q": "¿Sirven las tarjetas de limpieza Zink en la Instax Link Wide?",
+      "a": "No. Las tarjetas Zink calibran cabezales térmicos de otro tamaño. La Link Wide usa exposición OLED sobre película de 86 × 108 mm; meter cartulinas ajenas atasca la garra."
+    },
+    {
+      "q": "¿Por qué parpadea el LED rojo tras cargar un cartucho nuevo?",
+      "a": "Indica compuerta mal cerrada, lámina negra protectora encajada, batería insuficiente o temperatura ambiente fuera del rango seguro de +5 °C a +40 °C."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-rayas-en-la-instax-link-wide-oled-frente-a-cabe",
+      "text": "Por qué aparecen rayas en la Instax Link Wide: OLED frente a cabezal térmico"
+    },
+    {
+      "id": "diagnostico-rapido-segun-el-tipo-de-defecto-en-la-copia",
+      "text": "Diagnóstico rápido según el tipo de defecto en la copia"
+    },
+    {
+      "id": "limpieza-paso-a-paso-de-la-barra-oled-y-los-rodillos",
+      "text": "Limpieza paso a paso de la barra OLED y los rodillos"
+    },
+    {
+      "id": "atascos-mecanicos-codigos-led-y-alimentacion",
+      "text": "Atascos mecánicos, códigos LED y alimentación"
+    },
+    {
+      "id": "mantenimiento-preventivo-para-conservar-tus-copias-limpias",
+      "text": "Mantenimiento preventivo para conservar tus copias limpias"
+    },
+    {
+      "id": "cinco-errores-comunes-que-debes-evitar",
+      "text": "Cinco errores comunes que debes evitar"
+    }
+  ],
+  "html": "<h2 id=\"por-que-aparecen-rayas-en-la-instax-link-wide-oled-frente-a-cabe\">Por qué aparecen rayas en la Instax Link Wide: OLED frente a cabezal térmico</h2>\n<p>Aunque muchos usuarios buscan limpiar el cabezal térmico, la Fujifilm Instax Link Wide no imprime mediante calor ni cartuchos de tinta. Este equipo de 139 × 127,5 × 33,7 mm y 340 g proyecta la fotografía mediante una barra de exposición OLED de tres colores (RGB, con 256 niveles por canal) a 800 × 1260 píxeles (318 ppp o 12,5 puntos/mm) directamente sobre película instantánea de haluro de plata ISO 800 de 86 × 108 mm.</p>\n<p>Durante los 12 segundos aproximados de expulsión, dos rodillos metálicos y elastoméricos aplastan la bolsa de pasta alcalina inferior y la extienden de forma homogénea sobre los 62 × 99 mm del área visible. Por eso las láminas limpiadoras Zink no funcionan aquí, algo fundamental al comparar sistemas en <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-xiaomi-mi-portable-photo-printer/\">Instax Mini Link 3 vs Xiaomi Mi Portable Photo Printer: Comparativa de Calidad de Color y Costo por Copia</a>. Cualquier raya persistente nace en la ranura OLED, en los rodillos de presión o en una emulsión alterada.</p> <h2 id=\"diagnostico-rapido-segun-el-tipo-de-defecto-en-la-copia\">Diagnóstico rápido según el tipo de defecto en la copia</h2>\n<p>Antes de abrir el compartimento de película, examina bajo buena luz la orientación, la textura y la frecuencia de repetición de la marca sobre la copia revelada:</p>\n<h3>Líneas rectas verticales y continuas</h3>\n<p>Una raya fina, perfectamente recta y continua a lo largo de los 62 mm o 99 mm del avance indica polvo, pelusa o un pelo apoyado sobre la ventana de exposición OLED. Si el obstáculo bloquea toda la luz verás una línea negra o blanca; si filtra solo un subcanal RGB durante la exposición progresiva aparecerá un trazo fino cian, magenta o amarillento.</p>\n<h3>Manchas repetitivas y bandas químicas</h3>\n<p>Si el defecto reaparece cada 25 a 30 mm (el perímetro de giro del rodillo) o notas zonas grisáceas con bordes pastosos sin revelar, hay reactivo alcalino seco o arena adherida en los rodillos de salida. En cambio, cuando detectas bandas suaves de color sin textura física ni relieve, conviene revisar los perfiles de contraste en <a href=\"/impresoras-portatiles/calibracion-color-y-brillo-instax-mini-link-2/\">Cómo Ajustar Color, Contraste y Bordes en la App de Instax Mini Link 2</a>.</p>\n<h3>Velo gris y fallos por temperatura o rayos X</h3>\n<p>La película Instax Wide ISO 800 rinde entre +5 °C y +40 °C, con un tiempo de revelado cercano a 90 segundos a 20 °C. Por debajo de 12 °C la pasta química espesa, supera los 3 minutos y deja franjas tenues en los bordes; por encima de 35 °C el contraste vira hacia tonos cálidos. Si un paquete nuevo presenta neblina tras viajar en avión, consulta <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-clasica/\">Cómo Proteger Instax Mini Clásica de los Escáneres de Rayos X y CT en Aeropuertos</a>.</p> <h2 id=\"limpieza-paso-a-paso-de-la-barra-oled-y-los-rodillos\">Limpieza paso a paso de la barra OLED y los rodillos</h2>\n<p>Trabaja sobre una mesa limpia y sin electricidad estática. Salvo bloqueo mecánico grave, espera a agotar las 10 fotos del cartucho para no velar película útil.</p>\n<ul>\n<li><strong>Apagado completo:</strong> mantén pulsado el botón de encendido hasta apagar el LED frontal y desconecta el cable Micro-USB.</li>\n<li><strong>Apertura segura de la compuerta:</strong> abre la puerta trasera únicamente con el contador en cero. Si debes rescatar una copia atascada con disparos restantes, realiza toda la operación dentro de un cuarto totalmente a oscuras o una bolsa cambiadora opaca.</li>\n<li><strong>Limpieza óptica en seco:</strong> emplea una pera de aire manual dirigida hacia la ventana de exposición OLED interior; nunca uses aire comprimido en aerosol a alta presión ni frotes la ranura óptica con líquidos.</li>\n<li><strong>Limpieza de rodillos con alcohol isopropílico:</strong> humedece levemente un bastoncillo sin pelusa con alcohol isopropílico (70 %–99 %, nunca empapado) y limpia a lo ancho de los 86 mm de la ranura superior y los rodillos internos, girándolos suavemente hasta retirar cualquier costra blanca de químico seco.</li>\n<li><strong>Revisión de sellado y secado:</strong> verifica que la lengüeta negra protectora de luz situada junto a la boca de salida no esté doblada hacia dentro y espera 10 minutos completos para que evapore el alcohol antes de cargar película nueva.</li>\n</ul>\n<blockquote>Advertencia técnica: jamás introduzcas clips metálicos, tarjetas plásticas rígidas ni cuchillas por la ranura superior; rayarías la superficie de los rodillos y doblarías la garra metálica de arrastre.</blockquote> <h2 id=\"atascos-mecanicos-codigos-led-y-alimentacion\">Atascos mecánicos, códigos LED y alimentación</h2>\n<p>Los atascos se producen cuando la lámina negra protectora inicial (darkslide) sale doblada, cuando las pestañas elásticas del compartimento quedan obstruidas o si el cartucho se deformó al cargarlo. Si una foto queda atrapada a mitad de expulsión, no tires de ella con fuerza mientras el engranaje sigue bloqueado. Apaga la impresora, espera cinco segundos y vuelve a encenderla para comprobar si la garra de arrastre completa el ciclo.</p>\n<p>Interpreta siempre la tira LED frontal: luz blanca fija indica estado listo; parpadeo blanco rápido señala recepción por Bluetooth 4.2 o exposición en curso; parpadeo rojo alerta de atasco mecánico, compuerta mal cerrada, cartucho agotado, batería crítica o temperatura fuera de +5 °C a +40 °C. A diferencia de cámaras como la Instax Wide 400 —donde usar cuatro pilas NiMH de 1,2 V (4,8 V totales) frente a alcalinas de 1,5 V (6,0 V) reduce el par del motor y provoca atascos frecuentes—, la Link Wide integra una batería interna de ion de litio (~3,7 V) para unas 100 copias por carga. Aun así, conectarla a cargadores débiles de menos de 1 A alarga las 80 a 120 minutos de carga y puede provocar detenciones durante picos de esfuerzo.</p> <h2 id=\"mantenimiento-preventivo-para-conservar-tus-copias-limpias\">Mantenimiento preventivo para conservar tus copias limpias</h2>\n<p>Guarda la impresora dentro de una funda rígida antipolvo entre sesiones, ya que la boca superior de 86 mm acumula pelusa con facilidad dentro de mochilas. Realiza una inspección visual y limpieza suave de rodillos cada cinco cartuchos (50 copias) y almacena los paquetes cerrados en un lugar seco entre 10 °C y 25 °C.</p> <h2 id=\"cinco-errores-comunes-que-debes-evitar\">Cinco errores comunes que debes evitar</h2>\n<ul>\n<li><strong>Abrir la puerta con disparos restantes:</strong> vela las dos láminas superiores por entrada de luz y reinicia el contador mecánico.</li>\n<li><strong>Presionar el centro del cartucho al cargarlo:</strong> puedes reventar el depósito de pasta alcalina o deformar la carcasa de 86 × 108 mm.</li>\n<li><strong>Emplear agua del grifo, acetona o alcohol doméstico:</strong> dejan depósitos minerales o degradan el elastómero de los rodillos.</li>\n<li><strong>Agitar la copia recién expulsada:</strong> separa las capas del gel revelador durante los primeros 90 segundos y simula manchas de cabezal.</li>\n<li><strong>Imprimir bajo 5 °C sin atemperar la máquina:</strong> endurece el reactivo químico y fuerza en exceso los engranajes internos.</li>\n</ul>",
+  "words": 1527,
+  "image": null
+}

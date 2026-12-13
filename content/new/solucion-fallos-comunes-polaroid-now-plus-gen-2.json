@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/solucion-fallos-comunes-polaroid-now-plus-gen-2/",
+  "slug": "solucion-fallos-comunes-polaroid-now-plus-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Fallos Frecuentes de la Polaroid Now+ Gen 2: Diagnóstico Rápido y Arreglo",
+  "seoTitle": "Problemas y soluciones Polaroid Now+ Gen 2: guía técnica",
+  "metaDescription": "Descubre los problemas y soluciones de la Polaroid Now+ Gen 2: códigos LED, fallos Bluetooth, sobreexposición, carga USB-C y limpieza de rodillos.",
+  "primaryKeyword": "problemas soluciones polaroid now+ gen 2",
+  "requiresImage": false,
+  "quickAnswer": "La mayoría de fallos en la Polaroid Now+ Gen 2 se resuelven ajustando la compensación a -½ EV en exteriores, cargando su batería Li-ion de 3,7 V con un adaptador USB-C de 5 V/1 A, manteniendo el cartucho ISO 640 entre 13 °C y 35 °C y limpiando los rodillos y el sensor de enfoque dual tras cada pocos paquetes.",
+  "keyPoints": [
+    "Los códigos «c», «L», «b» y «0» parpadeante del contador trasero identifican al instante fallos de distancia (<550 mm), conmutación de lente, batería baja o puerta mal cerrada.",
+    "La batería interna Li-ion de 3,7 V (750 mAh) requiere carga estable de 5 V / 1 A por USB-C (~2 h) y evita los problemas de caída de voltaje típicos de pilas AA NiMH de 1,2 V frente a alcalinas de 1,5 V.",
+    "Compensar la exposición a -½ EV bajo luz solar directa corrige la tendencia a sobreexponer de la Now+ Gen 2 sobre emulsión ISO 640.",
+    "La química i-Type y 600 exige operar entre 13 °C y 35 °C y reposar boca abajo 10–15 min (color) o 5–10 min (blanco y negro) sin agitar jamás la copia.",
+    "Limpiar los rodillos con agua destilada cada 2–3 cartuchos y activar permisos de ubicación para Bluetooth BLE resuelve manchas repetitivas y cortes con la app."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o código LED",
+      "Causa técnica principal",
+      "Dato o umbral de referencia",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Código «c» en el contador",
+        "Sujeto demasiado cerca o sensor AF sucio",
+        "Distancia mínima: 550 mm (0,55 m)",
+        "Aléjate al menos 0,55 m y limpia la ventana AF con paño seco"
+      ],
+      [
+        "Código «L» en el display",
+        "Fallo al conmutar entre lentes de 94,96 mm y 102,35 mm",
+        "Zonas: 0,55–1,3 m y 0,6 m–∞",
+        "Apaga la cámara, retira filtros acoplados y actualiza firmware en la app"
+      ],
+      [
+        "Código «b» parpadeando 5 veces",
+        "Batería Li-ion 3,7 V (750 mAh) descargada",
+        "Carga USB-C: 5 V / 1 A (~2 horas)",
+        "Conecta a cargador de pared 5 V / 1 A (evita puertos USB de portátil)"
+      ],
+      [
+        "Fotos lavadas o muy blancas",
+        "Sobreexposición ISO 640 o exceso de calor",
+        "Compensación -½ EV; ventana 13–35 °C",
+        "Fija -½ EV en exteriores soleados y protege copias boca abajo 10–15 min"
+      ],
+      [
+        "Bluetooth no empareja (azul parpadeante)",
+        "Permisos bloqueados o caché BLE corrupta",
+        "Requiere permiso de ubicación y >50 % carga",
+        "Activa ubicación, olvida el dispositivo en ajustes y enlaza desde la app"
+      ],
+      [
+        "Puntos o rayas cada 3–4 cm",
+        "Restos de pasta química secos en rodillos",
+        "Limpieza cada 2–3 cartuchos (107 × 88 mm)",
+        "Limpia los rodillos con paño sin pelusa y agua destilada (sin alcohol)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Cámara protagonista"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type nativa (0 V)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Cartucho compatible 600 (6 V)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué salen quemadas o demasiado blancas las fotos en exteriores con la Polaroid Now+ Gen 2?",
+      "a": "La Polaroid Now+ Gen 2 suele medir al alza en exteriores muy luminosos sobre emulsión ISO 640 y, además, el calor por encima de 28–35 °C acelera el revelado lavando las altas luces. Para evitarlo, selecciona compensación negativa (-½ EV) manteniendo pulsado el botón de flash o desde la app, sitúa el sol a tu espalda y guarda la foto boca abajo entre 10 y 15 minutos sin agitarla."
+    },
+    {
+      "q": "¿Puedo usar película Polaroid 600 en la Polaroid Now+ Gen 2 si no encuentro i-Type?",
+      "a": "Sí, funciona sin adaptadores porque ambos formatos comparten dimensiones (107 × 88 mm) y sensibilidad ISO 640. La diferencia es eléctrica: el cartucho i-Type carece de batería (0 V) y usa la Li-ion interna de 3,7 V de la cámara, mientras que el cartucho 600 incluye una pila plana de 6 V que no afecta negativamente al circuito de la Now+ Gen 2."
+    },
+    {
+      "q": "¿Cómo soluciono el error de conexión Bluetooth entre la Polaroid Now+ Gen 2 y la app móvil?",
+      "a": "Primero activa los permisos de ubicación para la app Polaroid en iOS o Android, ya que el escaneo Bluetooth Low Energy los exige para detectar accesorios cercanos. Después, elimina la cámara desde los ajustes Bluetooth del teléfono, carga la batería por encima del 50 % con un adaptador de 5 V / 1 A y realiza el emparejamiento exclusivamente dentro de la aplicación."
+    },
+    {
+      "q": "¿Qué significan los códigos «c» y «L» en la pantalla trasera de la Polaroid Now+ Gen 2?",
+      "a": "El código «c» indica que el objeto está por debajo de la distancia mínima de enfoque de 0,55 m (550 mm) o que el sensor infrarrojo situado junto al temporizador está obstruido por polvo o huellas. En cambio, el código «L» señala un bloqueo mecánico al alternar entre la lente de 94,96 mm y la de 102,35 mm; apaga la cámara, retira cualquier filtro frontal y actualiza el firmware desde la app."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-codigos-led-de-error-y-lectura-del-contador-trasero",
+      "text": "1. Códigos LED de error y lectura del contador trasero"
+    },
+    {
+      "id": "2-fallos-de-energia-carga-usb-c-y-diferencias-de-voltaje",
+      "text": "2. Fallos de energía, carga USB-C y diferencias de voltaje"
+    },
+    {
+      "id": "3-fotos-lavadas-oscuras-o-blancas-exposicion-y-temperatura",
+      "text": "3. Fotos lavadas, oscuras o blancas: exposición y temperatura"
+    },
+    {
+      "id": "4-cortes-de-bluetooth-filtros-y-enfoque-dual-de-lentes",
+      "text": "4. Cortes de Bluetooth, filtros y enfoque dual de lentes"
+    },
+    {
+      "id": "5-atascos-de-pelicula-limpieza-de-rodillos-y-errores-que-evitar",
+      "text": "5. Atascos de película, limpieza de rodillos y errores que evitar"
+    }
+  ],
+  "html": "<p>La Polaroid Now+ Gen 2 (150,2 × 112,2 × 95,5 mm y 451,5 g sin cartucho) combina enfoque automático de doble lente con control manual por Bluetooth. Esa electrónica adicional también genera dudas frecuentes cuando una copia sale lavada, el obturador se bloquea o el display trasero muestra letras inesperadas. Esta guía reúne los <strong>problemas soluciones polaroid now+ gen 2</strong> más habituales con diagnóstico técnico directo y pasos verificados para corregirlos sin malgastar película.</p> <h2 id=\"1-codigos-led-de-error-y-lectura-del-contador-trasero\">1. Códigos LED de error y lectura del contador trasero</h2>\n<p>Antes de abrir la puerta frontal o reiniciar la cámara sin criterio, revisa el display trasero de siete segmentos. Cada símbolo responde a un estado óptico, eléctrico o mecánico específico:</p>\n<ul> <li><strong>«-» (guion fijo):</strong> el cartón protector inicial (darkslide) sigue dentro. Dispara una vez para expulsarlo.</li> <li><strong>«0» parpadeante:</strong> puerta mal cerrada o microinterruptor sin contacto con el cartucho.</li> <li><strong>«b» parpadeando 5 veces:</strong> batería críticamente baja; el sistema bloquea el motor de arrastre.</li> <li><strong>«c» (Close):</strong> sujeto por debajo de 550 mm (0,55 m) o suciedad cubriendo el sensor autofocus junto al temporizador.</li> <li><strong>«F» (Far):</strong> escena fuera de rango fotométrico o lectura anómala de luz ambiental.</li> <li><strong>«L» (Lens):</strong> bloqueo al conmutar de lente. Apaga la cámara, retira filtros acoplados y actualiza el firmware desde la app.</li>\n</ul>\n<h3>Lectura del LED frontal del botón «+»</h3>\n<p>En el frontal, el azul parpadeante indica búsqueda Bluetooth, azul fijo confirma conexión activa, naranja señala temporizador de 9 segundos, verde activa doble exposición y rojo ejecuta tu acceso directo guardado. Si el azul parpadea de forma continua sin enlazar, el bloqueo suele estar en los permisos del teléfono y no en la cámara.</p> <h2 id=\"2-fallos-de-energia-carga-usb-c-y-diferencias-de-voltaje\">2. Fallos de energía, carga USB-C y diferencias de voltaje</h2>\n<p>A diferencia de las cámaras vintage alimentadas por el propio paquete, la Polaroid Now+ Gen 2 integra una batería de iones de litio de 3,7 V y 750 mAh. Admite cartuchos i-Type sin pila (0 V) y paquetes Polaroid 600 con pila plana interna de 6 V sin riesgo para la electrónica, aunque su carga por USB-C requiere estabilidad.</p>\n<p>Evita cargarla en puertos USB de portátiles o cargadores rápidos variables que no negocian bien la corriente. Polaroid recomienda un adaptador de pared estándar de <strong>5 V / 1 A</strong> durante unas 2 horas, logrando autonomía para unos 15 cartuchos (120 fotos). El indicador parpadea mientras carga y se apaga al completar; verde marca carga llena, naranja media carga y rojo reserva baja.</p>\n<p>Quienes vienen de cámaras instantáneas con pilas AA suelen comparar el reciclaje del flash: en esos equipos, montar recargables NiMH de 1,2 V (2,4 V en par) frente a alcalinas de 1,5 V (3,0 V) provoca caídas de tensión en el condensador. Aquí la regulación Li-ion evita ese problema, aunque tras meses descargada necesitará entre 20 y 30 minutos enchufada a la pared antes de encender.</p> <h2 id=\"3-fotos-lavadas-oscuras-o-blancas-exposicion-y-temperatura\">3. Fotos lavadas, oscuras o blancas: exposición y temperatura</h2>\n<p>La película i-Type y 600 trabaja a sensibilidad nominal <strong>ISO 640</strong> y posee menor latitud que las emulsiones ISO 800 de <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-mini-rainbow/\">Instax Mini</a>. Además, la Now+ Gen 2 tiende a sobreexponer ligeramente en exteriores soleados. Para evitar copias quemadas o subexpuestas:</p>\n<ul> <li><strong>Compensación a -½ EV:</strong> mantén pulsado el botón de flash o ajústalo desde la app en la barra inferior bajo sol directo, arena o nieve.</li> <li><strong>Dirección de la luz:</strong> mantén el sol detrás o a un lado; disparar a contraluz engaña al fotómetro y oscurece el sujeto. En interiores, usa flash por debajo de 2 metros.</li> <li><strong>Rango térmico de 13 °C a 35 °C:</strong> la cámara soporta 4 °C a 42 °C, pero la química falla fuera de 13 a 35 °C. En frío las copias salen oscuras y verdosas; por encima de 28 a 35 °C se vuelven cálidas y lavadas.</li>\n</ul>\n<h3>Protocolo de revelado sin manchas ni veladuras</h3>\n<p>Deja la foto expulsada bajo la lengüeta negra protectora entre 5 y 10 segundos y guárdala boca abajo en un lugar templado. El revelado tarda <strong>10 a 15 minutos en color</strong> y <strong>5 a 10 minutos en blanco y negro</strong>; jamás la agites ni la dobles mientras fragua la pasta química. Para perfeccionar la medición consulta nuestra <a href=\"/camaras-polaroid/guia-principiantes-como-hacer-fotos-polaroid/\">guía completa para principiantes sobre cómo hacer fotos en Polaroid</a> y, si salen totalmente blancas por velado, revisa los paralelismos técnicos en <a href=\"/curiosidades/que-pasa-si-las-fotos-de-la-instax-salen-blancas/\">por qué las fotos salen blancas y sus soluciones</a>.</p> <h2 id=\"4-cortes-de-bluetooth-filtros-y-enfoque-dual-de-lentes\">4. Cortes de Bluetooth, filtros y enfoque dual de lentes</h2>\n<p>La Now+ Gen 2 emplea dos lentes recubiertas: primer plano de <strong>94,96 mm</strong> (equivalente aproximado a 35 mm, de 0,55 a 1,3 m) y estándar de <strong>102,35 mm</strong> (equivalente aproximado a 40 mm, de 0,6 m a infinito). El desenfoque cercano suele deberse a disparar por debajo de 550 mm, al error de paralaje del visor o a huellas en el sensor infrarrojo frontal. Asimismo, el kit de cinco filtros acoplables resta entre 1 y 2 pasos de luz; si olvidas compensar o colocas mal el aro plástico, el obturador alargará la exposición provocando trepidación.</p>\n<p>Si el Bluetooth falla al usar apertura prioritaria o modo manual:</p>\n<ul> <li>Activa el <strong>permiso de ubicación</strong> de la app Polaroid en Android o iOS para habilitar el escaneo Bluetooth Low Energy.</li> <li>Olvida la cámara en los ajustes Bluetooth del móvil y emparéjala siempre desde dentro de la app.</li> <li>Verifica que la batería supere el 50 % (LED naranja o verde) para evitar desconexiones.</li>\n</ul>\n<p>Cuando prefieras disparar en modo automático sin depender del móvil, el manejo base coincide con lo explicado en <a href=\"/camaras-polaroid/como-usar-polaroid-now-gen-2/\">cómo usar la Polaroid Now Gen 2 por primera vez sin desperdiciar fotos</a>.</p> <h2 id=\"5-atascos-de-pelicula-limpieza-de-rodillos-y-errores-que-evitar\">5. Atascos de película, limpieza de rodillos y errores que evitar</h2>\n<p>Cada lámina i-Type mide <strong>107 × 88 mm</strong> con área de imagen útil de <strong>79 × 77 mm</strong>. Ante un atasco, entra en un cuarto totalmente a oscuras antes de abrir la puerta frontal, retira el cartucho y libera la hoja con suavidad sin forzar las pestañas metálicas. Nunca abras el compartimento a mitad de paquete con luz ambiente o velarás la foto superior al instante.</p>\n<p>Si aparecen puntos o rayas químicas repetidas cada 3 o 4 cm, limpia los rodillos cada 2 o 3 cartuchos con un paño de microfibra sin pelusa humedecido solo en agua destilada —nunca alcohol ni disolventes— haciéndolos girar suavemente. Evita también transportar la cámara encendida dentro de mochilas apretadas, ya que una presión accidental sobre el disparador expulsa copias en negro.</p> <blockquote>Consejo de taller: guarda los cartuchos cerrados en horizontal en la nevera (4 °C a 10 °C, nunca en el congelador) y aclimátalos 60 minutos antes de cargarlos en la Polaroid Now+ Gen 2.</blockquote>",
+  "words": 1678,
+  "image": null
+}

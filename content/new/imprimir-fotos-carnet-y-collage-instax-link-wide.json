@@ -1,0 +1,133 @@
+{
+  "path": "/impresoras-portatiles/imprimir-fotos-carnet-y-collage-instax-link-wide/",
+  "slug": "imprimir-fotos-carnet-y-collage-instax-link-wide",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-21",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "title": "Cómo Imprimir Collages, Marcos Polaroid y Fotos Carnet en Instax Link Wide",
+  "seoTitle": "Collages, Marcos Polaroid y Carnet en Instax Link Wide",
+  "metaDescription": "Aprende a imprimir collages, marcos tipo Polaroid y fotos carnet a escala real en Instax Link Wide (99x62 mm, 318 ppp) con medidas, LED y ajustes.",
+  "primaryKeyword": "imprimir collage marco polaroid instax link wide",
+  "requiresImage": false,
+  "quickAnswer": "Para imprimir un collage, marco Polaroid o fotos carnet en la Instax Link Wide debes respetar su área útil de 99 × 62 mm (1260 × 800 px a 318 ppp). Usa el modo Collage de la app para mosaicos rápidos, Editable Print para bordes estilo Polaroid y un lienzo externo a escala milimétrica en modo instax-Natural para fotos carnet sin recortes.",
+  "keyPoints": [
+    "Área útil de 99 × 62 mm (108 × 86 mm exteriores) con cabezal OLED de 1260 × 800 px a 318 ppp (12,5 puntos/mm) y ~2 % de overscan.",
+    "El modo nativo Collage Print permite 2 a 6 fotos, mientras que un lienzo externo sRGB de 1260 × 800 px con 20 px de margen garantiza márgenes milimétricos.",
+    "Es posible imprimir un marco Polaroid vertical o dos mini-Polaroid de 45 × 58 mm en la misma hoja usando instax-Natural Mode.",
+    "A escala de 12,7 px/mm caben 3 fotos carnet de 26 × 32 mm o 2 de pasaporte UE (35 × 45 mm) por hoja, aunque los trámites oficiales suelen exigir papel térmico estándar.",
+    "La película ISO 800 requiere entre +5 °C y +40 °C para revelar en 90 segundos, y la batería Li-ion (5 V / 1 A) entrega unas 100 copias por carga."
+  ],
+  "comparison": {
+    "columns": [
+      "Formato / Plantilla",
+      "Lienzo (px)",
+      "Medida física resultante",
+      "Copias por hoja",
+      "Modo recomendado"
+    ],
+    "rows": [
+      [
+        "Collage nativo (App)",
+        "1260 × 800 / 800 × 1260",
+        "99 × 62 mm (área total)",
+        "2 a 6 viñetas",
+        "instax-Rich"
+      ],
+      [
+        "Marco Polaroid vertical",
+        "800 × 1260 (ventana 660 × 660)",
+        "86 × 108 mm (hoja completa)",
+        "1 marco",
+        "instax-Natural"
+      ],
+      [
+        "Doble mini-Polaroid",
+        "1260 × 800 (2× 580 × 740)",
+        "45 × 58 mm cada una",
+        "2 marcos",
+        "instax-Natural"
+      ],
+      [
+        "Carnet España (26 × 32 mm)",
+        "1260 × 800 (3× 330 × 406)",
+        "26 × 32 mm exactos",
+        "3 fotos",
+        "instax-Natural"
+      ],
+      [
+        "Pasaporte UE (35 × 45 mm)",
+        "1260 × 800 (2× 445 × 572)",
+        "35 × 45 mm exactos",
+        "2 fotos",
+        "instax-Natural"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora portátil protagonista (318 ppp, 99 × 62 mm)"
+    },
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película compatible ISO 800 (pack 20 hojas Wide)"
+    },
+    {
+      "id": "instax-wide-400",
+      "role": "Cámara analógica del ecosistema Wide (4× AA 1,5 V)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué tamaño exacto en píxeles necesita una plantilla para imprimir sin recortes en la Instax Link Wide?",
+      "a": "El cabezal OLED expone a 1260 × 800 píxeles (horizontal) u 800 × 1260 píxeles (vertical) a 318 ppp. Como la impresora aplica un ligero overscan perimetral cercano al 2 %, deja un margen blanco de seguridad de 20 a 25 píxeles en los cuatro bordes para evitar recortes inesperados en marcos o fotos carnet."
+    },
+    {
+      "q": "¿Sirven las fotos carnet impresas con Instax Link Wide para renovar el DNI o pasaporte?",
+      "a": "A nivel dimensional puedes imprimir copias exactas de 26 × 32 mm o 35 × 45 mm, ideales para carnets escolares, abonos de transporte o carteras. Sin embargo, para DNI, pasaporte biométrico o visados, la mayoría de organismos rechazan el papel instantáneo por su grosor y acabado brillante, exigiendo papel fotográfico estándar."
+    },
+    {
+      "q": "¿Por qué la Instax Link Wide muestra la luz amarilla fija o parpadeante al intentar imprimir?",
+      "a": "El amarillo parpadeante avisa de batería baja o de que la compuerta del cartucho está abierta. El amarillo fijo indica error de carga (cable USB incompatible, adaptador de carga rápida inestable o celda agotada) o atasco de eyección; prueba un cargador convencional de 5 V / 1 A y pulsa el botón Reset con un clip si persiste."
+    },
+    {
+      "q": "¿Cómo evitar que los collages salgan azulados o demasiado oscuros en invierno?",
+      "a": "La película Instax Wide ISO 800 trabaja de forma estable entre +5 °C y +40 °C. Por debajo de 10 °C la reacción química de 90 segundos se ralentiza y vira hacia tonos fríos o lavados; desliza la foto recién expulsada en un bolsillo interior para revelarla a temperatura corporal y nunca la agites."
+    }
+  ],
+  "toc": [
+    {
+      "id": "medidas-reales-y-optica-del-formato-instax-wide",
+      "text": "Medidas reales y óptica del formato Instax Wide"
+    },
+    {
+      "id": "como-imprimir-collages-sin-perdida-de-nitidez",
+      "text": "Cómo imprimir collages sin pérdida de nitidez"
+    },
+    {
+      "id": "como-disenar-marcos-estilo-polaroid-en-instax-wide",
+      "text": "Cómo diseñar marcos estilo Polaroid en Instax Wide"
+    },
+    {
+      "id": "imprimir-fotos-carnet-a-escala-milimetrica-y-limites-legales",
+      "text": "Imprimir fotos carnet a escala milimétrica y límites legales"
+    },
+    {
+      "id": "temperatura-bateria-aeropuertos-y-codigos-led",
+      "text": "Temperatura, batería, aeropuertos y códigos LED"
+    },
+    {
+      "id": "errores-comunes-al-imprimir-plantillas-y-como-evitarlos",
+      "text": "Errores comunes al imprimir plantillas y cómo evitarlos"
+    }
+  ],
+  "html": "<p>Sacar partido a la Fujifilm Instax Link Wide exige dominar las medidas reales de su película y el comportamiento de su cabezal OLED. Si quieres <strong>imprimir collage marco polaroid instax link wide</strong> o preparar fotos carnet a escala exacta sin desperdiciar hojas ni empastar los tonos de piel, necesitas saber qué resuelve la app oficial y cuándo conviene preparar un lienzo externo calibrado en píxeles.</p> <h2 id=\"medidas-reales-y-optica-del-formato-instax-wide\">Medidas reales y óptica del formato Instax Wide</h2>\n<p>Cada lámina de película Instax Wide (sensibilidad <strong>ISO 800</strong>) mide <strong>108 × 86 mm</strong> en total, pero el área útil expuesta es de exactamente <strong>99 × 62 mm</strong>. El resto corresponde a los bordes laterales y superior de unos 4,5 mm y al faldón inferior de 19,5 mm donde se aloja la cápsula de reactivo.</p>\n<p>La barra de exposición OLED trabaja a <strong>1260 × 800 píxeles</strong> con una densidad de <strong>12,5 puntos/mm (318 ppp)</strong>, paso de punto de 80 µm y 256 niveles por canal RGB. La expulsión tarda unos <strong>12 segundos</strong> y el revelado completo dura alrededor de <strong>90 segundos</strong>. Conviene recordar que la impresora aplica un ligero recorte perimetral (overscan) cercano al 2 %, de 1 a 1,5 mm por lado para evitar filetes blancos. Si comparas este formato panorámico con opciones compactas, revisa <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-instax-link-wide/\">Instax Mini Link 2 vs Instax Link Wide: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"como-imprimir-collages-sin-perdida-de-nitidez\">Cómo imprimir collages sin pérdida de nitidez</h2>\n<p>La aplicación oficial Instax Link Wide ofrece dos vías para componer mosaicos en una sola lámina: el modo automático Collage Print y la importación de un archivo preparado externamente.</p>\n<h3>Plantillas nativas de Collage Print (2 a 6 fotos)</h3>\n<ul>\n<li>Entra en <strong>Collage Print</strong> y elige una retícula de 2, 3, 4 o 6 fotos en horizontal o vertical.</li>\n<li>Ajusta el separador interno antes de encuadrar y evita líneas blancas menores de 8 píxeles, ya que el paso de 80 µm tiende a difuminarlas.</li>\n<li>Activa <strong>instax-Rich Mode</strong> para paisajes o gráficos contrastados si buscas negros más profundos y saturación extra.</li>\n</ul>\n<h3>Collage personalizado en lienzo de 1260 × 800 píxeles</h3>\n<p>Para cuadrículas asimétricas o márgenes exactos, crea un lienzo de <strong>1260 × 800 px</strong> (u 800 × 1260 px en vertical) en perfil <strong>sRGB</strong> a 300–318 ppp. Deja un margen blanco perimetral de <strong>20 píxeles (1,6 mm)</strong> para absorber el overscan, exporta en JPEG de alta calidad e imprímelo desde Simple Print.</p> <h2 id=\"como-disenar-marcos-estilo-polaroid-en-instax-wide\">Cómo diseñar marcos estilo Polaroid en Instax Wide</h2>\n<p>Un marco Polaroid clásico (i-Type o 600) combina una ventana cuadrada <strong>1:1</strong> con un faldón inferior ancho. Como el papel Instax Wide tiene proporción panorámica <strong>1,60:1</strong>, puedes aplicar dos configuraciones eficaces:</p>\n<ul>\n<li><strong>Marco Polaroid vertical individual:</strong> gira el lienzo a <strong>800 × 1260 px</strong>, coloca una máscara blanca con ventana cuadrada centrada de <strong>660 × 660 px</strong> arriba y reserva los <strong>480 px inferiores</strong> para texto o código QR con Editable Print.</li>\n<li><strong>Doble Polaroid en una hoja (ahorro del 50 %):</strong> sobre un lienzo horizontal de <strong>1260 × 800 px</strong>, sitúa dos marcos verticales de <strong>580 × 740 px</strong> separados por 25 px. Tras recortar la lámina, obtendrás dos mini-Polaroid de unos <strong>45 × 58 mm</strong> con foto interior de 40 × 40 mm y pie de 13 mm.</li>\n</ul>\n<p>En ambos casos conviene usar <strong>instax-Natural Mode</strong>, cuyo perfil suaviza las altas luces y mantiene una estética analógica fiel al revelado tradicional.</p> <h2 id=\"imprimir-fotos-carnet-a-escala-milimetrica-y-limites-legales\">Imprimir fotos carnet a escala milimétrica y límites legales</h2>\n<p>La app de Fujifilm <strong>no incluye plantillas calibradas en milímetros</strong> para documentos de identidad. Sin embargo, al dividir <strong>1260 × 800 px</strong> entre <strong>99 × 62 mm</strong> obtenemos una escala efectiva de <strong>12,72 px/mm</strong> en horizontal y <strong>12,90 px/mm</strong> en vertical, válida para crear hojas multicobertura precisas:</p>\n<h3>Pasos para preparar una plantilla carnet exacta</h3>\n<ul>\n<li>Crea un lienzo blanco sRGB de <strong>1260 × 800 píxeles</strong> con margen libre mínimo de 25 px por cada borde.</li>\n<li>Multiplica las medidas oficiales en milímetros por <strong>12,7</strong>: para carnet estándar en España (<strong>26 × 32 mm</strong>) crea rectángulos de <strong>330 × 406 px</strong> y alinea <strong>3 copias</strong> en fila horizontal con 40 px de separación. Para pasaporte europeo o visado (<strong>35 × 45 mm</strong>) usa <strong>445 × 572 px</strong> e imprime <strong>2 copias</strong> por hoja.</li>\n<li>Elige <strong>instax-Natural Mode</strong>, desactiva filtros y no subas el brillo por encima de +10 para no quemar el fondo blanco.</li>\n</ul>\n<blockquote><strong>Validez administrativa:</strong> aunque la escala sea milimétrica, la película instantánea es gruesa y brillante. Muchos organismos oficiales (DNI, pasaportes biométricos y consulados) rechazan copias instantáneas y exigen papel fotográfico estándar; para trámites estrictos valora alternativas térmicas como las comparadas en <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-canon-selphy-qx20/\">Instax Mini Link 2 vs Canon SELPHY QX20: Comparativa de Calidad de Color y Costo por Copia</a>.</blockquote> <h2 id=\"temperatura-bateria-aeropuertos-y-codigos-led\">Temperatura, batería, aeropuertos y códigos LED</h2>\n<p>La química <strong>ISO 800</strong> funciona entre <strong>+5 °C y +40 °C</strong> (humedad relativa del 20 % al 80 %). Por debajo de 10 °C, el revelado de 90 segundos se ralentiza y vira hacia tonos azulados, así que guarda la copia recién salida en un bolsillo interior; por encima de 35 °C se acelera hacia matices cálidos. Si viajas en avión con cartuchos Wide, protege las láminas de los controles siguiendo <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-rainbow/\">Cómo Proteger Instax Mini Rainbow de los Escáneres de Rayos X y CT en Aeropuertos</a>.</p>\n<p>La Link Wide integra batería interna de <strong>ion-litio</strong> recargable por USB (5 V / 1 A) en <strong>80 a 120 minutos</strong>, suficiente para unas <strong>100 impresiones</strong>. Esto evita el cuello de botella de cámaras como la Instax Wide 400 o Wide 300, que usan cuatro pilas <strong>AA alcalinas de 1,5 V</strong> (6,0 V en serie) y fallan al montar recargables <strong>NiMH de 1,2 V</strong> (4,8 V totales), provocando paradas en el motor de eyección.</p>\n<p>Ante cualquier bloqueo, consulta el indicador LED del botón de encendido:</p>\n<ul>\n<li><strong>Blanco fijo o azul fijo:</strong> en espera o conectada por Bluetooth y lista para imprimir.</li>\n<li><strong>Verde parpadeante o fijo:</strong> cargando por USB o carga al 100 %. Al pulsar el botón de función, 3 destellos verdes indican carga alta, 2 media y 1 baja.</li>\n<li><strong>Azul parpadeante:</strong> actualización de firmware en curso (no apagar).</li>\n<li><strong>Azul claro y rosa pulsantes:</strong> reimpresión rápida mediante el botón físico.</li>\n<li><strong>Amarillo parpadeante:</strong> batería baja o compuerta del cartucho abierta al imprimir.</li>\n<li><strong>Amarillo fijo:</strong> error de carga (cable o cargador incompatible, o celda agotada) o atasco de eyección; prueba un adaptador estándar de 5 V / 1 A y pulsa el botón empotrado Reset con un clip si no responde.</li>\n</ul> <h2 id=\"errores-comunes-al-imprimir-plantillas-y-como-evitarlos\">Errores comunes al imprimir plantillas y cómo evitarlos</h2>\n<ul>\n<li><strong>Pegar retratos carnet al borde del lienzo:</strong> el overscan recorta unos 1,5 mm por lado y altera las medidas de 26 × 32 mm o 35 × 45 mm.</li>\n<li><strong>Abrir la compuerta antes de gastar las 10 hojas:</strong> expone la película ISO 800 a la luz ambiental y vela el cartucho restante.</li>\n<li><strong>Agitar la lámina al salir:</strong> durante los primeros 90 segundos el gel revelador es líquido y sacudirla crea manchas en las esquinas.</li>\n<li><strong>Usar cargadores USB-C de carga rápida inestables:</strong> pueden disparar la luz amarilla fija de error de alimentación.</li>\n</ul>",
+  "words": 1615,
+  "image": null
+}

@@ -1,0 +1,132 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-canon-selphy-cp1500/",
+  "slug": "como-conectar-movil-canon-selphy-cp1500",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "title": "Cómo Conectar la Canon SELPHY CP1500 a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Canon SELPHY CP1500 a iPhone y Android (Wi-Fi)",
+  "metaDescription": "Aprende a conectar tu Canon SELPHY CP1500 a iPhone y Android por Wi-Fi Direct con QR, router 2,4 GHz, AirPrint y Mopria. Guía técnica paso a paso.",
+  "primaryKeyword": "conectar canon selphy cp1500 iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Canon SELPHY CP1500 no incorpora Bluetooth; toda conexión inalámbrica con iPhone y Android funciona mediante Wi-Fi de 2,4 GHz. Para vincularla al instante, enciende la impresora, entra en Ajustes Wi-Fi, muestra el código QR en su pantalla de 3,5 pulgadas y escanéalo desde la app SELPHY Photo Layout. También admite impresión directa sin aplicaciones mediante Apple AirPrint y Mopria.",
+  "keyPoints": [
+    "Sin módulo Bluetooth integrado: la Canon SELPHY CP1500 opera exclusivamente por Wi-Fi IEEE 802.11b/g en la banda de 2,4 GHz (incompatible con redes solo de 5 GHz).",
+    "Emparejamiento directo con QR: la pantalla TFT de 3,5 pulgadas muestra el código QR desde Ajustes Wi-Fi para vincular hasta 8 móviles en la app SELPHY Photo Layout.",
+    "Impresión nativa sin apps: al integrarse en el router doméstico admite Apple AirPrint en iPhone y Mopria Print Service en Android para copias de 100,0 × 148,0 mm en unos 41 segundos.",
+    "Requisitos de energía y puerto USB-C: precisa adaptador CA-CP300B (24 V CC / 1,8 A) o batería opcional NB-CP2LH (22,2 V / 1.290 mAh); el puerto USB-C no carga la impresora."
+  ],
+  "comparison": {
+    "columns": [
+      "Método de conexión",
+      "Tecnología / Banda",
+      "Dispositivos simultáneos",
+      "App obligatoria",
+      "Uso recomendado y requisito clave"
+    ],
+    "rows": [
+      [
+        "Wi-Fi Direct + Código QR",
+        "Wi-Fi 802.11b/g (2,4 GHz)",
+        "Hasta 8 equipos",
+        "Sí (SELPHY Photo Layout)",
+        "Exteriores o eventos sin router; aceptar acceso a red local sin internet"
+      ],
+      [
+        "Router Wi-Fi doméstico",
+        "Wi-Fi 2,4 GHz (WPS o clave)",
+        "Ilimitados en LAN",
+        "No (compatible app / sistema)",
+        "Hogar o estudio; requiere SSID en 2,4 GHz activo y sin AP Isolation"
+      ],
+      [
+        "Apple AirPrint (iOS / iPadOS)",
+        "Wi-Fi 2,4 GHz (mDNS)",
+        "Ilimitados en LAN",
+        "No (nativo en iOS)",
+        "Impresión rápida desde Fotos en iPhone sin instalar software extra"
+      ],
+      [
+        "Mopria Print Service (Android)",
+        "Wi-Fi 2,4 GHz (LAN)",
+        "Ilimitados en LAN",
+        "No (nativo en Android)",
+        "Impresión directa desde galería Android; requiere desactivar VPN"
+      ],
+      [
+        "Cable USB-C / Tarjeta SD",
+        "USB 2.0 / SD-SDHC-SDXC",
+        "1 equipo o memoria",
+        "No",
+        "PC/Mac o memorias FAT/exFAT; el puerto USB-C no alimenta la impresora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Impresora Wi-Fi protagonista"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa ultracompacta Canon"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Rival 4PASS con Bluetooth"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi iPhone o Android no encuentra la Canon SELPHY CP1500 por Bluetooth?",
+      "a": "La Canon SELPHY CP1500 no incorpora chip Bluetooth, por lo que nunca aparecerá en la búsqueda Bluetooth de iOS o Android. Toda conexión móvil funciona mediante Wi-Fi en banda de 2,4 GHz usando Wi-Fi Direct con código QR en la app SELPHY Photo Layout, o a través de un router mediante AirPrint y Mopria."
+    },
+    {
+      "q": "¿Puedo conectar la Canon SELPHY CP1500 a una red Wi-Fi de 5 GHz?",
+      "a": "No. La tarjeta inalámbrica de la CP1500 opera exclusivamente bajo el estándar IEEE 802.11b/g en 2,4 GHz. Si tu router emite una única red combinada de 2,4 GHz y 5 GHz y da error al vincular, debes habilitar o separar un SSID específico de 2,4 GHz en la configuración del router."
+    },
+    {
+      "q": "¿Sirve el puerto USB-C de la SELPHY CP1500 para cargar la impresora o imprimir desde el móvil?",
+      "a": "El puerto USB-C (USB 2.0) sirve únicamente para transferir datos desde ordenadores Mac/Windows o unidades flash formateadas en FAT/exFAT; no suministra alimentación ni recarga la batería opcional. Para funcionar requiere el adaptador CA-CP300B (24 V CC / 1,8 A) o la batería acoplable NB-CP2LH (22,2 V / 1.290 mAh)."
+    },
+    {
+      "q": "¿Cuántos móviles pueden conectarse a la vez y cuánto tarda cada foto?",
+      "a": "En modo Wi-Fi Direct admite hasta 8 smartphones conectados simultáneamente, y un número ilimitado de equipos si está vinculada a un router doméstico. Cada copia postal de 100,0 × 148,0 mm tarda unos 41 segundos, mientras que el tamaño tarjeta de 54,0 × 86,0 mm completa los cuatro pases en unos 23 segundos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "la-canon-selphy-cp1500-tiene-bluetooth-o-solo-wi-fi",
+      "text": "¿La Canon SELPHY CP1500 tiene Bluetooth o solo Wi-Fi?"
+    },
+    {
+      "id": "alimentacion-electrica-medidas-en-mm-y-rango-termico",
+      "text": "Alimentación eléctrica, medidas en mm y rango térmico"
+    },
+    {
+      "id": "como-conectar-la-canon-selphy-cp1500-por-wi-fi-direct-y-codigo-q",
+      "text": "Cómo conectar la Canon SELPHY CP1500 por Wi-Fi Direct y código QR"
+    },
+    {
+      "id": "conexion-mediante-router-wi-fi-2-4-ghz-apple-airprint-y-mopria",
+      "text": "Conexión mediante router Wi-Fi (2,4 GHz), Apple AirPrint y Mopria"
+    },
+    {
+      "id": "errores-comunes-avisos-en-pantalla-y-diagnostico-rapido",
+      "text": "Errores comunes, avisos en pantalla y diagnóstico rápido"
+    },
+    {
+      "id": "cuando-optar-por-modelos-con-bluetooth-o-soportes-instantaneos",
+      "text": "Cuándo optar por modelos con Bluetooth o soportes instantáneos"
+    }
+  ],
+  "html": "<h2 id=\"la-canon-selphy-cp1500-tiene-bluetooth-o-solo-wi-fi\">¿La Canon SELPHY CP1500 tiene Bluetooth o solo Wi-Fi?</h2>\n<p>Uno de los tropiezos más habituales al estrenar esta impresora térmica es abrir los ajustes de Bluetooth del teléfono y no detectar ningún dispositivo. Conviene aclararlo desde el inicio: <strong>la Canon SELPHY CP1500 no incluye módulo Bluetooth</strong>. Toda conexión inalámbrica con iPhone, Android u ordenadores se realiza mediante <strong>Wi-Fi IEEE 802.11b/g en la banda de 2,4 GHz</strong>.</p>\n<p>Esta arquitectura responde al tamaño de los archivos enviados. Mientras las impresoras de bolsillo con papel térmico Zink o película instantánea transfieren datos ligeros por Bluetooth, la CP1500 imprime por sublimación térmica de tinta a <strong>300 × 300 ppp</strong>, 256 niveles por canal y 24 bits de color. Mover imágenes de alta resolución para copias de 100 × 148 mm exige un caudal constante que el Wi-Fi gestiona en segundos. Con unas dimensiones de <strong>182,2 × 57,6 × 133 mm</strong> y 850 g, este equipo prioriza la calidad fotográfica frente a la conectividad Bluetooth de modelos ultracompactos; puedes contrastar este enfoque técnico en nuestra comparativa <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-kodak-dock-plus-4pass/\">Instax Mini Link 2 vs Kodak Dock Plus 4PASS: Comparativa de Calidad de Color y Costo por Copia</a>.</p> <h2 id=\"alimentacion-electrica-medidas-en-mm-y-rango-termico\">Alimentación eléctrica, medidas en mm y rango térmico</h2>\n<p>Antes de enlazar el móvil, verifica la fuente de energía y el consumible cargado. A diferencia de las cámaras instantáneas alimentadas por dos pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V, el cabezal térmico de sublimación exige un suministro de mayor potencia:</p>\n<ul>\n<li><strong>Adaptador de corriente CA-CP300B (incluido):</strong> entrada de 100 a 240 V CA (50/60 Hz) y salida regulada de <strong>24 V CC a 1,8 A</strong>.</li>\n<li><strong>Batería opcional NB-CP2LH / NB-CP2LI:</strong> el pack NB-CP2LH de ion-litio entrega <strong>22,2 V y 1.290 mAh</strong> (alrededor de 54 copias postales por carga), mientras que la batería NB-CP2LI ofrece 21,6 V y 1.900 mAh. Al enchufar la impresora apagada con la batería acoplada, el panel muestra el aviso de carga en curso y completa el ciclo en unas <strong>4 horas</strong>.</li>\n<li><strong>Puerto USB-C (USB 2.0):</strong> admite conexión a Mac, Windows y memorias USB en formato FAT o exFAT, pero <strong>no suministra energía ni recarga la batería</strong>.</li>\n</ul>\n<p>En formatos de papel, los kits <strong>RP-108 y KP-36IP</strong> entregan copias postales de <strong>100,0 × 148,0 mm en unos 41 segundos</strong>. El formato tarjeta de crédito (<strong>54,0 × 86,0 mm</strong>, paquetes KC-36IP o adhesivos KC-18IF) tarda <strong>23 segundos</strong> y requiere la bandeja opcional PCC-CP400. También soporta pegatinas cuadradas de <strong>50,0 × 50,0 mm</strong> (KC-18IS) y mini etiquetas de <strong>22,0 × 17,3 mm</strong> (KC-18IL). La copia sale totalmente seca tras cuatro pasadas (amarillo, magenta, cian y laminado protector con vida estimada de 100 años en álbum), sin esperar revelado químico, dentro de un rango operativo de <strong>5 °C a 40 °C</strong> y entre 20 % y 80 % de humedad. Al contrario que los cartuchos todo en uno analizados en <a href=\"/impresoras-portatiles/papel-y-cartucho-compatible-instax-link-wide/\">Qué Papel y Cartucho Exacto Usa la Instax Link Wide (y Costo por Copia)</a>, cada tamaño exige su cassette de tinta y bandeja correspondientes.</p> <h2 id=\"como-conectar-la-canon-selphy-cp1500-por-wi-fi-direct-y-codigo-q\">Cómo conectar la Canon SELPHY CP1500 por Wi-Fi Direct y código QR</h2>\n<p>El modo directo crea una red Wi-Fi privada entre la impresora y hasta <strong>8 teléfonos simultáneos</strong> sin necesidad de router, ideal en exteriores o eventos con batería.</p> <h3>Configuración en la pantalla de 3,5 pulgadas y SELPHY Photo Layout</h3>\n<ul>\n<li><strong>1. Activa el modo directo:</strong> enciende la impresora, entra en <strong>Ajustes Wi-Fi</strong>, pulsa <strong>OK</strong>, ve a <strong>Ajustes de conexión</strong> &gt; <strong>Otro</strong> &gt; <strong>Conexión directa</strong> y selecciona <strong>Activado</strong>.</li>\n<li><strong>2. Muestra el código QR:</strong> desde <strong>Ajustes Wi-Fi</strong>, pulsa <strong>Mostrar estado Wi-Fi</strong> para visualizar en la pantalla TFT de 3,5 pulgadas el código QR junto al SSID y la contraseña WPA2.</li>\n<li><strong>3. Escanea desde el móvil:</strong> instala <strong>SELPHY Photo Layout</strong> (iOS o Android), pulsa el lector QR integrado en la portada de la app y enfoca el código de la impresora para completar el enlace automático.</li>\n</ul> <h3>Permisos obligatorios en iPhone y Android</h3>\n<p>En <strong>iPhone</strong>, acepta la ventana del sistema para unirte a la red de la CP1500 y concede el permiso de <strong>Red local</strong> en Ajustes &gt; Privacidad y seguridad. Si tienes una VPN activa o «Asistencia para Wi-Fi» encendida, desactívalas temporalmente para que iOS no desvíe la conexión hacia datos móviles 4G/5G.</p>\n<p>En <strong>Android</strong>, habilita <strong>Ubicación</strong> y el permiso de <strong>Dispositivos cercanos</strong> para que la app detecte redes locales. Cuando Android indique que la red Wi-Fi no tiene acceso a internet, pulsa <strong>Mantener conexión</strong>; de lo contrario, el teléfono cerrará el enlace antes de enviar la fotografía.</p> <h2 id=\"conexion-mediante-router-wi-fi-2-4-ghz-apple-airprint-y-mopria\">Conexión mediante router Wi-Fi (2,4 GHz), Apple AirPrint y Mopria</h2>\n<p>Para uso habitual en casa o estudio, conectar la impresora al router permite imprimir desde <strong>dispositivos ilimitados</strong> sin perder conexión a internet en el smartphone.</p>\n<p>En la CP1500, abre <strong>Ajustes Wi-Fi</strong> &gt; <strong>Ajustes de conexión</strong> &gt; <strong>Otro</strong> &gt; <strong>Mediante router inalámbrico</strong>. Puedes enlazar mediante <strong>Conexión WPS (Método PBC)</strong> pulsando el botón físico WPS del router, o elegir <strong>Buscar routers inalámbricos</strong>, seleccionar tu red y pulsar el botón <strong>Menu</strong> para introducir la clave desde el teclado en pantalla.</p>\n<blockquote><strong>Aviso de compatibilidad:</strong> la Canon SELPHY CP1500 no detecta redes de 5 GHz. Si tu router combina 2,4 GHz y 5 GHz bajo un mismo nombre y rechaza el registro, separa el SSID de 2,4 GHz en la configuración del router.</blockquote>\n<p>Una vez conectada al router, puedes imprimir directamente desde el sistema operativo sin abrir apps adicionales:</p>\n<ul>\n<li><strong>iPhone y iPad (Apple AirPrint):</strong> entra en Fotos, toca Compartir &gt; Imprimir y selecciona <strong>Canon SELPHY CP1500</strong> para lanzar copias rápidas sin bordes.</li>\n<li><strong>Android (Mopria Print Service):</strong> abre Google Fotos o la galería, pulsa el menú de opciones &gt; Imprimir y elige la impresora detectada en la red local.</li>\n</ul> <h2 id=\"errores-comunes-avisos-en-pantalla-y-diagnostico-rapido\">Errores comunes, avisos en pantalla y diagnóstico rápido</h2>\n<p>La SELPHY CP1500 no utiliza códigos de parpadeo LED complejos; todos los avisos se leen directamente en el panel LCD de 3,5 pulgadas. Estos son los fallos de conexión más frecuentes:</p>\n<ul>\n<li><strong>La impresora no aparece en AirPrint o Mopria:</strong> desactiva cualquier VPN en el teléfono y verifica que el router no tenga activado el aislamiento de clientes (AP Isolation), que bloquea el protocolo de descubrimiento mDNS.</li>\n<li><strong>Error de cassette o formato incompatible:</strong> si envías una impresión de 54 × 86 mm desde la app mientras hay papel RP-108 de 100 × 148 mm cargado, la pantalla detendrá la cola hasta igualar ambos ajustes.</li>\n<li><strong>Parada térmica o marcas al imprimir:</strong> deja al menos 12 cm despejados detrás de la impresora, ya que cada hoja entra y sale cuatro veces durante la transferencia. Si el ambiente supera los 40 °C, el cabezal pausará la impresión hasta enfriarse.</li>\n</ul> <h2 id=\"cuando-optar-por-modelos-con-bluetooth-o-soportes-instantaneos\">Cuándo optar por modelos con Bluetooth o soportes instantáneos</h2>\n<p>Si necesitas imprimir desde el bolsillo con Bluetooth nativo y batería integrada sin cargar un adaptador de 24 V, alternativas como la <strong>Canon SELPHY QX20</strong> o la <strong>Kodak Dock Plus</strong> ofrecen flujos más portátiles. Asimismo, si prefieres acabados químicos creativos frente a la precisión sRGB de la sublimación térmica, puedes valorar las diferencias de tamaño y color en <a href=\"/peliculas-y-papel/instax-mini-monochrome-b-n-vs-instax-mini-rainbow/\">Instax Mini Monochrome B&N vs Instax Mini Rainbow: Diferencias en Color, Medidas y Costo por Foto</a>.</p>",
+  "words": 1645,
+  "image": null
+}

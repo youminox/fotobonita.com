@@ -1,0 +1,123 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-canon-selphy-cp1500/",
+  "slug": "calibracion-color-y-brillo-canon-selphy-cp1500",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Canon SELPHY CP1500",
+  "seoTitle": "Calibrar Color, Contraste y Bordes en App SELPHY CP1500",
+  "metaDescription": "Aprende a ajustar color, brillo, contraste y bordes en la app de Canon SELPHY CP1500. Guía técnica con pasos, medidas en mm y solución de dominantes.",
+  "primaryKeyword": "ajustar color app canon selphy cp1500",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar color, contraste y bordes en la app SELPHY Photo Layout de Canon SELPHY CP1500, selecciona tu foto, define el tamaño postal (100 × 148 mm) y abre Ajustes de impresión. Desactiva Optimización de imagen para evitar sobresaturación, regula brillo y balance de color, activa Con bordes si quieres conservar el encuadre íntegro y aplica acabado Satin o Semi-gloss.",
+  "keyPoints": [
+    "Sublimación térmica a 300 × 300 dpi con 256 gradaciones por canal YMC y ciclos de ~41 s en formato postal (100 × 148 mm).",
+    "Desactivar Optimización de imagen en fotos previamente editadas y exportar en sRGB evita altas luces quemadas y pieles anaranjadas.",
+    "Calibrar el móvil al 50 %–60 % de brillo sin True Tone y aplicar +1 de brillo en la app corrige las copias subexpuestas.",
+    "Activar Con bordes elimina el sobreescaneado del 2 %–4 % (recorte de 3–5 mm) y adapta sensores 4:3 al papel 3:2.",
+    "Elegir entre acabado Glossy, Semi-gloss, Satin o Pattern ajusta el contraste percibido y los reflejos sin cambiar de papel."
+  ],
+  "comparison": {
+    "columns": [
+      "Ajuste / Parámetro",
+      "Valor o Rango Técnico",
+      "Efecto en Sublimación (300 × 300 dpi)",
+      "Recomendación Práctica"
+    ],
+    "rows": [
+      [
+        "Optimización de imagen",
+        "Activada (On) / Desactivada (Off)",
+        "Aplica curva automática de contraste, brillo en rostros y saturación YMC",
+        "Desactivar en fotos ya editadas en sRGB; activar solo en capturas directas sin retoque"
+      ],
+      [
+        "Brillo manual",
+        "Rango de -3 a +3 puntos",
+        "Modifica la densidad térmica global de las tres pasadas de tinta",
+        "Fijar en +1 si editaste con brillo OLED superior al 70 % para evitar copias oscuras"
+      ],
+      [
+        "Contraste y My Colors",
+        "Neutro, Vívido, Sepia, B/N, Piel suave",
+        "Regula la separación entre sombras y altas luces sin perder los 256 tonos por canal",
+        "Mantener contraste neutro en fotos con ISO alto; usar Neutro para máxima fidelidad"
+      ],
+      [
+        "Bordes de impresión",
+        "Sin bordes (overscan 2–4 %) / Con bordes (4–5 mm)",
+        "Sin bordes recorta 3–5 mm periféricos en papel 100 × 148 mm (3:2)",
+        "Usar Con bordes en fotos 4:3 de móvil, retratos ajustados o collages múltiples"
+      ],
+      [
+        "Acabado del laminado",
+        "Glossy, Semi-gloss, Satin, Pattern",
+        "Altera la textura microscópica de la 4.ª pasada protectora transparente",
+        "Elegir Glossy para negros profundos o Satin/Semi-gloss para evitar reflejos y huellas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "canon-selphy-cp1500",
+      "role": "Impresora principal de sublimación"
+    },
+    {
+      "id": "canon-selphy-qx20",
+      "role": "Alternativa portátil cuadrada y tarjeta"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Alternativa 4PASS con base USB-C"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos de Canon SELPHY CP1500 salen más oscuras que en la pantalla del móvil?",
+      "a": "La pantalla OLED o LCD de un teléfono emite luz propia y suele estar calibrada por encima del 70 % de brillo o con True Tone activo, mientras que el papel KP-108IN refleja luz ambiental. Para igualar la exposición, baja el brillo del móvil al 50 %–60 %, desactiva True Tone o Night Shift, exporta en sRGB y sube +1 el brillo en los ajustes de la app."
+    },
+    {
+      "q": "¿Cómo evito que la app SELPHY Photo Layout recorte los bordes de mis retratos?",
+      "a": "Cuando imprimes en modo Sin bordes sobre papel postal de 100 × 148 mm (proporción 3:2), la impresora amplía ligeramente la imagen entre un 2 % y un 4 % para que no queden filetes blancos en los márgenes. Además, los smartphones suelen disparar en proporción 4:3 o 16:9. Activa Con bordes en Ajustes de impresión para conservar el 100 % del encuadre dentro de un marco blanco de unos 4 a 5 mm."
+    },
+    {
+      "q": "¿Conviene desactivar Optimización de imagen antes de imprimir?",
+      "a": "Sí, pero depende del origen de la foto. Si el archivo es una captura directa sin editar, Optimización de imagen equilibra bien caras y sombras. En cambio, si ya revelaste la foto en Lightroom, Snapseed o VSCO, debes desactivarla para evitar doble contraste, negros empastados y saturación excesiva en los tonos cálidos."
+    },
+    {
+      "q": "¿Qué diferencia real hay entre el acabado Glossy, Semi-gloss y Satin en la CP1500?",
+      "a": "En formato postal de 100 × 148 mm, la diferencia está en la textura que imprime la cuarta pasada térmica de laminado protector: Glossy ofrece mayor contraste y negros profundos pero refleja focos y marca huellas; Semi-gloss reduce brillos manteniendo buen detalle; y Satin aplica una microtrama tipo rejilla que disimula reflejos a costa de suavizar ligeramente el contraste."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-color-y-la-exposicion-en-la-canon-selphy-cp1500",
+      "text": "Cómo funciona el color y la exposición en la Canon SELPHY CP1500"
+    },
+    {
+      "id": "conexion-en-selphy-photo-layout-y-formato-de-papel",
+      "text": "Conexión en SELPHY Photo Layout y formato de papel"
+    },
+    {
+      "id": "ajuste-de-brillo-contraste-y-balance-de-color-paso-a-paso",
+      "text": "Ajuste de brillo, contraste y balance de color paso a paso"
+    },
+    {
+      "id": "bordes-relacion-de-aspecto-y-acabados-del-laminado-termico",
+      "text": "Bordes, relación de aspecto y acabados del laminado térmico"
+    },
+    {
+      "id": "errores-frecuentes-de-calibracion-y-avisos-de-diagnostico",
+      "text": "Errores frecuentes de calibración y avisos de diagnóstico"
+    }
+  ],
+  "html": "<p>Conseguir copias fieles a lo que ves en el móvil exige dominar la calibración dentro de la app <strong>SELPHY Photo Layout</strong>. A diferencia de las pantallas OLED retroiluminadas, la Canon SELPHY CP1500 imprime por sublimación térmica a <strong>300 × 300 dpi</strong> sobre papel reflectante, por lo que saber cómo <strong>ajustar color app canon selphy cp1500</strong> marca la diferencia entre una copia apagada y una fotografía equilibrada.</p> <h2 id=\"como-funciona-el-color-y-la-exposicion-en-la-canon-selphy-cp1500\">Cómo funciona el color y la exposición en la Canon SELPHY CP1500</h2>\n<p>La Canon SELPHY CP1500 (182,2 × 133,0 × 57,6 mm) transfiere pigmento gaseoso de una cinta YMC en tres pasadas sucesivas —amarillo, magenta y cian— más una cuarta pasada de laminado protector transparente. Cada punto admite <strong>256 gradaciones por canal</strong> (hasta 16,7 millones de tonos continuos), logrando transiciones suaves sin trama visible de gotas.</p>\n<p>Un ciclo en formato postal (100 × 148 mm, consumibles KP-108IN o RP-108) tarda unos <strong>41 segundos</strong> en acabado brillante y unos <strong>23 segundos</strong> en formato tarjeta (54 × 86 mm). La estabilidad eléctrica y térmica condiciona la densidad cromática: el adaptador CA-CP300B entrega <strong>24 V DC a 1,8 A</strong>, mientras la batería opcional NB-CP2LI funciona a 22,2 V DC nominales. El rango operativo recomendado va de 5 °C a 40 °C (20 %–80 % HR); por debajo de 10 °C, el cian y los negros pierden intensidad si el papel está frío.</p>\n<p>Frente a las películas químicas instantáneas, la ventaja térmica es la repetibilidad. Mientras que en la química integral las temperaturas alteran el revelado, como vemos en <a href=\"/impresoras-portatiles/instax-mini-link-2-vs-instax-square-link/\">Instax Mini Link 2 vs Instax Square Link: Comparativa de Calidad de Color y Costo por Copia</a>, aquí puedes corregir cada parámetro antes de imprimir.</p> <h2 id=\"conexion-en-selphy-photo-layout-y-formato-de-papel\">Conexión en SELPHY Photo Layout y formato de papel</h2>\n<p>Antes de calibrar el color, prepara el enlace inalámbrico y el soporte exacto para que la vista previa coincida con el área útil:</p>\n<ul>\n<li><strong>Emparejamiento Wi-Fi Direct:</strong> enciende la impresora, pulsa el botón QR en su pantalla LCD de 3,5 pulgadas y escanéalo desde <em>SELPHY Photo Layout</em>. Trabajar por Wi-Fi a 2,4 GHz evita la compresión agresiva de algunos envíos Bluetooth, algo que analizamos en <a href=\"/impresoras-portatiles/como-conectar-movil-instax-link-wide/\">Cómo Conectar la Instax Link Wide a iPhone y Android por Bluetooth o WiFi</a>.</li>\n<li><strong>Tamaño físico real:</strong> elige <em>Postal (100 × 148 mm)</em> para el casete PCP-CP400, <em>Tamaño L (89 × 119 mm)</em> o <em>Tarjeta (54 × 86 mm)</em> para adhesivos KC-18IF. Las hojas postales llevan pestañas perforadas de unos 12 mm en cada extremo que se retiran tras imprimir y ya quedan fuera del encuadre.</li>\n<li><strong>Perfil sRGB de entrada:</strong> exporta tus archivos desde Lightroom o Snapseed en <strong>sRGB</strong>. Enviar fotos en Display P3 sin convertir apaga los rojos y tonos piel al pasar por el perfil interno de la CP1500.</li>\n</ul> <h2 id=\"ajuste-de-brillo-contraste-y-balance-de-color-paso-a-paso\">Ajuste de brillo, contraste y balance de color paso a paso</h2>\n<p>Tras elegir plantilla e importar la foto en <em>SELPHY Photo Layout</em>, entra en el editor y abre <em>Ajustes de impresión</em> (icono de engranaje). Allí conviven los automatismos y los controles manuales.</p> <h3>Cuándo desactivar Optimización de imagen</h3>\n<p><strong>Optimización de imagen</strong> (<em>Image Optimize</em>) viene activada de fábrica para detectar rostros, levantar sombras y reforzar saturación. Resulta práctica con capturas directas del móvil sin retoque, pero conviene fijarla en <strong>Desactivada (Off)</strong> si ya editaste la imagen. Dejarla activa aplica doble curva tonal, quema altas luces y vuelve anaranjada la piel.</p> <h3>Calibración manual de luminancia, contraste y dominantes</h3>\n<ol>\n<li><strong>Controla el brillo del móvil:</strong> apaga <em>True Tone</em> y <em>Night Shift</em> y baja el brillo OLED al 50 %–60 %. Editar al 100 % de luminosidad hace que casi todas tus copias salgan entre 0,5 y 1 punto oscuras.</li>\n<li><strong>Ajusta el brillo (+1 en interiores):</strong> en el rango de -3 a +3, sube +1 cuando imprimas escenas con sombras densas. Evita superar +2 para no lavar el negro máximo del canal YMC.</li>\n<li><strong>Modera el contraste en ISO alto:</strong> un ligero toque de contraste mejora la nitidez percibida a 300 dpi, pero en escenas nocturnas mantenlo neutro para no exagerar el ruido digital. Para dominar exposiciones difíciles antes de imprimir, revisa <a href=\"/trucos/como-tomar-polaroid-con-poca-luz/\">Cómo Tomar Polaroid con Poca Luz: Guía Definitiva para Capturar Fotos Perfectas</a>.</li>\n<li><strong>Corrige tintes y modos My Colors:</strong> usa los modos <em>Vívido</em>, <em>Neutro</em>, <em>Sepia</em>, <em>Blanco y negro</em> o <em>Piel suave</em>. Bajo luz cálida (2700 K–3000 K) enfría ligeramente el balance; bajo fluorescentes, añade un punto de magenta para neutralizar el verde.</li>\n</ol> <h2 id=\"bordes-relacion-de-aspecto-y-acabados-del-laminado-termico\">Bordes, relación de aspecto y acabados del laminado térmico</h2>\n<p>El recorte inesperado ocurre por desajuste de proporción. Los móviles suelen disparar en <strong>4:3</strong> o 16:9, mientras que el papel postal de <strong>100 × 148 mm</strong> tiene relación <strong>3:2</strong>. En modo <strong>Sin bordes</strong> (<em>Borderless</em>), la CP1500 aplica un sobreescaneado del 2 % al 4 % para eliminar cualquier filete blanco, recortando entre 3 y 5 mm por lado.</p>\n<p>Para conservar el 100 % del encuadre, activa <strong>Con bordes</strong> (<em>Bordered</em>) en <em>Ajustes de impresión</em>. Así añade un margen blanco uniforme de unos 4 a 5 mm y evita cortar cabezas o textos en collages de 2, 4 u 8 fotos. Si te atrae la estética de copias con marco y alto contraste monocromo, compara cómo rinden en <a href=\"/peliculas-y-papel/instax-mini-monochrome-b-n-vs-instax-mini-contact-sheet/\">Instax Mini Monochrome B&N vs Instax Mini Contact Sheet: Diferencias en Color, Medidas y Costo por Foto</a>.</p>\n<p>Además, puedes variar la textura de la cuarta pasada de barniz protector sin cambiar de consumible:</p>\n<ul>\n<li><strong>Glossy:</strong> máximo negro percibido y saturación viva, con más reflejos y huellas.</li>\n<li><strong>Semi-gloss:</strong> microtextura suave que reduce brillos directos y marcas de dedos.</li>\n<li><strong>Satin:</strong> tramado fino tipo rejilla; suaviza el microcontraste, por lo que suele agradecer +1 en contraste si la foto es plana.</li>\n<li><strong>Pattern:</strong> estampa patrones geométricos sutiles en el barniz, exclusivo de la CP1500.</li>\n</ul> <h2 id=\"errores-frecuentes-de-calibracion-y-avisos-de-diagnostico\">Errores frecuentes de calibración y avisos de diagnóstico</h2>\n<p>Si aparecen bandas horizontales o tonos débiles tras más de 15 copias seguidas por encima de 30 °C, deja enfriar el cabezal térmico dos minutos: la impresora pausa automáticamente el ciclo para proteger la cinta. Ante avisos como <em>Compruebe el casete de papel o tinta</em>, confirma que el tamaño elegido en <em>SELPHY Photo Layout</em> (P, L o C) coincide con la bandeja física y la cinta instalada. Por último, si imprimes en exteriores con la batería NB-CP2LI, recárgala antes del último nivel cuando vayas a sacar copias muy oscuras: una caída de tensión interrumpe la pasada final de laminado protector.</p>",
+  "words": 1600,
+  "image": null
+}

@@ -1,0 +1,127 @@
+{
+  "path": "/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-kodak-mini-shot-4pass/",
+  "slug": "fotos-con-manchas-azules-o-verdes-en-kodak-mini-shot-4pass",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "title": "Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Kodak Mini Shot 4PASS: Solución Paso a Paso",
+  "seoTitle": "Manchas Azules o Verdes en Kodak Mini Shot 4PASS: Solución",
+  "metaDescription": "¿Fotos con manchas azules o verdes en tu Kodak Mini Shot 4PASS? Descubre si es suciedad en el cabezal térmico, humedad o fallo del cartucho y corrígelo.",
+  "primaryKeyword": "fotos con manchas azules o verdes kodak mini shot 4pass",
+  "requiresImage": false,
+  "quickAnswer": "Las manchas azules o verdes en una Kodak Mini Shot 4PASS no son fugas químicas líquidas, sino fallos al transferir la banda cian del ribbon por humedad, polvo en el cabezal térmico o arrugas en el cartucho. Limpia el cabezal con alcohol isopropílico, trabaja entre 20 °C y 25 °C y tensa la cinta antes de imprimir.",
+  "keyPoints": [
+    "La tecnología 4PASS es sublimación térmica en seco (D2T2), por lo que las manchas azules o verdes nunca son fugas químicas líquidas.",
+    "La causa más habitual es la condensación sobre el papel (> 60 % HR) o suciedad en el cabezal térmico de 300 ppp.",
+    "Imprimir con la batería Li-Po de 3,7 V por debajo del 15 % provoca caídas bajo 3,4 V y sublimación incompleta.",
+    "Limpiar la barra térmica con alcohol isopropílico al 99 % y tensar el ribbon del cartucho resuelve la mayoría de las rayas.",
+    "Almacenar los cartuchos entre 15 °C y 25 °C evita que las capas de tinte se adhieran al papel antes de imprimir."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma en la copia",
+      "Causa técnica probable",
+      "Parámetro alterado",
+      "Acción correctiva"
+    ],
+    "rows": [
+      [
+        "Halos azules o verdes en bordes (2–8 mm)",
+        "Humedad o condensación en papel receptor",
+        "Humedad > 60 % HR o cambio térmico brusco",
+        "Aclimatar 30 min a 20–25 °C en ambiente seco"
+      ],
+      [
+        "Línea verde o cian recta y longitudinal",
+        "Polvo o grasa aislante en cabezal térmico",
+        "Transferencia bloqueada en cabezal (200–300 °C)",
+        "Limpiar con bastoncillo e isopropílico al 99 %"
+      ],
+      [
+        "Vetas azules diagonales o doble contorno",
+        "Cinta ribbon floja o arrugada en cartucho",
+        "Tensión mecánica desigual en bobina",
+        "Girar rueda tensora según la flecha del cartucho"
+      ],
+      [
+        "Velo verdoso general y contraste pobre",
+        "Subtensión eléctrica o balance de blancos LED",
+        "Batería < 3,4 V bajo carga o ISO 800 mixto",
+        "Cargar al > 50 % (5 V / 2 A) y probar desde app"
+      ],
+      [
+        "Mancha azul densa pegada al papel",
+        "Tinta fundida por calor en almacenamiento",
+        "Temperatura de almacenaje > 35 °C",
+        "Sustituir cartucho y guardar en lugar fresco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "kodak-mini-shot-3-retro",
+      "role": "Cámara e impresora 4PASS de 76 × 76 mm"
+    },
+    {
+      "id": "kodak-cartucho-4pass-60",
+      "role": "Repuesto oficial de 60 copias con laminado protector"
+    },
+    {
+      "id": "kodak-dock-plus",
+      "role": "Impresora portátil de sobremesa 4PASS de mayor formato"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Las manchas verdes o azules en Kodak Mini Shot 4PASS son tóxicas como el líquido de Polaroid?",
+      "a": "No. Los cartuchos Kodak 4PASS emplean tinta sólida seca transferida por calor y sellada con un laminado protector en la cuarta pasada, sin reactivos alcalinos líquidos. Aun así, evita tocar la cinta interna para no engrasarla ni arruinar las copias siguientes."
+    },
+    {
+      "q": "¿Puedo limpiar el cabezal de mi Kodak Mini Shot con alcohol sanitario normal de 70 %?",
+      "a": "No es recomendable. El alcohol de 70 % contiene un 30 % de agua y suele incluir aditivos que dejan residuos sobre las resistencias del cabezal térmico. Utiliza exclusivamente alcohol isopropílico al 99 % con un bastoncillo sin pelusa y espera 5 minutos antes de encender."
+    },
+    {
+      "q": "¿Por qué la foto entra y sale cuatro veces y queda azulada si la sujeto?",
+      "a": "Cada entrada y salida corresponde a una capa distinta: amarillo, magenta, cian y laminado transparente, durante unos 48 a 55 segundos en total. Si tocas o retienes la hoja entre pasadas, desalineas el registro milimétrico y dejas áreas sin magenta que se ven azules o verdes."
+    },
+    {
+      "q": "¿Sirven los cartuchos de Kodak Mini Shot 2 Retro en la Mini Shot 3 Retro?",
+      "a": "No, no son intercambiables. La Mini Shot 2 Retro utiliza cartuchos de 54 × 86 mm (formato rectangular tipo tarjeta) mientras que la Mini Shot 3 Retro requiere cartuchos cuadrados de 76 × 76 mm. Verifica siempre el código del cartucho antes de comprar repuestos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-manchas-azules-verdes-o-quimicas-en-una-kodak-m",
+      "text": "Por qué aparecen manchas azules, verdes o «químicas» en una Kodak Mini Shot 4PASS"
+    },
+    {
+      "id": "las-5-causas-tecnicas-reales-de-las-manchas-azules-y-verdes",
+      "text": "Las 5 causas técnicas reales de las manchas azules y verdes"
+    },
+    {
+      "id": "codigos-led-y-lectura-de-estado-termico",
+      "text": "Códigos LED y lectura de estado térmico"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-eliminar-las-manchas",
+      "text": "Solución paso a paso para eliminar las manchas"
+    },
+    {
+      "id": "errores-comunes-que-arruinan-tus-cartuchos",
+      "text": "Errores comunes que arruinan tus cartuchos"
+    },
+    {
+      "id": "como-confirmar-un-cartucho-defectuoso-y-conservar-repuestos",
+      "text": "Cómo confirmar un cartucho defectuoso y conservar repuestos"
+    }
+  ],
+  "html": "<p>Si buscas cómo corregir <strong>fotos con manchas azules o verdes kodak mini shot 4pass</strong>, lo primero es desmontar un mito muy extendido: tu cámara no ha sufrido una fuga de reactivos líquidos. Aunque el resultado visual recuerda a los derrames de revelado químico, la tecnología 4PASS trabaja completamente en seco. Entender qué ocurre en cada pasada térmica te permitirá resolver el fallo rápido y dejar de perder cartuchos.</p> <h2 id=\"por-que-aparecen-manchas-azules-verdes-o-quimicas-en-una-kodak-m\">Por qué aparecen manchas azules, verdes o «químicas» en una Kodak Mini Shot 4PASS</h2>\n<p>A diferencia de las cámaras con película química y sobres alcalinos (cuyo revelado tarda unos 90 segundos en Instax y hasta 15 minutos en Polaroid), las Kodak Mini Shot 4PASS —como la Mini Shot 2 Retro de 54 × 86 mm y la Mini Shot 3 Retro de 76 × 76 mm— emplean sublimación térmica de tinta sólida <strong>D2T2 (Dye Diffusion Thermal Transfer)</strong>.</p>\n<p>Cada copia realiza cuatro pasadas en unos 48 a 55 segundos totales (cerca de 12 segundos por capa): amarillo, magenta, cian y laminado protector. Cuando aparecen manchas azules, cian o verdosas con aspecto químico, falla la transferencia previa del magenta o se adhiere en exceso la tercera banda cian. Si alguna vez comparaste estas fallas con las de película tradicional en <a href=\"/curiosidades/por-que-no-salen-las-fotos-de-mi-instax/\">Top 10 Razones: ¿Por qué no salen las fotos de mi Instax?</a>, verás que aquí el problema siempre es térmico o mecánico.</p> <h2 id=\"las-5-causas-tecnicas-reales-de-las-manchas-azules-y-verdes\">Las 5 causas técnicas reales de las manchas azules y verdes</h2>\n<p>Identificar el origen exacto evita gastar copias de prueba innecesarias:</p> <h3>1. Humedad en el papel y condensación en los rodillos</h3>\n<p>El papel receptor es higroscópico. Por encima del 60 % de humedad relativa, o al pasar de un exterior frío (5 °C–10 °C) a un interior cálido (22 °C–25 °C), aparece microcondensación que bloquea la difusión del amarillo y el magenta, generando halos verdosos o manchas cian de 2 a 8 mm en los bordes.</p> <h3>2. Suciedad, polvo o grasa en el cabezal térmico</h3>\n<p>El cabezal lineal (300 ppp, con 54 mm o 76 mm de ancho útil) aplica pulsos de 200 °C a 300 °C. Una mota de polvo o grasa de los dedos en la ranura actúa como aislante térmico y produce líneas longitudinales verdes o franjas azuladas.</p> <h3>3. Cinta ribbon floja o arrugada en el cartucho</h3>\n<p>Los cartuchos integran el papel y los paneles de tinta. Si la bobina pierde tensión tras un golpe, la lámina cian se pliega en diagonal al rozar el cabezal, dejando vetas azules intensas o bordes dobles verdosos.</p> <h3>4. Caídas de voltaje durante los picos de calentamiento</h3>\n<p>Cada pasada demanda picos de 10–14 W. La Mini Shot 4PASS usa una batería Li-Po interna de 3,7 V (carga USB de 5 V y 1–2 A); imprimir por debajo del 15 % provoca caídas bajo 3,4 V y sublimación incompleta con velos azulados. Es un efecto eléctrico similar al de las cámaras instantáneas que comparan pilas alcalinas AA de 1,5 V frente a NiMH de 1,2 V, donde la menor tensión frena los rodillos.</p> <h3>5. Balance de blancos e ISO en la captura digital</h3>\n<p>El sensor de 10 MP trabaja en ISO automático (ISO 100–800). Bajo luces LED económicas o fluorescentes frías, aparecen dominantes verdosas en sombras que parecen manchas de tinta. Si el defecto oscurece toda la imagen, revisa <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-kodak-mini-shot-4pass/\">Por Qué las Fotos Salen Completamente Negras en Kodak Mini Shot 4PASS: Solución Paso a Paso</a>.</p> <h2 id=\"codigos-led-y-lectura-de-estado-termico\">Códigos LED y lectura de estado térmico</h2>\n<p>Antes de abrir la tapa, interpreta el indicador luminoso lateral para proteger el cabezal:</p>\n<ul> <li><strong>LED blanco o verde parpadeante lento:</strong> ciclo normal de las 4 pasadas en curso; no sujetes ni tires del papel mientras entra y sale.</li> <li><strong>LED naranja o rojo con parpadeo rápido:</strong> aviso de sobrecalentamiento interno (cabezal sobre 45–50 °C) o batería sin voltaje suficiente.</li> <li><strong>LED rojo fijo:</strong> atasco en los rodillos de tracción, tapa mal cerrada o cartucho agotado sin detección de marca óptica.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-para-eliminar-las-manchas\">Solución paso a paso para eliminar las manchas</h2>\n<p>Aplica este procedimiento en orden estricto para recuperar copias limpias sin dañar los elementos resistivos:</p>\n<ul> <li><strong>Paso 1. Retira y tensa el cartucho:</strong> apaga la cámara, extrae el cartucho 4PASS y gira suavemente el engranaje tensor en el sentido de la flecha hasta alisar la cinta, sin tocar la lámina transparente con los dedos.</li> <li><strong>Paso 2. Limpia el cabezal y los rodillos:</strong> humedece un bastoncillo sin pelusa en alcohol isopropílico al 99 % (evita alcohol sanitario de 70 % o acetona), limpia la barra metálica interna y los rodillos de goma, y espera 5 minutos a que evapore por completo.</li> <li><strong>Paso 3. Aclimata el equipo:</strong> deja cámara y repuestos 20–30 minutos entre 20 °C y 25 °C con menos del 55 % de humedad ambiental.</li> <li><strong>Paso 4. Carga y prueba calibrada:</strong> carga por encima del 50 % con un adaptador de 5 V / 2 A e imprime por Bluetooth desde el móvil una imagen de prueba con blancos puros y escala de grises para confirmar que todas las pasadas alinean sin desviación.</li>\n</ul> <blockquote><strong>Consejo de taller:</strong> Si tras limpiar persiste una línea verde idéntica en el mismo milímetro vertical con dos cartuchos distintos, existe un micro-elemento térmico dañado o rayado de forma permanente en el cabezal.</blockquote> <h2 id=\"errores-comunes-que-arruinan-tus-cartuchos\">Errores comunes que arruinan tus cartuchos</h2>\n<p>Nunca soples dentro de la ranura (proyectas microgotas de saliva sobre el rodillo frío) ni sacudas la foto antes de terminar la cuarta pasada laminada, ya que alterarías el registro del arrastre. Tampoco dejes cartuchos en el coche: por encima de 35 °C las capas de tinta sólida se reblandecen y se pegan al papel, generando manchas azules permanentes. Para controlar el gasto si imprimes mucho en eventos, consulta <a href=\"/guias-y-soluciones/impresoras-portatiles-con-menor-costo-por-foto/\">Impresoras Portátiles con Menor Costo por Foto: Ranking Real</a>.</p> <h2 id=\"como-confirmar-un-cartucho-defectuoso-y-conservar-repuestos\">Cómo confirmar un cartucho defectuoso y conservar repuestos</h2>\n<p>Si el fallo desaparece al instalar un cartucho nuevo sellado, el anterior presentaba humedad acumulada, cinta doblada o desgaste en el borde guía. Comprueba siempre que la referencia corresponda exactamente a tu modelo (54 × 86 mm frente a 76 × 76 mm) y conserva los paquetes sin abrir en bolsas herméticas con gel de sílice entre 15 °C y 25 °C. Y si buscas alternar este acabado laminado con película analógica tradicional, puedes comparar formatos compatibles en <a href=\"/peliculas-y-papel/camaras-compatibles-y-alternativas-instax-mini-rainbow/\">Qué Cámaras Usan Instax Mini Rainbow y Mejores Alternativas Compatibles</a>.</p>",
+  "words": 1479,
+  "image": null
+}

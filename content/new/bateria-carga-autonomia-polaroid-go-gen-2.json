@@ -1,0 +1,133 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-polaroid-go-gen-2/",
+  "slug": "bateria-carga-autonomia-polaroid-go-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Polaroid Go Gen 2",
+  "seoTitle": "Batería y Autonomía Polaroid Go Gen 2: Carga USB-C y LED",
+  "metaDescription": "Guía técnica de batería y autonomía de la Polaroid Go Gen 2: carga USB-C de 5 V/1 A, códigos LED, efecto del frío en ISO 640 y cuidado de la celda Li-Ion.",
+  "primaryKeyword": "bateria autonomia polaroid go gen 2",
+  "requiresImage": false,
+  "quickAnswer": "La Polaroid Go Gen 2 integra una batería de ion-litio de 750 mAh (3,7 V) recargable por USB-C en unas 2 horas con cargador de 5 V/1 A. Ofrece autonomía para hasta 15 cartuchos (120 fotos). Vigila el LED lateral —verde, ámbar o rojo— y úsala entre 13 °C y 28 °C para evitar caídas de voltaje.",
+  "keyPoints": [
+    "Batería interna sellada de ion-litio de 750 mAh y 3,7 V (2,7 Wh) con voltaje más estable que pilas AA NiMH de 1,2 V.",
+    "Carga completa por puerto USB-C en unas 2 horas usando adaptador de pared estándar de 5 V / 1 A.",
+    "Autonomía oficial de hasta 15 cartuchos de película Polaroid Go ISO 640 (unos 120 disparos) en clima templado.",
+    "Códigos LED laterales: verde parpadeante (cargando), apagado (100 %), verde fijo (alto), ámbar (medio) y rojo (crítico).",
+    "Operación y revelado óptimos entre 13 °C y 28 °C; almacenamiento largo al 50 % de carga entre 15 °C y 22 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Estado / Escenario",
+      "Indicador LED",
+      "Voltaje / Parámetro",
+      "Autonomía o Acción Recomendada"
+    ],
+    "rows": [
+      [
+        "Carga en curso",
+        "Verde parpadeante",
+        "USB-C 5 V / 1 A (~2 h total)",
+        "Mantener conectada hasta que el LED se apague por completo"
+      ],
+      [
+        "Carga completa",
+        "Apagado (enchufada) / Verde fijo (encendida)",
+        "750 mAh / 3,7 V nominal (2,7 Wh)",
+        "Hasta 15 cartuchos (120 fotos) entre 13 °C y 28 °C"
+      ],
+      [
+        "Reserva media",
+        "Naranja o ámbar fijo",
+        "Capacidad intermedia bajo carga",
+        "Margen aproximado para 1 cartucho (8 fotos); planificar recarga"
+      ],
+      [
+        "Batería crítica",
+        "Rojo fijo",
+        "Cercano al corte de protección",
+        "No iniciar cartucho nuevo; recargar antes para evitar atascos"
+      ],
+      [
+        "Clima frío (< 10 °C)",
+        "Paso prematuro a ámbar o rojo",
+        "Aumento de resistencia interna Li-Ion",
+        "Llevar en bolsillo interior y revelar 10–15 min en ambiente templado"
+      ],
+      [
+        "Almacenaje prolongado",
+        "Ámbar (~50 % de carga)",
+        "15 °C a 22 °C en lugar seco",
+        "Dar carga de mantenimiento cada 2–3 meses sin bajar de 3,0 V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara analizada"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Alternativa i-Type USB-C"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Referencia con pilas AA"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo cargar la Polaroid Go Gen 2 con un power bank portátil?",
+      "a": "Sí, puedes conectar un power bank siempre que entregue una salida estable de 5 V / 1 A o superior y no active el apagado automático por baja corriente al final del ciclo. Si notas que la batería externa se desconecta antes de completar las 2 horas, finaliza la carga con un adaptador de pared convencional."
+    },
+    {
+      "q": "¿Es reemplazable la batería interna de la Polaroid Go Gen 2?",
+      "a": "No es recomendable ni práctico para el usuario. La batería de ion-litio de 750 mAh (3,7 V) viene sellada e integrada en el chasis de 105 × 84 × 62 mm. Con un cuidado térmico adecuado y cargas parciales periódicas conserva buena capacidad durante años."
+    },
+    {
+      "q": "¿Por qué se apaga el LED verde cuando la cámara termina de cargar?",
+      "a": "Sí, es el comportamiento oficial diseñado por Polaroid. Durante la carga el LED lateral parpadea en verde de forma constante y, en cuanto la celda alcanza el 100 % tras unas 2 horas, la luz se apaga por completo para indicar que puedes desconectar el cable USB-C."
+    },
+    {
+      "q": "¿Por qué el indicador pasa a rojo rápido en invierno aunque la cargué ayer?",
+      "a": "En realidad la batería solo se enfría temporalmente: por debajo de 10 °C sube la resistencia interna del litio y cae la tensión bajo el pico del flash, disparando el aviso rojo. Si la guardas unos minutos en un bolsillo templado recuperará su lectura real."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-electrica-y-bateria-interna-de-la-polaroid-go-gen-2",
+      "text": "Arquitectura eléctrica y batería interna de la Polaroid Go Gen 2"
+    },
+    {
+      "id": "carga-por-usb-c-tiempos-reales-voltaje-recomendado-y-errores-com",
+      "text": "Carga por USB-C: tiempos reales, voltaje recomendado y errores comunes"
+    },
+    {
+      "id": "codigos-del-indicador-led-de-bateria-y-lectura-de-autonomia-real",
+      "text": "Códigos del indicador LED de batería y lectura de autonomía real"
+    },
+    {
+      "id": "impacto-de-la-temperatura-en-la-bateria-y-en-el-revelado-iso-640",
+      "text": "Impacto de la temperatura en la batería y en el revelado ISO 640"
+    },
+    {
+      "id": "almacenamiento-prolongado-y-comparacion-de-formatos",
+      "text": "Almacenamiento prolongado y comparación de formatos"
+    },
+    {
+      "id": "errores-frecuentes-que-acortan-la-vida-util-de-la-bateria",
+      "text": "Errores frecuentes que acortan la vida útil de la batería"
+    }
+  ],
+  "html": "<h2 id=\"arquitectura-electrica-y-bateria-interna-de-la-polaroid-go-gen-2\">Arquitectura eléctrica y batería interna de la Polaroid Go Gen 2</h2>\n<p>La <strong>Polaroid Go Gen 2</strong> integra su sistema óptico y de arrastre en un chasis compacto de 105 × 84 × 62 mm y 239 gramos sin película. Para alimentar el motor de expulsión, el obturador electrónico (1/300 a 1 s) y el flash sin aumentar volumen, incorpora una batería sellada de <strong>ion-litio de 750 mAh y 3,7 V nominales (2,7 Wh)</strong>. A diferencia de cámaras instantáneas que dependen de pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V, esta celda mantiene una curva de voltaje estable ante picos de corriente.</p>\n<p>Esa estabilidad resulta decisiva cuando el condensador del flash se recarga tras cada disparo sobre película Polaroid Go de <strong>ISO 640</strong> (66,6 × 53,9 mm totales y 47 × 46 mm de imagen). En equipos con pilas NiMH de 1,2 V, la caída de tensión bajo carga o frío ralentiza el reciclaje y provoca atascos. En cambio, la celda Li-Ion entrega corriente constante para rendir hasta <strong>15 cartuchos completos (unos 120 disparos)</strong> por carga en condiciones templadas.</p>\n<p>Si trabajas con otros cuerpos de la marca con alimentación USB-C y medición avanzada, conviene revisar cómo gestionan la exposición; nuestra guía sobre <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-now-plus-gen-2/\">Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Now+ Gen 2</a> te ayudará a optimizar cada toma sin malgastar energía.</p> <h2 id=\"carga-por-usb-c-tiempos-reales-voltaje-recomendado-y-errores-com\">Carga por USB-C: tiempos reales, voltaje recomendado y errores comunes</h2>\n<p>Una mejora práctica de esta segunda generación frente al puerto micro-USB original es la adopción de <strong>USB-C</strong> lateral con cable incluido de 1,2 metros. Polaroid recomienda un adaptador de pared estándar de <strong>5 V / 1 A</strong>, con el que la carga del 0 % al 100 % se completa en unas <strong>2 horas</strong>.</p>\n<p>Evita puertos USB antiguos de portátiles —limitados habitualmente a 500 mA— porque superan las 3,5 horas de carga o cortan el suministro en reposo. Asimismo, ciertos cargadores rápidos USB-C Power Delivery (PD) de alta potencia fallan al negociar los 5 V básicos si el cable C-a-C carece de identificación pasiva correcta. Para evitar interrupciones, emplea un cargador de pared de 5 V / 1 A o 5 V / 2 A con cable USB-A a USB-C certificado.</p> <h3>Protocolo rápido si la cámara no inicia la carga</h3>\n<ul> <li><strong>Revisa el puerto USB-C:</strong> limpia pelusas con aire comprimido seco e inserta la clavija hasta el tope.</li> <li><strong>Cambia a enchufe directo de 5 V / 1 A:</strong> muchas baterías externas apagan la salida cuando cae la corriente absorbida al final del ciclo.</li> <li><strong>Espera 30 segundos observando el LED:</strong> una celda totalmente agotada tarda medio minuto en mostrar el parpadeo verde.</li>\n</ul> <h2 id=\"codigos-del-indicador-led-de-bateria-y-lectura-de-autonomia-real\">Códigos del indicador LED de batería y lectura de autonomía real</h2>\n<p>Junto al puerto USB-C se ubica el LED de estado que indica el proceso de carga y la reserva disponible al encender la cámara. Interpretar este código evita que el motor detenga una copia a mitad de expulsión:</p>\n<ul> <li><strong>Verde parpadeante (enchufada):</strong> la cámara está cargando. Al llegar al 100 %, el LED <strong>se apaga por completo</strong>.</li> <li><strong>Verde fijo (encendida):</strong> carga alta con autonomía para varios cartuchos, hasta un máximo de 15 packs.</li> <li><strong>Naranja o ámbar fijo:</strong> carga media. En uso real con flash, suele quedar margen seguro para aproximadamente un cartucho adicional de 8 fotos antes de recargar.</li> <li><strong>Rojo fijo:</strong> batería crítica. No cargues un cartucho nuevo bajo luz roja; el flash puede no disparar y los rodillos pueden frenarse a mitad de expulsión.</li>\n</ul>\n<blockquote><strong>Dato de campo:</strong> el flash automático en interiores, el temporizador de 9 segundos y la doble exposición consumen más corriente que los disparos diurnos sin flash. Si vas a cubrir una celebración, consulta <a href=\"/trucos/como-tomar-polaroid-en-eventos/\">Cómo Tomar Fotos Polaroid En Eventos: Consejos y Trucos para Capturar Momentos Inolvidables</a> y sal siempre con LED verde fijo.</blockquote> <h2 id=\"impacto-de-la-temperatura-en-la-bateria-y-en-el-revelado-iso-640\">Impacto de la temperatura en la batería y en el revelado ISO 640</h2>\n<p>La autonomía real depende tanto de la celda de ion-litio como de los reactivos químicos de la emulsión. El rango óptimo de operación y revelado está entre <strong>13 °C y 28 °C</strong>, con un tiempo de revelado de <strong>10 a 15 minutos</strong>.</p>\n<p>Por debajo de 10 °C aumenta la resistencia interna del litio y cae el voltaje bajo carga: el LED pasa a ámbar o rojo mucho antes de agotar los 15 cartuchos. A la vez, la pasta reveladora espesa genera dominantes azuladas. Por encima de 30 °C, el calor acelera la oxidación de la celda y tiñe las copias hacia tonos magenta lavados.</p>\n<p>En días fríos, lleva la cámara bajo el abrigo aprovechando el calor corporal hasta encuadrar y guarda cada foto recién expulsada boca abajo en un bolsillo interior durante los primeros 10 a 15 minutos para proteger la reacción química.</p> <h2 id=\"almacenamiento-prolongado-y-comparacion-de-formatos\">Almacenamiento prolongado y comparación de formatos</h2>\n<p>Para guardar la Polaroid Go Gen 2 durante semanas, nunca la dejes al 0 % ni al 100 % en ambientes cálidos. Una descarga profunda por debajo de 3,0 V puede bloquear el circuito de carga. Almacénala alrededor del <strong>50 % de capacidad</strong> —LED en ámbar o una hora de carga desde vacío— en un lugar seco entre 15 °C y 22 °C, recargándola ligeramente cada 2 o 3 meses.</p>\n<p>Frente a cuerpos i-Type completos, sus 15 cartuchos por carga destacan en portabilidad, aunque su lente fija de 51,1 mm (f/9 y f/42) ofrece menos control creativo; si valoras dar el salto de formato, revisa <a href=\"/camaras-polaroid/polaroid-now-plus-gen-2-vs-polaroid-i-2/\">Polaroid Now+ Gen 2 vs Polaroid I-2: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"errores-frecuentes-que-acortan-la-vida-util-de-la-bateria\">Errores frecuentes que acortan la vida útil de la batería</h2>\n<ul> <li><strong>Disparar en ráfaga con flash:</strong> forzar fotos seguidas antes de recargar el condensador eleva el consumo y calienta la celda.</li> <li><strong>Dejar cartuchos a medias durante meses con batería agotada:</strong> el contador electrónico drena energía residual y degrada la emulsión ISO 640.</li> <li><strong>Omitir la limpieza de rodillos:</strong> restos de químico seco frenan el arrastre y multiplican el amperaje exigido al motor; límpialos con un paño suave ligeramente humedecido entre cartuchos.</li> <li><strong>Exponer el cuerpo al sol directo:</strong> la carcasa de plástico reciclado absorbe calor y empuja la batería fuera de su rango seguro.</li>\n</ul>",
+  "words": 1458,
+  "image": null
+}

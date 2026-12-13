@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-instax/distancia-enfoque-y-flash-instax-mini-evo/",
+  "slug": "distancia-enfoque-y-flash-instax-mini-evo",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "title": "Distancia Mínima de Enfoque y Alcance del Flash en la Instax Mini Evo",
+  "seoTitle": "Distancia de Enfoque y Flash en Instax Mini Evo: Guía",
+  "metaDescription": "Domina la distancia mínima de enfoque (10 cm) y el alcance del flash (0,5 a 1,5 m) en la Instax Mini Evo: ajustes ISO, modo macro, LED y trucos reales.",
+  "primaryKeyword": "distancia enfoque flash instax mini evo",
+  "requiresImage": false,
+  "quickAnswer": "La Fujifilm Instax Mini Evo enfoca desde 10 cm hasta el infinito gracias a su objetivo de 28 mm f/2.0 con autofoco, pero su flash solo rinde entre 0,5 m y 1,5 m. Para primeros planos entre 10 y 50 cm, apaga el flash, bloquea el foco a medio recorrido y aprovecha su sensor ISO 100-1600.",
+  "keyPoints": [
+    "Distancia mínima de enfoque: 10 cm medidos desde el frontal del objetivo (28 mm equivalente, apertura fija f/2.0).",
+    "Alcance efectivo del flash: 50 cm a 1,5 m, con tres modos seleccionables (Automático, Forzado y Suprimido).",
+    "Sensibilidad digital automática de ISO 100 a 1600 y obturación de 1/4 s a 1/8000 s antes de imprimir sobre película Instax Mini (ISO 800).",
+    "Batería interna de ion-litio (3,7 V nominales) que evita las caídas de voltaje de pilas AA alcalinas (1,5 V) o NiMH (1,2 V).",
+    "Tiempo de revelado químico de unos 90 segundos a temperatura ambiente óptima (20–25 °C; rango operativo de 5 °C a 40 °C)."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de disparo",
+      "Distancia al sujeto",
+      "Modo de flash recomendado",
+      "Ajuste clave en Instax Mini Evo"
+    ],
+    "rows": [
+      [
+        "Macro y detalles (comida, objetos)",
+        "10 cm – 45 cm",
+        "Suprimido (Apagado)",
+        "Medio recorrido hasta cuadro AF verde; estabilizar pulso si baja a 1/4 s"
+      ],
+      [
+        "Retrato cercano / Selfie con espejo",
+        "50 cm – 90 cm",
+        "Automático o Suprimido",
+        "Compensación 0 EV o -1/3 EV para evitar piel sobreexpuesta"
+      ],
+      [
+        "Retrato interior con poca luz",
+        "0,8 m – 1,5 m",
+        "Forzado (Encendido)",
+        "Encuadre centrado dentro del haz del iluminador AF"
+      ],
+      [
+        "Grupo o escena nocturna lejana",
+        "> 1,5 m",
+        "Suprimido (Apagado)",
+        "El flash no alcanza; apoyar cámara y subir exposición +2/3 a +1 EV"
+      ],
+      [
+        "A través de cristal o escaparate",
+        "10 cm – 1,5 m",
+        "Suprimido (Apagado)",
+        "Lente a 30° respecto al vidrio para evitar reflejo del flash"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida principal"
+    },
+    {
+      "id": "instax-mini-40",
+      "role": "Alternativa analógica Instax Mini"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Película compatible (40 fotos)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos a 15 cm salen quemadas si la Instax Mini Evo enfoca desde 10 cm?",
+      "a": "Porque el rango de enfoque (10 cm a infinito) no coincide con el alcance mínimo del flash (50 cm). Si disparas con el flash activo por debajo de medio metro, el destello impacta demasiado cerca del sujeto y satura las altas luces. Desactiva el flash en el menú superior y aprovecha la apertura f/2.0."
+    },
+    {
+      "q": "¿El flash de la Instax Mini Evo funciona igual que en una cámara analógica con pilas AA?",
+      "a": "No. Las analógicas dependen de dos pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V, cuyo voltaje cae con el uso y alarga el reciclado del condensador. La Mini Evo usa una batería interna de ion-litio de 3,7 V nominales que entrega tensión constante, recicla rápido y permite apagar el flash por completo."
+    },
+    {
+      "q": "¿Cuántos metros alcanza realmente el flash de la Instax Mini Evo en interiores oscuros?",
+      "a": "Fujifilm especifica un alcance efectivo de 0,5 m a 1,5 m. Entre 1,5 m y 2,2 m el sensor puede compensar subiendo hasta ISO 1600, pero el sujeto perderá contraste y el fondo quedará subexpuesto. A partir de 2,5 m, el flash apenas aporta iluminación útil."
+    },
+    {
+      "q": "¿Cuánto tarda en revelarse la foto impresa desde la Instax Mini Evo y a qué temperatura?",
+      "a": "La película Instax Mini (86 × 54 mm, imagen de 62 × 46 mm) tarda unos 90 segundos en completar el revelado entre 20 °C y 25 °C. Su rango operativo va de 5 °C a 40 °C: por debajo de 10 °C el proceso se ralentiza hasta 3 o 5 minutos y conviene guardar la copia en un bolsillo templado."
+    }
+  ],
+  "toc": [
+    {
+      "id": "optica-hibrida-y-distancia-minima-de-enfoque-de-10-cm",
+      "text": "Óptica híbrida y distancia mínima de enfoque de 10 cm"
+    },
+    {
+      "id": "alcance-real-del-flash-0-5-m-a-1-5-m-y-modos-de-disparo",
+      "text": "Alcance real del flash (0,5 m a 1,5 m) y modos de disparo"
+    },
+    {
+      "id": "bateria-interna-codigos-led-y-diagnostico-del-flash",
+      "text": "Batería interna, códigos LED y diagnóstico del flash"
+    },
+    {
+      "id": "del-sensor-digital-al-revelado-instax-mini-tiempos-y-temperatura",
+      "text": "Del sensor digital al revelado Instax Mini: tiempos y temperatura"
+    },
+    {
+      "id": "errores-frecuentes-de-enfoque-y-flash-y-como-evitarlos",
+      "text": "Errores frecuentes de enfoque y flash (y cómo evitarlos)"
+    }
+  ],
+  "html": "<p>La Fujifilm Instax Mini Evo rompe con las cámaras instantáneas tradicionales porque separa la captura digital de la impresión química. Su sensor CMOS de 1/5 de pulgada y su objetivo de 28 mm equivalente (apertura fija f/2.0) enfocan desde apenas 10 cm, mientras que el flash integrado rinde entre 0,5 m y 1,5 m. Dominar la <strong>distancia enfoque flash instax mini evo</strong>, la compensación de exposición y el revelado evita fotos borrosas o caras quemadas.</p> <h2 id=\"optica-hibrida-y-distancia-minima-de-enfoque-de-10-cm\">Óptica híbrida y distancia mínima de enfoque de 10 cm</h2>\n<p>A diferencia de las cámaras analógicas de enfoque fijo o por zonas, la Instax Mini Evo incorpora autofoco por contraste de punto único. Cubre de forma continua desde <strong>10 cm hasta el infinito</strong> sin lentes macro externas ni error de paralaje, ya que encuadras en la pantalla LCD trasera exactamente lo que quedará impreso en la ventana de 62 × 46 mm.</p>\n<p>Frente a un cuerpo analógico clásico —como detallamos en nuestra guía sobre <a href=\"/camaras-instax/distancia-enfoque-y-flash-instax-mini-40/\">Distancia Mínima de Enfoque y Alcance del Flash en la Instax Mini 40</a>, que parte de 30 cm en modo selfie y 50 cm en toma estándar—, el margen operativo es mucho mayor. Recuerda que esos 10 cm se miden desde el frontal del barril del objetivo, no desde el plano trasero del sensor.</p> <h3>Cómo clavar el foco entre 10 cm y 50 cm</h3>\n<ul>\n<li><strong>Pulsa el disparador a medio recorrido:</strong> mantén presión suave hasta que el cuadro central cambie a verde y escuches el pitido de confirmación. Si parpadea en rojo, estás a menos de 10 cm o apuntando a una superficie lisa sin contraste.</li>\n<li><strong>Controla la profundidad de campo a f/2.0:</strong> a 15 cm, inclinarte apenas 2 o 3 cm hacia delante o atrás desplaza el plano nítido fuera del sujeto. Bloquea el foco y dispara sin balancear el pulso.</li>\n<li><strong>Aprovecha el iluminador LED frontal:</strong> en interiores oscuros a menos de 1,5 m, emite una luz auxiliar al presionar a mitad para que el autofoco encuentre bordes antes de obturar.</li>\n</ul> <h2 id=\"alcance-real-del-flash-0-5-m-a-1-5-m-y-modos-de-disparo\">Alcance real del flash (0,5 m a 1,5 m) y modos de disparo</h2>\n<p>Que la lente enfoque a 10 cm no significa que el flash ilumine correctamente tan cerca. Fujifilm especifica un alcance efectivo de <strong>50 cm a 1,5 metros</strong>. Su tubo de xenón está situado justo encima del barril de la lente y cuenta con tres modos en el menú superior: <strong>Flash automático</strong> (actúa cuando falta luz), <strong>Flash forzado</strong> (útil como relleno a contraluz) y <strong>Flash suprimido</strong>. En nuestra <a href=\"/camaras-instax/instax-mini-40-vs-instax-mini-evo-comparativa/\">Instax Mini 40 vs Instax Mini Evo: Comparativa Técnica, Formato y Cuál Comprar</a> explicamos por qué apagar el flash transforma los retratos en interiores.</p> <h3>Por qué debes evitar el flash por debajo de 50 cm</h3>\n<p>Entre 10 cm y 45 cm, el destello rebota con demasiada intensidad sobre piel, cerámica, cristalería o envases brillantes. Aunque la cámara reduzca la sensibilidad a <strong>ISO 100</strong> y suba la velocidad del obturador electrónico hasta <strong>1/8000 s</strong>, las altas luces quedan quemadas y el propio aro del objetivo proyecta sombra en la zona inferior. Por debajo de medio metro selecciona siempre <em>Flash suprimido</em> y deja que la apertura f/2.0 trabaje con el rango automático de ISO 100 a 1600 (bajando hasta 1/4 s si falta luz ambiente).</p>\n<p>Más allá de 1,5 m, la intensidad cae rápido por la ley del inverso del cuadrado: a 2,5 m apenas aporta iluminación útil y deja los fondos oscuros. En escenas nocturnas o grupos amplios, apaga el flash, apoya la cámara sobre una superficie estable y ajusta la compensación entre <strong>+2/3 y +1 EV</strong> (disponible en pasos de 1/3 hasta ±2 EV).</p> <h2 id=\"bateria-interna-codigos-led-y-diagnostico-del-flash\">Batería interna, códigos LED y diagnóstico del flash</h2>\n<p>En las instantáneas analógicas con dos pilas AA, el voltaje real condiciona el disparo: dos alcalinas nuevas entregan <strong>3,0 V nominales (1,5 V por celda)</strong> frente a <strong>2,4 V en recargables NiMH (1,2 V cada una)</strong>, lo que ralentiza el reciclado del condensador cuando cae la carga. La Instax Mini Evo elimina esa inestabilidad con una <strong>batería interna de ion-litio (3,7 V nominales)</strong> que se recarga en unas 2 a 3 horas por cable USB y rinde alrededor de 100 impresiones por ciclo.</p>\n<ul>\n<li><strong>LED frontal naranja fijo con cable:</strong> batería en carga; se apaga automáticamente al completar el 100 %.</li>\n<li><strong>LED frontal parpadeante sin cable:</strong> temporizador activo (2 s o 10 s), acelerando el destello durante los últimos 3 segundos previos al disparo.</li>\n<li><strong>Icono de rayo tachado en la LCD:</strong> modo <em>Flash suprimido</em> seleccionado o batería por debajo del 15 % limitando la recarga del condensador.</li>\n</ul>\n<p>Si seleccionas <em>Flash forzado</em> con más del 50 % de carga y el tubo sigue sin disparar, consulta los pasos de comprobación en <a href=\"/problemas-y-soluciones/que-hacer-si-el-flash-de-tu-camara-instantanea-no-funciona/\">Qué Hacer si el Flash de tu Cámara Instantánea No Funciona: Soluciones y Consejos</a>.</p> <h2 id=\"del-sensor-digital-al-revelado-instax-mini-tiempos-y-temperatura\">Del sensor digital al revelado Instax Mini: tiempos y temperatura</h2>\n<p>Conviene no mezclar la sensibilidad del sensor digital (5 megapíxeles, 2560 × 1920 píxeles, ISO 100–1600) con la emulsión química. Al accionar la palanca lateral de impresión, el cabezal OLED interno expone el archivo a 635 × 318 dpi (o 318 dpi si imprimes desde la app móvil) sobre <strong>película Instax Mini de ISO 800</strong>, cuyo formato es de 86 × 54 mm con imagen útil de 62 × 46 mm.</p>\n<p>Una vez expulsada, la química completa el revelado en unos <strong>90 segundos</strong> entre <strong>20 °C y 25 °C</strong>, dentro de un rango operativo de <strong>5 °C a 40 °C</strong>. Por debajo de 10 °C la reacción se ralentiza hasta 3 o 5 minutos y vira hacia tonos fríos azulados: guarda la copia en un bolsillo interior templado sin agitarla ni doblarla. Por encima de 35 °C acelera el revelado y sube el contraste. Si quieres ver cómo responden los diales de efecto frente al contraste químico tradicional, revisa <a href=\"/peliculas-y-papel/instax-mini-clasica-vs-instax-mini-monochrome-b-n/\">Instax Mini Clásica vs Instax Mini Monochrome B&amp;N: Diferencias en Color, Medidas y Costo por Foto</a>.</p> <h2 id=\"errores-frecuentes-de-enfoque-y-flash-y-como-evitarlos\">Errores frecuentes de enfoque y flash (y cómo evitarlos)</h2>\n<ul>\n<li><strong>Disparar de un solo golpe en macro:</strong> sin pausa a medio recorrido, el AF suele fallar entre 10 y 25 cm y enfocar el fondo.</li>\n<li><strong>Mantener el flash automático frente a cristales:</strong> a menos de 1,5 m provoca un reflejo blanco directo; apágalo e inclina la cámara unos 30° respecto al vidrio.</li>\n<li><strong>Imprimir tomas lejanas sin revisar la pantalla:</strong> si disparaste a 3 metros con flash y el fondo quedó negro, corrige el brillo en reproducción antes de tirar de la palanca.</li>\n<li><strong>Acumular efectos oscuros sin luz suficiente:</strong> combinar los diales de Viñeta y Monocromo más allá de 1,5 m empasta las sombras en la copia física.</li>\n</ul>\n<blockquote>Regla rápida de campo para la Instax Mini Evo: de 10 cm a 50 cm enfoca con flash apagado; de 50 cm a 1,5 m usa flash automático o de relleno; más allá de 1,5 m apaga el flash y apoya la cámara para aprovechar la luz ambiente.</blockquote>",
+  "words": 1599,
+  "image": null
+}

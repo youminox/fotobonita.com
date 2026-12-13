@@ -1,0 +1,127 @@
+{
+  "path": "/impresoras-portatiles/calibracion-color-y-brillo-instax-square-link/",
+  "slug": "calibracion-color-y-brillo-instax-square-link",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Ajustar Color, Contraste y Bordes en la App de Instax Square Link",
+  "seoTitle": "Cómo Ajustar Color y Bordes en la App Instax Square Link",
+  "metaDescription": "Aprende a ajustar color, contraste, brillo y bordes en la app Instax Square Link con parámetros reales para evitar copias lavadas o quemadas.",
+  "primaryKeyword": "ajustar color app instax square link",
+  "requiresImage": false,
+  "quickAnswer": "Para ajustar el color en la app Instax Square Link, entra en Simple Print, elige el modo instax-Rich para colores intensos o instax-Natural para un acabado clásico y ajusta brillo, contraste y saturación antes de imprimir. Para personalizar bordes, utiliza Editable Print con marcos o plantillas collage respetando el área impresa de 62×62 mm dentro del cartucho de 86×72 mm.",
+  "keyPoints": [
+    "El cabezal OLED expone película química ISO 800 a 318 dpi (800 × 800 puntos) sobre un área útil de 62 × 62 mm.",
+    "El perfil instax-Rich potencia contraste y saturación; instax-Natural suaviza medios tonos para preservar detalle en altas luces.",
+    "En fotos nocturnas o interiores conviene subir el brillo entre +10 y +20 y reducir el contraste entre -5 y -10.",
+    "Editable Print añade marcos, texto y collages manteniendo un margen de seguridad de 3 a 4 mm respecto al borde blanco.",
+    "La temperatura ambiente ideal de revelado (90 segundos) se sitúa entre 20 °C y 25 °C dentro del rango operativo de +5 °C a +40 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario de impresión",
+      "Modo de color",
+      "Brillo / Contraste / Saturación",
+      "Margen y observación técnica"
+    ],
+    "rows": [
+      [
+        "Retrato en interior con luz cálida",
+        "instax-Natural",
+        "Brillo +10 a +15 / Contraste -5 / Sat. -5",
+        "Evita tonos piel anaranjados y empaste en sombras"
+      ],
+      [
+        "Escena nocturna o subexpuesta",
+        "instax-Rich",
+        "Brillo +15 a +20 / Contraste -10 / Sat. +5",
+        "Recupera detalle oscuro sin quemar luces puntuales"
+      ],
+      [
+        "Paisaje a pleno sol (alto rango)",
+        "instax-Natural",
+        "Brillo -5 a 0 / Contraste -5 / Sat. +5",
+        "Protege nubes y cielos en película ISO 800"
+      ],
+      [
+        "Ilustración, texto o collage con bordes",
+        "instax-Rich",
+        "Brillo 0 / Contraste +5 / Sat. +10",
+        "Usar Editable Print con margen libre de 3 a 4 mm"
+      ],
+      [
+        "Copia en ambiente frío (< 10 °C)",
+        "instax-Rich",
+        "Brillo +5 / Contraste +5 / Sat. +10",
+        "Guardar copia en bolsillo a 20–25 °C los primeros 90 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-square-film-20",
+      "role": "Película oficial ISO 800 (20 copias de 62×62 mm)"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Álbum protector para archivo de copias cuadradas"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa portátil compacta en formato Mini"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mis fotos impresas con la Instax Square Link salen más oscuras que en la pantalla del móvil?",
+      "a": "Las pantallas OLED del teléfono emiten luz propia con brillos superiores a 800 nits, mientras que la película química refleja luz ambiental con un rango dinámico cercano a 6 o 7 pasos. Si editas con el brillo del móvil al máximo, percibirás la foto más clara de lo que realmente es. Baja el brillo de tu pantalla al 50 % antes de calibrar y añade entre +10 y +15 de brillo en la app."
+    },
+    {
+      "q": "¿Cuál es la diferencia real entre instax-Rich e instax-Natural en la aplicación?",
+      "a": "El modo instax-Rich aplica una curva de contraste más marcada y eleva la saturación de los canales RGB durante la exposición OLED, generando negros profundos y colores vibrantes ideales para ilustraciones o días nublados. Por su parte, instax-Natural reduce ligeramente el contraste y modera la saturación para imitar la respuesta orgánica de una cámara instantánea óptica."
+    },
+    {
+      "q": "¿Cómo evito que los bordes digitales o el texto queden cortados al imprimir desde Editable Print?",
+      "a": "Trabaja siempre sobre archivos con relación de aspecto exacta 1:1 y resolución mínima de 800 × 800 píxeles (recomendable 1080 × 1080 px). En Editable Print, deja un margen interior libre de al menos 3 a 4 mm alrededor de rostros o tipografías, y evita añadir marcos digitales blancos si no buscas un doble borde sobre el marco físico del cartucho de 86 × 72 mm."
+    },
+    {
+      "q": "¿Se puede usar la Instax Square Link mientras se carga por USB-C o si parpadea el LED amarillo?",
+      "a": "Sí, la impresora admite funcionamiento mientras está conectada por USB-C a un adaptador estándar de 5 V, mostrando el LED blanco parpadeante si está encendida. En cambio, un LED amarillo parpadeante indica un error de impresión (como falta de película o atasco), mientras que el amarillo fijo durante 3 segundos advierte batería baja."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-interpreta-el-color-el-cabezal-oled-de-la-instax-square-lin",
+      "text": "Cómo interpreta el color el cabezal OLED de la Instax Square Link"
+    },
+    {
+      "id": "calibracion-paso-a-paso-de-color-brillo-y-contraste-en-simple-pr",
+      "text": "Calibración paso a paso de color, brillo y contraste en Simple Print"
+    },
+    {
+      "id": "como-configurar-bordes-recortes-y-plantillas-en-editable-print",
+      "text": "Cómo configurar bordes, recortes y plantillas en Editable Print"
+    },
+    {
+      "id": "factores-fisicos-que-alteran-el-color-temperatura-revelado-y-vol",
+      "text": "Factores físicos que alteran el color: temperatura, revelado y voltaje"
+    },
+    {
+      "id": "codigos-led-de-estado-y-diagnostico-rapido",
+      "text": "Códigos LED de estado y diagnóstico rápido"
+    },
+    {
+      "id": "errores-frecuentes-al-calibrar-y-como-evitarlos",
+      "text": "Errores frecuentes al calibrar y cómo evitarlos"
+    }
+  ],
+  "html": "<h2 id=\"como-interpreta-el-color-el-cabezal-oled-de-la-instax-square-lin\">Cómo interpreta el color el cabezal OLED de la Instax Square Link</h2>\n<p>Para <strong>ajustar el color en la app Instax Square Link</strong> con precisión, conviene entender primero qué ocurre dentro de su cuerpo de 105 × 37,5 × 127,5 mm y 236 g. A diferencia de las impresoras térmicas ZINK o de sublimación —cuyas diferencias detallamos en <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-canon-selphy-qx20/\">Instax Mini Link 3 vs Canon SELPHY QX20: Comparativa de Calidad de Color y Costo por Copia</a>—, la Square Link expone película química fotosensible mediante un panel OLED tricolor RGB.</p>\n<p>Cada archivo se proyecta a <strong>800 × 800 puntos y 318 dpi</strong> (12,5 puntos/mm, paso de punto de 80 µm), con gradación de 256 niveles por canal RGB. La exposición dura unos <strong>12 segundos</strong> desde la transferencia Bluetooth 4.2 hasta la eyección, cubriendo un área de imagen de <strong>62 × 62 mm</strong> dentro de la lámina de 86 × 72 mm con sensibilidad equivalente a <strong>ISO 800</strong>.</p>\n<p>El desajuste visual nace al comparar tecnologías opuestas: una pantalla móvil emite luz propia con gama P3 y picos superiores a 800 nits, mientras el papel instantáneo refleja luz ambiente con un rango dinámico de 6 a 7 pasos. Sin compensación previa, las sombras profundas tienden a empastarse en papel.</p> <h2 id=\"calibracion-paso-a-paso-de-color-brillo-y-contraste-en-simple-pr\">Calibración paso a paso de color, brillo y contraste en Simple Print</h2>\n<p>El ajuste cromático principal se realiza desde <strong>Simple Print</strong> en la aplicación INSTAX SQUARE Link, cuyo emparejamiento Bluetooth sigue el mismo procedimiento descrito en <a href=\"/impresoras-portatiles/como-conectar-movil-instax-mini-link-3/\">Cómo Conectar la Instax Mini Link 3 a iPhone y Android por Bluetooth o WiFi</a>. Tras cargar la imagen, combina el perfil base con los deslizadores manuales.</p> <h3>instax-Rich frente a instax-Natural: qué perfil elegir</h3>\n<ul>\n<li><strong>Modo instax-Rich:</strong> potencia la saturación y aplica una curva de contraste más agresiva para obtener negros profundos. Rinde muy bien en días nublados, escenas urbanas, ilustraciones o fotografías planas que piden mayor pegada cromática.</li>\n<li><strong>Modo instax-Natural:</strong> suaviza la pendiente de medios tonos y contiene la saturación para evitar el empaste en rojos y naranjas. Es el perfil más fiable para retratos bajo luz dura y escenas luminosas donde conviene proteger las altas luces.</li>\n</ul> <h3>Ajuste fino de Brillo, Contraste y Saturación</h3>\n<p>Con el perfil elegido, abre el menú de edición manual y aplica estos valores orientativos:</p>\n<ul>\n<li><strong>Retratos en interiores o contraluz:</strong> sube el <strong>Brillo entre +10 y +15</strong> para rescatar detalle en ojos y piel, baja el <strong>Contraste entre -5 y -10</strong> y ajusta la <strong>Saturación a -5</strong> si hay bombillas cálidas.</li>\n<li><strong>Fotografía nocturna o luces de neón:</strong> eleva el <strong>Brillo entre +15 y +20</strong> en instax-Rich y reduce el <strong>Contraste a -10</strong> para evitar masas negras sin textura. Si buscas mejorar la toma original antes de imprimir, consulta <a href=\"/trucos/como-tomar-instax-mini-de-noche/\">Cómo Tomar Fotos con Instax Mini de Noche: Guía Completa para Capturar Momentos Mágicos</a>.</li>\n<li><strong>Paisajes a pleno sol:</strong> sitúa el <strong>Brillo entre -5 y 0</strong>, aplica <strong>Contraste -5</strong> y compensa con <strong>Saturación +5</strong> en instax-Natural para mantener nubes definidas.</li>\n</ul> <h2 id=\"como-configurar-bordes-recortes-y-plantillas-en-editable-print\">Cómo configurar bordes, recortes y plantillas en Editable Print</h2>\n<p>Mientras Simple Print prioriza la reproducción tonal directa, <strong>Editable Print</strong> permite diseñar bordes, plantillas collage, textos y más de 1.600 pegatinas, además de integrar códigos QR en <strong>AR Print</strong> y mensajes mediante <strong>INSTAX Connect</strong>.</p>\n<ul>\n<li><strong>Evita el doble margen blanco:</strong> el cartucho físico de 86 × 72 mm ya reserva 5 mm blancos en cada lateral y 24 mm verticales repartidos entre el margen superior y una base inferior más ancha. Añadir otro marco blanco digital encoge la foto útil por debajo de 54 × 54 mm.</li>\n<li><strong>Respeta un margen interior de 3 a 4 mm:</strong> los rodillos de presión y la máscara del chasis pueden recortar ligeramente los extremos; mantén rostros y tipografías alejados del borde.</li>\n<li><strong>Usa archivos 1:1 de al menos 1080 × 1080 px:</strong> aunque el cabezal expone 800 × 800 puntos, partir de imágenes comprimidas de mensajería introduce artefactos en degradados suaves.</li>\n</ul> <h2 id=\"factores-fisicos-que-alteran-el-color-temperatura-revelado-y-vol\">Factores físicos que alteran el color: temperatura, revelado y voltaje</h2>\n<p>La emulsión ISO 800 completa su reacción química durante los <strong>90 segundos de revelado</strong> tras la eyección. Aunque la impresora opera entre <strong>+5 °C y +40 °C</strong>, la fidelidad cromática estable se alcanza entre 20 °C y 25 °C.</p>\n<p>Por debajo de 10 °C el revelado se frena, generando dominantes verdosas o azuladas y negros lavados; en climas fríos guarda la copia en un bolsillo interior durante ese primer minuto y medio. Por encima de 35 °C la química se acelera, desplazando el equilibrio hacia tonos amarillentos y altas luces quemadas.</p>\n<p>En el plano eléctrico, la Square Link incorpora una batería de ion-litio cargada por <strong>USB-C a 5 V</strong> (de 80 a 120 minutos para unas 100 copias). Este suministro regulado evita los problemas de caída de tensión habituales en cámaras analógicas alimentadas por pilas convencionales, donde sustituir dos AA alcalinas de 1,5 V (3,0 V nominales) por recargables NiMH de 1,2 V (2,4 V) reduce la potencia del motor y del flash. Aquí basta utilizar un cargador USB-C estable si imprimes conectado.</p> <h2 id=\"codigos-led-de-estado-y-diagnostico-rapido\">Códigos LED de estado y diagnóstico rápido</h2>\n<p>El LED del botón principal anticipa incidencias eléctricas o de cartucho antes de perder una lámina:</p>\n<ul>\n<li><strong>Blanco fijo (encendida):</strong> equipo listo o carga completa.</li>\n<li><strong>Blanco parpadeante (encendida) o verde parpadeante (apagada):</strong> carga USB-C en curso.</li>\n<li><strong>Azul parpadeante:</strong> actualización de firmware activa; no apagues la impresora.</li>\n<li><strong>Morado parpadeante:</strong> reimpresión de la última imagen en memoria.</li>\n<li><strong>Amarillo fijo (3 segundos):</strong> batería baja; recarga por USB-C antes de continuar.</li>\n<li><strong>Amarillo parpadeante:</strong> error de impresión, puerta trasera abierta o atasco de película.</li>\n</ul> <h2 id=\"errores-frecuentes-al-calibrar-y-como-evitarlos\">Errores frecuentes al calibrar y cómo evitarlos</h2>\n<ul>\n<li><strong>Editar con el brillo del móvil al 100 % o filtro nocturno activo:</strong> desactiva True Tone o modos de lectura y fija el brillo al 50 % para juzgar el contraste real.</li>\n<li><strong>Sumar filtros previos sobre instax-Rich:</strong> apilar ediciones agresivas produce posterización en cielos y tonos de piel.</li>\n<li><strong>Agitar la copia durante los 90 segundos de revelado:</strong> separa los reactivos internos y provoca manchas en los bordes.</li>\n<li><strong>Abrir la tapa antes de agotar las 10 exposiciones:</strong> el contador mecánico indica cuándo es seguro abrir sin velar el cartucho ISO 800.</li>\n</ul>\n<blockquote><strong>Consejo práctico:</strong> realiza una primera copia de prueba en instax-Natural con el brillo de tu pantalla al 50 %, espera los 90 segundos completos a 20–25 °C y ajusta después los deslizadores para el resto de la serie.</blockquote>",
+  "words": 1544,
+  "image": null
+}

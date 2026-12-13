@@ -1,0 +1,123 @@
+{
+  "path": "/impresoras-portatiles/solucion-rayas-y-atascos-instax-square-link/",
+  "slug": "solucion-rayas-y-atascos-instax-square-link",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Limpiar el Cabezal y Solucionar Rayas o Atascos en Instax Square Link",
+  "seoTitle": "Limpiar Cabezal y Solucionar Rayas en Instax Square Link",
+  "metaDescription": "Aprende a limpiar el cabezal óptico y los rodillos de tu Instax Square Link para eliminar rayas, quitar atascos sin dañar engranajes y entender cada LED.",
+  "primaryKeyword": "solucionar rayas atascos instax square link",
+  "requiresImage": false,
+  "quickAnswer": "Para solucionar rayas y atascos en la Instax Square Link, apaga la impresora, abre la compuerta trasera y retira cualquier hoja bloqueada sin tirar desde la ranura superior. Limpia los dos rodillos de revelado con alcohol isopropílico al 99% y un bastoncillo sin pelusa, sopla la ventana óptica OLED con una pera de aire y pulsa el botón Reset.",
+  "keyPoints": [
+    "La Instax Square Link expone mediante cabezal óptico OLED (800 × 800 px, 318 ppp) y revela con dos rodillos químicos, no con cabezal térmico.",
+    "Una raya recta continua señala polvo en la ventana OLED (se limpia solo con pera de aire), mientras que bandas o manchas indican pasta seca en los rodillos.",
+    "Limpia los rodillos con alcohol isopropílico al 99% sin empapar y deja secar de 3 a 5 minutos antes de cargar película ISO 800 (62 × 62 mm).",
+    "Ante un LED amarillo parpadeante, extrae la hoja únicamente desde la compuerta trasera y pulsa el botón Reset junto al USB-C para recalibrar los engranajes.",
+    "Imprime entre +5 °C y +40 °C con carga USB-C de al menos 1 A (80–120 min para unas 100 fotos) y evita sacudir las copias durante los 90 s de revelado."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o código LED",
+      "Causa técnica probable",
+      "Zona afectada",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Raya fina recta continua de borde a borde",
+        "Polvo, pelusa o huella sobre el difusor óptico",
+        "Cabezal OLED (318 ppp / 80 µm)",
+        "Soplar con pera de aire manual a 3–4 cm sin tocar la ranura"
+      ],
+      [
+        "Bandas irregulares, manchas blancas o esquinas sin revelar",
+        "Pasta alcalina endurecida o grasa acumulada",
+        "Rodillos de presión y arrastre",
+        "Limpiar con bastoncillo e isopropílico al 99% y secar 3–5 min"
+      ],
+      [
+        "LED amarillo parpadeante continuo",
+        "Atasco físico de lámina o resistencia excesiva en expulsión",
+        "Ranura de 72 mm / tren de arrastre",
+        "Apagar, abrir compuerta trasera, extraer sin forzar y pulsar Reset"
+      ],
+      [
+        "LED amarillo fijo 3 segundos y apagado",
+        "Batería Li-ion agotada o cargador USB inferior a 1 A",
+        "Alimentación USB-C (5 V)",
+        "Cargar de 80 a 120 minutos con cable y adaptador estable de 5 V / ≥ 1 A"
+      ],
+      [
+        "Revelado lento, falta de contraste o bloqueo por frío",
+        "Viscosidad excesiva de la pasta reveladora fuera de rango",
+        "Emulsión ISO 800 (62 × 62 mm)",
+        "Aclimatar impresora y cartucho entre +5 °C y +40 °C antes de imprimir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-square-film-20",
+      "role": "Película oficial ISO 800 (62×62 mm) para evitar residuos químicos"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Almacenamiento libre de humedad tras los 90 s de revelado"
+    },
+    {
+      "id": "instax-wide-link",
+      "role": "Alternativa portátil de formato panorámico (62×99 mm)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Instax Square Link tiene cabezal térmico o usa hojas limpiadoras?",
+      "a": "No. A diferencia de las impresoras Zink o de sublimación térmica, la Instax Square Link utiliza un cabezal de exposición óptica OLED tricolor (800 × 800 px a 318 ppp). Nunca introduzcas tarjetas limpiadoras de papel térmico ni láminas abrasivas, ya que pueden atascar los rodillos de presión."
+    },
+    {
+      "q": "¿Pierdo las fotos restantes del cartucho si abro la compuerta por un atasco?",
+      "a": "Si abres la puerta trasera con luz ambiental, las hojas ISO 800 restantes del paquete se velarán al instante. Si te quedan varias copias sin usar, realiza la extracción en oscuridad total o dentro de un saco cambiador fotográfico antes de cerrar de nuevo."
+    },
+    {
+      "q": "¿Puedo limpiar los rodillos con alcohol de 70° o quitaesmalte?",
+      "a": "No es recomendable. El alcohol sanitario de 70° contiene alrededor de un 30% de agua y aditivos que dejan residuos sobre la goma de los rodillos, mientras que la acetona degrada los plásticos internos. Usa exclusivamente alcohol isopropílico al 99% en poca cantidad y deja secar 3 a 5 minutos."
+    },
+    {
+      "q": "¿Cuánto tarda en cargar la batería y cuántas impresiones aguanta?",
+      "a": "Una carga completa por USB-C tarda entre 80 y 120 minutos y rinde aproximadamente 100 impresiones a temperatura ambiente. Cuando la batería cae por debajo del umbral necesario para el motor de expulsión, el LED se ilumina en amarillo fijo durante 3 segundos y se apaga."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-el-cabezal-optico-y-los-rodillos-de-la-instax-squa",
+      "text": "Cómo funciona el cabezal óptico y los rodillos de la Instax Square Link"
+    },
+    {
+      "id": "limpieza-paso-a-paso-del-cabezal-optico-oled-y-los-rodillos",
+      "text": "Limpieza paso a paso del cabezal óptico OLED y los rodillos"
+    },
+    {
+      "id": "como-desatascar-pelicula-atrapada-sin-danar-los-engranajes",
+      "text": "Cómo desatascar película atrapada sin dañar los engranajes"
+    },
+    {
+      "id": "codigos-led-voltajes-y-limites-de-temperatura",
+      "text": "Códigos LED, voltajes y límites de temperatura"
+    },
+    {
+      "id": "cinco-errores-comunes-que-arruinan-tus-copias",
+      "text": "Cinco errores comunes que arruinan tus copias"
+    }
+  ],
+  "html": "<h2 id=\"como-funciona-el-cabezal-optico-y-los-rodillos-de-la-instax-squa\">Cómo funciona el cabezal óptico y los rodillos de la Instax Square Link</h2>\n<p>Antes de limpiar nada, conviene aclarar un malentendido técnico frecuente: la Fujifilm Instax Square Link (105 × 37,5 × 127,5 mm y 236 g sin cartucho) no emplea un cabezal térmico como las impresoras Zink ni cinta de sublimación. Su sistema utiliza un <strong>cabezal de exposición OLED tricolor</strong> que proyecta luz sobre película Instax Square ISO 800 (lámina total de 86 × 72 mm y área útil de 62 × 62 mm) a 800 × 800 píxeles, equivalente a 12,5 puntos/mm (318 ppp) y paso de punto de 80 µm.</p>\n<p>Tras exponer la emulsión línea a línea, el motor empuja la hoja durante unos 12 segundos hacia la ranura superior pasando entre <strong>dos rodillos metálicos y de goma</strong>. Esos rodillos rompen la cápsula de pasta alcalina inferior y la reparten de forma uniforme para completar el revelado en unos 90 segundos. Por ello, para <strong>solucionar rayas atascos instax square link</strong> hay que distinguir dos orígenes distintos:</p>\n<ul>\n<li><strong>Raya recta continua de borde a borde:</strong> una línea fina oscura o blanca a lo largo de los 62 mm suele causarla una mota de polvo, pelusa o grasa sobre la ventana óptica del cabezal OLED.</li>\n<li><strong>Bandas irregulares, esquinas sin revelar o manchas blancas:</strong> revelan pasta reveladora seca o suciedad adherida a los rodillos, lo que altera el espesor químico o hace patinar la hoja hasta bloquear el arrastre.</li>\n</ul>\n<p>Usar cartuchos caducados o expuestos al calor vuelve más densa la pasta y multiplica estos residuos. Puedes verificar lotes y compatibilidad en nuestra guía sobre <a href=\"/impresoras-portatiles/papel-y-cartucho-compatible-instax-square-link/\">Qué Papel y Cartucho Exacto Usa la Instax Square Link (y Costo por Copia)</a>.</p> <h2 id=\"limpieza-paso-a-paso-del-cabezal-optico-oled-y-los-rodillos\">Limpieza paso a paso del cabezal óptico OLED y los rodillos</h2>\n<p>Para limpiar sin dañar recubrimientos ópticos ni gomas internas, prepara cuatro utensilios: una pera de aire manual, bastoncillos de algodón prensado, un paño de microfibra sin pelusa y <strong>alcohol isopropílico al 99%</strong>. Evita agua del grifo, acetona, limpiacristales con amoníaco y sprays de aire comprimido, cuyo gas licuado condensa humedad dentro de la óptica.</p> <h3>Limpieza segura de la ventana de exposición OLED</h3>\n<p>Apaga la impresora manteniendo el botón de encendido 2 segundos y desliza el pestillo trasero para abrir la compuerta. Si quedan fotos sin disparar en el cartucho de 10 copias, la luz ambiental las velará al instante; para intentar salvarlas, realiza la apertura a oscuras o dentro de un saco cambiador.</p>\n<p>Con el compartimento vacío, localiza la estrecha rendija óptica longitudinal frente al plano de carga. Coloca la pera de aire a 3 o 4 cm y da entre cinco y ocho pulsaciones firmes para expulsar fibras o polvo. Jamás introduzcas objetos metálicos, servilletas ni bastoncillos secos en esa ranura, porque cualquier microarañazo sobre el difusor creará una raya fija en cada impresión.</p> <h3>Desincrustado de pasta reveladora en los rodillos</h3>\n<p>Observa la parte superior del compartimento, justo bajo la salida de 72 mm: allí verás los dos rodillos paralelos de arrastre. Humedece ligeramente la punta de un bastoncillo con alcohol isopropílico al 99% —apenas húmedo, sin gotear— y pásalo de extremo a extremo por toda la superficie visible.</p>\n<p>Si aprecias costras blanquecinas o grises de revelador endurecido, gira los rodillos manualmente poco a poco mientras disuelves el residuo. Repasa con el extremo seco del bastoncillo o la microfibra y deja la puerta abierta entre <strong>3 y 5 minutos</strong> para que el alcohol se evapore por completo antes de recargar.</p> <h2 id=\"como-desatascar-pelicula-atrapada-sin-danar-los-engranajes\">Cómo desatascar película atrapada sin dañar los engranajes</h2>\n<p>El error más costoso ante un atasco es tirar con fuerza o con pinzas de la lámina que asoma por arriba. La Square Link arrastra el papel con microengranajes plásticos calibrados; forzar la hoja en sentido contrario puede partir dientes del motor.</p> <h3>Extracción desde la compuerta trasera y reinicio Reset</h3>\n<ul>\n<li><strong>Corta la corriente:</strong> apaga la impresora y desconecta el cable USB-C.</li>\n<li><strong>Extrae por detrás:</strong> abre la compuerta trasera y saca primero el cartucho. Si la hoja sigue mordida por los rodillos, retírala despacio acompañando su recorrido natural sin doblar las esquinas rígidas.</li>\n<li><strong>Comprueba restos:</strong> verifica que no quede atrapado ningún fragmento plástico ni el protector negro inicial (dark slide).</li>\n<li><strong>Pulsa Reset:</strong> introduce la punta roma de un clip durante 2 segundos en el orificio Reset junto al puerto USB-C y enciende de nuevo el equipo para recalibrar el motor.</li>\n</ul>\n<p>Para comprobar el arrastre sin gastar película nueva, inserta el protector plástico rígido en un cartucho vacío y lanza una prueba desde la app.</p> <h2 id=\"codigos-led-voltajes-y-limites-de-temperatura\">Códigos LED, voltajes y límites de temperatura</h2>\n<p>El LED del botón principal indica con exactitud el origen eléctrico o mecánico de cada fallo:</p>\n<ul>\n<li><strong>Amarillo parpadeante continuo:</strong> atasco físico, error de expulsión o sobrecarga por rodillos sucios.</li>\n<li><strong>Amarillo fijo 3 segundos y apagado:</strong> batería insuficiente para sostener el pico de arranque del motor.</li>\n<li><strong>Verde parpadeante:</strong> carga por USB-C en curso (80 a 120 minutos para unas 100 copias; se apaga al 100%).</li>\n<li><strong>Azul o blanco parpadeante:</strong> actualización de firmware vía Bluetooth 4.2 BLE en progreso; no apagues la unidad.</li>\n<li><strong>Morado parpadeante:</strong> modo de reimpresión física activado.</li>\n</ul>\n<p>En cámaras instantáneas alimentadas por dos pilas AA, mezclar alcalinas de <strong>1,5 V</strong> con recargables <strong>NiMH de 1,2 V</strong> reduce la tensión a 2,4 V frente a 3,0 V y provoca paradas bajo pico de carga. Aunque la Square Link monta batería Li-ion interna recargable a 5 V por USB-C, usar cargadores menores de 1 A o cables deteriorados produce el mismo parpadeo amarillo a mitad de expulsión.</p>\n<p>Trabaja siempre entre <strong>+5 °C y +40 °C</strong> (20% a 80% de humedad sin condensación). Por debajo de 5 °C el gel revelador espesa y genera bandas irregulares; sobre 40 °C aparecen dominantes de color. Consulta cómo afecta el entorno a la emulsión en <a href=\"/peliculas-y-papel/diferencias-acabado-y-color-instax-mini-clasica/\">Fidelidad de Color, Contraste y Acabado de Instax Mini Clásica en Exteriores e Interiores</a>, y revisa los ajustes de enlace y firmware en <a href=\"/impresoras-portatiles/como-conectar-movil-instax-link-wide/\">Cómo Conectar la Instax Link Wide a iPhone y Android por Bluetooth o WiFi</a>.</p> <h2 id=\"cinco-errores-comunes-que-arruinan-tus-copias\">Cinco errores comunes que arruinan tus copias</h2>\n<blockquote>Con los rodillos limpios y la ventana OLED despejada, un mal hábito durante la carga o los 90 segundos de revelado basta para estropear la foto.</blockquote>\n<ul>\n<li><strong>Sacudir la copia recién salida:</strong> agitarla separa internamente las capas químicas y crea burbujas en las esquinas.</li>\n<li><strong>Presionar el centro del cartucho:</strong> sujétalo siempre por los bordes laterales para no deformar la pila de hojas ISO 800.</li>\n<li><strong>Usar alcohol de 70° o toallitas húmedas:</strong> el exceso de agua, glicerina y perfumes deja una película pegajosa sobre el caucho.</li>\n<li><strong>Soplar con la boca hacia la óptica:</strong> la saliva deja residuos minerales sobre la ventana OLED.</li>\n<li><strong>Dejar cartuchos abiertos en ambientes húmedos:</strong> la condensación pega dos láminas entre sí y provoca atascos dobles.</li>\n</ul>",
+  "words": 1578,
+  "image": null
+}

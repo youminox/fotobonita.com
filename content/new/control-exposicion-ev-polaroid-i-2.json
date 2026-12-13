@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-polaroid-i-2/",
+  "slug": "control-exposicion-ev-polaroid-i-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid I-2",
+  "seoTitle": "Compensación de Exposición (+/- EV) en la Polaroid I-2",
+  "metaDescription": "Aprende a regular la compensación de exposición (+/- EV) en la Polaroid I-2 en pasos de 1/3, calibrar ISO, evitar fotos quemadas y dominar la luz.",
+  "primaryKeyword": "compensacion exposicion polaroid i-2",
+  "requiresImage": false,
+  "quickAnswer": "Para regular la compensación de exposición en la Polaroid I-2, gira el dial físico EV situado junto al objetivo en pasos de 1/3 dentro de un rango de -2 a +2 EV. Usa valores negativos (-2/3 o -1 EV) bajo sol directo para proteger altas luces y positivos (+2/3 EV) en contraluces, comprobando siempre la escala en la pantalla OLED.",
+  "keyPoints": [
+    "Dial físico EV de -2 a +2 EV en incrementos precisos de 1/3 de paso, activo en modos AUTO, Prioridad de Apertura (A) y Prioridad de Obturación (S).",
+    "Configuración manual obligatoria de sensibilidad entre cartuchos i-Type/600 (~640 ISO) y SX-70 (~160 ISO) para evitar errores base de ±2 pasos.",
+    "Actualización de firmware vía Bluetooth LE imprescindible para corregir la tendencia inicial a sobreexponer en exteriores soleados.",
+    "Compensación térmica recomendada fuera del rango de 13 °C a 28 °C y ajuste positivo al emplear filtros de 49 mm por medición no TTL.",
+    "Batería interna Li-ion recargable por USB-C (LED verde/naranja/rojo) compatible con cartuchos sin pila (i-Type) y con batería de 6 V (600/SX-70)."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario / Condición",
+      "Película recomendada (ISO)",
+      "Ajuste EV sugerido",
+      "Parámetros y notas técnicas"
+    ],
+    "rows": [
+      [
+        "Sol directo, nieve o playa",
+        "i-Type / 600 (640 ISO) o SX-70 (160 ISO)",
+        "-2/3 a -1 1/3 EV",
+        "Diafragma f/16 a f/32; protege las altas luces en el área útil de 79 × 79 mm."
+      ],
+      [
+        "Contraluz o sujeto en sombra",
+        "i-Type / 600 (640 ISO)",
+        "+2/3 a +1 EV",
+        "Bloquea enfoque LiDAR y lectura a medio recorrido o usa flash (alcance hasta 2,5 m)."
+      ],
+      [
+        "Interior con flash o luz mixta",
+        "i-Type / 600 (640 ISO)",
+        "0 a +1/3 EV",
+        "Sujeto entre 0,4 m y 2,5 m; apertura f/8 a f/11 para equilibrar fondo y primer plano."
+      ],
+      [
+        "Frío extremo (< 13 °C)",
+        "i-Type / 600 (640 ISO)",
+        "+1/3 a +2/3 EV",
+        "Revelado lento (> 15 min color); guarda la copia en un bolsillo interior junto al cuerpo."
+      ],
+      [
+        "Calor elevado (> 28 °C)",
+        "SX-70 (160 ISO) o i-Type (640 ISO)",
+        "-1/3 a -2/3 EV",
+        "Evita dominantes naranjas y luces quemadas; revela boca abajo en sombra ventilada."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara principal analizada"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película recomendada 640 ISO"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Alternativa 640 ISO compatible"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi Polaroid I-2 sobreexpone las fotos en modo AUTO aunque el dial esté en 0 EV?",
+      "a": "Las primeras versiones de firmware de fábrica aplicaban una curva de medición que tendía a sobreexponer en modo AUTO bajo sol directo. Actualiza la cámara por Bluetooth LE desde la app oficial de Polaroid, confirma que el selector coincida con el tipo de película cargado (i-Type/600 a ~640 ISO frente a SX-70 a ~160 ISO) y aplica entre -2/3 y -1 EV en exteriores muy luminosos."
+    },
+    {
+      "q": "¿Funciona el dial de compensación (+/- EV) en el modo Manual (M) de la Polaroid I-2?",
+      "a": "No. El dial de compensación (+/- EV) solo modifica la lectura del fotómetro en los modos Automático (AUTO), Prioridad de Apertura (A) y Prioridad de Obturación (S). En modo Manual (M) tú fijas directamente el diafragma (f/8 a f/64) y la velocidad (1/250 s a 30 s o Bulb), por lo que la posición del dial EV queda anulada."
+    },
+    {
+      "q": "¿Qué ocurre si cargo película Polaroid SX-70 sin cambiar el ajuste de película en la I-2?",
+      "a": "La película Polaroid SX-70 tiene una sensibilidad aproximada de 160 ISO, dos pasos menos que los 640 ISO de la película i-Type o 600. Si olvidas cambiar el selector interno mediante el botón Mode-OK tras abrir la puerta del cartucho, todas las tomas saldrán subexpuestas unos 2 pasos (-2 EV) antes incluso de mover el dial de compensación."
+    },
+    {
+      "q": "¿Cómo afecta usar filtros de 49 mm en la exposición de la Polaroid I-2?",
+      "a": "El fotómetro ponderado al centro de la Polaroid I-2 mide a través de una ventana independiente del objetivo de 98 mm (no es TTL). Al enroscar filtros ND o polarizadores de 49 mm, la cámara no detecta la pérdida de luz y subexpondrá la copia salvo que sumes manualmente +1 a +2 EV en el dial o trabajes en modo Manual."
+    }
+  ],
+  "toc": [
+    {
+      "id": "como-funciona-la-compensacion-de-exposicion-en-la-polaroid-i-2",
+      "text": "Cómo funciona la compensación de exposición en la Polaroid I-2"
+    },
+    {
+      "id": "paso-a-paso-para-regular-el-dial-ev-y-verificar-las-pantallas",
+      "text": "Paso a paso para regular el dial EV y verificar las pantallas"
+    },
+    {
+      "id": "sensibilidad-iso-optica-de-98-mm-y-alimentacion-electrica",
+      "text": "Sensibilidad ISO, óptica de 98 mm y alimentación eléctrica"
+    },
+    {
+      "id": "ajustes-ev-segun-iluminacion-temperatura-y-tiempos-de-revelado",
+      "text": "Ajustes EV según iluminación, temperatura y tiempos de revelado"
+    },
+    {
+      "id": "errores-comunes-al-regular-la-exposicion-en-la-polaroid-i-2",
+      "text": "Errores comunes al regular la exposición en la Polaroid I-2"
+    }
+  ],
+  "html": "<h2 id=\"como-funciona-la-compensacion-de-exposicion-en-la-polaroid-i-2\">Cómo funciona la compensación de exposición en la Polaroid I-2</h2>\n<p>Dominar la <strong>compensación de exposición Polaroid I-2</strong> marca la diferencia entre perder cartuchos con cielos quemados u obtener copias instantáneas con rango dinámico equilibrado. Este modelo integra un fotómetro ponderado al centro de zona única acoplado a un obturador electromecánico con diafragma físico de siete pasos (f/8 a f/64) y velocidades de 1/250 s a 30 segundos, además de modo Bulb.</p>\n<p>El ajuste rápido reside en su dial físico EV con topes táctiles, capaz de desplazar la medición en <strong>incrementos de 1/3 de paso dentro de un rango de -2 a +2 EV</strong> (trece posiciones). Cada clic varía un tercio de paso, tres clics suman un paso completo (1 EV) y seis clics equivalen a dos pasos. Esta precisión supera al conmutador de tres posiciones (-1/2, 0, +1/2 EV) analizado en <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-now-plus-gen-2/\">Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Now+ Gen 2</a>.</p>\n<p>El dial actúa exclusivamente en los modos Automático (AUTO), Prioridad de Apertura (A) y Prioridad de Obturación (S) —puedes ampliar qué implica esta letra en <a href=\"/curiosidades/que-significa-la-s-en-la-camara-instantanea/\">Descubre ¿Qué Significa la S en las Cámaras Instantáneas? | Guía</a>—. En Manual (M), el procesador obedece el diafragma y el tiempo elegidos por el fotógrafo, ignorando la compensación.</p> <h2 id=\"paso-a-paso-para-regular-el-dial-ev-y-verificar-las-pantallas\">Paso a paso para regular el dial EV y verificar las pantallas</h2>\n<p>Antes de disparar, actualiza el firmware vía Bluetooth LE desde la app oficial de Polaroid. Las versiones iniciales sobreexponían en modo AUTO bajo sol directo; las actualizaciones posteriores recalibraron el fotómetro para contener mejor las altas luces.</p>\n<ul> <li><strong>Paso 1 — Configura el cartucho:</strong> abre la puerta de la película, enciende la cámara y pulsa Mode-OK para elegir i-Type, 600 o SX-70 con el dial de selección, ya que no detecta el ISO automáticamente.</li> <li><strong>Paso 2 — Elige el modo:</strong> selecciona AUTO, Prioridad de Apertura (A) entre f/8 y f/64, o Prioridad de Obturación (S).</li> <li><strong>Paso 3 — Fija el valor (+/- EV):</strong> gira el dial EV en saltos de 1/3 antes de disparar (-2/3, -1/3, +1/3, etc.) según el contraste.</li> <li><strong>Paso 4 — Bloquea enfoque y lectura:</strong> pulsa el disparador a medio recorrido para activar el LiDAR (desde 0,4 m o 400 mm hasta infinito) y fijar la lectura del fotómetro antes de reencuadrar.</li>\n</ul> <h3>Lectura de la pantalla OLED, el visor LCD y los códigos LED</h3>\n<p>La cámara combina una pantalla OLED exterior (16 tonos de gris) y una barra LCD en la base del visor óptico. Ambas muestran en tiempo real el valor EV, apertura, obturación, distancia LiDAR en metros, contador de fotos (0 a 8) y aviso de trípode en velocidades lentas.</p>\n<p>Junto al puerto USB-C se sitúa el <strong>LED indicador de batería</strong>: verde fijo confirma carga completa, naranja indica nivel medio y rojo señala batería crítica que bloquea el disparo. En el frontal, un segundo LED parpadea durante el autodisparador y confirma el ciclo de captura.</p> <h2 id=\"sensibilidad-iso-optica-de-98-mm-y-alimentacion-electrica\">Sensibilidad ISO, óptica de 98 mm y alimentación eléctrica</h2>\n<p>La película integral Polaroid (formato total de 107 × 88 mm y área de imagen de 79 × 79 mm) posee menor latitud que un sensor digital. Las emulsiones <strong>i-Type y 600 (~640 ISO)</strong> rinden dos pasos más luminosas que la <strong>SX-70 (~160 ISO)</strong>. Cargar SX-70 dejando el selector en i-Type provoca una subexposición de -2 EV; hacerlo al revés sobreexpone en +2 EV antes de tocar el dial.</p>\n<p>Su lente de tres elementos de policarbonato y acrílico antirreflejo ofrece una focal de <strong>98 mm</strong> (~38 mm equivalentes), alojada en un cuerpo de 149,9 × 119,3 × 91,2 mm (563 g) con rosca de <strong>49 mm</strong>. Como el fotómetro no mide a través del objetivo (no es TTL), montar filtros ND o polarizadores en esa rosca de 49 mm exige compensar en positivo (+1 a +2 EV según el filtro). Revisa la comparativa de nitidez y coste en <a href=\"/camaras-polaroid/polaroid-now-plus-gen-2-vs-polaroid-i-2/\">Polaroid Now+ Gen 2 vs Polaroid I-2: Comparativa de Óptica, Película y Costo por Foto</a>.</p>\n<p>En alimentación, conviene diferenciarla de equipos o flashes externos con pilas AA alcalinas de 1,5 V frente a NiMH de 1,2 V, cuya menor tensión ralentiza el reciclado del condensador. La I-2 incorpora una <strong>batería interna de polímero de iones de litio</strong> USB-C (para unos 15 cartuchos), alimentando motores paso a paso, LiDAR y flash (alcance de 2,5 m y puerto sincro de 2,5 mm), tanto con cartuchos i-Type (sin pila) como 600 o SX-70 (batería integrada de 6 V).</p> <h2 id=\"ajustes-ev-segun-iluminacion-temperatura-y-tiempos-de-revelado\">Ajustes EV según iluminación, temperatura y tiempos de revelado</h2>\n<p>Bajo sol directo de mediodía, nieve o arena reflectante conviene situar el dial entre <strong>-2/3 y -1 EV</strong>; en contraluces marcados o retratos bajo sombra con cielo brillante funciona mejor entre <strong>+2/3 y +1 EV</strong>. En largas exposiciones con trípode (rosca 1/4\"-20), el fallo de reciprocidad suele exigir sumar de +1/3 a +1 EV.</p>\n<p>La emulsión reacciona también a la temperatura durante la expulsión y el revelado. El rango óptimo va de <strong>13 °C a 28 °C</strong>, con tiempos de revelado de <strong>10 a 15 minutos en color</strong> y <strong>5 a 10 minutos en blanco y negro</strong>, siempre boca abajo y sin luz intensa.</p>\n<p>Bajo 13 °C la química se frena, subexponiendo con tonos verde-azulados: aplica <strong>+1/3 o +2/3 EV</strong> y guarda la copia cerca del cuerpo. Sobre 28 °C el proceso se acelera, quema luces y vira a naranja: compensa entre <strong>-1/3 y -2/3 EV</strong> y revela en ambiente fresco.</p>\n<blockquote><strong>Regla práctica de campo:</strong> en Polaroid conviene subexponer ligeramente (-1/3 o -2/3 EV) antes que sobreexponer. Una sombra densa conserva textura, mientras que una alta luz quemada pierde el detalle de manera irreversible.</blockquote> <h2 id=\"errores-comunes-al-regular-la-exposicion-en-la-polaroid-i-2\">Errores comunes al regular la exposición en la Polaroid I-2</h2>\n<ul> <li><strong>Olvidar devolver el dial a 0 EV:</strong> pasar de sol intenso a interior con -1 EV activo subexpondrá el siguiente cartucho.</li> <li><strong>Mover el dial EV en modo Manual (M):</strong> aunque gira físicamente, no altera la exposición cuando fijas apertura y obturación.</li> <li><strong>Ignorar filtros de 49 mm:</strong> al no tener medición TTL, un polarizador o filtro ND sin compensación positiva deja copias oscuras.</li> <li><strong>Medir sobre sombras o cielos extremos:</strong> apunta a tonos medios a medio recorrido para bloquear la lectura ponderada al centro antes de reencuadrar.</li> <li><strong>Superar 2,5 m con flash:</strong> más allá de 2,5 m la luz del flash decae; compensa en positivo o abre a f/8 con película de 640 ISO.</li>\n</ul>",
+  "words": 1566,
+  "image": null
+}

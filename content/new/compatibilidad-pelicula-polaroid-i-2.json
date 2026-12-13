@@ -1,0 +1,143 @@
+{
+  "path": "/camaras-polaroid/compatibilidad-pelicula-polaroid-i-2/",
+  "slug": "compatibilidad-pelicula-polaroid-i-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "title": "Qué Película Exacta Funciona en la Polaroid I-2 y Cuál Evitar",
+  "seoTitle": "Película compatible Polaroid I-2: formatos, ISO y errores",
+  "metaDescription": "Descubre qué película compatible Polaroid I-2 debes usar (i-Type, 600 y SX-70), cómo ajustar el ISO 160/640 y por qué evitar Polaroid Go o Instax.",
+  "primaryKeyword": "pelicula compatible polaroid i-2",
+  "requiresImage": false,
+  "quickAnswer": "La película compatible Polaroid I-2 abarca exclusivamente los tres formatos integrales de 107x88 mm: Polaroid i-Type (ISO 640, sin pila), Polaroid 600 (ISO 640, con batería interna de 6 V) y Polaroid SX-70 (ISO 160). Tras insertar el cartucho, debes seleccionar el tipo exacto en el menú OLED de la cámara y evitar cargas Polaroid Go, Spectra o Instax.",
+  "keyPoints": [
+    "Solo admite formatos integrales de 107 × 88 mm (imagen de 79 × 79 mm): Polaroid i-Type (ISO 640), 600 (ISO 640) y SX-70 (ISO 160).",
+    "Requiere selección manual en el menú OLED porque la cámara no detecta automáticamente el cambio de sensibilidad ISO 160 a 640.",
+    "Su batería interna Li-Ion de 3,7 V por USB-C ignora la pila de 6 V de los cartuchos 600/SX-70 y evita caídas de voltaje de pilas AA (1,5 V vs 1,2 V NiMH).",
+    "Son totalmente incompatibles Polaroid Go (66,6 × 53,9 mm), Polaroid Spectra (102 × 103 mm), Peel-Apart y toda la gama Fujifilm Instax.",
+    "El revelado requiere 10–15 min en color y 5–10 min en B&N dentro de una ventana térmica ideal de 13 °C a 18 °C."
+  ],
+  "comparison": {
+    "columns": [
+      "Formato de película",
+      "Compatibilidad Polaroid I-2",
+      "Medidas externas / imagen",
+      "ISO nominal",
+      "Batería en cartucho",
+      "Ajuste requerido en I-2"
+    ],
+    "rows": [
+      [
+        "Polaroid i-Type",
+        "Compatible (recomendada)",
+        "107 × 88 mm / 79 × 79 mm",
+        "ISO 640",
+        "No (usa USB-C interno 3,7 V)",
+        "Seleccionar i-Type en menú OLED"
+      ],
+      [
+        "Polaroid 600",
+        "Compatible",
+        "107 × 88 mm / 79 × 79 mm",
+        "ISO 640",
+        "Sí (litio 6 V ignorada por I-2)",
+        "Seleccionar 600 en menú OLED"
+      ],
+      [
+        "Polaroid SX-70",
+        "Compatible",
+        "107 × 88 mm / 79 × 79 mm",
+        "ISO 160",
+        "Sí (litio 6 V ignorada por I-2)",
+        "Seleccionar SX-70 en menú OLED (-2 EV)"
+      ],
+      [
+        "Polaroid Go",
+        "Incompatible (demasiado pequeña)",
+        "66,6 × 53,9 mm / 47 × 46 mm",
+        "ISO 640",
+        "No",
+        "No introducir en la bahía"
+      ],
+      [
+        "Polaroid Spectra / Image",
+        "Incompatible (demasiado ancha)",
+        "102 × 103 mm / 91 × 73 mm",
+        "ISO 640",
+        "Sí (6 V)",
+        "No forzar en las guías"
+      ],
+      [
+        "Fujifilm Instax Square / Mini",
+        "Incompatible (exposición inversa)",
+        "86 × 72 mm / 86 × 54 mm",
+        "ISO 800",
+        "No",
+        "Exclusiva de cámaras Instax"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara analógica manual (i-Type, 600 y SX-70)"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película principal recomendada (ISO 640, sin batería)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Carga compatible alternativa (ISO 640, con batería 6 V)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué ocurre si uso película Polaroid 600 en la Polaroid I-2 con el menú en i-Type?",
+      "a": "Como tanto Polaroid i-Type como Polaroid 600 comparten la misma sensibilidad ISO 640 y el formato de 107 × 88 mm, la exposición resultante será correcta en ambos casos. Aun así, conviene seleccionar el formato exacto en el menú OLED para mantener coherente el registro de disparo y evitar confusiones al cambiar después a un cartucho SX-70 (ISO 160), donde olvidar el ajuste sí provoca una subexposición de 2 pasos completos."
+    },
+    {
+      "q": "¿La Polaroid I-2 consume la batería de 6 V de los cartuchos Polaroid 600 o SX-70?",
+      "a": "No. La Polaroid I-2 obtiene toda su energía de su batería interna de polímero de litio de 3,7 V y 950 mAh recargable por USB-C, por lo que ignora por completo la pila plana de 6 V incluida en los cartuchos 600 y SX-70. Esto también elimina la caída de voltaje típica de cámaras con pilas AA cuando se usan recargables NiMH de 1,2 V frente a alcalinas de 1,5 V."
+    },
+    {
+      "q": "¿Se puede adaptar o recortar película Polaroid Go o Fujifilm Instax para la Polaroid I-2?",
+      "a": "No es posible ni seguro intentarlo. Los cartuchos Polaroid Go (66,6 × 53,9 mm) quedan sueltos dentro de la bahía de 107 × 88 mm sin alinear el brazo extractor, mientras que la película Fujifilm Instax (Mini u 86 × 72 mm Square) se expone por la cara trasera y usa bolsas de reactivo incompatibles con la presión de los rodillos de acero de Polaroid."
+    },
+    {
+      "q": "¿Cuánto tarda en revelar la película compatible de la Polaroid I-2 y a qué temperatura?",
+      "a": "Los cartuchos a color i-Type, 600 y SX-70 necesitan entre 10 y 15 minutos para completar el revelado, mientras que las emulsiones en blanco y negro tardan de 5 a 10 minutos. Para evitar dominantes cian por frío o tintes magenta por calor, trabaja siempre en un rango ideal de 13 °C a 18 °C y protege la toma de la luz directa durante el primer minuto."
+    }
+  ],
+  "toc": [
+    {
+      "id": "formatos-de-pelicula-compatibles-con-la-polaroid-i-2-medidas-en-",
+      "text": "Formatos de película compatibles con la Polaroid I-2: medidas en mm e ISO"
+    },
+    {
+      "id": "como-configurar-el-selector-de-pelicula-en-el-menu-oled-paso-a-p",
+      "text": "Cómo configurar el selector de película en el menú OLED paso a paso"
+    },
+    {
+      "id": "alimentacion-electrica-li-ion-usb-c-frente-a-cartuchos-de-6-v-y-",
+      "text": "Alimentación eléctrica: Li-Ion USB-C frente a cartuchos de 6 V y pilas AA (1,5 V vs 1,2 V)"
+    },
+    {
+      "id": "que-peliculas-evitar-en-la-polaroid-i-2-y-por-que-fallan",
+      "text": "Qué películas evitar en la Polaroid I-2 y por qué fallan"
+    },
+    {
+      "id": "codigos-led-avisos-oled-tiempos-de-revelado-y-control-termico",
+      "text": "Códigos LED, avisos OLED, tiempos de revelado y control térmico"
+    }
+  ],
+  "html": "<p>Elegir la <strong>pelicula compatible polaroid i-2</strong> adecuada marca la diferencia entre aprovechar su objetivo de tres elementos con enfoque LiDAR y desperdiciar cartuchos por errores de exposición o atascos mecánicos. A diferencia de las cámaras instantáneas automáticas básicas, la Polaroid I-2 permite ajustar la apertura entre f/8 y f/64 y la obturación de 1/250 s a 30 segundos. Esa precisión óptica exige saber qué cargas encajan en su chasis, qué sensibilidad ISO espera el fotómetro y qué formatos debes descartar.</p> <h2 id=\"formatos-de-pelicula-compatibles-con-la-polaroid-i-2-medidas-en-\">Formatos de película compatibles con la Polaroid I-2: medidas en mm e ISO</h2>\n<p>La Polaroid I-2 admite únicamente cartuchos integrales de tamaño estándar con cotas exteriores de <strong>107 × 88 mm</strong> y un área de imagen útil de <strong>79 × 79 mm</strong> (78,9 × 76,8 mm visibles). Dentro de esta geometría exacta, acepta tres líneas de emulsión fabricadas por Polaroid:</p> <h3>Polaroid i-Type (ISO 640, sin batería integrada)</h3>\n<p>Es la opción principal y más económica para este modelo. Tiene sensibilidad <strong>ISO 640</strong>, ofrece 8 fotos por paquete en color o blanco y negro y prescinde de batería propia porque la cámara usa su acumulador recargable. Al evaluar el gasto por copia frente a otros equipos analógicos —como detallamos en <a href=\"/camaras-polaroid/polaroid-now-plus-gen-2-vs-kodak-printomatic/\">Polaroid Now+ Gen 2 vs Kodak Printomatic: Comparativa de Óptica, Película y Costo por Foto</a>—, el formato i-Type reduce el precio por disparo respecto a la serie 600.</p> <h3>Polaroid 600 (ISO 640, con batería de 6 V)</h3>\n<p>Comparte las mismas medidas de 107 × 88 mm y la misma sensibilidad <strong>ISO 640</strong> que la i-Type. Su diferencia física es una batería plana de litio de <strong>6 V</strong> en la base del cartucho, diseñada para alimentar cámaras clásicas. La Polaroid I-2 ignora esa pila sin sufrir interferencias eléctricas.</p> <h3>Polaroid SX-70 (ISO 160, emulsión lenta)</h3>\n<p>Mantiene el marco de 107 × 88 mm y la pila interna de 6 V, pero trabaja a <strong>ISO 160</strong>: es exactamente <strong>2 pasos EV más lenta</strong> que i-Type o 600. En exteriores soleados permite abrir a f/8 o f/11 sin quemar luces altas; en interiores exige trípode o flash.</p> <h2 id=\"como-configurar-el-selector-de-pelicula-en-el-menu-oled-paso-a-p\">Cómo configurar el selector de película en el menú OLED paso a paso</h2>\n<p>La Polaroid I-2 <strong>no detecta automáticamente</strong> si has insertado un cartucho i-Type, 600 o SX-70. Debes configurar la selección manual para que el fotómetro calcule la exposición correcta:</p>\n<ul>\n<li><strong>Paso 1:</strong> Enciende la cámara y abre la compuerta frontal antes o justo después de introducir el cartucho de 8 fotos.</li>\n<li><strong>Paso 2:</strong> Pulsa el botón <strong>OK / Mode</strong> junto a la pantalla OLED superior hasta que parpadee el icono de tipo de película.</li>\n<li><strong>Paso 3:</strong> Gira el dial selector para elegir entre <strong>i-Type</strong>, <strong>600</strong> o <strong>SX-70</strong> según la carga real.</li>\n<li><strong>Paso 4:</strong> Pulsa <strong>OK</strong> para confirmar y cierra la compuerta para expulsar el cartón protector (dark slide).</li>\n</ul>\n<p>Si cargas SX-70 (ISO 160) dejando el selector en i-Type o 600 (ISO 640), tus copias saldrán subexpuestas en 2 pasos completos. A la inversa, disparar película 600 en modo SX-70 sobreexpondrá la toma en +2 EV.</p> <h2 id=\"alimentacion-electrica-li-ion-usb-c-frente-a-cartuchos-de-6-v-y-\">Alimentación eléctrica: Li-Ion USB-C frente a cartuchos de 6 V y pilas AA (1,5 V vs 1,2 V)</h2>\n<p>La Polaroid I-2 integra una batería de polímero de litio de <strong>3,7 V y 950 mAh</strong> recargable por <strong>USB-C a 5 V</strong>, con autonomía cercana a 15 cartuchos por carga. Esta entrega regulada evita los fallos habituales en cámaras instantáneas con pilas AA extraíbles, donde sustituir alcalinas de <strong>1,5 V</strong> por recargables NiMH de <strong>1,2 V</strong> reduce la tensión nominal de 6,0 V a 4,8 V. Esa caída de 1,2 V debilita el motor de arrastre, duplica la recarga del flash y provoca apagados prematuros.</p>\n<p>En la I-2 basta con evitar que la batería quede descargada meses: por debajo de 2,5–3,0 V el circuito BMS puede bloquear la carga estándar.</p> <h2 id=\"que-peliculas-evitar-en-la-polaroid-i-2-y-por-que-fallan\">Qué películas evitar en la Polaroid I-2 y por qué fallan</h2>\n<p>Introducir cargas incompatibles daña el brazo extractor (pick-arm) o descalibra los rodillos de acero. Descarta estas cuatro alternativas:</p>\n<ul>\n<li><strong>Polaroid Go (66,6 × 53,9 mm; imagen 47 × 46 mm):</strong> Aunque también es ISO 640, su chasis miniatura baila dentro de la bahía de 107 × 88 mm. Para ese formato compacto revisa <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-go-gen-2/\">Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Go Gen 2</a>.</li>\n<li><strong>Fujifilm Instax Mini (86 × 54 mm), Square (86 × 72 mm) y Wide (108 × 86 mm):</strong> Sus medidas no encajan y la película Instax se expone por la cara posterior, opuesta al sistema de espejo réflex Polaroid. Consulta sus cotas exactas en <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-mini-monochrome-b-n/\">Medidas Exactas en mm y Cámaras Compatibles con Instax Mini Monochrome B&N</a>.</li>\n<li><strong>Polaroid Spectra / Image (102 × 103 mm) y Peel-Apart (FP-100C):</strong> La carga Spectra supera el ancho de las guías y los sobres despegables carecen de cartucho rígido motorizado.</li>\n<li><strong>Cartuchos caducados sin refrigeración:</strong> Tras 12 meses sin conservarse entre 4 °C y 10 °C, los reactivos se secan, dejan esquinas marrones y traban los rodillos.</li>\n</ul> <h2 id=\"codigos-led-avisos-oled-tiempos-de-revelado-y-control-termico\">Códigos LED, avisos OLED, tiempos de revelado y control térmico</h2>\n<p>Interpretar las alertas de la cámara y controlar la temperatura ambiente protege cada toma:</p>\n<ul>\n<li><strong>0 parpadeando en OLED:</strong> Error de carga, puerta mal cerrada o atasco del dark slide.</li>\n<li><strong>0 fijo y símbolo ○:</strong> Cartucho vacío; el círculo sólido indica flash listo y parpadeando señala recarga en curso.</li>\n<li><strong>LED de carga USB-C:</strong> Verde parpadeando indica carga activa; verde fijo o apagado confirma carga completa; <strong>ámbar</strong> equivale a ~50 % (~1 cartucho) y <strong>rojo</strong> exige recarga inmediata. El LED frontal rojo parpadeante marca el autodisparador y la falta de lectura de distancia avisa obstrucción del sensor LiDAR.</li>\n</ul>\n<p>Tras la expulsión, el revelado completo tarda <strong>10 a 15 minutos</strong> en color y <strong>5 a 10 minutos</strong> en blanco y negro. El rango térmico óptimo es de <strong>13 °C a 18 °C</strong>: por debajo de 13 °C surgen dominantes cian o azuladas, y por encima de 28 °C aparecen tonos rojizos o magenta.</p>\n<blockquote>Protege cada foto recién expulsada bajo el escudo opaco durante 60 segundos y déjala revelar boca abajo en plano; con frío inferior a 13 °C, guárdala enseguida en un bolsillo interior templado.</blockquote>",
+  "words": 1560,
+  "image": null
+}

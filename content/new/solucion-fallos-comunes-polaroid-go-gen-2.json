@@ -1,0 +1,139 @@
+{
+  "path": "/camaras-polaroid/solucion-fallos-comunes-polaroid-go-gen-2/",
+  "slug": "solucion-fallos-comunes-polaroid-go-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-18",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "title": "Fallos Frecuentes de la Polaroid Go Gen 2: Diagnóstico Rápido y Arreglo",
+  "seoTitle": "Problemas y soluciones Polaroid Go Gen 2: guía rápida",
+  "metaDescription": "Resuelve los problemas de la Polaroid Go Gen 2: códigos LED (door, c, 0), fallos de carga USB-C, atascos de película ISO 640, fotos veladas y rodillos.",
+  "primaryKeyword": "problemas soluciones polaroid go gen 2",
+  "requiresImage": false,
+  "quickAnswer": "Para resolver los fallos comunes de la Polaroid Go Gen 2, revisa el visor LED: cierra firme la tapa si marca «door», limpia el sensor frontal si aparece «c» y carga la batería USB-C a 5 V / 1 A–2 A. Usa película Polaroid Go ISO 640, dispara a más de 45 cm y revela 10–15 minutos entre 13 °C y 28 °C.",
+  "keyPoints": [
+    "Códigos LED clave: «door» indica compuerta mal cerrada, «c» sensor frontal obstruido, «0» ausencia de película y «1/2» parpadeando doble exposición activa.",
+    "Alimentación USB-C de 5 V / 1 A–2 A sobre batería Li-ion de 750 mAh (hasta 15 cartuchos), evitando cargadores PD inestables y las caídas de voltaje de pilas AA (1,5 V alcalina vs 1,2 V NiMH).",
+    "Compatibilidad estricta con película Polaroid Go ISO 640 (66,6 × 53,9 mm; imagen de 47 × 46 mm); jamás forzar i-Type, 600 ni Instax Mini (86 × 54 mm).",
+    "Óptica fija de 51,1 mm con enfoque mínimo de 45 cm (450 mm), obturador de 1/300 s a 1 s, apertura f/9–f/42 y alcance real del flash de 2 metros.",
+    "Limpieza de rodillos con agua destilada y revelado en oscuridad de 10 a 15 minutos entre 13 °C y 28 °C para evitar dominantes verdes, naranjas o vetas blancas."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma o Código LED",
+      "Causa Técnica Probable",
+      "Umbral o Dato Crítico",
+      "Solución Inmediata"
+    ],
+    "rows": [
+      [
+        "Código «door» en visor",
+        "Puerta inferior mal encajada o sensor bloqueado",
+        "Clic mecánico en el pestillo inferior",
+        "Presiona la tapa hasta oír clic y revisa la pestaña del cartucho"
+      ],
+      [
+        "Código «0» fijo o parpadeante",
+        "Sin cartucho, 8 fotos agotadas o mal contacto",
+        "Película exclusiva Polaroid Go (66,6 × 53,9 mm)",
+        "Inserta un cartucho Go ISO 640 nuevo hasta encajar al fondo"
+      ],
+      [
+        "Letra «c» en pantalla trasera",
+        "Ventana del sensor óptico frontal sucia o tapada",
+        "Fotómetro y sensor junto al visor frontales",
+        "Limpia con paño de microfibra seco y despeja los dedos al disparar"
+      ],
+      [
+        "LED lateral rojo o no carga USB-C",
+        "Batería crítica o cargador USB-C PD incompatible",
+        "Batería Li-ion 750 mAh · Carga a 5 V / 1 A–2 A",
+        "Conecta 90–120 min a un cargador de pared de 5 V estándar"
+      ],
+      [
+        "Copia atascada o líneas animadas",
+        "Rodillos con pasta seca o carga eléctrica baja",
+        "Dos rodillos metálicos en ranura de expulsión",
+        "No tires de la foto; carga 20 min a 5 V y limpia rodillos con agua destilada"
+      ],
+      [
+        "Foto totalmente negra o muy oscura",
+        "Flash apagado (sin punto) o sujeto fuera de alcance",
+        "Alcance útil de flash: 2 m · ISO 640 · 1/300–1 s",
+        "Activa el flash (punto visible) y acércate a menos de 2 metros"
+      ],
+      [
+        "Foto borrosa o dominante verde/naranja",
+        "Distancia menor a 45 cm o temperatura extrema",
+        "Enfoque mínimo 450 mm · Ventana térmica 13–28 °C",
+        "Dispara desde ≥ 45 cm y revela 10–15 min boca abajo a 13–28 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara ultracompacta con carga USB-C"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Alternativa Polaroid con control manual y EV"
+    },
+    {
+      "id": "kit-pinzas-luces-led",
+      "role": "Exhibición segura tras el revelado"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué significa el código «door» en la Polaroid Go Gen 2 y cómo se quita?",
+      "a": "Indica que el sensor de la compuerta inferior no detecta el cierre completo. Presiona la tapa hasta escuchar el clic del pestillo y revisa que ninguna lengüeta de cartón del cartucho obstruya el encaje. Si el aviso persiste tras cargar la batería al 100 % por USB-C, el microinterruptor de cierre puede estar dañado."
+    },
+    {
+      "q": "¿Por qué mi Polaroid Go Gen 2 no carga o parpadea en rojo el LED lateral?",
+      "a": "No. A diferencia de cámaras con pilas AA (donde mezclar alcalinas de 1,5 V y NiMH de 1,2 V causa caídas de tensión), la Go Gen 2 lleva una batería interna Li-ion de 750 mAh. Si no carga, suele deberse a un cargador rápido USB-C PD incompatible; usa un adaptador de pared estable de 5 V / 1 A–2 A durante 90–120 minutos."
+    },
+    {
+      "q": "¿Cómo saco una foto atascada en la Polaroid Go Gen 2 sin romper los engranajes?",
+      "a": "Nunca tires de la fotografía a la fuerza porque puedes desalinear el brazo de arrastre o romper la bolsa de reactivos. Conecta la cámara 20 minutos a un cargador de 5 V para ver si completa la expulsión; después, con el compartimento vacío, limpia ambos rodillos con un paño apenas humedecido en agua destilada girando el engranaje lateral."
+    },
+    {
+      "q": "¿Por qué mis fotos Polaroid Go salen con manchas blancas o tonos verdes y naranjas?",
+      "a": "Se debe a un fallo térmico o de manipulación química. Por debajo de 13 °C las copias salen verdes y oscuras; por encima de 28 °C aparecen tonos amarillos o naranjas. Mantén la foto entre 13 °C y 28 °C durante los 10–15 minutos de revelado boca abajo y evita agitarla o doblarla."
+    }
+  ],
+  "toc": [
+    {
+      "id": "1-codigos-led-de-la-polaroid-go-gen-2-diagnostico-en-segundos",
+      "text": "1. Códigos LED de la Polaroid Go Gen 2: diagnóstico en segundos"
+    },
+    {
+      "id": "2-fallos-de-encendido-y-carga-usb-c-bateria-de-5-v-frente-a-pila",
+      "text": "2. Fallos de encendido y carga USB-C: batería de 5 V frente a pilas AA"
+    },
+    {
+      "id": "3-atascos-de-pelicula-error-door-persistente-y-limpieza-de-rodil",
+      "text": "3. Atascos de película, error «door» persistente y limpieza de rodillos"
+    },
+    {
+      "id": "4-fotos-negras-blancas-o-desenfocadas-optica-de-51-1-mm-y-flash",
+      "text": "4. Fotos negras, blancas o desenfocadas: óptica de 51,1 mm y flash"
+    },
+    {
+      "id": "5-dominantes-verdes-naranjas-o-vetas-quimicas-temperatura-y-reve",
+      "text": "5. Dominantes verdes, naranjas o vetas químicas: temperatura y revelado"
+    },
+    {
+      "id": "6-errores-comunes-que-acortan-la-vida-util-de-la-polaroid-go-gen",
+      "text": "6. Errores comunes que acortan la vida útil de la Polaroid Go Gen 2"
+    }
+  ],
+  "html": "<p>La <strong>Polaroid Go Gen 2</strong> condensa una cámara instantánea completa en 105 × 84 × 62 mm y 239 gramos, pero su arquitectura miniaturizada exige precisión eléctrica y mecánica. Cuando la cámara no dispara, muestra códigos extraños en pantalla o entrega copias negras, el origen suele estar en la carga USB-C, los sensores ópticos o la química de su película ISO 640.</p> <p>En esta guía técnica de <strong>problemas y soluciones de la Polaroid Go Gen 2</strong> diagnosticamos cada fallo frecuente con medidas exactas y arreglos rápidos para evitar cartuchos desperdiciados.</p> <h2 id=\"1-codigos-led-de-la-polaroid-go-gen-2-diagnostico-en-segundos\">1. Códigos LED de la Polaroid Go Gen 2: diagnóstico en segundos</h2>\n<p>El contador trasero y el LED lateral junto al puerto USB-C indican con precisión qué bloquea la cámara antes de tocar la compuerta:</p>\n<ul> <li><strong>Código «door» en pantalla:</strong> el sensor de cierre detecta que la tapa inferior no encajó del todo o que la lengüeta del cartucho obstruye el pestillo.</li> <li><strong>Número «0» fijo o parpadeante:</strong> cámara sin película, cartucho agotado (8 fotos) o fallo de contacto metálico en la base.</li> <li><strong>Letra «c» en el visor:</strong> suciedad, huella o condensación sobre la ventana del sensor frontal de luz y proximidad.</li> <li><strong>«1» o «2» parpadeando:</strong> modo de doble exposición activo; la foto no saldrá hasta completar la segunda captura.</li> <li><strong>Punto junto al número:</strong> sólido indica flash listo; parpadeante señala recarga del condensador; apagado confirma flash desactivado manualmente.</li> <li><strong>Líneas animadas en giro:</strong> ciclo de expulsión del cartón negro (<em>darkslide</em>) o recuperación tras un bloqueo del arrastre.</li>\n</ul>\n<p>Si necesitas repasar el encendido y la primera carga paso a paso, revisa <a href=\"/camaras-polaroid/como-usar-polaroid-go-gen-2/\">Cómo Usar la Polaroid Go Gen 2 por Primera Vez sin Desperdiciar Fotos</a>.</p> <h2 id=\"2-fallos-de-encendido-y-carga-usb-c-bateria-de-5-v-frente-a-pila\">2. Fallos de encendido y carga USB-C: batería de 5 V frente a pilas AA</h2>\n<p>Cuando la cámara no enciende, parpadea el LED lateral en rojo o se detiene a mitad de expulsión, el problema suele ser energético. A diferencia de modelos que usan pilas AA —donde combinar alcalinas de 1,5 V con recargables NiMH de 1,2 V provoca caídas de tensión que frenan el motor y el flash—, la Polaroid Go Gen 2 integra una batería Li-ion interna de <strong>750 mAh</strong> (hasta 15 cartuchos por carga) alimentada por USB-C.</p> <h3>Cómo corregir errores de carga por USB-C</h3>\n<p>Su electrónica requiere una fuente estable de <strong>5 V a 1 A o 2 A</strong>. Muchos cargadores rápidos USB-C Power Delivery (PD) de portátiles fallan al negociar el voltaje bajo, provocando que el LED verde parpadee un segundo y se apague.</p>\n<ul> <li><strong>Cambia a un cargador de 5 V / 1 A–2 A:</strong> usa un adaptador de pared estándar entre 90 y 120 minutos hasta que el LED verde lateral deje de parpadear.</li> <li><strong>Limpia el puerto USB-C:</strong> retira polvo o pelusa con aire seco para evitar falsos contactos en carga profunda.</li> <li><strong>Vigila el LED en uso:</strong> verde indica carga alta; naranja, nivel medio; rojo fijo o parpadeante exige recarga inmediata antes de disparar.</li>\n</ul> <h2 id=\"3-atascos-de-pelicula-error-door-persistente-y-limpieza-de-rodil\">3. Atascos de película, error «door» persistente y limpieza de rodillos</h2>\n<p>La Polaroid Go Gen 2 solo admite película <strong>Polaroid Go ISO 640</strong> de <strong>66,6 × 53,9 mm</strong> (imagen de 47 × 46 mm). Forzar cartuchos i-Type, 600 o Instax Mini (86 × 54 mm) traba el carril de salida. Incluso con película compatible, los restos secos de reactivo en los rodillos frenan la expulsión.</p> <h3>Pasos seguros para liberar un atasco y limpiar rodillos</h3>\n<ul> <li><strong>No tires de una copia atascada:</strong> jalar a la fuerza desalinea el brazo de arrastre y puede rasgar la bolsa química.</li> <li><strong>Comprueba la compuerta ante «door»:</strong> abre y cierra presionando hasta escuchar un clic nítido; si hay fotos dentro, hazlo en total oscuridad y verifica que el cartón lateral no esté doblado.</li> <li><strong>Limpia los dos rodillos metálicos:</strong> con el compartimento vacío, frota suavemente ambos cilindros con un paño sin pelusa apenas humedecido en agua destilada mientras giras el engranaje lateral.</li> <li><strong>Seca por completo:</strong> espera unos minutos antes de recargar película para que los rodillos recuperen tracción.</li>\n</ul> <blockquote>Si una fotografía queda detenida con la cámara encendida, conéctala 20 minutos a un cargador de 5 V antes de manipular la ranura: a menudo el motor completa la expulsión al recuperar tensión.</blockquote> <h2 id=\"4-fotos-negras-blancas-o-desenfocadas-optica-de-51-1-mm-y-flash\">4. Fotos negras, blancas o desenfocadas: óptica de 51,1 mm y flash</h2>\n<p>Las copias negras o quemadas casi siempre responden a los límites físicos de su película <strong>ISO 640</strong>, su obturador automático (<strong>1/300 s a 1 s</strong>) y sus dos aperturas (<strong>f/9 y f/42</strong>).</p>\n<ul> <li><strong>Fotos completamente negras:</strong> disparaste en interiores sin flash (sin punto decimal en pantalla), tapaste el sensor frontal con el dedo o superaste los <strong>2 metros</strong> de alcance efectivo del flash. En escenas con poca luz conviene aplicar los principios de iluminación de <a href=\"/trucos/como-tomar-instax-mini-de-noche/\">Cómo Tomar Fotos con Instax Mini de Noche: Guía Completa para Capturar Momentos Mágicos</a>, recordando que la película Go ISO 640 es ligeramente menos sensible que Instax ISO 800.</li> <li><strong>Fotos blancas o sobreexpuestas:</strong> abriste la tapa inferior con el contador entre 1 y 8 velando el cartucho, o un contraluz directo engañó al fotómetro frontal.</li> <li><strong>Retratos borrosos o cortados:</strong> su lente fija de <strong>51,1 mm</strong> tiene enfoque mínimo estricto de <strong>45 cm (450 mm)</strong>; disparar más cerca desenfoca y agrava el paralaje del visor. Consulta <a href=\"/camaras-polaroid/enfoque-y-retratos-polaroid-go-gen-2/\">Distancia de Enfoque, Lentes y Retratos Nítidos con la Polaroid Go Gen 2</a> para encuadrar selfis sin errores.</li>\n</ul> <h2 id=\"5-dominantes-verdes-naranjas-o-vetas-quimicas-temperatura-y-reve\">5. Dominantes verdes, naranjas o vetas químicas: temperatura y revelado</h2>\n<p>La química Polaroid requiere revelar entre <strong>10 y 15 minutos</strong> en oscuridad dentro de una ventana térmica de <strong>13 °C a 28 °C</strong>:</p>\n<ul> <li><strong>Menos de 13 °C (dominante verde o azulada):</strong> el frío ralentiza la pasta reveladora y reduce el contraste. Resguarda la cámara y la foto recién expulsada en un bolsillo interior tibio durante los 10–15 minutos de revelado.</li> <li><strong>Más de 28 °C (dominante amarilla, naranja o roja):</strong> el calor excesivo acelera los tintes. Guarda los cartuchos cerrados en nevera (4–10 °C, nunca congelador) y aclimátalos una hora antes de usarlos.</li> <li><strong>Vetas blancas o esquinas sin imagen:</strong> aparecen al doblar, apretar o agitar la copia, o si la lengüeta negra protectora no la cubre los primeros 5 segundos al salir.</li>\n</ul> <h2 id=\"6-errores-comunes-que-acortan-la-vida-util-de-la-polaroid-go-gen\">6. Errores comunes que acortan la vida útil de la Polaroid Go Gen 2</h2>\n<p>Evita cinco descuidos habituales que provocan averías evitables y cartuchos perdidos:</p>\n<ul> <li><strong>Agitar la fotografía tras disparar:</strong> desplaza los reactivos internos y genera manchas blancas; déjala boca abajo sobre una superficie plana.</li> <li><strong>Abrir la puerta a mitad de cartucho:</strong> la luz ambiental vela la hoja superior y reinicia mal el contador mecánico.</li> <li><strong>Usar disolventes agresivos en lente o rodillos:</strong> el alcohol puro o la acetona dañan el policarbonato de la óptica de 51,1 mm; limpia con microfibra seca.</li> <li><strong>Exponer la cámara a más de 35 °C en un coche:</strong> degrada la batería de 750 mAh y estropea el paquete instalado.</li> <li><strong>Cargar película caducada más de 12 meses sin refrigeración:</strong> la pasta seca provoca atascos y bordes sin revelar.</li>\n</ul>",
+  "words": 1741,
+  "image": null
+}

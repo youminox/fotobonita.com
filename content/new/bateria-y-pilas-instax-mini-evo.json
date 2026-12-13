@@ -1,0 +1,126 @@
+{
+  "path": "/camaras-instax/bateria-y-pilas-instax-mini-evo/",
+  "slug": "bateria-y-pilas-instax-mini-evo",
+  "category": "camaras-instax",
+  "cluster": "camaras-instax",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "title": "Qué Pilas o Batería Usa la Instax Mini Evo y Cuántos Cartuchos Dura",
+  "seoTitle": "Batería y Pilas de la Instax Mini Evo: Guía y Autonomía",
+  "metaDescription": "Descubre qué batería usa la Instax Mini Evo, por qué no admite pilas AA, cuántos cartuchos dura por carga, carga USB de 5 V y códigos LED.",
+  "primaryKeyword": "bateria pilas instax mini evo",
+  "requiresImage": false,
+  "quickAnswer": "La Fujifilm Instax Mini Evo no utiliza pilas AA ni baterías extraíbles: incorpora una batería interna recargable de iones de litio. Con una carga completa por USB (de 2 a 3 horas a 5 V) rinde aproximadamente 100 impresiones, equivalentes a 10 cartuchos Instax Mini. El LED frontal fijo indica carga activa y se apaga al completarse.",
+  "keyPoints": [
+    "La Instax Mini Evo integra una batería de iones de litio no extraíble; no admite pilas AA ni baterías CR2 o NP-70S.",
+    "Una carga completa rinde unas 100 impresiones (hasta 10 cartuchos de película ISO 800 de 86 × 54 mm).",
+    "El tiempo de recarga por USB (Micro-USB en lotes iniciales, USB-C en revisiones recientes) es de 2 a 3 horas a 5 V / 500 mA–1 A.",
+    "El LED frontal fijo indica carga activa y se apaga al 100 %; un parpadeo anómalo alerta de temperatura fuera de rango (5 °C a 40 °C) o fuente incompatible.",
+    "Almacenar la cámara cerca del 50 % de carga evita la degradación irreversible por descarga profunda."
+  ],
+  "comparison": {
+    "columns": [
+      "Modelo Instax",
+      "Alimentación / Pilas",
+      "Voltaje y carga",
+      "Autonomía estimada",
+      "Observación técnica clave"
+    ],
+    "rows": [
+      [
+        "Instax Mini Evo",
+        "Batería interna de iones de litio (no extraíble)",
+        "USB 5 V (Micro-USB o USB-C), 2 a 3 horas",
+        "~100 impresiones (hasta 10 cartuchos)",
+        "El uso intensivo de LCD, flash y Bluetooth la reduce a 7–8 cartuchos"
+      ],
+      [
+        "Instax Mini 12 / Mini 40",
+        "2× pilas AA alcalinas (LR6)",
+        "3,0 V en serie (2 × 1,5 V); no recargable en cámara",
+        "~100 fotos (10 cartuchos)",
+        "Evitar NiMH de 1,2 V (2,4 V totales) y pilas de manganeso"
+      ],
+      [
+        "Instax Mini 99",
+        "Batería extraíble NP-70S de litio",
+        "Cargador externo USB-C incluido",
+        "~100 fotos (10 cartuchos)",
+        "Permite llevar baterías de repuesto e intercambiarlas en segundos"
+      ],
+      [
+        "Instax Square SQ1 / SQ40",
+        "2× pilas de litio CR2",
+        "6,0 V en serie (2 × 3,0 V); desechables",
+        "~300 fotos (30 cartuchos Square)",
+        "Mayor autonomía por carga de pilas; formato 86 × 72 mm (62 × 62 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida con batería integrada"
+    },
+    {
+      "id": "instax-mini-film-40",
+      "role": "Pack de 4 cartuchos compatibles (40 fotos)"
+    },
+    {
+      "id": "funda-instax-mini-evo",
+      "role": "Funda protectora para cuerpo y puerto USB"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se pueden usar pilas AA alcalinas o recargables NiMH en la Instax Mini Evo?",
+      "a": "No. La Instax Mini Evo carece de compartimento para pilas AA o CR2 y tampoco admite baterías extraíbles como la NP-70S. Funciona exclusivamente con su batería interna de iones de litio integrada, recargable a través del puerto USB lateral."
+    },
+    {
+      "q": "¿Puedo cargar la Instax Mini Evo con una batería externa (power bank)?",
+      "a": "Sí, puedes recargarla sin problema con una power bank estándar de 5 V / 1 A entre sesiones de fotos. Ten en cuenta que algunas baterías externas modernas se apagan automáticamente si detectan un consumo inferior a 500 mA al final del ciclo; si ocurre, activa su modo de carga de baja corriente."
+    },
+    {
+      "q": "¿Qué cambia entre la Instax Mini Evo con Micro-USB y la versión con USB-C?",
+      "a": "A nivel de autonomía y batería interna ofrecen exactamente el mismo rendimiento (~100 copias y 2 a 3 horas de carga). La diferencia está únicamente en el conector: las primeras unidades negras incluían puerto Micro-USB, mientras que la edición marrón y los lotes posteriores actualizaron la toma a USB Tipo C."
+    },
+    {
+      "q": "¿Por qué mi Instax Mini Evo no carga o parpadea el LED al enchufarla por USB-C?",
+      "a": "Ocurre principalmente por usar cargadores rápidos USB-PD de alta potencia con cables USB-C a USB-C sin pines de negociación de 5 V, o por intentar cargar fuera del rango térmico de 5 °C a 40 °C. Cambia a un cargador USB-A clásico de 5 V / 1 A con cable USB-A a USB-C y espera a que la cámara esté a temperatura ambiente."
+    }
+  ],
+  "toc": [
+    {
+      "id": "que-pilas-o-bateria-utiliza-la-fujifilm-instax-mini-evo",
+      "text": "Qué pilas o batería utiliza la Fujifilm Instax Mini Evo"
+    },
+    {
+      "id": "cuantos-cartuchos-dura-una-carga-completa-en-uso-real",
+      "text": "Cuántos cartuchos dura una carga completa en uso real"
+    },
+    {
+      "id": "como-cargar-la-instax-mini-evo-puerto-usb-voltaje-y-codigos-led",
+      "text": "Cómo cargar la Instax Mini Evo: puerto USB, voltaje y códigos LED"
+    },
+    {
+      "id": "temperatura-de-trabajo-revelado-iso-800-y-viajes",
+      "text": "Temperatura de trabajo, revelado ISO 800 y viajes"
+    },
+    {
+      "id": "errores-comunes-que-acortan-la-vida-util-de-la-bateria",
+      "text": "Errores comunes que acortan la vida útil de la batería"
+    },
+    {
+      "id": "bateria-integrada-o-camara-con-pilas-aa-y-bateria-extraible",
+      "text": "¿Batería integrada o cámara con pilas AA y batería extraíble?"
+    }
+  ],
+  "html": "<h2 id=\"que-pilas-o-bateria-utiliza-la-fujifilm-instax-mini-evo\">Qué pilas o batería utiliza la Fujifilm Instax Mini Evo</h2>\n<p>Si buscas qué pilas comprar antes de estrenar tu cámara híbrida, la respuesta técnica es directa: la <strong>Fujifilm Instax Mini Evo no utiliza pilas desechables ni baterías extraíbles</strong>. En su cuerpo compacto de 87 × 122,9 × 36 mm y 285 gramos integra una <strong>batería interna recargable de iones de litio</strong> sellada en fábrica, recargable exclusivamente mediante cable USB.</p>\n<p>Esta arquitectura la distingue de los modelos puramente analógicos de la marca. Cámaras como la Instax Mini 12 o la Mini 40 usan dos pilas alcalinas AA (LR6) de 1,5 V en serie (3,0 V), mientras que la Square SQ1 recurre a dos pilas de litio CR2 de 3,0 V. Si quieres ver cómo cambia el enfoque energético y de formato en esos cuerpos, consulta la guía <a href=\"/camaras-instax/instax-mini-40-vs-instax-square-sq1-comparativa/\">Instax Mini 40 vs Instax Square SQ1: Comparativa Técnica, Formato y Cuál Comprar</a>.</p>\n<h3>Por qué no usa pilas AA de 1,5 V ni recargables NiMH de 1,2 V</h3>\n<p>En las Instax analógicas de pilas AA, instalar recargables NiMH suele provocar fallos prematuros por un motivo eléctrico: cada celda NiMH entrega <strong>1,2 V nominales</strong> frente a los <strong>1,5 V de una alcalina LR6</strong>. Eso rebaja el conjunto de 3,0 V a 2,4 V y dispara avisos falsos de batería agotada al cargar el flash.</p>\n<p>La Mini Evo evita ese problema gracias a su celda de litio con circuito de gestión (BMS), capaz de alimentar con estabilidad su sensor digital, la pantalla LCD de 3 pulgadas, el Bluetooth y la exposición sobre película.</p> <h2 id=\"cuantos-cartuchos-dura-una-carga-completa-en-uso-real\">Cuántos cartuchos dura una carga completa en uso real</h2>\n<p>Según las cifras oficiales de Fujifilm, una carga completa ofrece alrededor de <strong>100 impresiones</strong>. Como cada cartucho Instax Mini incluye 10 hojas de película (86 × 54 mm exteriores, área de imagen de 62 × 46 mm y sensibilidad ISO 800), la autonomía máxima equivale a <strong>10 cartuchos completos</strong>.</p>\n<p>En uso real, el rendimiento habitual se sitúa entre <strong>7 y 10 cartuchos</strong> según cuánto utilices la parte digital. Aunque disparar a la microSD sin imprimir apenas gasta energía frente al motor de expulsión, mantener encendida la pantalla LCD o enviar fotos desde el smartphone reduce el total de copias.</p>\n<h3>Factores que reducen los 100 disparos teóricos</h3>\n<ul>\n<li><strong>Pantalla LCD y edición prolongada:</strong> probar los 10 efectos de lente y 10 modos de película con el brillo alto consume batería de forma continua sin haber imprimido una sola hoja.</li>\n<li><strong>Impresión por Bluetooth desde el móvil:</strong> transferir tandas de 20 o 30 imágenes desde la aplicación mantiene activa la radio inalámbrica y el procesado previo a cada copia.</li>\n<li><strong>Flash LED continuo:</strong> en interiores poco iluminados, el disparo constante del flash resta miliamperios en cada captura.</li>\n<li><strong>Meses de inactividad:</strong> la autodescarga natural del litio entre sesiones espaciadas reduce entre un 10 % y un 15 % la autonomía disponible.</li>\n</ul> <h2 id=\"como-cargar-la-instax-mini-evo-puerto-usb-voltaje-y-codigos-led\">Cómo cargar la Instax Mini Evo: puerto USB, voltaje y códigos LED</h2>\n<p>Una recarga completa requiere entre <strong>2 y 3 horas</strong> a temperatura ambiente. Antes de elegir cable, conviene identificar la revisión de tu cámara:</p>\n<ul>\n<li><strong>Unidades iniciales (negra clásica de lanzamiento):</strong> montan conector <strong>Micro-USB (Micro-B)</strong>.</li>\n<li><strong>Revisiones recientes y edición marrón (Brown):</strong> integran puerto <strong>USB Tipo C (USB-C)</strong>.</li>\n</ul>\n<p>Para cargarla de forma segura sigue estos pasos:</p>\n<ul>\n<li><strong>Paso 1:</strong> Apaga la cámara antes de conectar el cable bajo la tapa lateral.</li>\n<li><strong>Paso 2:</strong> Conecta un adaptador USB estándar de <strong>5 V (500 mA a 1 A)</strong> o el puerto USB de un ordenador.</li>\n<li><strong>Paso 3:</strong> Comprueba el LED frontal junto al objetivo (el mismo indicador del autodisparador).</li>\n<li><strong>Paso 4:</strong> Desenchufa el cable cuando el indicador luminoso se apague.</li>\n</ul>\n<h3>Lectura de los códigos LED de estado</h3>\n<ul>\n<li><strong>Luz naranja/roja fija:</strong> carga activa y normal.</li>\n<li><strong>Luz apagada con el cable conectado:</strong> batería al 100 %; el circuito ha cortado la corriente.</li>\n<li><strong>Parpadeo irregular durante la carga:</strong> fuera de la cuenta atrás del temporizador de 2 o 10 segundos, señala pausa de seguridad por temperatura extrema o adaptador incompatible.</li>\n</ul>\n<blockquote><strong>Consejo técnico:</strong> en los modelos con USB-C, evita cables USB-C a USB-C económicos sin resistencias de identificación y cargadores rápidos de portátil (USB-PD de 9 V a 20 V). Un cargador clásico USB-A de 5 V / 1 A inicia la carga siempre a la primera.</blockquote> <h2 id=\"temperatura-de-trabajo-revelado-iso-800-y-viajes\">Temperatura de trabajo, revelado ISO 800 y viajes</h2>\n<p>El margen operativo oficial abarca de <strong>5 °C a 40 °C</strong> (humedad del 20 % al 80 % sin condensación). Por debajo de 5 °C sube la resistencia interna del litio y, aunque la pantalla marque media carga, el pico de consumo de los rodillos de expulsión puede apagar la cámara. Además, el revelado de la película ISO 800 —que a 20–25 °C tarda unos <strong>90 segundos</strong>— se alarga en frío y vira hacia tonos azulados si no guardas la copia junto al cuerpo.</p>\n<p>Al viajar en avión, lleva siempre la cámara en el <strong>equipaje de mano</strong> por su batería de litio. Y si transportas cartuchos de 86 × 54 mm (mucho más compactos que los clásicos Polaroid detallados en <a href=\"/curiosidades/cual-es-el-tamano-de-las-fotos-polaroid/\">Guía Completa: Descubre el Tamaño de las Fotos Polaroid</a>), protege la emulsión en los controles revisando <a href=\"/peliculas-y-papel/viajar-avion-rayos-x-instax-mini-mermaid-tail/\">Cómo Proteger Instax Mini Mermaid Tail de los Escáneres de Rayos X y CT en Aeropuertos</a>.</p> <h2 id=\"errores-comunes-que-acortan-la-vida-util-de-la-bateria\">Errores comunes que acortan la vida útil de la batería</h2>\n<ul>\n<li><strong>Almacenarla meses al 0 %:</strong> la descarga profunda daña la celda de litio de forma irreversible. Si no la usarás en semanas, déjala cerca del <strong>50 % de carga</strong>.</li>\n<li><strong>Cargarla al sol o sobre los 40 °C:</strong> degrada la batería y puede velar por calor el cartucho ISO 800 insertado.</li>\n<li><strong>Imprimir con el aviso crítico en rojo:</strong> arriesgas un atasco de la película a mitad de los rodillos.</li>\n<li><strong>Usar power banks sin modo de baja corriente:</strong> algunas baterías externas se desconectan cuando la Mini Evo baja de 500 mA al final de la carga.</li>\n</ul> <h2 id=\"bateria-integrada-o-camara-con-pilas-aa-y-bateria-extraible\">¿Batería integrada o cámara con pilas AA y batería extraíble?</h2>\n<p>Frente a cámaras con pilas AA como la Mini 40 o la Mini 12, la batería interna de la Mini Evo resulta más ligera, económica y fácil de recargar en ruta con una power bank. Su única desventaja aparece en eventos largos sin pausas: mientras una Instax Mini 99 permite cambiar en segundos su batería extraíble NP-70S, en la Mini Evo necesitarás unos minutos de cable USB si consumes los 10 cartuchos en una sola jornada.</p>",
+  "words": 1522,
+  "image": null
+}

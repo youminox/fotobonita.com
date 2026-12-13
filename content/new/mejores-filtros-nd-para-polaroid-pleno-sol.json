@@ -1,0 +1,139 @@
+{
+  "path": "/guias-y-soluciones/mejores-filtros-nd-para-polaroid-pleno-sol/",
+  "slug": "mejores-filtros-nd-para-polaroid-pleno-sol",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "transactional",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "title": "Mejores Filtros ND y Parasoles para Polaroid a Pleno Sol",
+  "seoTitle": "Filtros ND y Parasoles para Polaroid a Pleno Sol: Guía",
+  "metaDescription": "Mejores filtros ND y parasoles para Polaroid a pleno sol: rosca 49 mm en I-2, Now+, Now Gen 2, láminas ND 600 y guía práctica para evitar fotos quemadas.",
+  "primaryKeyword": "filtros nd polaroid pleno sol",
+  "requiresImage": false,
+  "quickAnswer": "La mejor solución para disparar Polaroid a pleno sol es un filtro ND8 (3 pasos) o ND16 (4 pasos) con parasol ventilado de 49 mm en la Polaroid I-2, cuya medición TTL lee a través del cristal. En Polaroid Now, Now+ o 600 sin rosca, emplea láminas ND de cartucho (-2 EV), adaptadores de 40,5 mm o viseras clip-on.",
+  "keyPoints": [
+    "La película Polaroid i-Type y 600 tiene sensibilidad ISO 640: bajo sol cenital (EV 15–16) exige ~1/640 s a f/16, superando el obturador máximo de 1/200 s–1/250 s.",
+    "La Polaroid I-2 es la única cámara Polaroid actual con rosca nativa de 49 mm y fotómetro TTL capaz de medir automáticamente a través de un filtro ND8 o ND16.",
+    "En Polaroid Now y Now+ Gen 2 el fotómetro es externo: cualquier filtro ND colocado sobre la lente reduce la exposición real sin alterar la lectura automática.",
+    "Las láminas ND de cartucho (-2 EV) bajan eficazmente la película 600 de ISO 640 a ISO 160 sin oscurecer el visor ni bloquear los sensores frontales.",
+    "Un parasol negro mate bien recortado bloquea los reflejos laterales que lavan el contraste, pero jamás debe invadir la ventana del fotómetro ni el módulo LiDAR."
+  ],
+  "comparison": {
+    "columns": [
+      "Modelo",
+      "Formato y medidas (mm)",
+      "Costo aprox. por foto",
+      "Tecnología óptica / impresión",
+      "Batería / pilas",
+      "Ventaja clave"
+    ],
+    "rows": [
+      [
+        "Filtro ND8/ND16 49 mm + Parasol (Polaroid I-2)",
+        "i-Type/600/SX-70 (88×107 mm; Ø 49 mm)",
+        "~1,90–2,20 €/foto",
+        "Lente 98 mm f/8–f/64, LiDAR, TTL por filtro, ISO 640/160",
+        "Li-Ion USB-C (~15 packs)",
+        "Rosca 49 mm, TTL real y f/8 bajo sol"
+      ],
+      [
+        "Polaroid Now+ Gen 2 + Kit 5 Filtros / 40,5 mm",
+        "i-Type/600 (88×107 mm; acople ~40,5 mm)",
+        "~1,90–2,20 €/foto",
+        "Doble lente f/11–f/64, app Bluetooth y filtros a presión",
+        "Li-Ion USB-C (~15 packs)",
+        "5 filtros incluidos y f/64 vía app"
+      ],
+      [
+        "Parasol Clip-On + ND Pinza (Polaroid Now Gen 2)",
+        "i-Type/600 (88×107 mm; pinza 37–52 mm)",
+        "~1,90–2,20 €/foto",
+        "Doble lente f/11–f/64, 1/200 s, ±1/2 EV, ISO 640",
+        "Li-Ion USB-C (~15 packs)",
+        "Corta reflejos sin tapar fotómetro"
+      ],
+      [
+        "Lámina ND Cartucho Polaroid (-2 EV) Serie 600",
+        "600/SX-70 (88×107 mm; lámina 80×80 mm)",
+        "~2,35–2,75 €/foto",
+        "Acetato ND4 (-2 EV): baja ISO 640 a 160 en cartucho",
+        "Pila 6 V en cartucho",
+        "Visor luminoso sin velos en playa"
+      ],
+      [
+        "Polaroid Go Gen 2 + Set 3 Filtros Clip-On",
+        "Polaroid Go (53,9×66,6 mm; lente 51,1 mm)",
+        "~1,15–1,35 €/foto",
+        "Lente f/9–f/42, 1/300 s, panel 3 colores, ISO 640",
+        "Li-Ion 750 mAh USB-C",
+        "Menor coste/foto y acople rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-i2",
+      "role": "Única Polaroid con rosca nativa 49 mm para filtros ND y parasol"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Incluye 5 filtros físicos a presión y control f/11–f/64 por app"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara i-Type ideal para parasol clip-on y filtro ND de pinza"
+    },
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Formato de bolsillo compatible con set de 3 filtros clip-on"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack doble i-Type ISO 640 para Now, Now+ e I-2"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película 600 ISO 640 compatible con lámina ND de cartucho"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué filtro ND necesito para disparar Polaroid a pleno sol?",
+      "a": "Con película ISO 640 a mediodía (EV 15), un ND8 (3 pasos) permite disparar a f/8 y 1/250 s en la Polaroid I-2 sin quemar luces. En nieve o arena (EV 16) usa ND16 (4 pasos), y ND4 (2 pasos) al atardecer."
+    },
+    {
+      "q": "¿Afecta un filtro ND frontal al fotómetro de la Polaroid?",
+      "a": "Solo en la Polaroid I-2, cuyo fotómetro TTL mide a través de la lente y compensa el filtro de 49 mm. En Now, Now+ Gen 2, Go Gen 2 y 600 la fotocélula es externa y resta luz real a la emulsión."
+    },
+    {
+      "q": "¿Cómo montar un parasol en la Polaroid I-2 sin tapar el visor o LiDAR?",
+      "a": "Elige un parasol metálico o de goma corto (gran angular o ventilado) de 49 mm. Los parasoles profundos invaden el visor óptico o bloquean el haz LiDAR junto al barril."
+    },
+    {
+      "q": "¿Sirve la lámina ND de cartucho Polaroid en cámaras i-Type?",
+      "a": "Sí, encaja sobre cualquier cartucho i-Type o 600 de 88 × 107 mm. Resta -2 EV fijos sin alterar la fotocélula externa cuando -1/2 EV no basta bajo sol extremo."
+    }
+  ],
+  "toc": [
+    {
+      "id": "analisis-tecnico-mejores-filtros-nd-y-parasoles-para-polaroid",
+      "text": "Análisis técnico: mejores filtros ND y parasoles para Polaroid"
+    },
+    {
+      "id": "guia-practica-de-compra-que-filtro-nd-y-parasol-elegir-segun-el-",
+      "text": "Guía práctica de compra: qué filtro ND y parasol elegir según el sol"
+    },
+    {
+      "id": "peliculas-y-cartuchos-polaroid-compatibles-para-fotografiar-al-s",
+      "text": "Películas y cartuchos Polaroid compatibles para fotografiar al sol"
+    }
+  ],
+  "html": "<p>Disparar Polaroid a pleno sol choca con un límite físico directo: la película i-Type, 600 y Go tiene sensibilidad <strong>ISO 640</strong>. Bajo sol despejado (<strong>EV 15</strong>), la regla Sunny 16 exige f/16 a 1/640 s o f/32 a 1/160 s, superando el obturador máximo de <strong>1/200 s</strong> (Polaroid Now) y <strong>1/250 s</strong> (Polaroid I-2). Si buscas desenfoque a f/8 o f/11, la emulsión recibe entre 2 y 4 pasos de exceso lumínico.</p>\n<p>Además, los rayos oblicuos sobre elementos de policarbonato provocan <strong>velo óptico (flare)</strong>, lavando los negros y dejando cielos blanquecinos. Combinar <strong>filtros de densidad neutra (ND)</strong> con un <strong>parasol negro mate</strong> recorta la energía lumínica sin alterar el color y frena los reflejos laterales antes de alcanzar la óptica.</p> <h2 id=\"analisis-tecnico-mejores-filtros-nd-y-parasoles-para-polaroid\">Análisis técnico: mejores filtros ND y parasoles para Polaroid</h2> <h3>1. Kit Filtro ND8 / ND16 de 49 mm + Parasol Ventilado en Polaroid I-2</h3>\n<p>La <strong>Polaroid I-2</strong> (~580–650 €) es la única instantánea actual con <strong>rosca frontal nativa de 49 mm</strong> en su óptica de tres elementos y 98 mm (38 mm equiv., f/8–f/64). Permite atornillar filtros multicapa como <strong>K&amp;F Concept Nano-X o Hoya ProND de 49 mm</strong> en ND8 (0.9, -3 EV) y ND16 (1.2, -4 EV), más un parasol metálico corto ventilado (~22–38 € el conjunto).</p>\n<p>Su ventaja clave es la <strong>medición TTL ponderada al centro</strong>: el fotómetro lee a través del filtro ND y recalcula la exposición automáticamente en modos Automático y Av. Cada foto i-Type (88 × 107 mm; imagen 79 × 77 mm) cuesta <strong>1,90–2,20 €</strong>, o <strong>2,35–2,75 €</strong> en 600 y SX-70.</p>\n<p><strong>Para quién es:</strong> fotógrafos que exigen retratos a f/8–f/11 bajo sol directo con enfoque LiDAR (0,4 m–∞) y nitidez superior.</p>\n<ul>\n<li><strong>Pros:</strong> rosca estándar 49 mm sin adaptadores, fotómetro TTL tras el filtro y control manual en el cuerpo.</li>\n<li><strong>Contras:</strong> precio alto (~600 €) y riesgo de obstruir visor o LiDAR con parasoles profundos.</li>\n</ul> <h3>2. Polaroid Now+ Gen 2: Kit de 5 Filtros Físicos y Adaptador ND de 40,5 mm</h3>\n<p>La <strong>Polaroid Now+ Gen 2</strong> (~145–165 €) incluye cinco filtros físicos a presión (Estrella, Viñeta Roja, Naranja, Azul y Amarillo) para su doble lente autofocus (94,96 y 102,35 mm; f/11–f/64). Carece de rosca y ND oficial, pero su tapa frontal mide ~<strong>40,5 mm</strong> internos, permitiendo adaptar filtros ND4/ND8 de 40,5 mm (~12–18 €) recortando la tapa o con anillo 3D.</p>\n<p>Su fotocélula es externa: el ND frontal no engaña al medidor automático y resta 2–3 pasos reales en 1/200 s. Por Bluetooth puedes fijar <strong>f/32–f/64</strong> o ajustar manualmente el obturador. El coste en i-Type es de <strong>1,90–2,20 €/foto</strong>.</p>\n<p><strong>Para quién es:</strong> usuarios creativos que quieren filtros de serie y control manual desde el móvil.</p>\n<ul>\n<li><strong>Pros:</strong> 5 filtros incluidos, app con Prioridad de Apertura hasta f/64 y freno de ~1–1,5 EV con Naranja/Amarillo en B/N.</li>\n<li><strong>Contras:</strong> sin rosca nativa ni ND de fábrica; requiere compensar el factor ND en modo Manual.</li>\n</ul> <h3>3. Parasol Clip-On y Filtro ND Universal de Pinza en Polaroid Now Gen 2</h3>\n<p>La <strong>Polaroid Now Gen 2</strong> (~125–139 €) prescinde de app y rosca, limitándose al selector trasero de <strong>+1/2, 0 y -1/2 EV</strong> con tope de 1/200 s. En playa o fachadas blancas, medio paso no evita el velo solar frontal. Si tus copias salen lavadas o blancas, revisa <a href=\"/guias-y-soluciones/fotos-salen-totalmente-blancas-en-polaroid-now-y-now-plus/\">Por Qué las Fotos Salen Totalmente Blancas en Polaroid Now y Now+: Solución Paso a Paso</a>.</p>\n<p>Combinar un <strong>parasol rígido clip-on negro mate</strong> (con rebaje para flash y sensores) y un <strong>filtro ND4/ND8 de pinza</strong> de 37–52 mm (~15–26 €) aporta 2–3 pasos reales sobre película i-Type (~<strong>1,90–2,20 €/foto</strong>).</p>\n<p><strong>Para quién es:</strong> viajeros que prefieren simplicidad sin app y necesitan frenar reflejos laterales estivales.</p>\n<ul>\n<li><strong>Pros:</strong> inversión baja (~15–26 €), elimina el flare lateral y se quita en segundos en sombra.</li>\n<li><strong>Contras:</strong> la pinza puede moverse al caminar y conviene vigilar las ventanas del autofoco.</li>\n</ul> <h3>4. Lámina ND de Cartucho Polaroid (-2 EV / 0.6) para Película 600 y SX-70</h3>\n<p>El <strong>Polaroid Neutral Density Filter Pack</strong> (~8–12 € el pack doble) es una lámina reutilizable de acetato de <strong>80 × 80 mm</strong> con densidad 0.6 (<strong>-2 EV</strong>) colocada sobre el cartucho <strong>Polaroid 600</strong>. Baja la sensibilidad efectiva de ISO 640 a <strong>ISO 160</strong> sin tocar la lente, superando en comodidad al <strong>MiNT Lens Set</strong> (cuyo ND externo de ~2,5 pasos oscurece el visor SX-70).</p>\n<p>Sobre nieve o arena (EV 16), atenúa -2 EV fijos en cámaras 600 e i-Type sin confundir al fotómetro ni viñetear. Con película 600 (pila 6 V integrada), cada foto cuesta <strong>2,35–2,75 €</strong>.</p>\n<p><strong>Para quién es:</strong> dueños de Polaroid 600 vintage o SX-70 que evitan accesorios colgando del frontal.</p>\n<ul>\n<li><strong>Pros:</strong> visor 100 % luminoso, cero viñeteo y coste mínimo reutilizando la lámina.</li>\n<li><strong>Contras:</strong> no frena reflejos en lente y es fácil desecharla por error junto al cartucho vacío.</li>\n</ul> <h3>5. Polaroid Go Gen 2 + Set de Filtros Clip-On de Bolsillo</h3>\n<p>La <strong>Polaroid Go Gen 2</strong> (~85–95 €) usa copias de <strong>53,9 × 66,6 mm</strong> (imagen 47 × 46 mm) a <strong>1,15–1,35 €/foto</strong>, mejorando a f/9–f/42 y <strong>1/300 s</strong> (lente 51,1 mm; batería USB-C 750 mAh). Compara su formato en <a href=\"/peliculas-y-papel/medidas-fotos-instantaneas-instax-polaroid-kodak/\">Dimensiones Reveladas: ¿Qué Tamaño Tienen las Fotos de una Cámara Instantánea?</a>.</p>\n<p>Sin rosca ni ND oficial, existe el <strong>Go Color Filter Set</strong> (~18–22 €): un clip en rojo, azul y amarillo sobre lente, flash y visor. Amarillo y azul restan ~0,7–1 EV de contraste diurno, útiles junto a una visera lateral mate.</p>\n<p><strong>Para quién es:</strong> quienes priorizan bolsillo y menor coste por foto Polaroid.</p>\n<ul>\n<li><strong>Pros:</strong> menor precio por disparo, obturador de 1/300 s y acople instantáneo.</li>\n<li><strong>Contras:</strong> sin rosca ND ni dial EV; los plásticos no ópticos restan nitidez en 51,1 mm.</li>\n</ul> <h2 id=\"guia-practica-de-compra-que-filtro-nd-y-parasol-elegir-segun-el-\">Guía práctica de compra: qué filtro ND y parasol elegir según el sol</h2>\n<p>Evalúa cuatro criterios técnicos antes de comprar filtros o parasoles para tu cámara Polaroid y evitar gastar cartuchos enteros en copias sobreexpuestas:</p>\n<ul>\n<li><strong>Densidad fija (ND4, ND8, ND16) frente a ND variable:</strong> bajo sol franco de mediodía (EV 15), el <strong>ND8 (3 pasos, factor 0.9)</strong> es el punto de equilibrio porque convierte 1/2000 s a f/8 en 1/250 s exactos. Reserva el <strong>ND16 (4 pasos)</strong> para nieve, agua o arena blanca (EV 16) y el <strong>ND4 (2 pasos)</strong> para atardeceres o adaptación de película 600 a SX-70. Evita filtros ND variables económicos en la Polaroid I-2: sus dos láminas polarizadoras crean manchas en «X» en angulares.</li>\n<li><strong>Lectura del fotómetro y ventanas frontales:</strong> únicamente la I-2 mide la luz a través del filtro roscado; en Now, Now+ y Go cualquier parasol mal cortado que sombree la fotocélula o el flash provocará fotos todavía más quemadas.</li>\n<li><strong>Cristal multicapa y parasol negro mate:</strong> exige vidrios con recubrimiento MRC en 49 mm o 40,5 mm para no perder microcontraste, junto a parasoles cortos ventilados de interior estriado mate que no invadan el visor óptico.</li>\n<li><strong>Control térmico de la emulsión:</strong> por encima de <strong>28 °C</strong> la química vira a magenta y pierde opacificación. Protege cada copia bajo la lengüeta negra al expulsarse, revélala boca abajo 10–15 minutos y guarda los repuestos según <a href=\"/guias-y-soluciones/mejores-cajas-estancas-y-desecantes-para-peliculas/\">Mejores Cajas Herméticas y Sobres de Gel de Sílice para Película Fotográfica</a>.</li>\n</ul> <h2 id=\"peliculas-y-cartuchos-polaroid-compatibles-para-fotografiar-al-s\">Películas y cartuchos Polaroid compatibles para fotografiar al sol</h2>\n<ul>\n<li><strong>Polaroid i-Type Color Pack Doble (16 fotos, ISO 640):</strong> mejor precio por toma (~1,90–2,20 €) para Now, Now+ e I-2 al prescindir de pila.</li>\n<li><strong>Polaroid 600 Color Film (8 fotos con pila 6 V, ISO 640):</strong> obligatoria en 600 vintage, válida en i-Type y lista para láminas ND de cartucho.</li>\n<li><strong>Polaroid i-Type / 600 Blanco y Negro (ISO 640):</strong> tolera mejor el mediodía duro y brilla con filtros Naranja/Amarillo más ND8.</li>\n<li><strong>Polaroid SX-70 Color (ISO 160):</strong> dos pasos menos de sensibilidad nativa, frenando la sobreexposición en I-2 y SX-70.</li>\n</ul>\n<blockquote><strong>Regla de campo para verano:</strong> al mediodía, monta ND8 en Polaroid I-2 (f/8–f/11) o usa -1/2 EV con parasol en Polaroid Now, mantén los cartuchos bajo 28 °C y respeta la lengüeta protectora.</blockquote>",
+  "words": 1757,
+  "image": null
+}

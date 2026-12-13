@@ -1,0 +1,139 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-instax-link-wide/",
+  "slug": "como-conectar-movil-instax-link-wide",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Conectar la Instax Link Wide a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Instax Link Wide a iPhone y Android (Bluetooth)",
+  "metaDescription": "Aprende a conectar tu Instax Link Wide a iPhone y Android paso a paso. Aclaramos Bluetooth 4.2 vs WiFi, códigos LED, permisos y errores de enlace.",
+  "primaryKeyword": "conectar instax link wide iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Instax Link Wide no utiliza WiFi directo, sino Bluetooth 4.2 (BLE) mediante la app oficial instax Link WIDE en iPhone y Android. Enciende la impresora hasta ver el LED blanco fijo, activa Bluetooth (y Ubicación o Dispositivos cercanos en Android) y vincula directamente desde la aplicación, nunca desde los ajustes del sistema.",
+  "keyPoints": [
+    "La Instax Link Wide se conecta exclusivamente por Bluetooth 4.2 (BLE) mediante la app instax Link WIDE, no por WiFi Direct.",
+    "Nunca emparejes la impresora desde los ajustes Bluetooth del sistema en iOS o Android; hazlo siempre dentro de la aplicación oficial.",
+    "En Android es imprescindible habilitar Ubicación (Android ≤11) o Dispositivos cercanos (Android 12+) y quitar restricciones de batería.",
+    "Imprime en ~12 segundos a 318 dpi (800 × 1260 px) sobre película ISO 800 de 62 × 99 mm dentro del rango térmico de +5 °C a +40 °C.",
+    "El LED azul fijo confirma conexión BLE activa, el verde indica carga y el amarillo advierte batería baja, puerta abierta o fallo de carga."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "iPhone (iOS)",
+      "Android",
+      "Especificación / Diagnóstico"
+    ],
+    "rows": [
+      [
+        "Protocolo de enlace",
+        "Bluetooth 4.2 (BLE), 2,4 GHz",
+        "Bluetooth 4.2 (BLE), 2,4 GHz",
+        "No incorpora WiFi Direct; el teléfono conserva WiFi/5G para internet"
+      ],
+      [
+        "Aplicación requerida",
+        "instax Link WIDE (App Store)",
+        "instax Link WIDE (Google Play)",
+        "Las apps para formato Mini no reconocen la Link Wide"
+      ],
+      [
+        "Permisos obligatorios",
+        "Bluetooth + Acceso total a Fotos",
+        "Bluetooth + Ubicación (≤11) / Dispositivos cercanos (12+)",
+        "Vincular siempre dentro de la app, nunca desde Ajustes del sistema"
+      ],
+      [
+        "Gestión de energía móvil",
+        "Estable en primer plano sin ajustes extra",
+        "Desactivar ahorro de batería (Sin restricciones)",
+        "Evita cortes de transferencia en MIUI/HyperOS, One UI y ColorOS"
+      ],
+      [
+        "Resolución y velocidad",
+        "800 × 1260 px (318 dpi) en ~12 s",
+        "800 × 1260 px (318 dpi) en ~12 s",
+        "Exposición OLED tricolor (256 niveles RGB, 12,5 puntos/mm)"
+      ],
+      [
+        "Formato de papel e ISO",
+        "Imagen 62 × 99 mm / Lámina 86 × 108 mm",
+        "Imagen 62 × 99 mm / Lámina 86 × 108 mm",
+        "Película Instax Wide ISO 800; revelado completo en ~90 s"
+      ],
+      [
+        "Alimentación y entorno",
+        "Batería Li-ion interna (Micro-USB 5 V)",
+        "Batería Li-ion interna (Micro-USB 5 V)",
+        "Carga 80–120 min (~100 copias); uso de +5 °C a +40 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-wide-link",
+      "role": "Impresora protagonista de la guía (Bluetooth 4.2, formato 62 × 99 mm)"
+    },
+    {
+      "id": "instax-wide-film-20",
+      "role": "Película Instax Wide ISO 800 compatible (pack doble de 20 hojas)"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa ultracompacta Bluetooth para formato Mini (46 × 62 mm)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Instax Link Wide se puede conectar por WiFi sin usar Bluetooth?",
+      "a": "No. La Instax Link Wide no dispone de chip WiFi ni crea un punto de acceso WiFi Direct como las antiguas Instax Share SP-2/SP-3. Toda la comunicación con iPhone y Android se realiza por Bluetooth 4.2 de baja energía (BLE) desde la aplicación oficial instax Link WIDE, lo que permite mantener tu móvil conectado a tu red WiFi doméstica mientras imprimes."
+    },
+    {
+      "q": "¿Por qué mi móvil Android pide activar la Ubicación (GPS) para conectar la impresora?",
+      "a": "En Android 11 y versiones anteriores, el sistema operativo agrupa el escaneo de dispositivos Bluetooth Low Energy (BLE) dentro de la API de geolocalización; si la Ubicación está apagada, la app no detecta la impresora. Desde Android 12 el permiso se llama Dispositivos cercanos, aunque mantener ambos activos evita bloqueos de búsqueda."
+    },
+    {
+      "q": "¿Qué significa cuando el LED de la Instax Link Wide parpadea o queda en amarillo fijo?",
+      "a": "El amarillo parpadeante indica batería muy baja o que la puerta trasera del cartucho está abierta al intentar imprimir. El amarillo fijo señala un error de carga (cable Micro-USB defectuoso o fuente fuera de rango) o un atasco en la expulsión de la película; en ese caso apaga la unidad, revisa el cable de 5 V o reinicia desde el orificio trasero con un clip."
+    },
+    {
+      "q": "¿Funciona con pilas AA o necesita cable Micro-USB para cargar la batería?",
+      "a": "No admite pilas AA ni de 1,5 V alcalinas ni de 1,2 V NiMH (propias de cámaras como la Instax Wide 400). Integra una batería de iones de litio recargable mediante puerto Micro-USB de 5 V (~3 W) que tarda de 80 a 120 minutos en cargarse. Usa un cargador estándar de 5 V y un cable de datos/carga en buen estado para evitar bloqueos térmicos."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-o-wifi-como-se-comunica-realmente-la-instax-link-wide",
+      "text": "¿Bluetooth o WiFi? Cómo se comunica realmente la Instax Link Wide"
+    },
+    {
+      "id": "preparacion-previa-alimentacion-cartucho-y-rango-termico",
+      "text": "Preparación previa: alimentación, cartucho y rango térmico"
+    },
+    {
+      "id": "como-conectar-la-instax-link-wide-a-iphone-ios-paso-a-paso",
+      "text": "Cómo conectar la Instax Link Wide a iPhone (iOS) paso a paso"
+    },
+    {
+      "id": "como-conectar-la-instax-link-wide-a-android-sin-bloqueos",
+      "text": "Cómo conectar la Instax Link Wide a Android sin bloqueos"
+    },
+    {
+      "id": "codigos-led-de-la-instax-link-wide-y-diagnostico-rapido",
+      "text": "Códigos LED de la Instax Link Wide y diagnóstico rápido"
+    },
+    {
+      "id": "ajustes-recomendados-para-imprimir-en-62-99-mm",
+      "text": "Ajustes recomendados para imprimir en 62 × 99 mm"
+    }
+  ],
+  "html": "<h2 id=\"bluetooth-o-wifi-como-se-comunica-realmente-la-instax-link-wide\">¿Bluetooth o WiFi? Cómo se comunica realmente la Instax Link Wide</h2>\n<p>Uno de los errores más habituales al intentar <strong>conectar la Instax Link Wide a iPhone y Android</strong> es buscar una red WiFi propia en los ajustes del móvil. A diferencia de las antiguas Instax Share SP-2 y SP-3 o de impresoras térmicas de sobremesa con WiFi Direct, la <strong>Instax Link Wide</strong> utiliza exclusivamente <strong>Bluetooth 4.2 de baja energía (BLE)</strong> en la banda de 2,4 GHz.</p>\n<p>Gracias a esta arquitectura, tu teléfono puede seguir conectado al WiFi doméstico o a la red 5G para descargar fotos mientras transmite el archivo a la impresora por Bluetooth sin microcortes. Para gestionarla debes instalar la aplicación oficial <strong>instax Link WIDE</strong> (iOS y Android); las apps de modelos Mini no la reconocen.</p>\n<p>En el plano óptico, expone mediante matriz OLED tricolor (256 niveles por canal RGB) a <strong>318 dpi</strong> (12,5 puntos/mm, paso de 80 µm) y admite archivos nativos de <strong>800 × 1260 píxeles</strong>. Transfiere e imprime en unos <strong>12 segundos</strong> sobre película <strong>ISO 800</strong>, generando una imagen útil de <strong>62 × 99 mm</strong> en lámina de <strong>86 × 108 mm</strong>. Si deseas ver cómo responde esta emulsión frente a otras tecnologías, revisa nuestro análisis sobre la <a href=\"/impresoras-portatiles/comparativa-tecnologia-impresion-instax-mini-link-3/\">Tecnología de Impresión de la Instax Mini Link 3: Durabilidad Frente a Humedad y Luz</a>.</p> <h2 id=\"preparacion-previa-alimentacion-cartucho-y-rango-termico\">Preparación previa: alimentación, cartucho y rango térmico</h2>\n<p>Antes de emparejar, verifica la energía disponible y la carga del papel. Mientras cámaras analógicas Wide como la Instax Wide 400 dependen de cuatro pilas AA —donde las alcalinas de <strong>1,5 V</strong> entregan mayor estabilidad que las NiMH recargables de <strong>1,2 V</strong> bajo picos de arrastre—, la Instax Link Wide incorpora una <strong>batería interna de iones de litio</strong> recargable a 5 V por puerto <strong>Micro-USB</strong> (consumo aproximado de 3 W). Tarda entre <strong>80 y 120 minutos</strong> en cargarse y rinde cerca de <strong>100 impresiones</strong> por ciclo.</p>\n<p>Inserta el cartucho de 10 hojas alineando las marcas amarillas sin presionar la lámina negra protectora, siguiendo el método de <a href=\"/curiosidades/como-se-carga-la-camara-instantanea/\">Cómo Cargar una Cámara Instantánea: Guía Paso a Paso</a>. Mantén el equipo dentro del rango operativo de <strong>+5 °C a +40 °C</strong> (humedad relativa del 20 % al 80 % sin condensación). Por debajo de 10 °C cae el rendimiento de la batería y el revelado —que dura unos <strong>90 segundos</strong> a 22 °C— se vuelve más lento y frío.</p> <h2 id=\"como-conectar-la-instax-link-wide-a-iphone-ios-paso-a-paso\">Cómo conectar la Instax Link Wide a iPhone (iOS) paso a paso</h2>\n<h3>Permisos críticos antes del enlace</h3>\n<p>En iPhone nunca emparejes primero desde Ajustes y Bluetooth del sistema; si lo haces, el perfil BLE queda bloqueado y la app no completará la transferencia.</p>\n<ul> <li><strong>Bluetooth activo en el Centro de Control:</strong> comprueba que el icono esté azul encendido.</li> <li><strong>Permisos de aplicación:</strong> al abrir instax Link WIDE, concede acceso a <strong>Bluetooth</strong> y selecciona <strong>Acceso total a Fotos</strong> en iOS.</li> <li><strong>Limpieza de enlaces fallidos:</strong> si la vinculaste antes desde Ajustes, entra en la ficha del dispositivo y pulsa <strong>Omitir este dispositivo</strong>.</li>\n</ul> <h3>Secuencia de emparejamiento en iPhone</h3>\n<ul> <li><strong>Paso 1:</strong> Mantén pulsado el botón de encendido unos 2 segundos hasta ver el LED en <strong>blanco fijo</strong>.</li> <li><strong>Paso 2:</strong> Sitúa el iPhone a menos de 1,5 metros, abre instax Link WIDE y toca el icono Bluetooth superior derecho.</li> <li><strong>Paso 3:</strong> Elige el código <strong>INSTAX-XXXXXXXX</strong> que coincide con el número de serie de la base.</li> <li><strong>Paso 4:</strong> Cuando el LED cambie a <strong>azul fijo</strong>, selecciona la fotografía, ajusta el encuadre 62 × 99 mm y desliza hacia arriba para imprimir.</li>\n</ul> <h2 id=\"como-conectar-la-instax-link-wide-a-android-sin-bloqueos\">Cómo conectar la Instax Link Wide a Android sin bloqueos</h2>\n<h3>Por qué Android exige Ubicación o Dispositivos cercanos</h3>\n<p>Android vincula el rastreo BLE a permisos de proximidad. En Android 11 o inferior debes activar la <strong>Ubicación (GPS)</strong> o la búsqueda quedará en bucle infinito; desde Android 12 es obligatorio aceptar el permiso <strong>Dispositivos cercanos</strong>. En capas como HyperOS, One UI o ColorOS desactiva además la optimización de batería de la app (ponla en <strong>Sin restricciones</strong>) para evitar desconexiones a mitad del envío.</p> <h3>Pasos de conexión en Android</h3>\n<ul> <li><strong>Paso 1:</strong> Activa Bluetooth y Ubicación desde los ajustes rápidos.</li> <li><strong>Paso 2:</strong> Enciende la impresora (LED blanco fijo) y abre instax Link WIDE directamente.</li> <li><strong>Paso 3:</strong> Pulsa en <strong>Ajustes de Bluetooth</strong>, toca <strong>Buscar impresora</strong> y acepta los permisos emergentes.</li> <li><strong>Paso 4:</strong> Selecciona tu identificador INSTAX-XXXXXXXX y espera al LED <strong>azul fijo</strong>. Para evaluar la estabilidad de esta app frente a rivales de sublimación, consulta <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-kodak-mini-3-retro/\">Instax Mini Link 3 vs Kodak Mini 3 Retro: Comparativa de Calidad de Color y Costo por Copia</a>.</li>\n</ul> <h2 id=\"codigos-led-de-la-instax-link-wide-y-diagnostico-rapido\">Códigos LED de la Instax Link Wide y diagnóstico rápido</h2>\n<p>El indicador luminoso del botón frontal permite diagnosticar cualquier corte de enlace o carga al instante:</p>\n<ul> <li><strong>Blanco fijo:</strong> Impresora encendida en modo espera, lista para emparejar por BLE.</li> <li><strong>Azul fijo:</strong> Conexión Bluetooth 4.2 establecida correctamente con el teléfono.</li> <li><strong>Azul parpadeante:</strong> Actualización de firmware en marcha; no apagues el equipo ni salgas de la app.</li> <li><strong>Verde parpadeante o fijo:</strong> Parpadeando indica carga activa; fijo confirma el 100 %. Si pulsas brevemente el botón de encendido con la impresora activa, el verde parpadea 1, 2 o 3 veces según el nivel restante (bajo, medio o alto).</li> <li><strong>Amarillo parpadeante:</strong> Batería muy baja o tapa de película abierta durante un intento de impresión.</li> <li><strong>Amarillo fijo:</strong> Error de carga (cable Micro-USB o adaptador incompatible) o fallo de eyección; el equipo se apagará tras unos segundos.</li> <li><strong>Multicolor cambiante:</strong> Transferencia y exposición OLED en curso durante los 12 segundos previos a la salida de la hoja.</li>\n</ul>\n<blockquote>Si el Bluetooth queda bloqueado tras cambiar de móvil, introduce un clip suavemente en el orificio de reinicio situado junto al puerto Micro-USB, vuelve a encender la unidad y repite el enlace desde la app.</blockquote> <h2 id=\"ajustes-recomendados-para-imprimir-en-62-99-mm\">Ajustes recomendados para imprimir en 62 × 99 mm</h2>\n<p>Exporta tus imágenes en perfil <strong>sRGB</strong> con al menos <strong>800 × 1260 píxeles</strong> para conservar nitidez en textos y códigos QR. Alterna entre los modos <strong>instax-Natural</strong> (tonos suaves fieles a la película química) e <strong>instax-Rich</strong> (mayor saturación y contraste). Si imprimes en exteriores cerca de +5 °C, guarda cada copia recién expulsada en un bolsillo interior durante los primeros 90 segundos para estabilizar la densidad de negros y evitar dominantes frías.</p>",
+  "words": 1573,
+  "image": null
+}

@@ -1,0 +1,139 @@
+{
+  "path": "/impresoras-portatiles/como-conectar-movil-instax-square-link/",
+  "slug": "como-conectar-movil-instax-square-link",
+  "category": "impresoras-portatiles",
+  "cluster": "impresoras-portatiles",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Conectar la Instax Square Link a iPhone y Android por Bluetooth o WiFi",
+  "seoTitle": "Conectar Instax Square Link a iPhone y Android: Guía",
+  "metaDescription": "Aprende a conectar tu Instax Square Link a iPhone y Android por Bluetooth, descubre si usa WiFi, los códigos LED y soluciones a errores de emparejamiento.",
+  "primaryKeyword": "conectar instax square link iphone android",
+  "requiresImage": false,
+  "quickAnswer": "La Fujifilm Instax Square Link no utiliza WiFi: se conecta exclusivamente por Bluetooth 4.2 (BLE) mediante la app oficial INSTAX SQUARE Link, compatible con iOS 12.0+ y Android 7.0+. Enciende la impresora hasta ver el LED blanco fijo, activa Bluetooth y ubicación en tu móvil, y vincula el equipo siempre desde la propia aplicación.",
+  "keyPoints": [
+    "La Instax Square Link carece de WiFi y se conecta únicamente por Bluetooth 4.2 (BLE) desde la app INSTAX SQUARE Link.",
+    "El emparejamiento inicial en iOS 12.0+ y Android 7.0+ debe hacerse dentro de la aplicación, nunca desde los ajustes nativos de Bluetooth.",
+    "En Android es imprescindible activar la Ubicación (GPS) y el permiso de Dispositivos cercanos para detectar el código INSTAX-XXXXXXX.",
+    "Su batería Li-ion carga por USB-C (5 V) en 80–120 minutos para unas 100 copias de 86 × 72 mm (imagen 62 × 62 mm, ISO 800).",
+    "Los códigos LED (amarillo fijo, amarillo parpadeante o azul) diagnostican batería crítica, atasco de cartucho o actualización de firmware."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro / Estado",
+      "Especificación o Señal LED",
+      "Significado técnico",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Conectividad inalámbrica",
+        "Bluetooth 4.2 (BLE), sin WiFi",
+        "Transmisión exclusiva vía app INSTAX SQUARE Link",
+        "No busques red WiFi; vincula desde la app oficial"
+      ],
+      [
+        "Compatibilidad móvil",
+        "iOS 12.0+ y Android 7.0+",
+        "Android exige Ubicación y Dispositivos cercanos para BLE",
+        "Activa GPS y permisos en Ajustes antes de escanear"
+      ],
+      [
+        "Batería y carga USB-C",
+        "Li-ion interna 3,7 V / 5 V USB-C",
+        "Carga en 80–120 min (~100 copias); verde parpadeante al cargar",
+        "Carga 20 min si aparece amarillo fijo 3 segundos"
+      ],
+      [
+        "Película y resolución",
+        "ISO 800, 86 × 72 mm (62 × 62 mm útil)",
+        "OLED RGB 800 × 800 px (318 ppp); 12 s copia / 90 s revelado",
+        "Opera entre 5 °C y 40 °C sin doblar la copia"
+      ],
+      [
+        "LED blanco fijo o parpadeante",
+        "Fijo = lista / Parpadeante = cargando",
+        "Estado operativo normal y enlace BLE disponible",
+        "Envía JPEG, PNG, HEIF o DNG a menos de 2 metros"
+      ],
+      [
+        "LED amarillo parpadeante",
+        "Parpadeo amarillo continuo",
+        "Cartucho agotado, tapa abierta o atasco de eyección",
+        "Comprueba el cartucho alineando la marca amarilla"
+      ],
+      [
+        "LED azul o morado parpadeante",
+        "Azul = Firmware / Morado = Reimpresión",
+        "Actualización activa o copia repetida con botón frontal",
+        "No apagues ni pulses Reset mientras parpadee en azul"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-square-film-20",
+      "role": "Película oficial compatible (20 hojas)"
+    },
+    {
+      "id": "album-instax-square",
+      "role": "Álbum para copias 86 × 72 mm"
+    },
+    {
+      "id": "instax-mini-link-3",
+      "role": "Alternativa portátil formato Mini"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Instax Square Link se puede conectar por WiFi además de Bluetooth?",
+      "a": "No. La Instax Square Link no incorpora antena WiFi ni crea red Wi-Fi Direct como las antiguas Instax Share SP-2 y SP-3. Toda la transferencia de fotos JPEG, PNG, HEIF o DNG y los efectos AR Print se envían por Bluetooth 4.2 (BLE) dentro de la app INSTAX SQUARE Link."
+    },
+    {
+      "q": "¿Por qué mi móvil Android no detecta la Instax Square Link al buscarla?",
+      "a": "En la mayoría de casos falta activar la Ubicación (GPS) o los permisos de Dispositivos cercanos. Android vincula el escaneo Bluetooth Low Energy a los servicios de ubicación; entra en Ajustes > Aplicaciones > INSTAX SQUARE Link > Permisos y habilita ambos antes de buscar el código INSTAX-XXXXXXX."
+    },
+    {
+      "q": "¿Qué hago si el botón LED parpadea en amarillo al intentar imprimir?",
+      "a": "El parpadeo amarillo indica un error físico o de suministro de película: cartucho vacío, puerta trasera mal cerrada o atasco en los rodillos. Abre la tapa con cuidado solo si no hay película sin exponer, verifica la alineación de las marcas amarillas o reinicia con el botón Reset junto al USB-C."
+    },
+    {
+      "q": "¿Puedo alternar la Instax Square Link entre un iPhone y un Android?",
+      "a": "Sí, pero no de forma simultánea ni inmediata si la sesión anterior quedó bloqueada. Antes de vincular el segundo teléfono, entra en Ajustes > Bluetooth del móvil previo, pulsa Olvidar o Desvincular sobre INSTAX-XXXXXXX y realiza el nuevo enlace desde la app oficial."
+    }
+  ],
+  "toc": [
+    {
+      "id": "bluetooth-o-wifi-como-se-comunica-realmente-la-instax-square-lin",
+      "text": "¿Bluetooth o WiFi? Cómo se comunica realmente la Instax Square Link"
+    },
+    {
+      "id": "preparacion-previa-bateria-voltajes-y-carga-del-cartucho",
+      "text": "Preparación previa: batería, voltajes y carga del cartucho"
+    },
+    {
+      "id": "como-conectar-la-instax-square-link-a-iphone-ios-paso-a-paso",
+      "text": "Cómo conectar la Instax Square Link a iPhone (iOS) paso a paso"
+    },
+    {
+      "id": "como-conectar-la-instax-square-link-a-android-sin-errores-de-per",
+      "text": "Cómo conectar la Instax Square Link a Android sin errores de permisos"
+    },
+    {
+      "id": "codigos-led-de-estado-y-solucion-de-fallos-de-conexion",
+      "text": "Códigos LED de estado y solución de fallos de conexión"
+    },
+    {
+      "id": "consejos-de-estabilidad-y-comparativa-frente-a-otros-sistemas",
+      "text": "Consejos de estabilidad y comparativa frente a otros sistemas"
+    }
+  ],
+  "html": "<h2 id=\"bluetooth-o-wifi-como-se-comunica-realmente-la-instax-square-lin\">¿Bluetooth o WiFi? Cómo se comunica realmente la Instax Square Link</h2>\n<p>Uno de los malentendidos más frecuentes al estrenar esta impresora portátil es buscar una red WiFi directa en el teléfono. Conviene aclararlo desde el principio: la <strong>Fujifilm Instax Square Link carece de módulo WiFi</strong> y funciona exclusivamente mediante <strong>Bluetooth 4.2 de bajo consumo (BLE)</strong>. La confusión suele venir de la generación anterior, las Instax Share SP-2 y SP-3 (que sí creaban un punto Wi-Fi Direct), o de las cámaras Fujifilm X-Series.</p>\n<p>En toda la gama Link actual, la comunicación se gestiona desde la aplicación oficial <strong>INSTAX SQUARE Link</strong>. Al elegir una imagen en formato <strong>JPEG, PNG, HEIF o DNG</strong>, la app la envía por Bluetooth al cabezal OLED de tres colores RGB. La impresora expone la copia a <strong>800 × 800 píxeles</strong> (12,5 puntos/mm o 318 ppp, paso de punto de 80 µm y 256 niveles por canal) sobre película instantánea <strong>ISO 800</strong>, cuyas propiedades físicas detallamos en <a href=\"/curiosidades/que-tipo-de-papel-usan-las-camaras-instantaneas/\">Todo sobre el Papel de Cámaras Instantáneas: Tipos y Características</a>.</p> <h2 id=\"preparacion-previa-bateria-voltajes-y-carga-del-cartucho\">Preparación previa: batería, voltajes y carga del cartucho</h2>\n<p>Antes de emparejar, revisa el estado eléctrico y mecánico. Con medidas de <strong>105 × 37,5 × 127,5 mm</strong> y un peso de <strong>236 g</strong> sin cartucho, integra una batería interna de ion-litio no extraíble (tensión nominal de 3,7 V) que carga por <strong>USB-C a 5 V</strong> en <strong>80 a 120 minutos</strong>, rindiendo unas 100 copias por ciclo.</p>\n<p>Frente a cámaras analógicas del mismo formato como la Instax SQ1 o SQ40 —que usan pilas alcalinas AA de 1,5 V o recargables NiMH de 1,2 V, donde la caída de tensión puede frenar el flash—, aquí el controlador corta la radio BLE si la celda de litio cae por debajo de su umbral mínimo, impidiendo el enlace.</p>\n<p>Para cargar el cartucho de 10 hojas (<strong>86 × 72 mm</strong> totales y <strong>62 × 62 mm</strong> de imagen útil), abre la tapa trasera y alinea la pestaña amarilla con la guía amarilla interior sin presionar la ventana frontal. Al cerrar y encender la unidad, la lámina protectora negra saldrá sola.</p> <h2 id=\"como-conectar-la-instax-square-link-a-iphone-ios-paso-a-paso\">Cómo conectar la Instax Square Link a iPhone (iOS) paso a paso</h2>\n<p>En iPhone necesitas <strong>iOS 12.0 o superior</strong> y la aplicación gratuita <strong>INSTAX SQUARE Link</strong> de la App Store. No descargues las apps de Mini Link ni Link Wide, ya que utilizan protocolos de identificación incompatibles.</p>\n<ul>\n<li><strong>Paso 1:</strong> Mantén pulsado el botón de encendido durante 1 segundo hasta que el aro LED quede en <strong>blanco fijo</strong>.</li>\n<li><strong>Paso 2:</strong> Activa el Bluetooth en iOS, pero <strong>no vincules la impresora desde Ajustes &gt; Bluetooth</strong>. El emparejamiento inicial debe realizarse siempre dentro de la aplicación oficial.</li>\n<li><strong>Paso 3:</strong> Abre INSTAX SQUARE Link y concede acceso a <strong>Bluetooth</strong>, <strong>Fotos</strong> (acceso completo) y <strong>Cámara</strong> (si usarás realidad aumentada AR Print). Si los rechazaste antes, actívalos en Ajustes &gt; SQUARE Link.</li>\n<li><strong>Paso 4:</strong> Pulsa el icono de conexión superior derecho, elige el código <strong>INSTAX-XXXXXXX</strong> (impreso bajo la base) y confirma el enlace.</li>\n</ul>\n<p>La app convierte automáticamente capturas <strong>HEIF</strong> del iPhone sin cambiar ajustes de cámara. Tras enviar el archivo, la exposición dura unos <strong>12 segundos</strong> y el revelado completo tarda alrededor de <strong>90 segundos</strong> entre <strong>5 °C y 40 °C</strong>.</p> <h2 id=\"como-conectar-la-instax-square-link-a-android-sin-errores-de-per\">Cómo conectar la Instax Square Link a Android sin errores de permisos</h2>\n<p>En móviles Android (<strong>Android 7.0 o superior</strong> con Google Play Store), casi todos los fallos de detección proceden de permisos del sistema y no del hardware. Hasta Android 11, el escaneo Bluetooth Low Energy depende del permiso de <strong>Ubicación (GPS)</strong>; desde Android 12 se suma el permiso <strong>Dispositivos cercanos</strong>.</p>\n<ul>\n<li><strong>Activa Ubicación y Bluetooth:</strong> Enciende ambos interruptores en el panel rápido antes de abrir la aplicación.</li>\n<li><strong>Configura permisos exactos:</strong> Ve a Ajustes &gt; Aplicaciones &gt; INSTAX SQUARE Link &gt; Permisos. Activa Ubicación en <strong>Permitir solo mientras se usa la app</strong> (con ubicación precisa), además de Dispositivos cercanos y Fotos y vídeos.</li>\n<li><strong>Empareja desde la app:</strong> Con el LED en blanco fijo, abre la aplicación, busca el dispositivo <strong>INSTAX-XXXXXXX</strong> y acepta la ventana emergente de vinculación.</li>\n</ul>\n<p>Si ya conoces otros equipos del catálogo Fujifilm, la lógica de cartuchos y perfiles de color coincide con lo explicado en <a href=\"/impresoras-portatiles/papel-y-cartucho-compatible-instax-mini-link-3/\">Qué Papel y Cartucho Exacto Usa la Instax Mini Link 3 (y Costo por Copia)</a>, aunque aquí trabajas con formato cuadrado 1:1.</p> <h2 id=\"codigos-led-de-estado-y-solucion-de-fallos-de-conexion\">Códigos LED de estado y solución de fallos de conexión</h2>\n<p>El anillo luminoso del botón de encendido funciona como indicador de diagnóstico directo. Leer cada color te permite resolver bloqueos sin perder tiempo:</p>\n<h3>Significado de cada color y parpadeo LED</h3>\n<ul>\n<li><strong>Blanco fijo:</strong> Impresora encendida, emparejada o impresión terminada.</li>\n<li><strong>Blanco parpadeante:</strong> Encendida y cargando por el puerto USB-C.</li>\n<li><strong>Verde parpadeante (apagada):</strong> Cargando en reposo; al apagarse la luz, la batería está al 100 %.</li>\n<li><strong>Amarillo fijo (3 segundos):</strong> Aviso de batería baja; carga el equipo al menos 20 minutos antes de volver a conectar.</li>\n<li><strong>Amarillo parpadeante:</strong> Error mecánico o de película (cartucho agotado, tapa abierta o atasco en los rodillos).</li>\n<li><strong>Azul parpadeante:</strong> Actualización de firmware en curso; no la apagues ni pulses Reset.</li>\n<li><strong>Morado parpadeante:</strong> Modo reimpresión activo tras pulsar el botón de función frontal.</li>\n</ul>\n<h3>Cómo desbloquear un emparejamiento atascado</h3>\n<blockquote>Si cambias de móvil entre un iPhone y un Android, la impresora conserva la sesión previa en caché: olvida siempre el dispositivo anterior en los ajustes Bluetooth antes de enlazar el nuevo teléfono.</blockquote>\n<p>Para limpiar una conexión corrupta, entra en los ajustes Bluetooth del teléfono, pulsa <strong>Olvidar este dispositivo</strong> (iOS) o <strong>Desvincular</strong> (Android) sobre <strong>INSTAX-XXXXXXX</strong>, apaga el Bluetooth 5 segundos y vuelve a activarlo. Si el LED no responde, introduce un clip o extractor SIM en el pequeño orificio <strong>Reset</strong> situado junto al conector USB-C para reiniciar el sistema físico.</p> <h2 id=\"consejos-de-estabilidad-y-comparativa-frente-a-otros-sistemas\">Consejos de estabilidad y comparativa frente a otros sistemas</h2>\n<p>Durante los 12 segundos de transferencia y exposición OLED, mantén el teléfono a menos de dos metros de la impresora y evita saturar el canal con otros accesorios BLE activos. En invierno o climas por debajo de 10 °C, resguarda la fotografía expulsada en un bolsillo interior durante los 90 segundos de revelado para prevenir tonos azulados y pérdida de contraste.</p>\n<p>Por último, si estás valorando cómo rinde la tecnología fotográfica de Fujifilm frente a impresoras térmicas ZINK que operan con apps similares, puedes revisar nuestro análisis <a href=\"/impresoras-portatiles/instax-mini-link-3-vs-canon-zoemini-2/\">Instax Mini Link 3 vs Canon Zoemini 2: Comparativa de Calidad de Color y Costo por Copia</a> para comparar nitidez y coste operativo.</p>",
+  "words": 1564,
+  "image": null
+}

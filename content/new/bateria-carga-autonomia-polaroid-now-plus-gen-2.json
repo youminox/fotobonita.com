@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-polaroid-now-plus-gen-2/",
+  "slug": "bateria-carga-autonomia-polaroid-now-plus-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Polaroid Now+ Gen 2",
+  "seoTitle": "Batería Polaroid Now+ Gen 2: Carga USB-C y Autonomía",
+  "metaDescription": "Domina la batería y autonomía de la Polaroid Now+ Gen 2: carga USB-C 5V/1A, códigos LED, uso de película i-Type/600 y cuidado frente al frío.",
+  "primaryKeyword": "bateria autonomia polaroid now+ gen 2",
+  "requiresImage": false,
+  "quickAnswer": "La Polaroid Now+ Gen 2 integra una batería de iones de litio de 3,7 V y 750 mAh (2,78 Wh) capaz de disparar hasta 15 cartuchos (120 fotos). Se recarga en unas 2 horas mediante un cable USB-A a USB-C conectado a un adaptador de pared de 5 V / 1 A; evita cargadores rápidos PD de portátil.",
+  "keyPoints": [
+    "Batería interna de iones de litio de 3,7 V y 750 mAh (2,78 Wh) con autonomía nominal de hasta 15 cartuchos (120 fotos), o 8 a 10 cartuchos con uso intenso de flash y Bluetooth.",
+    "Carga completa en aproximadamente 2 horas mediante cable USB-A a USB-C y adaptador de 5 V / 1 A; los cargadores rápidos USB-C Power Delivery suelen fallar el saludo de voltaje.",
+    "El LED lateral USB-C indica carga (verde, naranja, rojo, parpadeo en carga y apagado al 100 %), mientras que la pantalla trasera muestra el aviso b parpadeando 5 veces en batería crítica.",
+    "La cámara ignora la pila plana de 6 V integrada en los cartuchos Polaroid 600 y opera exclusivamente con su batería interna USB-C, tanto con película i-Type como 600 (ISO 640).",
+    "El frío por debajo de 10 °C reduce el voltaje disponible y altera el revelado de 10 a 15 minutos; trabaja entre 13 °C y 28 °C y almacena la cámara entre el 40 % y el 60 % de carga."
+  ],
+  "comparison": {
+    "columns": [
+      "Indicador o Parámetro",
+      "Estado o Valor Técnico",
+      "Diagnóstico Real",
+      "Acción Recomendada"
+    ],
+    "rows": [
+      [
+        "LED lateral USB-C",
+        "Verde / Naranja / Rojo",
+        "Carga alta / media / baja (requiere recarga)",
+        "Recargar en cuanto aparezca naranja o rojo antes de salir"
+      ],
+      [
+        "LED lateral USB-C conectado",
+        "Parpadeo continuo / Apagado",
+        "Carga activa en curso / Batería al 100 %",
+        "Usar cable USB-A a USB-C de 5 V / 1 A durante ~2 horas"
+      ],
+      [
+        "Pantalla trasera del contador",
+        "Letra b (5 parpadeos)",
+        "Voltaje insuficiente para disparar o expulsar foto",
+        "Conectar a corriente y esperar 10-15 min de precarga si no responde"
+      ],
+      [
+        "LED frontal del botón +",
+        "Azul fijo o parpadeante",
+        "Bluetooth activo o buscando enlace con app Polaroid",
+        "Desactivar Bluetooth al disparar en automático para ahorrar batería"
+      ],
+      [
+        "Adaptador de corriente",
+        "USB-C PD 30-65 W vs USB-A 5 V / 1 A",
+        "Los cargadores PD suelen fallar el saludo digital y entregan 0 V",
+        "Cambiar a cargador de pared básico de 5 V / 1 A o 5 V / 2 A"
+      ],
+      [
+        "Temperatura de operación",
+        "< 10 °C vs 13 °C a 28 °C",
+        "El frío eleva resistencia interna y vira la copia ISO 640 a cian",
+        "Llevar cámara y fotos revelándose (10-15 min) en bolsillo interior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Cámara instantánea analizada"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película i-Type recomendada sin pila interna"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película 600 compatible con batería de 6 V"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi Polaroid Now+ Gen 2 no carga con el cargador USB-C de mi móvil o portátil?",
+      "a": "Los cargadores modernos de 30 W a 65 W con cable USB-C a USB-C utilizan protocolos Power Delivery (PD) que negocian el voltaje antes de entregar energía. El controlador básico de la Polaroid Now+ Gen 2 no completa esa negociación y el cargador corta la salida. Usa un cable USB-A a USB-C conectado a un adaptador de pared estándar de 5 V / 1 A."
+    },
+    {
+      "q": "¿Funciona la película Polaroid 600 si la batería interna de la Now+ Gen 2 está agotada?",
+      "a": "No. Aunque el cartucho Polaroid 600 encaja perfectamente y contiene una pila plana de 6 V en su base, la Polaroid Now+ Gen 2 ignora esa batería y alimenta toda su electrónica exclusivamente desde su celda interna de litio de 3,7 V. Si la batería interna está descargada, la cámara no encenderá."
+    },
+    {
+      "q": "¿Cuántos cartuchos dura realmente una carga usando flash y la aplicación móvil?",
+      "a": "El máximo teórico de Polaroid es de 15 cartuchos (120 fotografías) sin abusar del flash ni del Bluetooth. En sesiones reales en interiores con flash en cada disparo y control manual desde la aplicación móvil, la autonomía práctica se sitúa entre 8 y 10 cartuchos (64 a 80 fotos) por carga completa."
+    },
+    {
+      "q": "¿Cómo debo almacenar la Polaroid Now+ Gen 2 si no la voy a usar durante meses?",
+      "a": "Déjala con un nivel de carga intermedio de entre el 40 % y el 60 % (LED lateral en naranja o verde recién atenuado) en un ambiente seco entre 15 °C y 22 °C, con el Bluetooth apagado y sin el disparador presionado. Evita guardarla al 0 % para prevenir una sobredescarga irreversible de la celda Li-ion."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-electrica-li-ion-de-3-7-v-frente-a-pilas-aa-y-cartu",
+      "text": "Arquitectura eléctrica: Li-ion de 3,7 V frente a pilas AA y cartuchos 600"
+    },
+    {
+      "id": "carga-por-usb-c-adaptadores-5-v-1-a-y-fallos-con-cargadores-pd",
+      "text": "Carga por USB-C: adaptadores 5 V / 1 A y fallos con cargadores PD"
+    },
+    {
+      "id": "codigos-led-pantalla-trasera-y-consumo-real-en-disparo",
+      "text": "Códigos LED, pantalla trasera y consumo real en disparo"
+    },
+    {
+      "id": "temperatura-almacenamiento-y-errores-comunes-que-degradan-la-cel",
+      "text": "Temperatura, almacenamiento y errores comunes que degradan la celda"
+    },
+    {
+      "id": "mantenimiento-preventivo-antes-de-viajar",
+      "text": "Mantenimiento preventivo antes de viajar"
+    }
+  ],
+  "html": "<p>Gestionar la <strong>batería y autonomía de la Polaroid Now+ Gen 2</strong> evita quedarte sin energía en medio de una sesión. Este cuerpo instantáneo de 150,2 x 112,2 x 95,5 mm integra una celda de iones de litio de 3,7 V y 750 mAh (2,78 Wh) capaz de rendir hasta 15 cartuchos —120 fotografías— por carga. No obstante, la autonomía real varía según el uso del flash de xenón, el enlace Bluetooth con la aplicación móvil y la temperatura ambiente.</p> <h2 id=\"arquitectura-electrica-li-ion-de-3-7-v-frente-a-pilas-aa-y-cartu\">Arquitectura eléctrica: Li-ion de 3,7 V frente a pilas AA y cartuchos 600</h2>\n<p>A diferencia de cámaras instantáneas que dependen de pilas externas —como cuerpos alimentados por pilas AA alcalinas de 1,5 V o recargables NiMH de 1,2 V, analizados en <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-lomo-instant-automat/\">Polaroid Now Gen 2 vs Lomo'Instant Automat: Comparativa de Óptica, Película y Costo por Foto</a>—, la Polaroid Now+ Gen 2 prescinde de compartimentos extraíbles. En sistemas de pilas AA, emplear celdas NiMH de 1,2 V frente a alcalinas de 1,5 V reduce el voltaje nominal y ralentiza la recarga del condensador del flash cuando cae la carga. La batería interna de 3,7 V mantiene una entrega de corriente más estable para el motor de eyección.</p>\n<p>También conviene despejar una duda habitual sobre la película ISO 640 (formato de 107 x 88 mm con imagen de 79 x 79 mm). Aunque admite cartuchos <strong>i-Type</strong> (sin pila) y <strong>Polaroid 600</strong> (con una pila plana de 6 V en la base), la Now+ Gen 2 ignora esa batería de 6 V. Toda la electrónica, el sistema autofocus y los rodillos se alimentan exclusivamente desde la batería interna USB-C.</p> <h2 id=\"carga-por-usb-c-adaptadores-5-v-1-a-y-fallos-con-cargadores-pd\">Carga por USB-C: adaptadores 5 V / 1 A y fallos con cargadores PD</h2>\n<p>El puerto USB-C admite una entrada estándar de <strong>5 V / 1 A (5 W)</strong> y completa una carga en unas <strong>2 horas</strong>. Muchos usuarios piensan que la cámara está dañada al conectarla a un cargador de portátil o teléfono de 30 W a 65 W con cable USB-C a USB-C. El problema está en el protocolo Power Delivery (PD): los controladores de carga sencillos no negocian el voltaje con ciertos bloques PD inteligentes, por lo que el cargador mantiene el puerto en 0 V.</p>\n<h3>Pasos para cargar sin fallos y reactivar el puerto</h3>\n<ul> <li><strong>Usa un cable USB-A a USB-C</strong> conectado a un adaptador de pared básico de 5 V / 1 A o 5 V / 2 A sin protocolos avanzados de carga rápida.</li> <li><strong>Evita puertos USB de portátiles</strong> con la celda agotada: suelen limitar la entrega a 500 mA o suspender la línea si no detectan datos.</li> <li><strong>Respeta la precarga:</strong> tras semanas sin uso, el LED lateral puede tardar entre 10 y 15 minutos en empezar a parpadear antes de estabilizar la carga.</li> <li><strong>Reactiva el controlador:</strong> si no inicia con un bloque 5 V / 1 A válido, conecta y desconecta suavemente el cable USB-C unas 8 o 10 veces seguidas para despertar la lógica interna.</li>\n</ul> <h2 id=\"codigos-led-pantalla-trasera-y-consumo-real-en-disparo\">Códigos LED, pantalla trasera y consumo real en disparo</h2>\n<p>La Polaroid Now+ Gen 2 informa de su estado energético y errores de disparo mediante tres indicadores diferenciados. Interpretarlos evita desperdiciar copias ISO 640 o forzar el motor con tensión insuficiente:</p>\n<ul> <li><strong>LED lateral junto al USB-C:</strong> luce en <strong>verde</strong> con carga alta, <strong>naranja o ámbar</strong> en nivel medio y <strong>rojo</strong> cuando exige recarga. Al conectarla a la corriente parpadea de forma continua y se apaga al llegar al 100 %.</li> <li><strong>Pantalla trasera del contador:</strong> muestra las fotos restantes (8 a 1), 0 sin cartucho y un guion con el protector oscuro puesto. Si la batería cae a nivel crítico, parpadea la letra <strong>b</strong> cinco veces; al pulsar el botón frontal <strong>+</strong> con la cámara encendida ofrece una lectura escalonada aproximada del porcentaje. Otros avisos clave son <strong>door</strong> (puerta mal cerrada), <strong>L</strong> (error de lente), <strong>c</strong> (objeto muy cerca) y <strong>F</strong> (objeto lejano).</li> <li><strong>LED frontal del botón +:</strong> se ilumina en <strong>azul</strong> durante el emparejamiento Bluetooth con la app Polaroid, en <strong>naranja</strong> con temporizador, en <strong>verde</strong> en doble exposición y en <strong>rojo</strong> en el atajo personalizado.</li>\n</ul>\n<p>En exteriores diurnos sin flash y sin enlace Bluetooth activo es posible acercarse a los 15 cartuchos nominales. En interiores con flash continuo y ajustes desde la app, la autonomía baja a <strong>8 o 10 cartuchos</strong> (64 a 80 fotos). Si buscas mayor control manual con medición TTL, consulta <a href=\"/camaras-polaroid/polaroid-now-plus-gen-2-vs-polaroid-i-2/\">Polaroid Now+ Gen 2 vs Polaroid I-2: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"temperatura-almacenamiento-y-errores-comunes-que-degradan-la-cel\">Temperatura, almacenamiento y errores comunes que degradan la celda</h2>\n<p>La química de la batería Li-ion y la emulsión instantánea comparten sensibilidad térmica. Polaroid establece un rango óptimo de disparo y revelado entre <strong>13 °C y 28 °C</strong>, con un tiempo de revelado de <strong>10 a 15 minutos</strong> boca abajo y protegida de la luz. Por debajo de 10 °C aumenta la resistencia interna de la celda, el voltaje cae bajo el pico del flash y aparece el aviso <strong>b</strong> prematuro, mientras las copias viran hacia tonos cian o verdosos.</p>\n<p>Los cartuchos cerrados deben guardarse en nevera entre 4 °C y 10 °C (sin congelar) y atemperarse una hora antes de usarlos. Para preservar la propia cámara aplica esta norma básica:</p>\n<blockquote>Si guardas la Polaroid Now+ Gen 2 más de tres semanas, déjala entre el 40 % y el 60 % de carga (LED naranja o verde) en un espacio seco de 15 °C a 22 °C. Almacenarla al 0 % provoca sobredescarga irreversible.</blockquote>\n<h3>Errores frecuentes que acortan la vida útil</h3>\n<ul> <li>Guardar la cámara encendida dentro de la funda con el Bluetooth emparejado tras la sesión.</li> <li>Disparar con el LED rojo fijo: una caída de tensión en mitad de la eyección puede atascar la foto entre los rodillos.</li> <li>Cargar en el automóvil con adaptadores inestables o cables desgastados que generan microcortes de 5 V.</li> <li>Abusar del flash en escenas oscuras en lugar de controlar la luz ambiente; aprende a equilibrarlo en <a href=\"/trucos/como-lograr-una-buena-exposicion-con-tu-camara-instantanea/\">Cómo Lograr una Buena Exposición con tu Cámara Instantánea: Guía Paso a Paso</a>.</li>\n</ul> <h2 id=\"mantenimiento-preventivo-antes-de-viajar\">Mantenimiento preventivo antes de viajar</h2>\n<p>Antes de salir con varios paquetes i-Type o 600, carga la cámara con un adaptador USB-A de 5 V / 1 A hasta que el LED lateral se apague, comprueba el indicador de energía y limpia los rodillos metálicos con un paño humedecido en agua destilada para evitar resistencia mecánica en el motor. Añade a tu mochila una batería externa con salida USB-A estándar y, en entornos fríos, lleva la cámara y las fotos recién expulsadas en un bolsillo interior para mantener batería y emulsión dentro del margen de 13 °C a 28 °C.</p>",
+  "words": 1627,
+  "image": null
+}

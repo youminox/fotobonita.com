@@ -1,0 +1,123 @@
+{
+  "path": "/camaras-polaroid/doble-exposicion-y-temporizador-polaroid-i-2/",
+  "slug": "doble-exposicion-y-temporizador-polaroid-i-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "title": "Cómo Hacer Doble Exposición y Usar el Temporizador en la Polaroid I-2",
+  "seoTitle": "Doble Exposición y Temporizador en Polaroid I-2: Guía",
+  "metaDescription": "Aprende a usar la doble exposición y el temporizador en la Polaroid I-2 con ajustes de EV, códigos LED, tiempos de revelado y trucos sin errores.",
+  "primaryKeyword": "doble exposicion polaroid i-2",
+  "requiresImage": false,
+  "quickAnswer": "Para hacer doble exposición en la Polaroid I-2, pulsa el botón MODE-OK, selecciona el modo de exposición múltiple, elige entre 2 y 4 disparos con el dial y pulsa el obturador: la foto se expulsa al terminar. Para usar el temporizador, activa Self-Timer, define entre 3 y 12 segundos y guíate por el parpadeo del LED frontal.",
+  "keyPoints": [
+    "Exposición múltiple nativa de 2, 3 o 4 fotogramas sobre un mismo negativo instantáneo de 79 × 79 mm sin expulsión intermedia.",
+    "Temporizador integrado (Self-Timer) configurable en intervalos de 3, 6, 9 y 12 segundos con aviso visual mediante el LED frontal.",
+    "Óptica de 98 mm (f/8 a f/64) con enfoque LiDAR desde 0,4 m, rosca de filtros de 49 mm y compensación de -2 a +2 EV en pasos de 1/3.",
+    "Alimentación regulada mediante batería USB-C de 3,7 V compatible con película i-Type, 600 (ISO 640) y SX-70 (ISO 160).",
+    "Para evitar altas luces quemadas en doble exposición, subexpón entre -0,7 y -1 EV por disparo y reserva las zonas oscuras en la primera toma."
+  ],
+  "comparison": {
+    "columns": [
+      "Modo / Escenario",
+      "Ajuste en Polaroid I-2",
+      "Compensación EV y Óptica",
+      "Señal LED y Revelado"
+    ],
+    "rows": [
+      [
+        "Doble exposición (silueta + textura)",
+        "Modo Multiple Exposure (2 tomas)",
+        "Toma 1: -1 EV en f/11; Toma 2: -0,7 EV",
+        "Expulsión tras toma 2; revelado 10-15 min (color)"
+      ],
+      [
+        "Exposición triple o cuádruple",
+        "Modo Multiple Exposure (3 o 4 tomas)",
+        "Entre -1 EV y -1,3 EV por disparo",
+        "Contador en pantalla OLED; evita luz directa"
+      ],
+      [
+        "Temporizador autorretrato / grupo",
+        "Self-Timer a 9 s o 12 s en trípode",
+        "Auto o Prioridad Apertura f/8-f/11",
+        "LED frontal parpadea y acelera al final"
+      ],
+      [
+        "Temporizador como disparador sin vibración",
+        "Self-Timer a 3 s + obturación lenta",
+        "Manual (1/15 s a 30 s) con LiDAR ≥ 0,4 m",
+        "Anula trepidación del dedo al pulsar"
+      ],
+      [
+        "Estudio con flash externo (2,5 mm)",
+        "Self-Timer 3 s + Multiple Exposure (App)",
+        "f/16 a f/32 según número guía",
+        "Reciclado más estable con USB-C/NiMH cargadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara analógica con control manual, doble exposición y temporizador"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película recomendada ISO 640 sin batería integrada"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película compatible ISO 640 con pila interna de 6 V"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántas exposiciones seguidas permite hacer la Polaroid I-2 sobre una misma foto?",
+      "a": "Directamente desde los botones y el dial de la cámara puedes configurar entre 2, 3 y 4 disparos sobre un único fotograma de 79 × 79 mm. La hoja no se expulsa por los rodillos hasta que completas el último disparo programado en la pantalla OLED."
+    },
+    {
+      "q": "¿Qué compensación EV conviene usar para que una doble exposición no salga quemada?",
+      "a": "En escenas luminosas con película i-Type o 600 (ISO 640), lo más seguro es ajustar el dial de compensación entre -0,7 EV y -1 EV en cada toma para dos disparos, o hasta -1,3 EV si superpones tres o cuatro capturas. Si la primera foto es una silueta oscura contra cielo claro, mantén esa subexposición para conservar detalle en las sombras."
+    },
+    {
+      "q": "¿Puedo combinar el temporizador con el modo de doble exposición al mismo tiempo?",
+      "a": "Desde el selector físico de la cámara eliges un modo u otro por separado, pero conectando la Polaroid I-2 por Bluetooth a la aplicación oficial de Polaroid puedes activar disparador remoto o temporizado y disparar secuencias de exposición múltiple sin tocar el cuerpo de la cámara."
+    },
+    {
+      "q": "¿Qué pasa si apago la Polaroid I-2 después de hacer la primera toma de una doble exposición?",
+      "a": "Si apagas la cámara o se agota la batería antes de completar la secuencia, la cámara cancelará la exposición múltiple pendiente o expulsará la hoja a medio exponer al reiniciar. Asegúrate de tener carga suficiente en la batería USB-C antes de iniciar sesiones con trípode o exposiciones largas."
+    }
+  ],
+  "toc": [
+    {
+      "id": "mandos-fisicos-pantalla-oled-y-gestion-de-energia",
+      "text": "Mandos físicos, pantalla OLED y gestión de energía"
+    },
+    {
+      "id": "como-hacer-doble-exposicion-en-polaroid-i-2-paso-a-paso",
+      "text": "Cómo hacer doble exposición en Polaroid I-2 paso a paso"
+    },
+    {
+      "id": "como-usar-el-temporizador-self-timer-y-codigos-led",
+      "text": "Cómo usar el temporizador (Self-Timer) y códigos LED"
+    },
+    {
+      "id": "tiempos-de-revelado-temperatura-y-errores-comunes",
+      "text": "Tiempos de revelado, temperatura y errores comunes"
+    },
+    {
+      "id": "trucos-avanzados-con-filtros-de-49-mm-y-app-bluetooth",
+      "text": "Trucos avanzados con filtros de 49 mm y app Bluetooth"
+    }
+  ],
+  "html": "<p>La Polaroid I-2 destaca frente a las cámaras instantáneas automáticas por su objetivo de 98 mm (de f/8 a f/64), enfoque LiDAR continuo desde 0,4 m y control manual directo en el cuerpo. Sus modos nativos de <strong>doble exposición</strong> —hasta cuatro disparos en un fotograma— y <strong>temporizador</strong> permiten crear composiciones complejas sin depender del móvil. Si comparas opciones de la marca, revisa nuestra <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-polaroid-i-2/\">Polaroid Now Gen 2 vs Polaroid I-2: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"mandos-fisicos-pantalla-oled-y-gestion-de-energia\">Mandos físicos, pantalla OLED y gestión de energía</h2>\n<p>Ambos modos se manejan desde tres controles principales situados junto al objetivo y la pantalla trasera:</p>\n<ul>\n<li><strong>Botón MODE-OK:</strong> alterna entre los seis modos (Auto, Prioridad de Apertura, Prioridad de Obturación, Manual, Temporizador y Exposición Múltiple) y confirma la elección.</li>\n<li><strong>Dial de selección y anillo de EV:</strong> la rueda superior fija el número de tomas o los segundos de retardo; el anillo del barril ajusta la compensación entre <strong>-2 y +2 EV en pasos de 1/3</strong>.</li>\n<li><strong>Pantalla OLED y visor LCD:</strong> muestran apertura, velocidad (de <strong>1/250 s a 30 s</strong> y modo Bulb), distancia LiDAR y el contador de disparos pendientes.</li>\n</ul>\n<p>Con unas dimensiones de <strong>149 × 119 × 91 mm</strong> y <strong>563 g</strong>, la I-2 integra una batería interna de iones de litio de <strong>3,7 V</strong> recargable por USB-C. Así aprovecha cartuchos <strong>i-Type (ISO 640)</strong> sin gastar la pila plana de <strong>6 V</strong> de las cargas 600 (ISO 640) y SX-70 (ISO 160), admitiendo los tres formatos de <strong>107 × 88 mm</strong> (imagen de <strong>79 × 79 mm</strong>). Si disparas con flash externo mediante el puerto sincro de 2,5 mm alimentado con pilas AA, recuerda que cuatro alcalinas de <strong>1,5 V</strong> entregan <strong>6,0 V</strong> frente a los <strong>4,8 V</strong> de cuatro NiMH de <strong>1,2 V</strong>: con NiMH el reciclado tarda algo más entre exposiciones múltiples.</p> <h2 id=\"como-hacer-doble-exposicion-en-polaroid-i-2-paso-a-paso\">Cómo hacer doble exposición en Polaroid I-2 paso a paso</h2>\n<p>La clave de la <strong>doble exposición en la Polaroid I-2</strong> es planificar dónde quedan las sombras, pues la emulsión positiva suma luz sobre las zonas oscuras no expuestas.</p> <h3>Configuración en cámara y secuencia de disparo</h3>\n<ul>\n<li><strong>1. Activa el modo:</strong> pulsa <strong>MODE-OK</strong> hasta resaltar el icono de exposición múltiple (dos rectángulos superpuestos) en la pantalla OLED y confirma.</li>\n<li><strong>2. Elige las capas:</strong> gira el dial para seleccionar <strong>2, 3 o 4 disparos</strong> por hoja y vuelve a pulsar <strong>MODE-OK</strong>.</li>\n<li><strong>3. Primera captura:</strong> encuadra una base con sombras amplias o una silueta y presiona el obturador rojo. Los rodillos retendrán la película dentro del chasis y el visor marcará la toma restante.</li>\n<li><strong>4. Segunda captura y expulsión:</strong> reencuadra la textura o retrato luminoso que rellenará esas sombras y dispara de nuevo. Al completar el último tiro programado, la foto saldrá automáticamente.</li>\n</ul> <h3>Cálculo de EV y orden de luces</h3>\n<p>En película instantánea, cualquier zona quemada en el primer disparo queda blanca de forma irreversible. Coloca primero el elemento oscuro (silueta a contraluz o sombra arquitectónica) y deja la luz para el segundo disparo. Para evitar sobreexposición en exteriores, fija el anillo en <strong>-0,7 EV o -1 EV</strong> por cada foto en secuencias de dos tomas, o baja a <strong>-1,3 EV</strong> si apilas tres o cuatro capas. Amplía estos ajustes de luz en <a href=\"/trucos/como-tomar-polaroid-en-exteriores/\">Cómo Tomar Polaroid en Exteriores: Guía Completa para Capturar Momentos Perfectos</a>.</p> <h2 id=\"como-usar-el-temporizador-self-timer-y-codigos-led\">Cómo usar el temporizador (Self-Timer) y códigos LED</h2>\n<p>El temporizador sirve tanto para entrar en escena como para disparar sin trepidación sobre trípode a velocidades lentas.</p>\n<ul>\n<li><strong>1. Fija la cámara:</strong> monta la Polaroid I-2 en la rosca de 1/4 de pulgada y verifica que el sujeto esté al menos a <strong>0,4 m</strong> para que el LiDAR enfoque con precisión.</li>\n<li><strong>2. Selecciona el retardo:</strong> pulsa <strong>MODE-OK</strong> hasta el icono del reloj, confirma y elige con el dial <strong>3, 6, 9 o 12 segundos</strong>.</li>\n<li><strong>3. Lectura del LED frontal:</strong> tras pulsar el obturador, el <strong>LED frontal parpadea</strong> de manera rítmica durante la cuenta atrás y acelera su pulso justo antes de abrir el obturador, mientras la pantalla OLED descuenta los segundos.</li>\n</ul>\n<p>En fotografía nocturna o bodegones a 1/15 s–30 s con diafragma f/22, usa el retardo de <strong>3 segundos</strong> como sustituto de un cable disparador para anular vibraciones. Si quieres comparar este comportamiento frente a otros cuerpos actuales, consulta <a href=\"/camaras-polaroid/mejores-camaras-polaroid-actuales-guia-compra/\">Mejores Cámaras Polaroid Actuales: Now, Now+, Go Gen 2 e I-2 Comparadas</a>.</p> <h2 id=\"tiempos-de-revelado-temperatura-y-errores-comunes\">Tiempos de revelado, temperatura y errores comunes</h2>\n<p>La química de Polaroid exige cuidar el revelado fuera de la cámara:</p>\n<ul>\n<li><strong>Temperatura óptima (13 °C a 28 °C):</strong> por debajo de 13 °C los tonos viran a cian o verde; por encima de 28 °C el proceso se acelera y pierde contraste hacia tonos rojizos.</li>\n<li><strong>Tiempo de espera:</strong> protege la copia bajo la lengüeta los primeros segundos y guárdala boca abajo en un lugar oscuro entre <strong>10 y 15 minutos</strong> (color i-Type/600) o <strong>5 a 10 minutos</strong> (blanco y negro).</li>\n</ul>\n<blockquote><strong>Cuidado físico del marco:</strong> jamás agites ni dobles la hoja de 107 × 88 mm durante el revelado para no fracturar las bolsas químicas ni manchar el área de 79 × 79 mm.</blockquote> <h3>Errores frecuentes a evitar</h3>\n<ul>\n<li><strong>Disparar a 0 EV en días soleados:</strong> la suma de dos exposiciones normales lava los detalles claros; subexpón siempre entre -0,7 y -1 EV.</li>\n<li><strong>Acercarse a menos de 0,4 m:</strong> por debajo de 40 cm la lente de 98 mm desenfoca el contorno.</li>\n<li><strong>Dejar el flash activo en la primera silueta:</strong> iluminarás las sombras que debían quedar limpias para la segunda toma.</li>\n<li><strong>Apagar la cámara a mitad de secuencia:</strong> interrumpe el contador y expulsa la foto sin completar.</li>\n<li><strong>Usar el temporizador de 3 s a pulso por debajo de 1/60 s:</strong> sin trípode la imagen saldrá movida.</li>\n</ul> <h2 id=\"trucos-avanzados-con-filtros-de-49-mm-y-app-bluetooth\">Trucos avanzados con filtros de 49 mm y app Bluetooth</h2>\n<p>La rosca frontal de <strong>49 mm</strong> permite montar filtros <strong>ND4 o ND8</strong> para disparar dobles exposiciones a plena luz del día en <strong>f/8</strong> sin chocar contra el techo de 1/250 s. Además, aunque en el cuerpo no se activan simultáneamente temporizador y exposición múltiple, la aplicación oficial por <strong>Bluetooth</strong> permite combinar disparador temporizado con múltiples exposiciones sobre trípode para autorretratos superpuestos.</p>",
+  "words": 1458,
+  "image": null
+}

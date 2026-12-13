@@ -1,0 +1,129 @@
+{
+  "path": "/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-impresoras-instax-link-y-zink/",
+  "slug": "fotos-con-manchas-azules-o-verdes-en-impresoras-instax-link-y-zink",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "title": "Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Impresoras Instax Link y ZINK: Solución Paso a Paso",
+  "seoTitle": "Manchas Azules o Verdes en Instax Link y ZINK: Solución",
+  "metaDescription": "¿Salen manchas azules o verdes en tu Instax Link o ZINK? Causas químicas, cabezal térmico, tarjeta Smart Sheet, códigos LED y solución paso a paso.",
+  "primaryKeyword": "fotos con manchas azules o verdes impresora instax link zink",
+  "requiresImage": false,
+  "quickAnswer": "Las manchas azules o verdes en Instax Link se deben a revelado frío bajo 10 °C, presión en la cápsula química, rodillos sucios o batería Li-ion de 3,7 V baja. En impresoras ZINK, surgen al omitir la tarjeta azul Smart Sheet, por cabezal sobrecalentado o humedad superior al 70 %. Limpia rodillos o cabezal, recalibra, carga a 5 V y estabiliza la temperatura.",
+  "keyPoints": [
+    "Instax Link expone película química ISO 800 mediante barra OLED (12–16 s) y rodillos, mientras ZINK activa térmicamente papel de 50 × 76 mm entre 100 °C y 200 °C sin emulsión líquida.",
+    "Revelar Instax por debajo de 10 °C alarga el proceso de 90 s a 3–5 min generando tintes cian/verdes; pellizcar el margen inferior de 10–12 mm rompe la capa de gel de 40–60 µm.",
+    "Marcas verticales repetidas cada 28–35 mm delatan suciedad en los rodillos Instax; líneas cian fijas indican polvo en la rendija cristalina OLED.",
+    "En ZINK, omitir la tarjeta azul Smart Sheet o imprimir en cadena sobre 45–50 °C preactiva la capa cian (~110–130 °C) y tiñe la copia de verde agua.",
+    "Cargar baterías Li-ion (3,6–3,7 V) a 5 V / 1–2 A sobre el 50 % elimina el parpadeo LED rojo/naranja y las bandas por caída de tensión bajo carga (< 3,3 V)."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma visual en la foto",
+      "Tecnología afectada",
+      "Causa técnica y umbral crítico",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Tinte azul verdoso difuso o esquinas en cian pálido",
+        "Fujifilm Instax Link (ISO 800)",
+        "Revelado frío por debajo de 10 °C (sube de 90 s a 3–5 min)",
+        "Revelar boca abajo entre 18 °C y 25 °C o guardar en bolsillo cálido"
+      ],
+      [
+        "Mancha verde oscura con forma de rama o huella",
+        "Fujifilm Instax Link (ISO 800)",
+        "Presión sobre la cápsula de 10–12 mm o capa química de 40–60 µm",
+        "Sujetar la hoja solo por los márgenes laterales sin doblar ni agitar"
+      ],
+      [
+        "Puntos o franjas repetitivas cada 28–35 mm o línea vertical cian",
+        "Fujifilm Instax Link (ISO 800)",
+        "Revelador seco en rodillos o polvo en rendija del cabezal OLED",
+        "Limpiar rodillos con agua destilada o alcohol 70 % y soplar rendija OLED"
+      ],
+      [
+        "Bandas horizontales verdosas con parpadeo LED rojo o naranja",
+        "Fujifilm Instax Link (3,6–3,7 V)",
+        "Batería Li-ion bajo el 15–20 % (< 3,3 V bajo carga) en barrido OLED de 12–16 s",
+        "Cargar 90–120 min con adaptador USB-C regulado a 5 V / 1–2 A"
+      ],
+      [
+        "Tonos azul petróleo o verde agua en pieles y grises",
+        "Impresoras ZINK (50 × 76 mm)",
+        "Omisión de tarjeta azul Smart Sheet o uso de tarjeta de otro lote",
+        "Pasar dos veces la Smart Sheet original con el código de barras hacia abajo"
+      ],
+      [
+        "Viraje progresivo a turquesa o motas verde-azuladas con LED ámbar/rojo",
+        "Impresoras ZINK (100–200 °C)",
+        "Cabezal térmico > 45–50 °C (preactiva cian a 110–130 °C) o humedad > 70 % HR",
+        "Pausar 45–60 s cada 3 impresiones y conservar papel entre 40 % y 70 % HR"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-mini-link-3",
+      "role": "Impresora Instax Link analizada"
+    },
+    {
+      "id": "canon-zoemini-2",
+      "role": "Impresora ZINK con carga USB-C"
+    },
+    {
+      "id": "xiaomi-pocket-photo-printer",
+      "role": "Alternativa ZINK portátil compacta"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se pueden reparar las fotos que ya salieron con manchas azules o verdes en Instax Link o ZINK?",
+      "a": "No. En Instax Link, una vez que la pasta alcalina de 40 a 60 micras reacciona en frío o tras sufrir presión física sobre la emulsión ISO 800, el cambio en los colorantes es irreversible. En ZINK tampoco es reversible porque los cristales leuco se funden de forma permanente entre 110 °C y 200 °C. Sin embargo, aplicar el protocolo de limpieza, carga a 5 V y calibración evita perder el resto del paquete."
+    },
+    {
+      "q": "¿Es obligatorio pasar la tarjeta azul Smart Sheet en cada paquete nuevo de papel ZINK?",
+      "a": "Sí, es la causa número uno de tintes azul verdosos en Zoemini 2, Xiaomi Pocket Photo Printer y Kodak Printomatic. Cada paquete de 10 hojas ZINK de 50 × 76 mm incluye una tarjeta azul con código de barras que calibra la resistencia térmica de ese lote concreto y limpia los residuos del cabezal. Si imprimes sin pasarla, el pulso térmico sobre la capa cian queda desajustado."
+    },
+    {
+      "q": "¿Con qué líquido es seguro limpiar los rodillos de una Instax Link y el cabezal de una impresora ZINK?",
+      "a": "En una Instax Link vacía y apagada puedes girar manualmente los rodillos y pasar un bastoncillo sin pelusa apenas humedecido en agua destilada o alcohol isopropílico al 70 %, cuidando que no gotee sobre la rendija cristalina del cabezal OLED. En impresoras ZINK, evita usar agua del grifo o paños ásperos sobre las resistencias térmicas: utiliza primero la propia tarjeta Smart Sheet para limpiar y recalibrar."
+    },
+    {
+      "q": "¿Afecta el voltaje del cargador o de la batería a la aparición de manchas verdosas en estas impresoras?",
+      "a": "A diferencia de algunas cámaras instantáneas clásicas que sufren caídas de par motor cuando se usan pilas AA recargables NiMH de 1,2 V (4,8 V en serie) en lugar de AA alcalinas de 1,5 V (6,0 V), las impresoras Instax Link y ZINK integran baterías internas Li-ion de 3,6 a 3,7 V. Para evitar caídas de voltaje durante la impresión y bandas verdosas, recárgalas por USB-C a 5 V / 1–2 A y evita trabajar por debajo del 20 % de carga."
+    }
+  ],
+  "toc": [
+    {
+      "id": "por-que-aparecen-manchas-azules-o-verdes-en-instax-link-y-zink",
+      "text": "Por qué aparecen manchas azules o verdes en Instax Link y ZINK"
+    },
+    {
+      "id": "causas-quimicas-y-de-hardware-en-fujifilm-instax-link",
+      "text": "Causas químicas y de hardware en Fujifilm Instax Link"
+    },
+    {
+      "id": "causas-termicas-y-de-papel-en-impresoras-zink",
+      "text": "Causas térmicas y de papel en impresoras ZINK"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-eliminar-manchas-azules-y-verdes",
+      "text": "Solución paso a paso para eliminar manchas azules y verdes"
+    },
+    {
+      "id": "errores-comunes-que-empeoran-las-copias",
+      "text": "Errores comunes que empeoran las copias"
+    }
+  ],
+  "html": "<h2 id=\"por-que-aparecen-manchas-azules-o-verdes-en-instax-link-y-zink\">Por qué aparecen manchas azules o verdes en Instax Link y ZINK</h2>\n<p>Aunque una mancha cian o verdosa parezca idéntica sobre la copia, una impresora Fujifilm Instax Link y una impresora ZINK funcionan con físicas opuestas. Confundir ambos sistemas provoca limpiezas inadecuadas que dañan el cabezal óptico o térmico.</p>\n<p>Las impresoras Instax Link (Mini, Square y Wide) exponen película química integral positiva <strong>ISO 800</strong> mediante una barra OLED RGB interna durante 12 a 16 segundos. Al salir, dos rodillos metálicos rompen la bolsa alcalina inferior y extienden una capa de gel revelador de 40 a 60 micras sobre áreas de 46 × 62 mm (Mini en hoja de 54 × 86 mm), 62 × 62 mm (Square en 72 × 86 mm) o 99 × 62 mm (Wide en 108 × 86 mm). Si falla la extensión química o la temperatura, el daño recuerda al descrito en <a href=\"/guias-y-soluciones/fotos-con-manchas-azules-o-verdes-en-polaroid-go-gen-2/\">Causas de Manchas Azules, Verdes o Químicas en Fotos Instantáneas en Polaroid Go Gen 2: Solución Paso a Paso</a>.</p>\n<p>En cambio, las impresoras ZINK (Canon Zoemini 2, Xiaomi Pocket Photo Printer o Kodak Printomatic) usan papel térmico sin tinta ni emulsión fotosensible (ISO 0) de 50 × 76 mm sin bordes. Tres capas cristalinas de tintes leuco (amarillo, magenta y cian) reaccionan a pulsos térmicos entre 100 °C y 200 °C. No existe líquido revelador: cualquier mancha azul o verdosa delata descalibración térmica o humedad absorbida.</p> <h2 id=\"causas-quimicas-y-de-hardware-en-fujifilm-instax-link\">Causas químicas y de hardware en Fujifilm Instax Link</h2>\n<h3>1. Frío bajo 10 °C y presión sobre la cápsula reveladora</h3>\n<p>La emulsión Instax ISO 800 revela en unos 90 segundos entre 20 °C y 25 °C (rango operativo de 5 °C a 40 °C). Por debajo de 10 °C, la pasta alcalina se espesa y alarga el proceso a 3 o 5 minutos, generando dominantes azul verdosas o esquinas en cian pálido porque los tintes rojo y amarillo migran incompletos.</p>\n<p>La presión física es el segundo factor. Apretar la ventana del cartucho, doblar la foto húmeda o pellizcar el margen inferior de 10 a 12 mm fractura la lámina química de 40 a 60 micras y deja parches verde oscuro en forma de rama o huella. Además, guardar paquetes sobre 25 °C o pasarlos por escáneres CT daña las capas sensibles, tanto en película blanca como decorada según vimos en <a href=\"/peliculas-y-papel/instax-mini-clasica-vs-instax-mini-rainbow/\">Instax Mini Clásica vs Instax Mini Rainbow: Diferencias en Color, Medidas y Costo por Foto</a>.</p> <h3>2. Rodillos sucios, rendija OLED con polvo y caídas de voltaje</h3>\n<p>Si la mancha verde o azul se repite cada 28 a 35 mm en vertical, hay revelador seco pegado en un rodillo de expulsión (esa medida equivale a una vuelta completa). Si aparece una línea vertical cian o azul nítida en la misma coordenada milimétrica, existe polvo en la rendija cristalina del cabezal OLED.</p>\n<p>Respecto a la alimentación, a diferencia de las cámaras instantáneas de pilas —donde usar recargables <strong>NiMH de 1,2 V</strong> (4,8 V totales) frente a <strong>AA alcalinas de 1,5 V</strong> (6,0 V) resta fuerza al motor—, las Instax Link montan batería Li-ion de 3,6 a 3,7 V cargada a 5 V / 1–2 A. Imprimir bajo el 15–20 % de carga (&lt; 3,3 V bajo esfuerzo) activa el <strong>parpadeo LED rojo o naranja</strong>, frena el arrastre y produce bandas horizontales verdosas.</p> <h2 id=\"causas-termicas-y-de-papel-en-impresoras-zink\">Causas térmicas y de papel en impresoras ZINK</h2>\n<h3>1. Omisión de la tarjeta azul Smart Sheet</h3>\n<p>Cada sobre de 10 hojas ZINK de 50 × 76 mm trae una tarjeta azul con código de barras (<strong>Smart Sheet</strong>) que calibra la resistencia térmica de ese lote. En ZINK, el amarillo exige pulsos cortos a ~200 °C, el magenta pulsos medios a ~160 °C y el cian pulsos largos a menor calor (110 °C a 130 °C).</p>\n<p>Si omites la Smart Sheet o reutilizas la de otra caja, el cabezal aplica pulsos erróneos: sobreactiva el cian y tiñe grises, sombras y pieles de azul petróleo o verde agua.</p> <h3>2. Sobrecalentamiento, humedad superior al 70 % y códigos LED</h3>\n<p>Imprimir de cinco a diez copias seguidas supera los 45 °C a 50 °C en la base térmica. Al ser el tinte cian el que reacciona a menor temperatura (~110–130 °C), el calor residual lo preactiva y vira la copia hacia tonos turquesa o verde mar. Ante exceso térmico o error de Smart Sheet, la impresora detiene la cola con un <strong>LED rojo o ámbar parpadeante</strong>. Asimismo, usar papel ZINK fuera de los 15 °C a 32 °C o con humedad &gt; 70 % HR hincha la capa polimérica y crea motas verde-azuladas irregulares.</p> <h2 id=\"solucion-paso-a-paso-para-eliminar-manchas-azules-y-verdes\">Solución paso a paso para eliminar manchas azules y verdes</h2>\n<blockquote>Comprueba antes la imagen original en una pantalla neutra: muchos velos verdosos proceden de filtros móviles «teal &amp; orange» o perfiles Display P3 sin convertir a sRGB.</blockquote>\n<ul>\n<li><strong>Paso 1 — Copia de control JPEG sRGB:</strong> Exporta una imagen gris neutra al 50 % en JPEG de 8 bits (sRGB, sin canal alfa ni perfil CMYK) a 318 ppp para Instax Link o 313 × 400 ppp para ZINK, cuidando la exposición previa como detalla la <a href=\"/curiosidades/como-hacer-fotos-de-camara-instantanea/\">Guía Definitiva: ¿Cómo Hacer Fotos de Cámara Instantánea Perfectas?</a>.</li>\n<li><strong>Paso 2 — Carga regulada a 5 V:</strong> Carga la impresora de 90 a 120 minutos con un adaptador USB-C de 5 V / 1–2 A hasta superar el 50 % (LED fijo). Evita cargadores PD de portátil de 45–65 W mal negociados.</li>\n<li><strong>Paso 3 — Limpieza y recalibración:</strong> En Instax Link vacía y apagada, sopla la rendija OLED con pera de aire y gira manualmente los rodillos con un bastoncillo sin pelusa apenas humedecido en agua destilada o alcohol isopropílico al 70 %, sin mojar el cristal óptico. En ZINK, pasa dos veces seguidas la tarjeta azul Smart Sheet original boca abajo para limpiar el cabezal y recalibrar la curva térmica.</li>\n<li><strong>Paso 4 — Estabilización ambiental:</strong> Revela las Instax Link boca abajo y planas entre 18 °C y 25 °C durante 90–120 s (3–5 minutos bajo 10 °C). En ZINK, espera 45–60 segundos cada tres copias seguidas y guarda las hojas abiertas en bolsa hermética con gel de sílice.</li>\n</ul> <h2 id=\"errores-comunes-que-empeoran-las-copias\">Errores comunes que empeoran las copias</h2>\n<ul>\n<li><strong>Mezclar tarjetas Smart Sheet de distintos lotes o marcas:</strong> Altera la calibración térmica y dispara el canal cian.</li>\n<li><strong>Agitar o apretar la foto Instax recién salida:</strong> Rompe el reparto químico de 40–60 micras y provoca manchas verdes en el margen inferior.</li>\n<li><strong>Limpiar cabezales ZINK con agua del grifo o paños ásperos:</strong> Los minerales y fibras rayan las resistencias térmicas.</li>\n<li><strong>Enviar archivos HEIC de 10 bits o PNG transparentes:</strong> Causan errores de decodificación que inyectan bloques azules o verdes en sombras.</li>\n</ul>",
+  "words": 1776,
+  "image": null
+}

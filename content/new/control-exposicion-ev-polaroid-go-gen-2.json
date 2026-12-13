@@ -1,0 +1,129 @@
+{
+  "path": "/camaras-polaroid/control-exposicion-ev-polaroid-go-gen-2/",
+  "slug": "control-exposicion-ev-polaroid-go-gen-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Go Gen 2",
+  "seoTitle": "Compensación de exposición Polaroid Go Gen 2: Guía +/- EV",
+  "metaDescription": "Regula la compensación de exposición (+/- EV) en la Polaroid Go Gen 2: bloqueo AE por media pulsación, control de flash, códigos LED y película.",
+  "primaryKeyword": "compensacion exposicion polaroid go gen 2",
+  "requiresImage": false,
+  "quickAnswer": "La Polaroid Go Gen 2 no incluye un botón dedicado de compensación +/- EV, pero puedes ajustar la exposición en torno a ±1,5 pasos combinando tres técnicas: bloqueo de lectura por media pulsación del disparador sobre luces o sombras, desactivación del flash (pulsación <1 s) para escenas luminosas y control de la temperatura de revelado entre 13 °C y 28 °C.",
+  "keyPoints": [
+    "La Polaroid Go Gen 2 carece de botón físico +/- EV, pero permite compensar unos ±1,5 pasos mediante bloqueo de exposición (media pulsación del disparador).",
+    "Su óptica de 51,1 mm trabaja con doble apertura f/9 y f/42, obturación de 1/300 s a 1 s, enfoque mínimo de 0,55 m y flash efectivo hasta 2 metros.",
+    "Desactivar el flash (<1 s en botón función, punto ○ apagado en el LED) evita primeros planos lavados en exteriores luminosos.",
+    "La batería interna de 3,7 V y 750 mAh mantiene estable el condensador frente a caídas de voltaje propias de pilas AA de 1,5 V o NiMH de 1,2 V.",
+    "La película Polaroid Go (66,6 × 53,9 mm, ISO/ASA 640) requiere revelado de 10 a 15 minutos entre 13 °C y 28 °C para evitar dominantes cromáticas."
+  ],
+  "comparison": {
+    "columns": [
+      "Escenario lumínico",
+      "Ajuste en Polaroid Go Gen 2",
+      "Equivalente EV",
+      "Flash y código LED",
+      "Parámetro técnico clave"
+    ],
+    "rows": [
+      [
+        "Contraluz o retrato en sombra",
+        "Media pulsación en zona oscura y reencuadre",
+        "+1 a +1,5 EV",
+        "Flash ON (punto ○ fijo)",
+        "Apertura f/9 y distancia 0,55–2 m"
+      ],
+      [
+        "Sol intenso, playa o nieve",
+        "Media pulsación en tono neutro y reencuadre",
+        "-1 a -1,5 EV",
+        "Flash OFF (sin punto ○)",
+        "Obturación hasta 1/300 s a f/42"
+      ],
+      [
+        "Interior cercano (< 1,5 m)",
+        "Disparo directo respetando distancia mínima",
+        "0 EV (auto)",
+        "Flash ON (punto ○ fijo)",
+        "Mínimo 0,55 m (550 mm) de enfoque"
+      ],
+      [
+        "Doble exposición creativa",
+        "Doble toque en botón función (dos tomas)",
+        "+1 a +2 EV acumulado",
+        "LED 1 y 2 parpadeantes",
+        "ISO/ASA 640 sobre área 47 × 46 mm"
+      ],
+      [
+        "Ambiente frío (< 13 °C)",
+        "Proteger foto en bolsillo tras expulsión",
+        "Compensa subexposición",
+        "Según escena (○ fijo/off)",
+        "Revelado 10–15 min (óptimo 13–28 °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-go-gen2",
+      "role": "Cámara protagonista"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Alternativa con ajuste +/- EV"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Control manual por aplicación"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La Polaroid Go Gen 2 tiene botón físico o menú para ajustar +/- EV?",
+      "a": "No. A diferencia de la Polaroid Now Gen 2 (que ofrece +½ y -½ EV manteniendo pulsado el botón de flash), la Polaroid Go Gen 2 no tiene selector EV integrado. La compensación se realiza mediante bloqueo de exposición con media pulsación del disparador y activación o desactivación manual del flash."
+    },
+    {
+      "q": "¿Cómo evitar que las fotos con Polaroid Go Gen 2 salgan completamente blancas?",
+      "a": "Comprueba que ni tu dedo ni la correa tapen el sensor de luz situado debajo y a la izquierda de la lente de 51,1 mm. Si se obstruye, la cámara mide oscuridad extrema, abre a f/9 con obturación de hasta 1 segundo y sobreexpone el fotograma ISO 640."
+    },
+    {
+      "q": "¿Por qué salen oscuras o azuladas las fotos de la Polaroid Go Gen 2 en invierno?",
+      "a": "La emulsión Polaroid Go de 66,6 × 53,9 mm requiere entre 13 °C y 28 °C para revelar en equilibrio durante sus 10 a 15 minutos químicos. Por debajo de 13 °C la reacción química se frena, provocando pérdida de contraste y tonos verdosos o azulados; mantenla tibia junto al cuerpo mientras revela."
+    },
+    {
+      "q": "¿Influye el voltaje de batería en la exposición de la Polaroid Go Gen 2?",
+      "a": "Sí. La batería interna de litio de 3,7 V y 750 mAh mantiene estable la carga del condensador del flash frente a pilas AA de 1,5 V o NiMH de 1,2 V usadas en otras cámaras. No obstante, con carga crítica el punto LED parpadea más tiempo y puede debilitar el destello."
+    }
+  ],
+  "toc": [
+    {
+      "id": "tiene-ajuste-ev-la-polaroid-go-gen-2-realidad-del-fotometro",
+      "text": "¿Tiene ajuste +/- EV la Polaroid Go Gen 2? Realidad del fotómetro"
+    },
+    {
+      "id": "metodo-1-bloqueo-de-exposicion-ae-lock-por-media-pulsacion",
+      "text": "Método 1: Bloqueo de exposición (AE Lock) por media pulsación"
+    },
+    {
+      "id": "metodo-2-gestion-del-flash-y-lectura-de-codigos-led-traseros",
+      "text": "Método 2: Gestión del flash y lectura de códigos LED traseros"
+    },
+    {
+      "id": "energia-pelicula-asa-640-y-temperatura-variables-que-alteran-el-",
+      "text": "Energía, película ASA 640 y temperatura: variables que alteran el EV"
+    },
+    {
+      "id": "errores-comunes-que-arruinan-la-exposicion-y-como-evitarlos",
+      "text": "Errores comunes que arruinan la exposición y cómo evitarlos"
+    }
+  ],
+  "html": "<p>Dominar la <strong>compensación de exposición en la Polaroid Go Gen 2</strong> exige entender cómo mide la luz su fotómetro automático y qué recursos físicos ofrece su chasis compacto de 105 × 84 × 62 mm. A diferencia de cámaras instantáneas con dial de claridad u oscuridad, este modelo carece de interruptor +/- EV dedicado, pero permite corregir contraluces, evitar cielos quemados y equilibrar retratos con precisión replicable.</p> <h2 id=\"tiene-ajuste-ev-la-polaroid-go-gen-2-realidad-del-fotometro\">¿Tiene ajuste +/- EV la Polaroid Go Gen 2? Realidad del fotómetro</h2>\n<p>En la Polaroid Go Gen 2 (239 g sin cartucho) el único botón secundario junto al visor gestiona tres funciones: activar o desactivar el flash (pulsación corta menor de 1 segundo), activar el temporizador (pulsación sostenida superior a 2 segundos) e iniciar doble exposición (doble pulsación). No existe un menú interno ni combinación de botones para seleccionar pasos +½ EV o -½ EV como sí ocurre en la Polaroid Now Gen 2.</p>\n<p>Sin embargo, respecto a la primera generación, la Gen 2 amplió su rango de doble apertura a <strong>f/9 y f/42</strong>, manteniendo una velocidad de obturación automática entre <strong>1/300 s y 1 s</strong> y una lente de resina de policarbonato de <strong>51,1 mm</strong> (campo de visión de 48,1° horizontal y 49,1° vertical). Si buscas control manual total por aplicación y ajustes precisos de EV sin trucos de medición, conviene revisar cómo operan modelos superiores y sus <a href=\"/camaras-polaroid/solucion-fallos-comunes-polaroid-now-plus-gen-2/\">Fallos Frecuentes de la Polaroid Now+ Gen 2: Diagnóstico Rápido y Arreglo</a> antes de elegir equipo.</p> <h2 id=\"metodo-1-bloqueo-de-exposicion-ae-lock-por-media-pulsacion\">Método 1: Bloqueo de exposición (AE Lock) por media pulsación</h2>\n<p>El disparador rojo de la Polaroid Go Gen 2 funciona en dos etapas. Al presionarlo suavemente hasta la mitad, el fotómetro congela la combinación de apertura (f/9 o f/42) y tiempo de obturación según la luminancia exacta del encuadre en ese instante. Esta función permite simular una compensación +/- EV de forma rápida y fiable.</p> <h3>Cómo aplicar +EV (aclarar sombras y contraluces)</h3>\n<ul>\n<li><strong>Paso 1:</strong> Apunta la cámara hacia una zona en sombra o un tono medio oscuro que reciba la misma iluminación general que tu sujeto, evitando encuadrar el cielo o fuentes de luz directa.</li>\n<li><strong>Paso 2:</strong> Realiza una media pulsación suave en el disparador y mantenla fija sin llegar al clic final; así obligas al sistema a abrir hacia f/9 o alargar la obturación.</li>\n<li><strong>Paso 3:</strong> Reencuadra hacia tu sujeto principal respetando la distancia mínima de enfoque de <strong>0,55 metros</strong> y presiona el disparador hasta el fondo.</li>\n</ul> <h3>Cómo aplicar -EV (proteger altas luces y días soleados)</h3>\n<ul>\n<li><strong>Paso 1:</strong> En playas, nieve o fachadas muy blancas, dirige el objetivo hacia una superficie iluminada pero neutra (nunca directamente al sol) para reducir el tiempo de exposición hacia 1/300 s o cerrar a f/42.</li>\n<li><strong>Paso 2:</strong> Sostén la media pulsación para fijar la lectura más oscura, vuelve a encuadrar la escena completa y dispara sin soltar el botón entre pasos.</li>\n</ul> <h2 id=\"metodo-2-gestion-del-flash-y-lectura-de-codigos-led-traseros\">Método 2: Gestión del flash y lectura de códigos LED traseros</h2>\n<p>Por defecto, la Polaroid Go Gen 2 dispara el flash en cada fotografía, con un alcance efectivo de entre <strong>0,55 m y 2 metros</strong>. En interiores y retratos cercanos rellena sombras con eficacia, pero en exteriores luminosos o superficies reflectantes puede lavar el primer plano y descompensar el contraste. Pulsa el botón de función menos de 1 segundo para apagarlo antes de encuadrar.</p>\n<p>El panel LED trasero confirma cada estado mediante códigos numéricos e iconos precisos:</p>\n<ul>\n<li><strong>Dígitos 1 al 8:</strong> indican las copias restantes dentro del cartucho cargado.</li>\n<li><strong>0 fijo o parpadeante:</strong> 0 fijo señala cartucho agotado; 0 parpadeante indica cámara sin película o error de lectura.</li>\n<li><strong>1 o 2 parpadeantes:</strong> indican si estás registrando la primera o la segunda toma en modo doble exposición.</li>\n<li><strong>door:</strong> advierte que la compuerta inferior del cartucho no cerró hasta hacer clic.</li>\n<li><strong>Punto luminoso (○):</strong> fijo indica flash cargado y activo; parpadeante señala condensador recargándose; ausente confirma flash apagado.</li>\n</ul>\n<p>Si el punto LED parpadea sin estabilizarse o el destello falla al disparar pese a tener carga, consulta nuestra guía sobre <a href=\"/problemas-y-soluciones/polaroid-el-flash-no-funciona-reparacion-basica/\">Polaroid el Flash No Funciona: Guía Completa de Reparación Básica</a> para descartar fallos de condensador o contactos.</p> <h2 id=\"energia-pelicula-asa-640-y-temperatura-variables-que-alteran-el-\">Energía, película ASA 640 y temperatura: variables que alteran el EV</h2>\n<p>La estabilidad eléctrica condiciona directamente la velocidad de obturación y la potencia real del flash. La Polaroid Go Gen 2 integra una batería de iones de litio de <strong>3,7 V y 750 mAh</strong> recargable por USB-C (rinde hasta 15 cartuchos por carga). Esta arquitectura evita la caída de rendimiento típica de cámaras instantáneas alimentadas con pilas <strong>AA alcalinas de 1,5 V</strong> frente a recargables <strong>NiMH de 1,2 V</strong>: mientras las NiMH de 1,2 V provocan recargas lentas del flash y subexposiciones cuando baja el voltaje nominal en otros sistemas, el litio de 3,7 V entrega corriente estable hasta casi agotarse.</p>\n<p>En cuanto al soporte químico, el formato Polaroid Go mide <strong>66,6 × 53,9 mm</strong> exteriores con un área de imagen de <strong>47 × 46 mm</strong> y sensibilidad nominal <strong>ISO/ASA 640</strong>. Verifica siempre usar consumibles originales revisando <a href=\"/camaras-polaroid/compatibilidad-pelicula-polaroid-go-gen-2/\">Qué Película Exacta Funciona en la Polaroid Go Gen 2 y Cuál Evitar</a>, ya que no admite película i-Type ni Instax.</p>\n<p>El revelado tarda entre <strong>10 y 15 minutos</strong> y su equilibrio tonal depende de la temperatura ambiental (rango óptimo de <strong>13 °C a 28 °C</strong>, aunque la cámara opera entre 4 °C y 38 °C):</p>\n<ul>\n<li><strong>Por debajo de 13 °C:</strong> la química se ralentiza, generando copias pálidas con dominante azul verdosa y apariencia sobreexpuesta; guarda la foto recién expulsada en un bolsillo interior junto al calor corporal.</li>\n<li><strong>Por encima de 28 °C:</strong> la reacción se acelera en exceso, produciendo dominantes rojizas o amarillentas y sombras empastadas; traslada la copia a un espacio fresco y sombreado mientras revela.</li>\n</ul> <h2 id=\"errores-comunes-que-arruinan-la-exposicion-y-como-evitarlos\">Errores comunes que arruinan la exposición y cómo evitarlos</h2>\n<p>El fallo más frecuente ocurre al tapar inadvertidamente la ventana del fotómetro situada abajo y a la izquierda de la lente. Si un dedo o la correa obstruyen ese sensor, la cámara interpreta oscuridad absoluta, abre a f/9, alarga el disparo hasta 1 segundo y entrega una fotografía completamente blanca.</p>\n<p>También conviene vigilar la doble exposición: al pulsar dos veces el botón de función se suman dos cargas lumínicas sobre el mismo fotograma de ISO 640, lo que equivale a sobreexponer entre +1 y +2 EV si ambos encuadres tienen cielos claros. Reserva esta técnica para siluetas contra fondos oscuros o sujetos iluminados frente a zonas en sombra.</p>\n<blockquote><strong>Consejo técnico de revelado:</strong> Protege la fotografía de la luz solar directa durante los primeros 60 segundos bajo el escudo opaco o boca abajo sobre una superficie plana, y no la agites ni la dobles durante los 10 a 15 minutos de maduración química para evitar burbujas en la emulsión.</blockquote>",
+  "words": 1564,
+  "image": null
+}

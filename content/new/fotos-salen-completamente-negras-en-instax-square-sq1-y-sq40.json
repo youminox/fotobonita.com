@@ -1,0 +1,123 @@
+{
+  "path": "/guias-y-soluciones/fotos-salen-completamente-negras-en-instax-square-sq1-y-sq40/",
+  "slug": "fotos-salen-completamente-negras-en-instax-square-sq1-y-sq40",
+  "category": "guias-y-soluciones",
+  "cluster": "guias-y-soluciones",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-12",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Por Qué las Fotos Salen Completamente Negras en Instax Square SQ1 y SQ40: Solución Paso a Paso",
+  "seoTitle": "Fotos Negras en Instax Square SQ1 y SQ40: Solución Real",
+  "metaDescription": "Descubre por qué tus fotos salen completamente negras en Instax Square SQ1 y SQ40. Causas con pilas CR2, barrilete, códigos LED y solución paso a paso.",
+  "primaryKeyword": "fotos salen completamente negras instax square sq1 sq40",
+  "requiresImage": false,
+  "quickAnswer": "Si tus fotos salen completamente negras en la Instax Square SQ1 o SQ40, la película ISO 800 no recibió luz durante el disparo. Las causas principales son girar el objetivo sin completar el clic de encendido, usar pilas CR2 de 3 V agotadas o recargables incompatibles, tapar los sensores frontales o disparar de noche más allá del alcance de 2,2 metros del flash.",
+  "keyPoints": [
+    "Las Instax Square SQ1 y SQ40 comparten óptica de 65,75 mm (f/12,6), obturador de 1/2 a 1/400 s y flash de 0,3 a 2,2 m; si la copia sale negra tras 90 s, la película ISO 800 no recibió luz.",
+    "A diferencia de las cámaras Mini con pilas AA de 1,5 V, las SQ1 y SQ40 usan dos pilas de litio CR2 de 3 V: por debajo de ~2,7 V o con recargables RCR2, los rodillos giran pero el obturador no abre.",
+    "Girar el anillo del objetivo sin completar el clic de ON o SELFIE (0,3 a 0,5 m) bloquea mecánicamente la apertura del obturador.",
+    "Un parpadeo rápido del LED naranja señala caída de voltaje o atasco del barrilete y se corrige mediante reinicio en caliente (60 s sin pilas) con CR2 nuevas.",
+    "Por debajo de 10 °C el revelado químico se ralentiza y oscurece la imagen; conviene calentar la foto en un bolsillo interior sin agitarla."
+  ],
+  "comparison": {
+    "columns": [
+      "Síntoma observado",
+      "Estado del LED naranja",
+      "Causa técnica probable",
+      "Acción correctiva recomendada"
+    ],
+    "rows": [
+      [
+        "Copia negra y primera expulsión del paquete",
+        "Apagado o fijo tras carga",
+        "Expulsión normal del protector oscuro (dark slide) con contador en S",
+        "Descartar la lámina plástica negra y confirmar contador en 10"
+      ],
+      [
+        "Copia negra tras giro apresurado del anillo",
+        "Fijo o apagado inesperado",
+        "Barrilete de 65,75 mm sin bloquear en el tope ON o SELFIE (0,3–0,5 m)",
+        "Girar firmemente hasta el clic completo y retirar fundas que rocen"
+      ],
+      [
+        "Motor expulsa pero foto sale negra o LED parpadea rápido",
+        "Parpadeo rápido continuo",
+        "Pilas CR2 de 3 V por debajo de 2,7 V bajo carga o uso de recargables RCR2",
+        "Reinicio en caliente (60 s sin pilas) e instalación de CR2 de litio nuevas"
+      ],
+      [
+        "Fondo y sujeto completamente negros de noche o en sala amplia",
+        "Fijo antes del disparo",
+        "Sujeto fuera del alcance efectivo del flash (0,3 a 2,2 m) con f/12,6 y Lv 5,0",
+        "Acercar el sujeto a menos de 2,2 m o añadir iluminación ambiental"
+      ],
+      [
+        "Copia muy oscura, apagada y con bajo contraste tras 90 s",
+        "Fijo antes del disparo",
+        "Temperatura ambiente inferior a 10 °C (fuera del óptimo de 5 °C a 40 °C)",
+        "No agitar la copia; calentarla en un bolsillo interior durante 90 s"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "instax-sq1",
+      "role": "Cámara Instax Square SQ1"
+    },
+    {
+      "id": "instax-sq40",
+      "role": "Cámara Instax Square SQ40"
+    },
+    {
+      "id": "instax-square-film-20",
+      "role": "Película Instax Square (20 fotos)"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar pilas recargables en la Instax Square SQ1 o SQ40?",
+      "a": "No. A diferencia de las Instax Mini básicas que usan dos pilas AA alcalinas de 1,5 V (y fallan con NiMH de 1,2 V), las SQ1 y SQ40 emplean dos pilas de litio CR2 de 3 V. Las recargables RCR2 (LiFePO4 de 3,2 V o Li-ion de 3,7 V) suelen activar su circuito de protección ante el pico de corriente del flash y dejan el obturador sin abrir, generando fotos negras o parpadeo rápido del LED."
+    },
+    {
+      "q": "¿Por qué la foto sale negra en vez de blanca cuando hay un fallo?",
+      "a": "Si la copia sale completamente negra, la película ISO 800 no recibió luz porque el obturador no se abrió, el objetivo no llegó al clic de ON o falló la tensión de las CR2. Si sale completamente blanca, la emulsión recibió un exceso masivo de luz (por ejemplo, al abrir la puerta trasera antes de que el contador llegue a 0)."
+    },
+    {
+      "q": "¿Es normal que la primera hoja salga totalmente negra al estrenar cartucho?",
+      "a": "No es una avería. Al cargar un cartucho de película Instax Square nuevo, el contador trasero marca la letra S y el primer disparo expulsa la lámina rígida negra que protege las 10 fotos de la luz. A partir de ese instante el contador pasa a 10 y comienzan las tomas reales."
+    },
+    {
+      "q": "¿El frío intenso puede hacer que las fotos Instax Square salgan negras?",
+      "a": "Sí, pero solo como ralentización extrema. El revelado químico requiere unos 90 segundos entre 5 °C y 40 °C. Por debajo de 10 °C el reactivo alcalino actúa muy despacio y deja copias muy oscuras o con poco contraste. Basta con guardar la foto recién expulsada en un bolsillo interior pegado al cuerpo sin agitarla."
+    }
+  ],
+  "toc": [
+    {
+      "id": "que-ocurre-dentro-de-la-sq1-y-sq40-cuando-una-foto-sale-negra",
+      "text": "Qué ocurre dentro de la SQ1 y SQ40 cuando una foto sale negra"
+    },
+    {
+      "id": "las-5-causas-principales-de-fotos-negras-en-instax-square-sq1-y-",
+      "text": "Las 5 causas principales de fotos negras en Instax Square SQ1 y SQ40"
+    },
+    {
+      "id": "codigos-led-naranja-y-temperatura-de-revelado",
+      "text": "Códigos LED naranja y temperatura de revelado"
+    },
+    {
+      "id": "solucion-paso-a-paso-para-recuperar-tu-sq1-o-sq40",
+      "text": "Solución paso a paso para recuperar tu SQ1 o SQ40"
+    },
+    {
+      "id": "errores-habituales-que-debes-evitar-con-instax-square",
+      "text": "Errores habituales que debes evitar con Instax Square"
+    }
+  ],
+  "html": "<p>Cuando una copia de tu Fujifilm Instax Square SQ1 o SQ40 sale del rodillo y permanece totalmente negra tras <strong>90 segundos</strong> de revelado, el fallo rara vez proviene del cartucho. La emulsión integral positiva de formato cuadrado (<strong>ISO 800</strong>, imagen de <strong>62 × 62 mm</strong> sobre hoja de <strong>86 × 72 mm</strong>) queda negra cuando no recibe luz en el plano focal o sufre una subexposición extrema. En cambio, abrir la puerta trasera antes de tiempo vela la lámina y la deja completamente blanca.</p> <h2 id=\"que-ocurre-dentro-de-la-sq1-y-sq40-cuando-una-foto-sale-negra\">Qué ocurre dentro de la SQ1 y SQ40 cuando una foto sale negra</h2>\n<p>Aunque la Instax Square SQ1 (<strong>130,7 × 118,6 × 57,5 mm</strong>, <strong>390 g</strong>) y la SQ40 (<strong>134,2 × 120,2 × 60,5 mm</strong>, <strong>453 g</strong>) cambian en acabado y chasis, comparten idéntica óptica, electrónica y obturación. Incorporan un objetivo retráctil de <strong>f = 65,75 mm (1:12,6)</strong> con dos elementos, obturador electrónico programado de <strong>1/2 a 1/400 segundos</strong> y medición automática entre <strong>Lv 5,0 y 15,5</strong>.</p>\n<p>Su flash dispara siempre de forma automática con un alcance efectivo de <strong>0,3 a 2,2 metros</strong> y reciclaje máximo de <strong>7,5 segundos</strong>. Para exponer correctamente, la cámara debe extender del todo el barrilete, cargar el condensador del flash y abrir el obturador. Si un fallo eléctrico o mecánico interrumpe esa secuencia, el motor expulsa igual la hoja sin exponer.</p> <h2 id=\"las-5-causas-principales-de-fotos-negras-en-instax-square-sq1-y-\">Las 5 causas principales de fotos negras en Instax Square SQ1 y SQ40</h2> <h3>1. El barrilete del objetivo no completó el clic de encendido</h3>\n<p>Ambas cámaras se activan girando el anillo del objetivo hasta <strong>ON</strong> (desde 0,5 m) o <strong>SELFIE</strong> (enfoque cercano de <strong>0,3 a 0,5 m</strong>). Si el giro se detiene uno o dos milímetros antes del tope —algo frecuente con fundas ajustadas o correas atrapadas—, el motor puede activarse sin liberar por completo las laminillas del obturador, expulsando una copia totalmente negra.</p> <h3>2. Caída de voltaje en pilas CR2 de 3 V o uso de recargables</h3>\n<p>Mientras las cámaras de formato pequeño usan dos pilas AA alcalinas de <strong>1,5 V</strong> y fallan con recargables NiMH de <strong>1,2 V</strong> —como detallamos en <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-instax-mini-9-y-8/\">Por Qué las Fotos Salen Completamente Negras en Instax Mini 9 y 8: Solución Paso a Paso</a>—, las SQ1 y SQ40 requieren <strong>dos pilas de litio CR2 de 3 V</strong> (rinden unos 30 cartuchos).</p>\n<p>Si la tensión cae bajo carga por debajo de <strong>2,7 V</strong>, la cámara conserva energía para el indicador y los rodillos, pero no logra disparar el flash ni abrir el obturador. Ocurre lo mismo con baterías recargables RCR2 (LiFePO4 de 3,2 V o Li-ion de 3,7 V), cuya electrónica interna corta el suministro ante el pico de corriente del condensador.</p> <h3>3. Obstrucción de la lente o de las ventanas sensoras</h3>\n<p>En el frontal plano conviven el objetivo de <strong>65,75 mm</strong> y dos pequeñas ventanas del fotómetro automático. Tapar la lente con un dedo bloquea toda la luz, mientras que cubrir el flash en interiores deja la escena negra debido al diafragma fijo <strong>f/12,6</strong> y al límite de <strong>1/2 s</strong>.</p> <h3>4. Escenas nocturnas más allá de 2,2 metros</h3>\n<p>En exteriores nocturnos o salas amplias, cualquier sujeto más allá de <strong>2,2 metros</strong> queda fuera del alcance del flash. Sin luz ambiente superior a <strong>Lv 5,0</strong>, la película ISO 800 solo registra oscuridad. Si trabajas también con modelos Polaroid en baja luz, revisa <a href=\"/guias-y-soluciones/fotos-salen-completamente-negras-en-polaroid-now-y-now-plus/\">Por Qué las Fotos Salen Completamente Negras en Polaroid Now y Now+: Solución Paso a Paso</a>.</p> <h3>5. Protector oscuro inicial (dark slide) o atasco mecánico</h3>\n<p>Al estrenar un paquete de 10 copias, el contador marca <strong>S</strong> y el primer disparo expulsa la lámina negra protectora. Si el fallo continúa cuando el contador ya marca 10 con pilas nuevas, puede existir un atasco en las palas del obturador tras un impacto.</p> <h2 id=\"codigos-led-naranja-y-temperatura-de-revelado\">Códigos LED naranja y temperatura de revelado</h2>\n<p>La luz naranja situada junto al objetivo ofrece un diagnóstico inmediato del circuito:</p>\n<ul>\n<li><strong>Parpadeo lento (~1 Hz):</strong> flash recargándose (hasta <strong>7,5 segundos</strong>); el disparador se bloquea hasta quedar fijo.</li>\n<li><strong>Luz naranja fija:</strong> condensador cargado y cámara lista para disparar.</li>\n<li><strong>Parpadeo rápido continuo:</strong> caída crítica de voltaje en las CR2, batería recargable incompatible o barrilete trabado.</li>\n<li><strong>Apagado tras 5 minutos:</strong> modo <em>Auto Power Off</em>; gira a OFF y vuelve a ON.</li>\n</ul>\n<p>El revelado tarda unos <strong>90 segundos</strong> entre <strong>5 °C y 40 °C</strong>. Por debajo de <strong>10 °C</strong>, la química se frena y genera copias muy oscuras y apagadas, no por fallo del obturador sino por frío. Nunca agites la foto: guárdala en un bolsillo interior para darle calor corporal.</p> <h2 id=\"solucion-paso-a-paso-para-recuperar-tu-sq1-o-sq40\">Solución paso a paso para recuperar tu SQ1 o SQ40</h2>\n<ul>\n<li><strong>Paso 1 — Verifica el contador trasero:</strong> confirma que muestra un número entre <strong>10 y 1</strong>, nunca la S inicial.</li>\n<li><strong>Paso 2 — Reinicio eléctrico en caliente:</strong> gira el objetivo a <strong>ON</strong> hasta notar el clic. Con la cámara encendida, abre la tapa lateral, retira ambas CR2 y espera <strong>60 segundos</strong> para descargar los condensadores.</li>\n<li><strong>Paso 3 — Coloca pilas CR2 de litio nuevas (3 V):</strong> usa un par nuevo de marca fiable (Duracell, Energizer o Panasonic), respetando la polaridad y sin mezclar pilas usadas.</li>\n<li><strong>Paso 4 — Comprueba el barrilete y limpia sensores:</strong> gira entre OFF, ON y SELFIE verificando suavidad, y limpia las ventanillas frontales con microfibra seca.</li>\n<li><strong>Paso 5 — Prueba controlada en interior:</strong> espera al LED naranja fijo y dispara a <strong>1,2 metros</strong> frente a una pared iluminada con los dedos lejos del frontal.</li>\n</ul>\n<blockquote>Si dos cartuchos distintos siguen saliendo completamente negros tras instalar pilas CR2 nuevas y completar el reinicio con el LED naranja fijo, existe un fallo físico en el solenoide del obturador que requiere servicio técnico de Fujifilm.</blockquote> <h2 id=\"errores-habituales-que-debes-evitar-con-instax-square\">Errores habituales que debes evitar con Instax Square</h2>\n<p>No abras la tapa trasera antes de llegar a <strong>0</strong> o velarás el resto del paquete dejándolo blanco. Evita presionar el cuadro de <strong>62 × 62 mm</strong> recién expulsado y protégelo del sol directo los primeros 90 segundos. Además, verifica siempre el formato antes de comprar recambios; si utilizas también cámaras compactas de formato estrecho, consulta nuestra <a href=\"/peliculas-y-papel/guia-compra-pelicula-instax-mini/\">Guía de Compra de Papel Fotográfico para Instax Mini: Todo lo que Necesitas Saber</a> para no confundir cargas Mini (46 × 62 mm) con cartuchos Square.</p>",
+  "words": 1595,
+  "image": null
+}

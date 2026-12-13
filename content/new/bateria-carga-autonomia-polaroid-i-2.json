@@ -1,0 +1,139 @@
+{
+  "path": "/camaras-polaroid/bateria-carga-autonomia-polaroid-i-2/",
+  "slug": "bateria-carga-autonomia-polaroid-i-2",
+  "category": "camaras-polaroid",
+  "cluster": "camaras-polaroid",
+  "source": "new",
+  "type": "informational",
+  "status": "published",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "datePublished": "2027-01-03",
+  "dateModified": "2027-01-03",
+  "title": "Autonomía, Carga USB-C y Cuidado de Batería de la Polaroid I-2",
+  "seoTitle": "Batería, Carga USB-C y Autonomía de la Polaroid I-2",
+  "metaDescription": "Guía técnica sobre la batería LiPo de la Polaroid I-2: autonomía real por carrete, carga USB-C de 1,5 h, temperaturas de uso, pantallas OLED y cuidado.",
+  "primaryKeyword": "bateria autonomia polaroid i-2",
+  "requiresImage": false,
+  "quickAnswer": "La Polaroid I-2 integra una batería LiPo interna de 3,7 V y 950 mAh (3,515 Wh) recargable por USB-C en 90 minutos. Rinde hasta 15 paquetes i-Type, 600 o SX-70 por carga y conserva el 82 % tras 300 ciclos. Evita agotarla al 0 %, dispara entre 4 °C y 42 °C y almacénala al 50 %.",
+  "keyPoints": [
+    "Batería LiPo integrada de 3,7 V y 950 mAh (3,515 Wh) con autonomía de hasta 15 paquetes por carga (más de 20 sin flash).",
+    "Carga completa por puerto USB-C trasero en ~1,5 horas usando un adaptador estable de 5 V (1 A a 2 A).",
+    "Compatible con película i-Type (sin pila, ISO 640), 600 (pila 6 V, ISO 640) y SX-70 (pila 6 V, ISO 160).",
+    "Telemetría directa en pantalla OLED exterior y visor LCD interno en lugar de códigos LED traseros tradicionales.",
+    "Retiene hasta un 82 % de capacidad tras 300 ciclos; rango operativo de 4 °C a 42 °C (óptimo entre 13 °C y 28 °C)."
+  ],
+  "comparison": {
+    "columns": [
+      "Parámetro técnico",
+      "Polaroid I-2",
+      "Polaroid Now Gen 2",
+      "Cámaras con pilas AA (ej. Instax)"
+    ],
+    "rows": [
+      [
+        "Tipo de batería y voltaje",
+        "LiPo interna 3,7 V (950 mAh / 3,515 Wh)",
+        "Li-Ion interna 3,7 V (recargable)",
+        "2 × AA alcalinas 1,5 V o NiMH 1,2 V"
+      ],
+      [
+        "Autonomía por carga / juego",
+        "Hasta 15 paquetes (120 fotos) con flash; >20 sin flash",
+        "Hasta 15 paquetes (120 fotos) aprox.",
+        "~10 paquetes (100 fotos); las NiMH 1,2 V cortan antes"
+      ],
+      [
+        "Carga y tiempo estimado",
+        "USB-C (5 V / 1–2 A) en ~1,5 horas (90 min)",
+        "USB-C (5 V) en ~1,5 a 2 horas",
+        "Sustitución directa o cargador externo (4–8 h)"
+      ],
+      [
+        "Indicadores de estado",
+        "Pantalla OLED exterior + LCD en visor («Battery Critical»)",
+        "LED trasero tricolor (ámbar, verde, rojo)",
+        "LED parpadeante de flash / error de voltaje"
+      ],
+      [
+        "Compatibilidad de película e ISO",
+        "i-Type (ISO 640), 600 (ISO 640, pila 6 V) y SX-70 (ISO 160)",
+        "i-Type (ISO 640) y 600 (ISO 640, pila 6 V)",
+        "Según modelo (Instax ISO 800, sin pila en cartucho)"
+      ],
+      [
+        "Dimensiones y peso del cuerpo",
+        "149,9 × 119,3 × 91,2 mm · 563 g",
+        "150,2 × 112,2 × 94 mm · 455,8 g",
+        "Variable según chasis (aprox. 306–612 g)"
+      ],
+      [
+        "Rango térmico operativo óptimo",
+        "Oficial 4 °C a 42 °C (ideal 13 °C a 28 °C)",
+        "Oficial 4 °C a 42 °C (ideal 13 °C a 28 °C)",
+        "0 °C a 40 °C (alcalinas sufren mucho < 5 °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "id": "polaroid-i2",
+      "role": "Cámara instantánea profesional USB-C"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Película sin pila interna (ISO 640)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película clásica compatible con pila 6 V"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuántos paquetes de película rinde una carga completa de la Polaroid I-2?",
+      "a": "Con una carga completa por USB-C, la Polaroid I-2 rinde hasta 15 paquetes de película (unas 120 fotografías) en uso mixto con flash y enfoque automático LiDAR. Si disparas en exteriores con buena luz y el flash desactivado, puedes superar fácilmente los 20 paquetes por ciclo."
+    },
+    {
+      "q": "¿Puedo usar un cargador rápido USB-C de móvil o portátil con la Polaroid I-2?",
+      "a": "Puedes utilizar un cargador USB-C certificado siempre que negocie correctamente una salida estándar de 5 V (1 A a 2 A). Conviene evitar adaptadores genéricos sin regulación estable, ya que generan calor innecesario en la placa de carga y aceleran el desgaste de la celda LiPo de 3,7 V."
+    },
+    {
+      "q": "¿Qué significa el aviso «Battery Critical» o qué hago si no enciende tras meses guardada?",
+      "a": "El mensaje «Battery Critical» bloquea el disparo para evitar atascos de película a mitad de eyección. Si además la cámara lleva meses guardada y no enciende al enchufarla, su BMS activó la protección por sobredescarga: déjala conectada a un cargador de 5 V durante 2 a 3 horas seguidas para reactivarla."
+    },
+    {
+      "q": "¿Consume batería de la Polaroid I-2 usar carretes 600 o SX-70 que ya traen pila?",
+      "a": "La carga sigue viniendo principalmente de la batería LiPo interna de 3,7 V de la cámara, que alimenta el sensor LiDAR, las pantallas OLED/LCD, el obturador y la electrónica. Aunque los cartuchos 600 y SX-70 incluyen una pila plana de 6 V, la I-2 no depende de ella como las cámaras vintage."
+    }
+  ],
+  "toc": [
+    {
+      "id": "arquitectura-energetica-de-la-polaroid-i-2-bateria-lipo-frente-a",
+      "text": "Arquitectura energética de la Polaroid I-2: batería LiPo frente a pilas AA"
+    },
+    {
+      "id": "compatibilidad-con-peliculas-i-type-600-y-sx-70-voltajes-e-iso",
+      "text": "Compatibilidad con películas i-Type, 600 y SX-70: voltajes e ISO"
+    },
+    {
+      "id": "carga-por-usb-c-paso-a-paso-y-lectura-de-pantallas-frente-a-codi",
+      "text": "Carga por USB-C paso a paso y lectura de pantallas frente a códigos LED"
+    },
+    {
+      "id": "temperatura-operativa-tiempos-de-revelado-y-rendimiento-en-campo",
+      "text": "Temperatura operativa, tiempos de revelado y rendimiento en campo"
+    },
+    {
+      "id": "cuidado-a-largo-plazo-firmware-y-vida-util-de-la-bateria",
+      "text": "Cuidado a largo plazo, firmware y vida útil de la batería"
+    },
+    {
+      "id": "errores-comunes-que-acortan-la-autonomia-de-tu-polaroid-i-2",
+      "text": "Errores comunes que acortan la autonomía de tu Polaroid I-2"
+    }
+  ],
+  "html": "<h2 id=\"arquitectura-energetica-de-la-polaroid-i-2-bateria-lipo-frente-a\">Arquitectura energética de la Polaroid I-2: batería LiPo frente a pilas AA</h2>\n<p>La Polaroid I-2 sustituye las soluciones domésticas por una <strong>batería interna de polímero de litio (LiPo) de 3,7 V y 950 mAh (3,515 Wh)</strong> alojada en un chasis de 149,9 × 119,3 × 91,2 mm y 563 gramos. En cámaras instantáneas alimentadas por pilas AA, las alcalinas de 1,5 V caen rápido bajo carga intensa y las NiMH recargables de 1,2 V suelen provocar cortes prematuros al recargar el condensador del flash. Esta celda LiPo mantiene una tensión estable incluso en ráfagas seguidas.</p>\n<p>Esa entrega constante alimenta el sensor LiDAR de enfoque, el motor paso a paso de su lente de 98 mm (f/8 a f/64), la pantalla OLED exterior, el visor LCD interno y el flash integrado. En sesiones reales, la <strong>batería y autonomía de la Polaroid I-2</strong> alcanzan hasta <strong>15 paquetes de película (120 fotos)</strong> por carga, superando los 20 cartuchos cuando fotografías en exteriores sin flash.</p> <h2 id=\"compatibilidad-con-peliculas-i-type-600-y-sx-70-voltajes-e-iso\">Compatibilidad con películas i-Type, 600 y SX-70: voltajes e ISO</h2>\n<p>La Polaroid I-2 admite los tres cartuchos clásicos de 107 × 88 mm (imagen útil de 79 × 79 mm), aunque cada formato gestiona de forma distinta el voltaje y la sensibilidad ISO:</p>\n<ul> <li><strong>Polaroid i-Type (ISO 640):</strong> No lleva pila en el cartucho. Toda la electrónica, el telémetro LiDAR y el motor de arrastre operan desde la celda LiPo de 3,7 V, reduciendo el coste por disparo.</li> <li><strong>Polaroid 600 (ISO 640):</strong> Incluye una pila plana de 6 V en la base del paquete para cámaras vintage sin batería propia. En la I-2, el control electrónico sigue alimentándose desde la batería interna de 3,7 V.</li> <li><strong>Polaroid SX-70 (ISO 160):</strong> También incorpora pila de 6 V, pero su menor sensibilidad requiere obturaciones más lentas (entre 1/250 s y 30 s, o modo Bulb) o mayor apoyo del flash, elevando el consumo por sesión.</li>\n</ul>\n<p>Si trabajas en estudio con el puerto de sincronización flash de 2,5 mm para flashes externos, además de mejorar la iluminación, liberas a la batería interna de reciclar el tubo integrado en cada disparo. Para valorar el gasto real por copia frente a otros sistemas portátiles, consulta nuestra comparativa <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-kodak-printomatic/\">Polaroid Now Gen 2 vs Kodak Printomatic: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <h2 id=\"carga-por-usb-c-paso-a-paso-y-lectura-de-pantallas-frente-a-codi\">Carga por USB-C paso a paso y lectura de pantallas frente a códigos LED</h2>\n<p>Recargar la cámara es sencillo, pero conviene respetar la entrada eléctrica recomendada para proteger el circuito de gestión (BMS):</p>\n<ul> <li><strong>Paso 1 — Apagado previo:</strong> Apaga el selector principal antes de enchufar el cable para evitar consumos del módulo LiDAR.</li> <li><strong>Paso 2 — Adaptador de 5 V:</strong> Conecta un cable USB-C certificado al puerto trasero y a una fuente estable de <strong>5 V (1 A a 2 A)</strong>.</li> <li><strong>Paso 3 — Tiempo completo:</strong> Una carga íntegra requiere alrededor de <strong>1,5 horas (90 minutos)</strong>.</li> <li><strong>Paso 4 — Desconexión:</strong> Retira el cable al alcanzar el 100 % para evitar microciclos innecesarios de flotación.</li>\n</ul> <h3>Pantallas OLED y LCD frente a códigos LED clásicos</h3>\n<p>Mientras modelos como la serie Now o OneStep emplean un LED trasero tricolor (ámbar cargando, verde cargado y rojo parpadeante por error o energía mínima), la Polaroid I-2 muestra telemetría directa en su <strong>pantalla OLED monocroma exterior y en el visor LCD interno</strong>. Allí verás las barras de carga en tiempo real, el punto indicador (.) junto al icono de flash reciclado y el mensaje <strong>«Battery Critical»</strong> cuando el voltaje impide eyectar.</p>\n<p>Si tras varios meses sin uso la cámara no enciende al conectarla, el BMS habrá bloqueado la celda por sobredescarga: déjala enchufada a un cargador de 5 V durante <strong>2 a 3 horas seguidas</strong> para reactivarla. Puedes comparar este sistema con la gama media en <a href=\"/camaras-polaroid/enfoque-y-retratos-polaroid-now-gen-2/\">Distancia de Enfoque, Lentes y Retratos Nítidos con la Polaroid Now Gen 2</a>.</p> <h2 id=\"temperatura-operativa-tiempos-de-revelado-y-rendimiento-en-campo\">Temperatura operativa, tiempos de revelado y rendimiento en campo</h2>\n<p>Polaroid fija el rango operativo oficial entre <strong>4 °C y 42 °C</strong> (5 % a 90 % de humedad relativa), aunque el punto ideal para la electrónica y la emulsión está entre <strong>13 °C y 28 °C</strong>. Por debajo de 4 °C sube la resistencia interna de la celda LiPo y aparecen caídas bruscas de voltaje que disparan alertas falsas de batería baja. Además, el frío ralentiza el revelado —<strong>10 a 15 minutos en color y 5 a 10 minutos en blanco y negro</strong>— y genera dominantes verdosas o cian. Por encima de 42 °C se degrada el electrolito y las copias viran a magenta.</p>\n<blockquote><strong>Consejo de campo:</strong> En climas fríos, guarda la I-2 bajo el abrigo entre tomas para mantener la celda sobre 10 °C y protege cada copia recién eyectada en un bolsillo interior tibio durante 15 minutos.</blockquote> <h2 id=\"cuidado-a-largo-plazo-firmware-y-vida-util-de-la-bateria\">Cuidado a largo plazo, firmware y vida útil de la batería</h2>\n<p>La batería de la I-2 conserva hasta un <strong>82 % de su capacidad original tras 300 ciclos completos</strong>, lo que equivale a más de 4.500 paquetes (unas 36.000 fotos) antes de notar desgaste apreciable, una durabilidad en línea con lo explicado en <a href=\"/curiosidades/cuanto-dura-la-impresora-instax/\">¿Cuánto Dura la Impresora Instax? Descubre su Vida Útil</a>. Para maximizar su vida útil:</p>\n<ul> <li><strong>Almacenamiento al 40 %–60 %:</strong> Si no la usarás en más de tres semanas, guárdala a media carga en un lugar seco entre 15 °C y 22 °C; nunca al 0 % ni al 100 % bajo calor.</li> <li><strong>Firmware con respaldo:</strong> Actualiza por Bluetooth desde la app oficial únicamente con más del 50 % de batería.</li> <li><strong>Rodillos limpios:</strong> Evitar suciedad en los rodillos de acero previene sobreesfuerzos mecánicos del motor de arrastre.</li>\n</ul> <h2 id=\"errores-comunes-que-acortan-la-autonomia-de-tu-polaroid-i-2\">Errores comunes que acortan la autonomía de tu Polaroid I-2</h2>\n<ul> <li><strong>Transportarla encendida en la mochila:</strong> Cualquier roce en el anillo o disparador activa el LiDAR y la OLED hasta agotar la carga.</li> <li><strong>Disparar el flash a pleno sol:</strong> Con película ISO 640 y apertura f/8, resulta mucho más eficiente controlar la luz mediante la rosca de filtros de 49 mm (por ejemplo, con un filtro ND) y desactivar el flash para superar los 20 paquetes por carga.</li> <li><strong>Usar cargadores sin regulación de 5 V:</strong> Generan sobrecalentamiento en la placa interna, especialmente dentro del coche al sol.</li> <li><strong>Agotar la celda hasta el apagado frecuente:</strong> Conviene recargar alrededor del 20 % para reducir el estrés químico de la LiPo.</li>\n</ul>",
+  "words": 1576,
+  "image": null
+}
