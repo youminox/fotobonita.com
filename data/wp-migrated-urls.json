@@ -121,8 +121,9 @@
     },
     {
       "path": "/curiosidades/como-puedo-cargar-la-bateria-de-mi-camara-sin-el-cargador/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/guias-y-soluciones/"
     },
     {
       "path": "/curiosidades/como-puedo-hacer-para-que-mis-fotos-salgan-bien/",
@@ -231,8 +232,9 @@
     },
     {
       "path": "/curiosidades/como-se-llama-el-papel-fotografico-en-la-impresora-epson/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/peliculas-y-papel/"
     },
     {
       "path": "/curiosidades/como-se-llama-el-papel-para-fotos-polaroid/",
@@ -358,8 +360,9 @@
     },
     {
       "path": "/curiosidades/que-tipo-de-impresora-se-necesita-para-imprimir-en-papel-fotografico/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/impresoras-portatiles/"
     },
     {
       "path": "/curiosidades/que-pasa-si-saco-el-cartucho-de-una-instax/",
@@ -391,8 +394,9 @@
     },
     {
       "path": "/curiosidades/que-significa-50-megapixeles/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/guias-y-soluciones/"
     },
     {
       "path": "/curiosidades/que-pasa-si-las-fotos-de-la-instax-salen-blancas/",
@@ -412,8 +416,9 @@
     },
     {
       "path": "/curiosidades/que-tan-caro-es-revelar-fotos/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/herramientas/calculadora-cartuchos-y-costo-foto/"
     },
     {
       "path": "/curiosidades/que-pasa-si-se-moja-un-rollo-fotografico/",
@@ -454,8 +459,9 @@
     },
     {
       "path": "/curiosidades/que-pasa-si-dejo-cargando-la-bateria-de-la-camara/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/problemas-y-soluciones/polaroid-no-carga-causas-y-soluciones/"
     },
     {
       "path": "/curiosidades/que-marca-es-mejor-en-mini-camaras-instantaneas/",
@@ -527,8 +533,9 @@
     },
     {
       "path": "/curiosidades/que-es-mas-barato-hacer-una-impresion-o-una-fotocopia/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/impresoras-portatiles/"
     },
     {
       "path": "/curiosidades/que-diferencia-hay-entre-una-fotografia-de-rollo-y-una-digital/",
@@ -559,8 +566,9 @@
     },
     {
       "path": "/curiosidades/que-hacer-si-se-moja-la-camara-digital/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/curiosidades/que-pasa-si-se-moja-un-rollo-fotografico/"
     },
     {
       "path": "/curiosidades/que-pasa-cuando-la-instax-no-toma-fotos-2/",
@@ -715,8 +723,9 @@
     },
     {
       "path": "/curiosidades/que-camara-es-buena-para-tomar-fotos-profesionales/",
-      "expect": 410,
-      "action": "delete_prune"
+      "expect": 301,
+      "action": "delete_prune_301",
+      "target": "/camaras-instax/mejores-camaras-instantaneas-calidad-precio/"
     },
     {
       "path": "/curiosidades/cuanto-dura-la-bateria-de-la-instax-mini-evo/",

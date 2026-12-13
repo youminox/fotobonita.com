@@ -197,7 +197,7 @@ export default function ChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-4 right-4 z-50">
+    <div className="fixed bottom-16 sm:bottom-5 right-4 z-40">
       {!open ? (
         <button
           type="button"

@@ -9,104 +9,124 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2025-09-26",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Polaroid el Flash No Funciona: Guía Completa de Reparación Básica",
-  "seoTitle": "Polaroid el Flash No Funciona",
-  "metaDescription": "El mal funcionamiento del flash de una cámara Polaroid puede deberse a varias razones. Una de las causas comunes es una batería insuficientemente…",
+  "seoTitle": "Polaroid el flash no funciona: reparación básica (6 pasos)",
+  "metaDescription": "¿El flash de tu Polaroid no dispara? Comprueba los 6 V del cartucho, limpia contactos y reactiva el condensador en 15 s con estos 6 pasos técnicos.",
   "primaryKeyword": "polaroid el flash no funciona reparacion basica",
-  "quickAnswer": "El mal funcionamiento del flash de una cámara Polaroid puede deberse a varias razones. Una de las causas comunes es una batería insuficientemente cargada . Dado que el flash requiere una gran cantidad de energía para funcionar correctamente, es esencial asegurarse de que las baterías de su cámara estén completamente cargadas o, en algunos modelos, de…",
+  "quickAnswer": "Cuando el flash de tu Polaroid no funciona, revisa primero la energía: en modelos 600 coloca un cartucho nuevo de 6 V y limpia los contactos internos con alcohol isopropílico; en Polaroid Now, Go o I-2 recarga la batería USB-C. Pulsa el disparador a la mitad durante 10–15 segundos para reformar el condensador y verifica que el botón del rayo esté activo.",
   "keyPoints": [
-    "¿Por Qué el Flash de Mi Polaroid No Funciona?",
-    "Guía Paso a Paso para Reparar el Flash de Tu Polaroid",
-    "Errores Comunes al Intentar Arreglar el Flash de una Cámara Polaroid",
-    "Consejos y Trucos para Mantener el Flash de Tu Polaroid en Buen Estado"
+    "La batería de 6 V integrada en el cartucho Polaroid 600 (ISO 640, aprox. 19 € / 20 $) cae por debajo de 5,4 V al envejecer: mantiene el motor de expulsión, pero impide cargar el transformador del flash.",
+    "El condensador principal almacena entre 300 V y 330 V y tarda de 5 a 10 segundos en cargar; tras años sin uso necesita 5–8 ciclos de media pulsación de 10–15 segundos para reformar su dieléctrico.",
+    "Las Polaroid Now Gen 2 (750 mAh), Go Gen 2 (750 mAh) e I-2 (950 mAh) bloquean el flash por software cuando la batería USB-C de 3,7 V baja del umbral mínimo o aparece el código «b».",
+    "El alcance efectivo del flash es de 60–300 cm en Polaroid 600, hasta 200 cm en Go Gen 2 y 250 cm a f/8 en la Polaroid I-2, que además incluye puerto sync de 2,5 mm."
   ],
   "comparison": {
     "columns": [
-      "Síntoma detectado",
-      "Causa más probable",
-      "Solución inmediata",
-      "Prevención clave"
+      "Modelo / Serie",
+      "Alimentación y Voltaje",
+      "Carga del Flash",
+      "Alcance Efectivo",
+      "Causa de Fallo Frecuente"
     ],
     "rows": [
       [
-        "Foto blanca o quemada",
-        "Exceso de luz directa o rodillos sucios",
-        "Activa compensación -EV y limpia rodillos",
-        "Evita disparar contra sol fuerte"
+        "Polaroid 600 (Vintage)",
+        "Batería 6 V en cartucho (ISO 640)",
+        "5 a 10 s",
+        "60 a 300 cm",
+        "Cartucho gastado o contactos sulfatados"
       ],
       [
-        "Foto muy oscura",
-        "Sujeto fuera del alcance del flash (> 2,5 m)",
-        "Acércate a 1,2 – 2 m y activa flash",
-        "Usa flash incluso en interiores claros"
+        "Polaroid Now Gen 2",
+        "Li-Ion 750 mAh (3,7 V USB-C)",
+        "3 a 6 s",
+        "Hasta 250 cm aprox.",
+        "Bloqueo por batería baja («b») o botón off"
       ],
       [
-        "Papel atascado",
-        "Batería baja o cartucho mal asentado",
-        "Carga al 100 % USB-C y retira en oscuridad",
-        "No fuerces la lengüeta de salida"
+        "Polaroid Now+ Gen 2",
+        "Li-Ion 750 mAh (3,7 V USB-C)",
+        "3 a 6 s",
+        "Hasta 250 cm aprox.",
+        "Modo Manual en app Bluetooth con flash apagado"
       ],
       [
-        "Foto borrosa",
-        "Distancia menor a 55 cm o vibración",
-        "Respeta distancia mínima (0,55 m)",
-        "Sujeta con ambas manos al disparar"
+        "Polaroid Go Gen 2",
+        "Li-Ion 750 mAh (3,7 V USB-C)",
+        "3 a 5 s",
+        "Hasta 200 cm",
+        "Carga USB-C insuficiente o botón rayo apagado"
+      ],
+      [
+        "Polaroid I-2",
+        "Li-Ion 950 mAh (3,7 V USB-C)",
+        "3 a 5 s",
+        "Hasta 250 cm (f/8)",
+        "Puerto sync 2,5 mm o ajuste manual activo"
       ]
     ]
   },
   "products": [
     {
-      "id": "polaroid-now-gen2",
-      "role": "Polaroid Now Gen 2 (enfoque automático)"
+      "id": "polaroid-film-600-color",
+      "role": "Cartucho 600 con batería nueva de 6 V"
     },
     {
-      "id": "polaroid-film-itype-doble",
-      "role": "Pack doble película Polaroid i-Type"
+      "id": "polaroid-now-gen2",
+      "role": "Cámara USB-C compatible i-Type y 600"
     },
     {
       "id": "polaroid-go-gen2",
-      "role": "Alternativa ultracompacta Polaroid Go Gen 2"
+      "role": "Compacta USB-C con flash hasta 200 cm"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Avanzada con puerto flash sync 2,5 mm"
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuántas fotos trae cada cartucho actual de Polaroid?",
-      "a": "Todos los cartuchos modernos Polaroid i-Type, 600, SX-70 y Polaroid Go incluyen 8 exposiciones por paquete (los packs dobles de Polaroid Go contienen 2 cartuchos de 8 = 16 fotos)."
+      "q": "¿Por qué mi Polaroid 600 saca la foto pero no dispara el flash?",
+      "a": "Ocurre cuando la batería de 6 V del cartucho cae por debajo de unos 5,4 V: conserva corriente para mover el motor de expulsión, pero no alcanza para alimentar el transformador elevador del flash. También sucede si pulsas por error el botón secundario sin flash o si el condensador electrolítico está seco."
     },
     {
-      "q": "¿Debo agitar una foto Polaroid para que se revele más rápido?",
-      "a": "No. Agitar la copia puede separar las capas químicas internas y crear manchas o líneas. Colócala boca abajo en un lugar templado (13–28 °C) durante 10 a 15 minutos."
+      "q": "¿Cuánto tarda en cargar el flash de una Polaroid y cómo sé si está listo?",
+      "a": "Con batería en buen estado, el condensador tarda entre 3 y 6 segundos en modelos USB-C (Now, Go, I-2) y de 5 a 10 segundos en cámaras Polaroid 600. Escucharás un pitido agudo ascendente y verás que el LED rojo de carga se apaga o pasa a verde cuando alcanza los 300–330 V."
     },
     {
-      "q": "¿Qué diferencia hay entre película Polaroid i-Type y 600?",
-      "a": "La película Polaroid 600 lleva una batería integrada para alimentar cámaras vintage de los años 80 y 90; la i-Type no lleva batería, es más económica y funciona con Polaroid Now, Now+, OneStep+ e I-2."
+      "q": "¿Cómo reiniciar una Polaroid Now o Now+ si el flash se bloquea?",
+      "a": "Abre la compuerta delantera del cartucho, mantén pulsado el botón de encendido durante 8 segundos completos y vuelve a cerrar la compuerta. Este reinicio borra bloqueos de firmware o el aviso de batería baja («b»). Después, cárgala por USB-C al menos 30 minutos antes de disparar con flash."
+    },
+    {
+      "q": "¿Es peligroso abrir una cámara Polaroid para reparar el flash?",
+      "a": "Sí. Aunque retires el cartucho de película o apagues la cámara, el condensador principal almacena entre 300 y 330 voltios en corriente continua capaces de provocar una descarga dolorosa y dañar la placa. Nunca manipules la placa electrónica sin descargar antes el condensador con una resistencia de potencia."
     }
   ],
   "toc": [
     {
-      "id": "por-que-el-flash-de-mi-polaroid-no-funciona",
-      "text": "¿Por Qué el Flash de Mi Polaroid No Funciona?"
+      "id": "diagnostico-rapido-por-que-falla-el-flash-en-camaras-polaroid",
+      "text": "Diagnóstico rápido: por qué falla el flash en cámaras Polaroid"
     },
     {
-      "id": "guia-paso-a-paso-para-reparar-el-flash-de-tu-polaroid",
-      "text": "Guía Paso a Paso para Reparar el Flash de Tu Polaroid"
+      "id": "solucion-paso-a-paso-cuando-el-flash-de-tu-polaroid-no-funciona",
+      "text": "Solución paso a paso cuando el flash de tu Polaroid no funciona"
     },
     {
-      "id": "errores-comunes-al-intentar-arreglar-el-flash-de-una-camara-pola",
-      "text": "Errores Comunes al Intentar Arreglar el Flash de una Cámara Polaroid"
+      "id": "problemas-comunes-segun-tu-modelo-polaroid-600-sx-70-now-y-go",
+      "text": "Problemas comunes según tu modelo: Polaroid 600, SX-70, Now y Go"
     },
     {
-      "id": "consejos-y-trucos-para-mantener-el-flash-de-tu-polaroid-en-buen-",
-      "text": "Consejos y Trucos para Mantener el Flash de Tu Polaroid en Buen Estado"
+      "id": "errores-al-disparar-sin-flash-y-como-evitar-fotos-oscuras-o-movi",
+      "text": "Errores al disparar sin flash y cómo evitar fotos oscuras o movidas"
     },
     {
-      "id": "cuando-consultar-a-un-profesional-para-la-reparacion-del-flash-d",
-      "text": "Cuándo Consultar a un Profesional para la Reparación del Flash de tu Polaroid"
+      "id": "guia-de-prevencion-y-mantenimiento-para-alargar-la-vida-del-flas",
+      "text": "Guía de prevención y mantenimiento para alargar la vida del flash"
     }
   ],
-  "html": "<h2 id=\"por-que-el-flash-de-mi-polaroid-no-funciona\">¿Por Qué el Flash de Mi Polaroid No Funciona?</h2>\n\n<p>El mal funcionamiento del <strong>flash de una cámara Polaroid</strong> puede deberse a varias razones. Una de las causas comunes es una <strong>batería insuficientemente cargada</strong>. Dado que el flash requiere una gran cantidad de energía para funcionar correctamente, es esencial asegurarse de que las baterías de su cámara estén completamente cargadas o, en algunos modelos, de que estén recientemente reemplazadas por energía óptima.</p>\n\n<h3>Problemas con el Sensor de Flash</h3>\n<p>Otra causa posible puede ser un fallo en el <strong>sensor de flash</strong>. Este componente crucial detecta cuando se necesita el flash y activa el mecanismo correspondiente. Si el sensor está sucio, dañado o bloqueado, puede impedir que el flash funcione como debería. Limpiar delicadamente el área alrededor del sensor puede solucionar este problema en algunos casos.</p>\n\n<h3>Configuración Incorrecta de la Cámara</h3>\n<p>A veces, el problema radica en una <strong>configuración incorrecta de la cámara</strong>. En algunas cámaras Polaroid, existen modos específicos en los que el flash no se activa automáticamente. Revise el <strong>manual de usuario</strong> y asegúrese de que su cámara esté configurada para permitir el uso del flash, especialmente en condiciones de poca luz.</p>\n\n<p>Finalmente, considere la posibilidad de que el propio <strong>flash esté defectuoso</strong> o dañado. Si después de verificar la batería, el sensor, y las configuraciones, el flash sigue sin funcionar, podría ser necesario contactar al servicio técnico para una evaluación más detallada.</p><h2 id=\"guia-paso-a-paso-para-reparar-el-flash-de-tu-polaroid\">Guía Paso a Paso para Reparar el Flash de Tu Polaroid</h2>\n\n<p>La <strong>reparación del flash de tu cámara Polaroid</strong> puede parecer una tarea complicada, pero con el enfoque correcto y las herramientas adecuadas, puedes lograrlo sin problemas. Antes de comenzar, asegúrate de contar con un destornillador pequeño, una lámpara de trabajo y algunos paños suaves para manejar las piezas sin dañarlas.</p>\n\n<h3>Identificar el Problema</h3>\n<p>El primer paso es identificar por qué el flash no funciona correctamente. Puede ser debido a un problema eléctrico, una bombilla fundida o un fallo en el circuito. Comienza verificando si la cámara está encendida y si las baterías están cargadas correctamente. Luego, intenta disparar el flash en un entorno oscuro para observar si hay algún destello. Si no notas ninguna actividad, podría ser indicativo de un problema mayor.</p>\n\n<h3>Desmontaje del Flash</h3>\n<p>Una vez identificado que el problema reside en el flash, procede con el desmontaje. Utiliza el destornillador para quitar cuidadosamente los tornillos que sujetan la cubierta de la unidad de flash. Recuerda que estos componentes son delicados, por lo que debes manipularlos con cuidado. A medida que retires las piezas, colócalas sobre un paño suave para evitar daños.</p>\n\n<p>Después de retirar la cubierta, revisa el estado de la bombilla y los conectores. Si la <strong>bombilla está quemada</strong>, necesitarás reemplazarla por una nueva del mismo tipo. Para problemas eléctricos, verifica los cables y busca signos de desgaste o corrosión en los circuitos.</p><h2 id=\"errores-comunes-al-intentar-arreglar-el-flash-de-una-camara-pola\">Errores Comunes al Intentar Arreglar el Flash de una Cámara Polaroid</h2>\n<p>Cuando el <strong>flash de una cámara Polaroid</strong> no funciona correctamente, es importante abordar el problema con precaución para evitar errores que puedan causar más daño a la cámara. Uno de los errores más comunes es intentar arreglar el flash sin consultar primero el <strong>manual de usuario</strong>. Muchas veces, las cámaras Polaroid tienen soluciones específicas para problemas de flash detalladas en sus manuales, que pueden proporcionar una guía efectiva para solucionar problemas.</p>\n\n<h3>Manipulación Incorrecta de los Componentes</h3>\n<p>Otro error frecuente es la manipulación incorrecta de los componentes internos. Al intentar arreglar el flash, algunas personas tienden a desarmar la cámara sin las herramientas adecuadas, lo que puede resultar en <strong>daños permanentes</strong> a los circuitos. Es crucial utilizar herramientas diseñadas específicamente para cámaras y seguir procedimientos seguros para evitar <strong>daños eléctricos</strong>.</p>\n\n<h3>Ignorar la Fuente de Alimentación</h3>\n<p>Una verificación comúnmente pasada por alto es el estado de las <strong>baterías</strong> o el sistema de alimentación de la cámara. Ignorar una batería gastada puede llevar a asumir que el problema está en el flash, cuando en realidad, una simple sustitución de baterías podría resolver el problema. Verificar que las baterías estén correctamente instaladas y tengan suficiente carga es un paso básico pero esencial antes de recurrir a reparaciones más complicadas.</p>\n\n<p>Por último, un error que muchos cometen es no probar el flash en <strong>condiciones controladas</strong> después de intentar arreglarlo. Asegurarse de probar la cámara en diferentes entornos y configuraciones puede ayudar a identificar si el problema persiste o si se ha resuelto, lo cual es clave para descubrir si el arreglo ha sido efectivo.</p><h2 id=\"consejos-y-trucos-para-mantener-el-flash-de-tu-polaroid-en-buen-\">Consejos y Trucos para Mantener el Flash de Tu Polaroid en Buen Estado</h2>\n\n<p>Mantener el <strong>flash de tu Polaroid</strong> en óptimas condiciones es crucial para asegurar que todas tus fotos se capturen con la mejor iluminación posible. Un flash bien cuidado no solo prolonga la vida útil de tu cámara, sino que también mejora significativamente la calidad de tus imágenes. Aquí te ofrecemos algunos consejos prácticos para lograrlo.</p>\n\n<h3>Revisión Regular del Flash</h3>\n<p>Realizar una revisión regular del flash de tu cámara Polaroid te ayudará a identificar oportunamente cualquier problema potencial. Asegúrate de que los contactos eléctricos estén limpios y libres de corrosión. Para mantenerlos en buen estado, utiliza un paño suave o un hisopo de algodón humedecido en alcohol isopropílico y limpia suavemente las conexiones.</p>\n\n<h3>Uso Correcto de las Baterías</h3>\n<p>El uso de baterías de calidad y el cambio regular de las mismas es fundamental para el buen funcionamiento del flash. Opta por <strong>baterías alcalinas</strong> de buena calidad y evita el uso de baterías recargables que podrían no ofrecer el voltaje adecuado. Siempre retira las baterías de tu Polaroid si no planeas usar la cámara durante un período prolongado, de esta manera evitarás la corrosión y fuga de líquidos que pueden dañar el mecanismo del flash.</p>\n\n<h3>Almacenamiento Adecuado</h3>\n<p>Para proteger el flash de daños, guarda tu cámara Polaroid en un lugar seco y fresco cuando no esté en uso. Considera el uso de una funda protectora para evitar el polvo y la suciedad. La exposición prolongada a la humedad puede causar problemas eléctricos, por lo tanto, mantener la cámara lejos de entornos húmedos es esencial para la salud del flash.</p><h2 id=\"cuando-consultar-a-un-profesional-para-la-reparacion-del-flash-d\">Cuándo Consultar a un Profesional para la Reparación del Flash de tu Polaroid</h2>\n<p>El flash de tu cámara Polaroid es esencial para capturar imágenes en condiciones de poca luz. Sin embargo, hay momentos en que el flash puede fallar, haciendo que las fotos salgan oscuras o no se tomen en absoluto. Es importante reconocer cuándo es momento de buscar la ayuda de un profesional para evitar daños mayores y asegurar que tu cámara funcione de manera óptima.</p>\n\n<h3>Fallo Recurrente del Flash</h3>\n<p>Si has notado que el flash de tu Polaroid no se activa de manera consistente, es una señal de que podría haber un problema subyacente más serio. Un flash que falla intermitentemente podría indicar un problema eléctrico o un componente interno dañado. En estos casos, es recomendable buscar la ayuda de un técnico especializado que pueda diagnosticar y reparar el problema de manera eficiente.</p>\n\n<h3>Problemas de Exposición en las Fotos</h3>\n<p>Otro indicio de que necesitas consultar a un profesional es cuando las fotos presentan problemas de exposición a pesar de haber utilizado el flash. Imágenes consistentemente sobreexpuestas o subexpuestas pueden señalar un mal funcionamiento del flash. Un experto en reparaciones puede ajustar y calibrar el flash para asegurarse de que las fotografías tengan la exposición adecuada.</p>\n\n<h3>Indicadores Visuales de Daño</h3>\n<ul>\n  <li>El flash está físicamente roto o presenta signos visibles de daño.</li>\n  <li>Has intentado cambiar las baterías, pero el problema persiste.</li>\n  <li>Existen sonidos inusuales al intentar activar el flash.</li>\n</ul>\n<p>En cualquiera de estos casos, es mejor no intentar repararlo por cuenta propia, ya que podrías agravar el daño. Un técnico calificado tiene las herramientas y el conocimiento para solucionar estos problemas de manera segura y efectiva.</p>",
-  "words": 1347,
+  "html": "<p>Cuando el flash de una cámara Polaroid deja de disparar, en la mayoría de los casos no se debe a un tubo fundido, sino a una caída de voltaje o a un condensador descebado por inactividad. Tanto en las Polaroid 600 clásicas con batería de 6 V integrada en el cartucho como en las modernas Now, Go e I-2 con batería USB-C de 3,7 V, el circuito elevador necesita acumular entre 300 y 330 V antes de liberar el destello. Si la cámara expulsa la película pero no enciende luces ni responde, descarta antes un fallo general en <a href=\"/problemas-y-soluciones/mi-camara-instantanea-no-enciende-posibles-causas-y-soluciones/\">Mi Cámara Instantánea No Enciende: Principales Causas y Soluciones Efectivas</a>.</p> <h2 id=\"diagnostico-rapido-por-que-falla-el-flash-en-camaras-polaroid\">Diagnóstico rápido: por qué falla el flash en cámaras Polaroid</h2>\n<p>Antes de desmontar la carcasa, escucha y observa la cámara durante 10 segundos al pulsar el disparador a medio recorrido. Cada síntoma identifica una avería concreta:</p>\n<ul>\n<li><strong>Silencio absoluto y LED apagado:</strong> falta de alimentación hacia la placa por contactos sulfatados en la bahía del cartucho o microinterruptor sucio bajo el gatillo.</li>\n<li><strong>Pitido agudo continuo que no cierra en 10 segundos:</strong> el oscilador intenta elevar el voltaje, pero el condensador electrolítico ha perdido capacidad o el cartucho cae por debajo de 5,4 V bajo carga.</li>\n<li><strong>Zumbido grave con calentamiento trasero:</strong> posible cortocircuito en el transistor conmutador (Q1) o en el diodo rectificador de alta tensión. Suelta el botón al instante.</li>\n<li><strong>Foto expulsada sin destello con carga completa:</strong> error de sincronización por suciedad en el gatillo de dos etapas o desactivación manual desde el botón del rayo o la app.</li>\n</ul>\n<blockquote><strong>Advertencia eléctrica:</strong> el condensador principal almacena de 300 V a 330 V en corriente continua incluso sin cartucho. Nunca manipules la placa sin descargarlo con una resistencia de potencia.</blockquote> <h2 id=\"solucion-paso-a-paso-cuando-el-flash-de-tu-polaroid-no-funciona\">Solución paso a paso cuando el flash de tu Polaroid no funciona</h2>\n<p>Sigue estos seis pasos en orden; resolverán la mayoría de fallos en menos de cinco minutos:</p>\n<ul>\n<li><strong>Paso 1. Verifica el voltaje de la fuente:</strong> en cámaras Polaroid 600, un pack caducado conserva corriente para el motor pero no para el transformador del flash. Prueba un cartucho nuevo Polaroid 600 (6 V, ISO 640, unos 19 € / 20 $ por 8 fotos). En Now, Go o I-2, carga la batería USB-C por encima del 30 %.</li>\n<li><strong>Paso 2. Limpia los contactos de la bahía:</strong> con el compartimento vacío, localiza las dos pletinas metálicas al fondo a la derecha. Si presentan polvo blanco u óxido verdoso, límpialas con alcohol isopropílico al 99 % y espera 2 minutos. Si están hundidas, levántalas 1 mm con un palillo plástico.</li>\n<li><strong>Paso 3. Revisa el disparador doble y el botón del rayo:</strong> muchas Polaroid 600 incorporan un gatillo principal (con flash) y una lengüeta trasera para disparar sin flash. Asegúrate de pulsar el frontal completo. En Now Gen 2 y Go Gen 2, pulsa el botón del rayo hasta fijar el icono activo en el visor LED.</li>\n<li><strong>Paso 4. Reforma el condensador en cámaras antiguas:</strong> tras años guardada, una 600 pierde la capa dieléctrica del condensador. Mantén el disparador a mitad 10–15 segundos, suelta 10 segundos y repite 5 a 8 ciclos hasta que el pitido acelere y apague el LED rojo en 5 segundos.</li>\n<li><strong>Paso 5. Reinicia los modelos digitales bloqueados:</strong> si una Polaroid Now o Now+ muestra el código parpadeante «b» o «c», abre la puerta frontal del cartucho, mantén pulsado el botón de encendido 8 segundos y ciérrala para reiniciar el firmware.</li>\n<li><strong>Paso 6. Comprueba la app Bluetooth y el puerto sync:</strong> en la Now+ Gen 2, los modos Manual o Prioridad de Apertura en la app pueden dejar el flash apagado. En la Polaroid I-2, verifica que el puerto jack de 2,5 mm esté limpio y no tengas seleccionado flash externo.</li>\n</ul> <h2 id=\"problemas-comunes-segun-tu-modelo-polaroid-600-sx-70-now-y-go\">Problemas comunes según tu modelo: Polaroid 600, SX-70, Now y Go</h2>\n<p>Cada arquitectura Polaroid gestiona la carga y el disparo con particularidades propias:</p>\n<ul>\n<li><strong>Polaroid 600 (OneStep, Impulse, Sun 660):</strong> alcance efectivo de 60 cm a 300 cm (60–120 cm en selector close-up). Si disparas antes de que se apague el LED rojo (o pase a verde en las Impulse), el obturador abrirá sin destello.</li>\n<li><strong>Polaroid SX-70 plegables:</strong> usan película ISO 160 sin flash integrado. Requieren regletas FlashBar de 10 bombillas o unidades electrónicas como el Mint Flash Bar 2; los fallos provienen casi siempre de suciedad en la ranura superior o pilas AA gastadas.</li>\n<li><strong>Polaroid Now Gen 2 y Now+ Gen 2:</strong> montan batería Li-Ion de 750 mAh (3,7 V) para unos 15 cartuchos. Por debajo del umbral mínimo, el firmware bloquea el flash para garantizar la expulsión de la copia.</li>\n<li><strong>Polaroid Go Gen 2 e I-2:</strong> la Go Gen 2 (750 mAh) limita el alcance a 200 cm con película ISO 640 y tarda 3–5 segundos en recargar. La I-2 sube a 950 mAh, alcanza 250 cm a f/8 e integra salida sync de 2,5 mm.</li>\n</ul> <h2 id=\"errores-al-disparar-sin-flash-y-como-evitar-fotos-oscuras-o-movi\">Errores al disparar sin flash y cómo evitar fotos oscuras o movidas</h2>\n<p>Disparar en interiores sin destello desperdicia copias de unos 2,40 € por unidad y obliga al fotómetro a abrir el obturador entre 1/3 s y más de 1 s, generando trepidación y sombras negras. Si tus instantáneas salen además sin foco, consulta <a href=\"/curiosidades/por-que-las-fotos-de-mi-instax-salen-borrosas/\">¿Por qué Las Fotos de Mi Instax Salen Borrosas? - Soluciones y Consejos</a>.</p>\n<p>Evita también disparar con flash operativo a menos de 60 cm (sobreexposición blanca) o a más de 300 cm en 600 y 200 cm en Go (fondo negro). Jamás uses vinagre sobre los terminales sin neutralizar después con alcohol isopropílico, porque el ácido residual corroe el cobre en semanas.</p> <h2 id=\"guia-de-prevencion-y-mantenimiento-para-alargar-la-vida-del-flas\">Guía de prevención y mantenimiento para alargar la vida del flash</h2>\n<p>Cuatro hábitos trimestrales mantienen estable el circuito de alta tensión y evitan reparaciones costosas:</p>\n<ul>\n<li><strong>Retira cartuchos vacíos o caducados:</strong> nunca dejes un pack usado dentro de una Polaroid 600 más de 6 meses; la batería de 6 V puede sulfatarse y dañar los muelles internos.</li>\n<li><strong>Ejercita el condensador cada 2 o 3 meses:</strong> realiza 3 ciclos de carga del flash con un cartucho con batería o carga USB-C para mantener sano el dieléctrico.</li>\n<li><strong>Almacena baterías Li-Ion entre 40 % y 80 %:</strong> guarda tus Now, Go o I-2 en ambiente seco (40–50 % de humedad) con gel de sílice.</li>\n<li><strong>Valora cuándo acudir a taller:</strong> si tras probar un cartucho nuevo de 6 V y limpiar contactos persiste el zumbido grave o el silencio total, requiere cambio de condensador, tiristor (SCR) o diodo en servicio técnico (55–80 €), frente a renovar con garantía mediante una Now Gen 2 o Go Gen 2.</li>\n</ul>",
+  "words": 1520,
   "image": {
     "src": "/img/wp/polaroid-el-flash-no-funciona-reparacion-basica.webp",
     "alt": "Polaroid el Flash No Funciona: Guía Completa de Reparación Básica",
@@ -149,5 +169,6 @@
       "oldPath": "/problemas-y-soluciones/polaroid-el-flash-no-funciona-causas-y-soluciones/",
       "title": "Polaroid: El Flash No Funciona - Causas y Soluciones Efectivas"
     }
-  ]
+  ],
+  "boostedV2": true
 }

@@ -9,104 +9,128 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2025-11-03",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Polaroid Las Fotos No Salen: Problemas Comunes y Soluciones Efectivas",
-  "seoTitle": "Polaroid Las Fotos No Salen: Problemas Comunes y",
-  "metaDescription": "La magia de las cámaras Polaroid radica en su capacidad para capturar momentos de forma instantánea, pero a veces las fotos no se revelan como…",
+  "seoTitle": "Polaroid las fotos no salen: 6 problemas comunes y solución",
+  "metaDescription": "¿Tu Polaroid no saca las fotos o salen veladas? Revisa la batería de 6V, los rodillos y el brazo eyector en 5 pasos para rescatar tu cartucho de 8 fotos.",
   "primaryKeyword": "polaroid las fotos no salen problemas comunes y soluciones",
-  "quickAnswer": "La magia de las cámaras Polaroid radica en su capacidad para capturar momentos de forma instantánea, pero a veces las fotos no se revelan como esperabas. Una de las razones más comunes por las que tus fotos Polaroid no salen es el factor de la exposición a la luz . Estas cámaras funcionan mejor en condiciones…",
+  "quickAnswer": "Cuando una Polaroid no expulsa las fotos, la causa suele ser batería agotada (bajo 5.5 V en cartuchos 600 o descarga en i-Type), rodillos bloqueados por químico seco o brazo eyector desalineado. Revisa el contador de 8 exposiciones, limpia los rodillos metálicos sin alcohol y reubica el cartucho en total oscuridad para no velar la película.",
   "keyPoints": [
-    "Principales Razones por las que tus Fotos Polaroid No Salen",
-    "Cómo Identificar Problemas Comunes en Cámaras Polaroid",
-    "Soluciones Efectivas para Mejorar la Calidad de tus Fotos Polaroid",
-    "Errores Frecuentes al Usar Cámaras Polaroid y Cómo Evitarlos"
+    "Voltaje crítico de expulsión: los cartuchos Polaroid 600 y SX-70 integran una batería de 6 V; si cae por debajo de 5.5 V, el motor pierde par y detiene la lámina antes de cruzar los rodillos.",
+    "Ventana térmica y revelado: la película Polaroid ISO 640 (i-Type y 600) tarda de 10 a 15 minutos en revelar y debe dispararse entre 13 °C y 28 °C para evitar químico espeso que frene el arrastre.",
+    "Distancia mínima de disparo: si la imagen sale pero queda negra o borrosa, respeta los 55 cm mínimos en Polaroid Now Gen 2 (45 cm en Polaroid Go) y los 120 cm en cámaras 600 sin lente macro.",
+    "Protección de inversión: cada pack Polaroid i-Type doble de 16 fotos cuesta entre 32 € y 36 € (unos 2,10 € por disparo); manipular el cartucho solo en oscuridad evita velar hasta 18 € de película."
   ],
   "comparison": {
     "columns": [
-      "Síntoma detectado",
-      "Causa más probable",
-      "Solución inmediata",
-      "Prevención clave"
+      "Cámara o Formato Polaroid",
+      "Cartucho Compatible",
+      "Alimentación / Voltaje",
+      "Fallo Típico de Salida",
+      "Solución Técnica Directa"
     ],
     "rows": [
       [
-        "Foto blanca o quemada",
-        "Exceso de luz directa o rodillos sucios",
-        "Activa compensación -EV y limpia rodillos",
-        "Evita disparar contra sol fuerte"
+        "Polaroid Now Gen 2",
+        "i-Type y 600 (8 fotos, 107 × 88 mm)",
+        "Batería interna Li-Ion 750 mAh (USB-C)",
+        "Motor débil con LED naranja intermitente",
+        "Cargar 1–2 h vía USB-C y limpiar rodillos"
       ],
       [
-        "Foto muy oscura",
-        "Sujeto fuera del alcance del flash (> 2,5 m)",
-        "Acércate a 1,2 – 2 m y activa flash",
-        "Usa flash incluso en interiores claros"
+        "Polaroid Now+ Gen 2",
+        "i-Type y 600 (8 fotos, ISO 640)",
+        "Batería Li-Ion recargable (USB-C)",
+        "Atasco en modo Bluetooth o foto negra",
+        "Reset con clip 3 s y revisar f/11–f/64"
       ],
       [
-        "Papel atascado",
-        "Batería baja o cartucho mal asentado",
-        "Carga al 100 % USB-C y retira en oscuridad",
-        "No fuerces la lengüeta de salida"
+        "Polaroid Go Gen 2",
+        "Polaroid Go (8 fotos, 66.6 × 53.9 mm)",
+        "Batería interna Li-Ion 750 mAh (USB-C)",
+        "Lámina trabada o expulsión doble",
+        "Limpiar rodillos de 54 mm sin alcohol"
       ],
       [
-        "Foto borrosa",
-        "Distancia menor a 55 cm o vibración",
-        "Respeta distancia mínima (0,55 m)",
-        "Sujeta con ambas manos al disparar"
+        "Polaroid I-2",
+        "i-Type, 600 y SX-70 (8 fotos)",
+        "Batería interna Li-Ion (USB-C)",
+        "Foto completamente negra en modo manual",
+        "Fijar ISO 640/160 y obturación ≥ 1/30 s"
+      ],
+      [
+        "Polaroid 600 Clásica (Vintage)",
+        "Solo Polaroid 600 (8 fotos)",
+        "Batería de 6 V integrada en el cartucho",
+        "No expulsa el darkslide ni suena el motor",
+        "Medir ≥ 5.5 V o cambiar cartucho 600"
       ]
     ]
   },
   "products": [
     {
-      "id": "polaroid-now-gen2",
-      "role": "Polaroid Now Gen 2 (enfoque automático)"
-    },
-    {
       "id": "polaroid-film-itype-doble",
-      "role": "Pack doble película Polaroid i-Type"
+      "role": "Pack ahorro i-Type (16 fotos)"
     },
     {
-      "id": "polaroid-go-gen2",
-      "role": "Alternativa ultracompacta Polaroid Go Gen 2"
+      "id": "polaroid-film-600-color",
+      "role": "Cartucho con batería 6 V para clásicas"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara USB-C recomendada"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Modelo avanzado con control manual"
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuántas fotos trae cada cartucho actual de Polaroid?",
-      "a": "Todos los cartuchos modernos Polaroid i-Type, 600, SX-70 y Polaroid Go incluyen 8 exposiciones por paquete (los packs dobles de Polaroid Go contienen 2 cartuchos de 8 = 16 fotos)."
+      "q": "¿Cómo saco un cartucho Polaroid atascado sin velar las fotos que quedan?",
+      "a": "Entra en una habitación totalmente a oscuras o usa una bolsa de cambio fotográfica antes de abrir la compuerta frontal. Extrae el cartucho con cuidado, retira únicamente la lámina doblada y desliza el protector oscuro (darkslide) sobre la primera foto antes de volver a encender la luz."
     },
     {
-      "q": "¿Debo agitar una foto Polaroid para que se revele más rápido?",
-      "a": "No. Agitar la copia puede separar las capas químicas internas y crear manchas o líneas. Colócala boca abajo en un lugar templado (13–28 °C) durante 10 a 15 minutos."
+      "q": "¿Por qué mi Polaroid hace ruido de motor pero la foto no sale por la ranura?",
+      "a": "Ese zumbido continuo indica que el motor gira, pero el brazo eyector (pick arm) no engancha la esquina trasera de la foto o los rodillos están bloqueados por pasta química seca. Revisa la altura del brazo con el compartimento vacío y limpia los rodillos metálicos."
     },
     {
-      "q": "¿Qué diferencia hay entre película Polaroid i-Type y 600?",
-      "a": "La película Polaroid 600 lleva una batería integrada para alimentar cámaras vintage de los años 80 y 90; la i-Type no lleva batería, es más económica y funciona con Polaroid Now, Now+, OneStep+ e I-2."
+      "q": "¿Qué hago si la foto Polaroid sí sale pero aparece completamente negra o blanca?",
+      "a": "Si sale negra, faltó luz, tapaste el fotómetro o el flash no disparó por batería baja; activa siempre el flash en interiores. Si sale blanca, la película se veló antes del disparo por abrir la compuerta con luz o por exposición extrema en exteriores."
+    },
+    {
+      "q": "¿Puedo usar cartuchos Polaroid i-Type en una cámara Polaroid 600 antigua si no saca fotos?",
+      "a": "No funcionarán de forma directa. Aunque ambos formatos miden 107 × 88 mm y tienen sensibilidad ISO 640, los cartuchos i-Type carecen de la batería de 6 V que alimenta el motor de las cámaras 600 clásicas, por lo que la cámara permanecerá completamente apagada."
     }
   ],
   "toc": [
     {
-      "id": "principales-razones-por-las-que-tus-fotos-polaroid-no-salen",
-      "text": "Principales Razones por las que tus Fotos Polaroid No Salen"
+      "id": "1-diagnostico-rapido-por-que-tu-polaroid-no-saca-las-fotos",
+      "text": "1. Diagnóstico rápido: por qué tu Polaroid no saca las fotos"
     },
     {
-      "id": "como-identificar-problemas-comunes-en-camaras-polaroid",
-      "text": "Cómo Identificar Problemas Comunes en Cámaras Polaroid"
+      "id": "2-solucion-paso-a-paso-cuando-la-camara-no-expulsa-la-pelicula",
+      "text": "2. Solución paso a paso cuando la cámara no expulsa la película"
     },
     {
-      "id": "soluciones-efectivas-para-mejorar-la-calidad-de-tus-fotos-polaro",
-      "text": "Soluciones Efectivas para Mejorar la Calidad de tus Fotos Polaroid"
+      "id": "3-reparacion-basica-brazo-eyector-pick-arm-y-atascos-mecanicos",
+      "text": "3. Reparación básica: brazo eyector (pick arm) y atascos mecánicos"
     },
     {
-      "id": "errores-frecuentes-al-usar-camaras-polaroid-y-como-evitarlos",
-      "text": "Errores Frecuentes al Usar Cámaras Polaroid y Cómo Evitarlos"
+      "id": "4-que-hacer-si-las-fotos-si-salen-pero-no-salen-correctamente",
+      "text": "4. Qué hacer si las fotos sí salen, pero no salen correctamente"
     },
     {
-      "id": "consejos-para-optimizar-el-rendimiento-de-tu-camara-polaroid",
-      "text": "Consejos para Optimizar el Rendimiento de tu Cámara Polaroid"
+      "id": "5-prevencion-en-cartuchos-600-i-type-y-go-para-evitar-atascos",
+      "text": "5. Prevención en cartuchos 600, i-Type y Go para evitar atascos"
+    },
+    {
+      "id": "6-cuando-conviene-reparar-tu-camara-o-cambiar-a-un-modelo-actual",
+      "text": "6. Cuándo conviene reparar tu cámara o cambiar a un modelo actual"
     }
   ],
-  "html": "<h2 id=\"principales-razones-por-las-que-tus-fotos-polaroid-no-salen\">Principales Razones por las que tus Fotos Polaroid No Salen</h2>\n\n<p>La magia de las cámaras Polaroid radica en su capacidad para capturar momentos de forma instantánea, pero a veces las fotos no se revelan como esperabas. Una de las <strong>razones más comunes</strong> por las que tus fotos Polaroid no salen es el factor de la exposición a la <strong>luz</strong>. Estas cámaras funcionan mejor en condiciones de luz ambiental controlada. Si tomas fotos en ambientes muy oscuros o extremadamente brillantes, el resultado puede ser una imagen subexpuesta o sobreexpuesta.</p>\n\n<h3>Condiciones del Cartucho de Película</h3>\n<p>Una <strong>causa frecuente</strong> de fallo en las fotos Polaroid es el uso de cartuchos de película caducados o mal almacenados. Las películas instantáneas tienen una fecha de caducidad y, aunque algunas pueden funcionar después de esta fecha, los resultados pueden ser inconsistentes. Además, si las películas han estado expuestas a temperaturas extremas, podría afectar significativamente la calidad de las imágenes.</p>\n\n<h3>Problemas Mecánicos de la Cámara</h3>\n<p>Otra <strong>razón potencial</strong> detrás de fotos que no se revelan adecuadamente podría ser un problema mecánico con la cámara. Las cámaras Polaroid pueden desarrollar fallos en el mecanismo de expulsión o problemas con la batería. Es esencial verificar que la batería esté en buenas condiciones y que la cámara no presente bloqueos o dificultades para expulsar la película correctamente.</p>\n\n<p>Al comprender estas razones comunes, puedes garantizar un mejor rendimiento de tu cámara Polaroid y capturar instantáneas que realmente reflejen tus momentos más preciados.</p><h2 id=\"como-identificar-problemas-comunes-en-camaras-polaroid\">Cómo Identificar Problemas Comunes en Cámaras Polaroid</h2>\n\n<p>Las cámaras Polaroid ofrecen una experiencia única de fotografía instantánea, pero a veces pueden presentar <strong>problemas comunes</strong> que afectan su funcionamiento. Aprender a identificar estos problemas es esencial para mantener tu cámara en perfecto estado y seguir capturando esos momentos especiales. A continuación, exploraremos algunos de los problemas más frecuentes y cómo detectarlos.</p>\n\n<h3>1. Problemas de Exposición</h3>\n<p>Uno de los desafíos más comunes al usar cámaras Polaroid es la exposición incorrecta. Si tus fotos salen demasiado claras o demasiado oscuras, es posible que el ajuste de exposición no esté correctamente configurado. Asegúrate de que la rueda de ajuste esté en la posición adecuada para las condiciones de luz actuales. En algunos modelos, también es importante verificar que las baterías estén completamente cargadas, ya que la falta de energía puede afectar la capacidad de la cámara para medir la luz correctamente.</p>\n\n<h3>2. Atascos de Película</h3>\n<p>Otra preocupación común con las cámaras Polaroid es el atasco de las películas instantáneas. Si notas que la película no se expulsa correctamente después de tomar una foto, puede haber un problema de atascamiento. Para evitarlo, asegúrate de cargar la película siguiendo las instrucciones del fabricante y vigilar que los rodillos estén limpios y libres de residuos. Un ligero desajuste o suciedad puede causar que la película se atasque o no se expulse con fluidez.</p>\n\n<h3>3. Errores de Batería</h3>\n<p>Los <strong>errores de batería</strong> son otra fuente común de problemas en las cámaras Polaroid. Si la cámara no enciende o se apaga al intentar tomar una foto, primero verifica el estado de las baterías. En las cámaras que utilizan baterías extraíbles, asegúrate de que estén bien cargadas y colocadas correctamente. En los modelos con baterías incorporadas en el paquete de película, podría ser necesario probar un nuevo cartucho de película si se experimentan problemas de energía.</p><h2 id=\"soluciones-efectivas-para-mejorar-la-calidad-de-tus-fotos-polaro\">Soluciones Efectivas para Mejorar la Calidad de tus Fotos Polaroid</h2>\n<p>Las fotos Polaroid tienen un encanto especial por su estética retro y su capacidad para capturar momentos de forma instantánea. Sin embargo, a veces pueden no salir con la calidad deseada. Afortunadamente, existen varias estrategias que puedes implementar para mejorar significativamente la calidad de tus fotos Polaroid y disfrutar de imágenes más nítidas y vivas.</p>\n\n<h3>Ajuste adecuado de la exposición</h3>\n<p>El ajuste de la exposición es crucial para obtener fotografías Polaroid de alta calidad. Asegúrate de que la cámara esté configurada correctamente para las condiciones de iluminación del entorno. Cambiar el ajuste del brillo en tu cámara Polaroid puede marcar una gran diferencia, permitiendo <strong>colores más vibrantes</strong> y <strong>detalles más precisos</strong>. Experimenta con diferentes configuraciones para encontrar el ajuste que mejor se adapte a tu situación específica.</p>\n\n<h3>Uso de película de calidad</h3>\n<p>Utilizar películas de alta calidad es otra forma efectiva de mejorar tus fotos Polaroid. Las películas de baja calidad pueden dar lugar a imágenes deslucidas y poco definidas. Debes invertir en películas de buena reputación que optimicen el rendimiento de tu cámara. Esto no solo mejorará la calidad de tus imágenes, sino que también prolongará la vida de las mismas, manteniendo sus colores y detalles nítidos por más tiempo.</p>\n\n<h3>Conservación y almacenamiento adecuados</h3>\n<p>La forma en que conservas y almacenas tus fotos Polaroid puede afectar significativamente su calidad a lo largo del tiempo. Procura almacenar tus fotos en un <strong>entorno seco y fresco</strong> para evitar daños provocados por la humedad y el calor. Utilizar álbumes de fotos de calidad libre de ácido y mantener tus Polaroids alejadas de la luz solar directa también son prácticas efectivas para preservar su nitidez y color original.</p><h2 id=\"errores-frecuentes-al-usar-camaras-polaroid-y-como-evitarlos\">Errores Frecuentes al Usar Cámaras Polaroid y Cómo Evitarlos</h2>\n\n<p>Las cámaras Polaroid son icónicas por su capacidad de ofrecer impresiones instantáneas, pero su correcto uso puede ser un desafío para principiantes. Un error común es no permitir que la foto se revele adecuadamente. Al tomar una foto, es crucial mantener la foto alejada de la luz intensa y dejar que se desarrolle en un área más oscura durante unos minutos. De esta manera, obtendrás la intensidad de color y contraste deseados.</p>\n\n<h3>Falta de Cuidado con el Cartucho de Película</h3>\n<p>Otro problema frecuente es el manejo inadecuado del cartucho de película. **Evita tocar la parte frontal del cartucho donde se expone la película**, ya que esto puede dañar las futuras impresiones. Asegúrate de almacenar los cartuchos en un ambiente seco y fresco para prevenir que se arruinen.</p>\n\n<h3>Elección Incorrecta del Entorno</h3>\n<p>Seleccionar el entorno equivocado puede resultar en fotos de mala calidad. La mayoría de las cámaras Polaroid funcionan mejor con abundante luz natural. Sin embargo, si la luz es demasiado intensa, como bajo el sol directo, corres el riesgo de subexponer ciertas áreas de la foto. Para maximizar los resultados, **intenta tomar fotos en condiciones de luz equilibradas**.</p>\n\n<h3>Ignorar el Nivel de Batería</h3>\n<p>Las cámaras instantáneas dependen mucho de un buen nivel de batería para un funcionamiento óptimo. Un error crítico es no verificar la carga antes de una sesión de fotos. **Asegúrate de que las baterías sean de buena calidad y estén bien cargadas** para evitar interrupciones en el momento de capturar esa instantánea perfecta.</p><h2 id=\"consejos-para-optimizar-el-rendimiento-de-tu-camara-polaroid\">Consejos para Optimizar el Rendimiento de tu Cámara Polaroid</h2>\n\n<p>Para obtener las mejores fotos con tu cámara Polaroid, es crucial seguir algunas recomendaciones que asegurarán tanto la calidad de tus imágenes como el buen funcionamiento del dispositivo. A continuación, compartimos algunos consejos prácticos para que puedas sacar el máximo provecho de tu cámara instantánea.</p>\n\n<h3>Mantén Limpio el Lente y el Visor</h3>\n<p>Uno de los aspectos más esenciales para mejorar el rendimiento de tu cámara Polaroid es mantener limpio el lente y el visor. Utiliza un paño de microfibra para retirar polvo y manchas que podrían afectar la calidad de las fotos. La limpieza regular ayuda a evitar imágenes borrosas y asegura que cada captura sea lo más nítida posible.</p>\n\n<h3>Utiliza Películas de Alta Calidad</h3>\n<p>El uso de películas instantáneas de <strong>alta calidad</strong> es fundamental para obtener fotos vibrantes y duraderas. Optar por películas de marcas reconocidas o específicamente diseñadas para tu modelo de Polaroid garantizará un mejor rendimiento. Además, asegúrate de conservarlas en un lugar fresco y seco para evitar que se deterioren antes de su uso.</p>\n\n<h3>Presta Atención a la Batería</h3>\n<p>Las cámaras Polaroid requieren de una fuente de energía confiable. Asegúrate de que las baterías estén cargadas completamente antes de comenzar una sesión de fotos. Considera tener siempre baterías de repuesto a mano, especialmente si planeas sacar muchas fotos o estás de viaje. Una batería bien cargada evitará interrupciones y te permitirá capturar todos esos momentos especiales sin preocupaciones.</p>",
-  "words": 1387,
+  "html": "<p>Cuando pulsas el disparador y tu cámara no expulsa el cartón protector (darkslide) ni la fotografía, el fallo suele deberse a caída de voltaje, suciedad en los rodillos de revelado, desalineación del brazo eyector o incompatibilidad de cartucho. Esta guía reúne el diagnóstico rápido, los pasos de rescate en cuarto oscuro y la reparación básica para modelos modernos (Polaroid Now, Now+, Go, I-2) y cámaras clásicas Polaroid 600 o SX-70.</p> <h2 id=\"1-diagnostico-rapido-por-que-tu-polaroid-no-saca-las-fotos\">1. Diagnóstico rápido: por qué tu Polaroid no saca las fotos</h2>\n<p>Antes de abrir la compuerta frontal y velar una película ISO 640 que cuesta entre 17 € y 22 € (380–450 MXN), interpreta la respuesta de la cámara durante los primeros 3 segundos:</p>\n<ul>\n<li><strong>Silencio total sin expulsar el darkslide:</strong> en equipos USB-C señala batería descargada; en una Polaroid 600 clásica indica pila del cartucho por debajo de 5.5 V o contactos sulfatados.</li>\n<li><strong>Zumbido continuo sin salida de lámina:</strong> el motor gira, pero la foto patina contra rodillos con pasta química seca o el brazo eyector no logra empujar la hoja superior.</li>\n<li><strong>Contador en 0 o LED naranja intermitente:</strong> ya consumiste las 8 fotos del paquete o falta carga suficiente para activar el condensador del flash y el arrastre.</li>\n<li><strong>La foto asoma 1 o 2 cm y se traba:</strong> esquina doblada, doble alimentación por humedad o reactivos espesos por operar bajo 13 °C.</li>\n</ul> <h2 id=\"2-solucion-paso-a-paso-cuando-la-camara-no-expulsa-la-pelicula\">2. Solución paso a paso cuando la cámara no expulsa la película</h2>\n<p>Aplica este protocolo en orden estricto para desbloquear el mecanismo y salvar las exposiciones intactas:</p>\n<ul>\n<li><strong>Paso 1. Comprueba el voltaje y la carga:</strong> en Polaroid Now Gen 2, Now+ Gen 2, Go Gen 2 e I-2, carga por USB-C al menos 60 minutos hasta lograr LED verde fijo. En una Polaroid 600 o SX-70 vintage, la energía proviene de la pila de litio de 6 V integrada en la base del paquete: mide los contactos con multímetro y descarta cualquier cartucho bajo 5.5 V. Verifica la compatibilidad exacta en <a href=\"/peliculas-y-papel/mejores-cartuchos-polaroid-itype-600-go-packs-ahorro/\">Mejores Cartuchos Polaroid i-Type, 600 y Go: Compatibilidad y Packs Ahorro</a>.</li>\n<li><strong>Paso 2. Abre la compuerta solo en oscuridad total:</strong> entra en un armario cerrado o usa una bolsa de cambio antes de abrir el compartimento. Con luz ambiental, la película ISO 640 se vela al instante.</li>\n<li><strong>Paso 3. Revisa la lámina superior y repón el darkslide:</strong> sujetando los bordes de 107 × 88 mm, retira la hoja doblada o separa dos fotos pegadas. Antes de encender la luz, desliza el darkslide negro sobre la foto restante.</li>\n<li><strong>Paso 4. Limpia los rodillos metálicos sin alcohol:</strong> gira los dos rodillos con el pulgar y frota con microfibra humedecida en agua tibia o destilada. No uses alcohol sobre rodillos con goma ni engranajes plásticos; 1 mm de químico seco basta para frenar la expulsión.</li>\n</ul> <h2 id=\"3-reparacion-basica-brazo-eyector-pick-arm-y-atascos-mecanicos\">3. Reparación básica: brazo eyector (pick arm) y atascos mecánicos</h2>\n<p>Si el motor zumba pero la lámina no avanza ni 1 cm tras limpiar los rodillos, revisa el <strong>brazo eyector</strong> (pick arm), una pequeña lengüeta metálica ubicada en la esquina trasera izquierda del compartimento. En cada disparo, este brazo baja y empuja el borde posterior de la foto superior hacia los rodillos.</p>\n<ul>\n<li><strong>Inspección con linterna:</strong> con el compartimento vacío, comprueba que la punta no esté doblada 2 o 3 mm hacia arriba o hacia el centro, pasando por encima de la lámina sin engancharla.</li>\n<li><strong>Ajuste mecánico suave:</strong> presiona con unas pinzas finas apenas 1 mm hacia abajo hasta devolverle su ángulo recto. Prueba primero con un cartucho vacío y dos fotos de descarte o el darkslide reinsertado.</li>\n<li><strong>Reinicio electrónico:</strong> en modelos Now, Now+ y Go, abre la puerta del cartucho y presiona con un clip durante 3 segundos el orificio de reinicio para desbloquear la placa lógica.</li>\n</ul> <h2 id=\"4-que-hacer-si-las-fotos-si-salen-pero-no-salen-correctamente\">4. Qué hacer si las fotos sí salen, pero no salen correctamente</h2>\n<p>Cuando la Polaroid expulsa la hoja pero la copia resulta negra, blanca o con rayas sin revelar, el problema no es el motor, sino la exposición o la química:</p>\n<ul>\n<li><strong>Foto totalmente negra:</strong> subexposición severa por disparar en interiores sin flash o tapar el fotómetro. Respeta la distancia mínima de enfoque: 55 cm en Polaroid Now Gen 2, 45 cm en Polaroid Go Gen 2 y 120 cm en cámaras 600 sin lente close-up. Ajusta la luz con <a href=\"/trucos/como-lograr-una-buena-exposicion-con-tu-camara-instantanea/\">Cómo Lograr una Buena Exposición con tu Cámara Instantánea: Guía Paso a Paso</a>.</li>\n<li><strong>Foto completamente blanca:</strong> velado accidental al abrir la tapa con luz o sobreexposición extrema; en días de sol intenso gira el compensador hacia el lado oscuro (−1/2 o −1 EV).</li>\n<li><strong>Manchas marrones o áreas sin revelar:</strong> pasta química caducada (más de 12 meses desde su fabricación) o disparo bajo 13 °C que impide cubrir los 79 × 79 mm del encuadre.</li>\n</ul> <h2 id=\"5-prevencion-en-cartuchos-600-i-type-y-go-para-evitar-atascos\">5. Prevención en cartuchos 600, i-Type y Go para evitar atascos</h2>\n<p>Evita futuros bloqueos cuidando la película y respetando las especificaciones térmicas y eléctricas de cada formato:</p>\n<ul>\n<li><strong>Almacenamiento entre 4 °C y 18 °C:</strong> guarda los packs cerrados en horizontal dentro del refrigerador, nunca en el congelador, y déjalos atemperar 60 minutos antes de abrir el aluminio para evitar condensación entre láminas.</li>\n<li><strong>Disparo entre 13 °C y 28 °C:</strong> con frío, guarda la foto recién expulsada en un bolsillo interior tibio durante los 10 a 15 minutos de revelado.</li>\n<li><strong>Protección inicial:</strong> deja la lámina bajo la lengüeta oscura (frog tongue) de 2 a 5 segundos antes de retirarla.</li>\n<li><strong>Regla de compatibilidad:</strong> los cartuchos i-Type no incluyen pila de 6 V y jamás encenderán una Polaroid 600 clásica.</li>\n</ul> <h2 id=\"6-cuando-conviene-reparar-tu-camara-o-cambiar-a-un-modelo-actual\">6. Cuándo conviene reparar tu cámara o cambiar a un modelo actual</h2>\n<p>Si tras probar un cartucho nuevo con voltaje verificado, limpiar rodillos y ajustar el brazo eyector escuchas chasquidos de engranajes rotos o percibes olor a motor recalentado, existe daño interno en el tren de arrastre. Reparar una Polaroid 600 clásica en taller cuesta entre 60 € y 110 €, un importe similar al de una cámara nueva con USB-C y garantía.</p>\n<blockquote><p><strong>Regla técnica clave:</strong> nunca tires con fuerza de una foto atascada mientras el motor intenta girar; romperás los dientes plásticos del engranaje. Detén el equipo y libera el cartucho en oscuridad.</p></blockquote>\n<p>Si prefieres renovar a un cuerpo actual con carga USB-C y enfoque automático de dos zonas, o comparar con opciones de impresión térmica sin químicos líquidos, consulta <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-kodak-step-touch/\">Polaroid Now Gen 2 vs Kodak Step Touch: Comparativa de Óptica, Película y Costo por Foto</a>.</p>",
+  "words": 1499,
   "image": {
     "src": "/img/wp/polaroid-las-fotos-no-salen-problemas-comunes-y-soluciones.webp",
     "alt": "Polaroid Las Fotos No Salen: Problemas Comunes y Soluciones Efectivas",
@@ -153,5 +177,6 @@
       "oldPath": "/problemas-y-soluciones/polaroid-las-fotos-no-salen-causas-y-soluciones/",
       "title": "Polaroid: Las Fotos No Salen - Causas y Soluciones Efectivas"
     }
-  ]
+  ],
+  "boostedV2": true
 }

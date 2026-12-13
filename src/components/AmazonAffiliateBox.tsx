@@ -26,6 +26,12 @@ export default function AmazonAffiliateBox({
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
+    const onRegion = (ev: Event) => {
+      const next = (ev as CustomEvent<AmazonRegion>).detail;
+      if (next === "ES" || next === "US") setRegion(next);
+    };
+    window.addEventListener("fb-region-change", onRegion);
+    return () => window.removeEventListener("fb-region-change", onRegion);
   }, []);
 
   const switchRegion = (next: AmazonRegion) => {
@@ -35,6 +41,7 @@ export default function AmazonAffiliateBox({
     } catch {
       // ignore
     }
+    window.dispatchEvent(new CustomEvent<AmazonRegion>("fb-region-change", { detail: next }));
   };
 
   if (!products || products.length === 0) return null;
@@ -149,7 +156,9 @@ export default function AmazonAffiliateBox({
         ))}
       </div>
       <p className="mt-4 text-[11px] text-[#7c8594]">
-        Enlaces de afiliado a Amazon ({storeLabel}). Los precios y disponibilidad pueden variar según el vendedor.
+        {region === "US"
+          ? "Tienda seleccionada: Amazon.com (envío a EE. UU., México y Latinoamérica) · Enlaces de afiliado. Los precios pueden variar según el vendedor."
+          : "Tienda seleccionada: Amazon.es (España y Europa) · Enlaces de afiliado. Los precios y disponibilidad pueden variar según el vendedor."}
       </p>
     </section>
   );

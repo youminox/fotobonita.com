@@ -34,6 +34,13 @@ export async function generateMetadata({
 
   const url = `${SITE_URL}${doc.path}`;
   const published = isArticlePublished(doc);
+  const ogImageUrl = doc.image?.src
+    ? `${SITE_URL}${doc.image.src}`
+    : `${SITE_URL}/api/og/?title=${encodeURIComponent(doc.title)}&cat=${encodeURIComponent(
+        doc.category
+      )}&badge=${encodeURIComponent(
+        doc.type === "transactional" ? "Comparativa Técnica" : "Guía Práctica"
+      )}`;
 
   return {
     title: { absolute: doc.seoTitle || doc.title },
@@ -49,18 +56,20 @@ export async function generateMetadata({
       description: doc.excerpt,
       publishedTime: doc.seoStatus === "vault" ? doc.releaseAt : doc.datePublished,
       modifiedTime: doc.seoStatus === "vault" ? doc.releaseAt : doc.dateModified,
-      ...(doc.image?.src
-        ? {
-            images: [
-              {
-                url: `${SITE_URL}${doc.image.src}`,
-                width: doc.image.width || 1200,
-                height: doc.image.height || 675,
-                alt: doc.image.alt || doc.title,
-              },
-            ],
-          }
-        : {}),
+      images: [
+        {
+          url: ogImageUrl,
+          width: doc.image?.width || 1200,
+          height: doc.image?.height || 630,
+          alt: doc.image?.alt || doc.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: doc.seoTitle || doc.title,
+      description: doc.excerpt,
+      images: [ogImageUrl],
     },
   };
 }

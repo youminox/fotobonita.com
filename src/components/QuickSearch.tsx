@@ -1,11 +1,28 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import type { SearchCardItem } from "@/lib/articles-server";
 
 export default function QuickSearch({ items }: { items: SearchCardItem[] }) {
   const [q, setQ] = useState("");
+  const [catalog, setCatalog] = useState<SearchCardItem[]>(items);
+  const loadedFullRef = useRef(false);
+
+  const ensureFullCatalog = () => {
+    if (loadedFullRef.current) return;
+    loadedFullRef.current = true;
+    fetch("/api/search-index/")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (Array.isArray(data) && data.length > 0) {
+          setCatalog(data as SearchCardItem[]);
+        }
+      })
+      .catch(() => {
+        loadedFullRef.current = false;
+      });
+  };
 
   const results = useMemo(() => {
     const clean = q
@@ -15,7 +32,7 @@ export default function QuickSearch({ items }: { items: SearchCardItem[] }) {
       .replace(/[\u0300-\u036f]/g, "");
     if (clean.length < 2) return [];
     const words = clean.split(/\s+/).filter(Boolean);
-    return items
+    return catalog
       .filter((it) => {
         const hay = `${it.title} ${it.excerpt} ${it.category}`
           .toLowerCase()
@@ -24,7 +41,7 @@ export default function QuickSearch({ items }: { items: SearchCardItem[] }) {
         return words.every((w) => hay.includes(w));
       })
       .slice(0, 8);
-  }, [q, items]);
+  }, [q, catalog]);
 
   return (
     <div className="relative max-w-2xl">
@@ -36,7 +53,11 @@ export default function QuickSearch({ items }: { items: SearchCardItem[] }) {
         <input
           type="search"
           value={q}
-          onChange={(e) => setQ(e.target.value)}
+          onFocus={ensureFullCatalog}
+          onChange={(e) => {
+            ensureFullCatalog();
+            setQ(e.target.value);
+          }}
           placeholder="Busca: Instax Mini 12, medidas Polaroid, cartucho i-Type, impresora Selphy…"
           aria-label="Buscar guías en FotoBonita"
           className="w-full bg-transparent text-sm text-[#16181d] placeholder:text-[#868e9c] focus:outline-none"

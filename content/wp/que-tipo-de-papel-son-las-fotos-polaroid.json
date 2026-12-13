@@ -9,100 +9,131 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2024-05-26",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Descubre el Tipo de Papel Utilizado en las Fotos Polaroid: Una Guía Completa",
-  "seoTitle": "Descubre el Tipo de Papel Utilizado en las Fotos Polaroid",
-  "metaDescription": "Las cámaras Polaroid han capturado momentos inolvidables con un estilo único desde su invención. Su capacidad para producir instantáneamente imágenes…",
+  "seoTitle": "Qué tipo de papel son las fotos Polaroid: 5 tipos y medidas",
+  "metaDescription": "Las fotos Polaroid usan película integral fotosensible (i-Type, 600, SX-70 y Go) de 88×107 mm, no papel común. Descubre nombres, medidas y cuál elegir.",
   "primaryKeyword": "que tipo de papel son las fotos polaroid",
-  "quickAnswer": "Las cámaras Polaroid han capturado momentos inolvidables con un estilo único desde su invención. Su capacidad para producir instantáneamente imágenes físicas ha conquistado el corazón de aficionados y profesionales de la fotografía. Pero, ¿qué hace especial a estas fotos? Gran parte de su magia reside en el tipo de papel utilizado, el cual exploraremos en profundidad en este artículo.",
+  "quickAnswer": "Las fotos Polaroid no utilizan papel fotográfico convencional, sino película instantánea integral autosuficiente con reactivos químicos encapsulados en su base. Comercialmente se llama película Polaroid i-Type, 600, SX-70 o Go según la cámara, mide 88 × 107 mm en formato clásico (53,9 × 66,6 mm en Go), opera a ISO 640 o 160 y tarda de 10 a 15 minutos en revelarse.",
   "keyPoints": [
-    "Características Únicas del Papel Polaroid",
-    "Tipos de Papel Polaroid",
-    "Consejos para Elegir el Papel Polaroid Adecuado",
-    "Conclusiones"
+    "Nombre y composición real: se llama película instantánea integral y combina hasta 15 capas microscópicas sobre base plástica de poliéster con pasta alcalina sellada en el borde inferior de 18 mm.",
+    "Voltaje y sensibilidad ISO: los cartuchos i-Type y 600 operan a ISO 640, pero la película 600 integra una pila de 6 V para cámaras clásicas; la serie SX-70 reduce su sensibilidad a ISO 160.",
+    "Dimensiones y rendimiento: cada cartucho químico Polaroid incluye 8 exposiciones de 88 × 107 mm (área de imagen de 79 × 79 mm), con un coste medio de 2,00–2,25 € ($2.10–$2.45 USD) por disparo.",
+    "Temperatura y tiempos críticos: el revelado completo tarda de 10 a 15 minutos (600–900 s) en rango óptimo de 13 °C a 28 °C; fuera de ahí aparecen dominantes verdes por frío o magentas por calor."
   ],
   "comparison": {
     "columns": [
-      "Parámetro técnico",
-      "Instax Mini (Fujifilm)",
-      "Polaroid i-Type",
-      "Impresora portátil (4PASS/ZINK)"
+      "Tipo de papel o película",
+      "Medidas totales (imagen)",
+      "Sensibilidad y energía",
+      "Copias y revelado",
+      "Cámaras compatibles"
     ],
     "rows": [
       [
-        "Formato físico",
-        "54 × 86 mm",
-        "88 × 107 mm",
-        "50 × 76 mm / 76 × 76 mm"
+        "Polaroid i-Type",
+        "88 × 107 mm (79 × 79 mm)",
+        "ISO 640 · Sin pila interna",
+        "8 fotos · 10–15 min",
+        "Polaroid Now Gen 2, Now+, I-2, OneStep+"
       ],
       [
-        "Fotos por cartucho",
-        "10 copias",
-        "8 copias",
-        "10 a 30 hojas según modelo"
+        "Polaroid 600",
+        "88 × 107 mm (79 × 79 mm)",
+        "ISO 640 · Pila de 6 V integrada",
+        "8 fotos · 10–15 min",
+        "Polaroid 600 vintage, Now Gen 2, Now+, I-2"
       ],
       [
-        "Costo medio por foto",
-        "0,80 € / $0.85",
-        "2,00 € / $2.10",
-        "0,40 – 0,60 € / $0.45"
+        "Polaroid SX-70",
+        "88 × 107 mm (79 × 79 mm)",
+        "ISO 160 · Pila de 6 V integrada",
+        "8 fotos · 10–15 min",
+        "Polaroid SX-70 plegables y Box antiguas"
       ],
       [
-        "Ventaja principal",
-        "Fiabilidad y revelado en 90 s",
-        "Estética vintage y gran tamaño",
-        "Eliges y editas desde el móvil"
+        "Polaroid Go",
+        "53,9 × 66,6 mm (46 × 47 mm)",
+        "ISO 640 · Sin pila interna",
+        "8 fotos (pack 16) · 10–15 min",
+        "Exclusiva Polaroid Go y Go Gen 2"
+      ],
+      [
+        "Polaroid Hi-Print 2×3 (4PASS)",
+        "54 × 86 mm (borde fino)",
+        "Sublimación CMYK + laminado",
+        "10 hojas/cartucho · ~60 s",
+        "Impresora Polaroid Hi-Print 2×3 Gen 2"
+      ],
+      [
+        "Instax Mini (referencia)",
+        "54 × 86 mm (46 × 62 mm)",
+        "ISO 800 · Sin pila interna",
+        "10 fotos · ~90 s",
+        "Instax Mini 12, 40, 99, Mini Evo, Link 3"
       ]
     ]
   },
   "products": [
     {
       "id": "polaroid-film-itype-doble",
-      "role": "Pack ahorro Polaroid i-Type (16 fotos)"
+      "role": "Pack doble Polaroid i-Type (16 fotos, ISO 640)"
     },
     {
       "id": "polaroid-film-600-color",
-      "role": "Película Polaroid 600 con batería integrada"
+      "role": "Película Polaroid 600 con batería de 6 V (8 fotos)"
     },
     {
       "id": "polaroid-now-gen2",
-      "role": "Cámara Polaroid Now Gen 2 USB-C"
+      "role": "Cámara Polaroid Now Gen 2 compatible con i-Type y 600"
+    },
+    {
+      "id": "polaroid-hi-print-2",
+      "role": "Impresora portátil Polaroid Hi-Print 2×3 (tecnología 4PASS)"
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuántas fotos trae cada cartucho actual de Polaroid?",
-      "a": "Todos los cartuchos modernos Polaroid i-Type, 600, SX-70 y Polaroid Go incluyen 8 exposiciones por paquete (los packs dobles de Polaroid Go contienen 2 cartuchos de 8 = 16 fotos)."
+      "q": "¿Cómo se llama exactamente el papel para fotos Polaroid?",
+      "a": "Técnicamente se denomina película instantánea integral (integral instant film). En tiendas de España y Latinoamérica debes buscarla por el nombre del formato compatible con tu cámara: Polaroid i-Type, Polaroid 600, Polaroid SX-70 o Polaroid Go. Si usas impresora portátil Polaroid Hi-Print, se llama cartucho de papel por sublimación 4PASS de 2×3 pulgadas."
     },
     {
-      "q": "¿Debo agitar una foto Polaroid para que se revele más rápido?",
-      "a": "No. Agitar la copia puede separar las capas químicas internas y crear manchas o líneas. Colócala boca abajo en un lugar templado (13–28 °C) durante 10 a 15 minutos."
+      "q": "¿Cuál es el mejor tipo de papel para fotos Polaroid según tu uso?",
+      "a": "Para cámaras modernas USB-C como Polaroid Now Gen 2 o I-2, el mejor papel es Polaroid i-Type porque ofrece la misma emulsión ISO 640 que el 600 pero cuesta alrededor de un 15 % menos al prescindir de batería. Si buscas copias económicas desde el móvil sin fallos de luz, elige papel 4PASS de Hi-Print."
     },
     {
-      "q": "¿Qué diferencia hay entre película Polaroid i-Type y 600?",
-      "a": "La película Polaroid 600 lleva una batería integrada para alimentar cámaras vintage de los años 80 y 90; la i-Type no lleva batería, es más económica y funciona con Polaroid Now, Now+, OneStep+ e I-2."
+      "q": "¿Qué pasa si uso papel Polaroid 600 en una cámara i-Type o viceversa?",
+      "a": "Las cámaras modernas i-Type (Now, Now+, I-2) sí aceptan cartuchos Polaroid 600 porque tienen el mismo tamaño físico (88 × 107 mm) e ISO 640, aunque pagarás más por una pila que no necesitas. Al revés es imposible: una Polaroid 600 clásica no encenderá ni disparará con película i-Type."
+    },
+    {
+      "q": "¿Por qué no debes agitar una foto Polaroid mientras se revela?",
+      "a": "Agitar la lámina recién expulsada puede separar las capas químicas húmedas y provocar burbujas, manchas blancas o líneas de separación en la emulsión. Déjala boca abajo sobre una superficie plana y oscura entre 13 °C y 28 °C durante 10 a 15 minutos para lograr máximo contraste y fidelidad tonal."
     }
   ],
   "toc": [
     {
-      "id": "caracteristicas-unicas-del-papel-polaroid",
-      "text": "Características Únicas del Papel Polaroid"
+      "id": "como-se-llama-el-papel-para-fotos-polaroid-y-como-funciona",
+      "text": "Cómo se llama el papel para fotos Polaroid y cómo funciona"
     },
     {
-      "id": "tipos-de-papel-polaroid",
-      "text": "Tipos de Papel Polaroid"
+      "id": "los-5-tipos-de-papel-polaroid-medidas-iso-y-compatibilidad",
+      "text": "Los 5 tipos de papel Polaroid: medidas, ISO y compatibilidad"
     },
     {
-      "id": "consejos-para-elegir-el-papel-polaroid-adecuado",
-      "text": "Consejos para Elegir el Papel Polaroid Adecuado"
+      "id": "cual-es-el-mejor-tipo-de-papel-para-fotos-polaroid-segun-tu-uso",
+      "text": "Cuál es el mejor tipo de papel para fotos Polaroid según tu uso"
     },
     {
-      "id": "conclusiones",
-      "text": "Conclusiones"
+      "id": "como-cargar-exponer-y-revelar-el-papel-polaroid-paso-a-paso",
+      "text": "Cómo cargar, exponer y revelar el papel Polaroid paso a paso"
+    },
+    {
+      "id": "errores-comunes-con-el-papel-polaroid-y-soluciones-practicas",
+      "text": "Errores comunes con el papel Polaroid y soluciones prácticas"
     }
   ],
-  "html": "<p>Las cámaras <strong>Polaroid</strong> han capturado momentos inolvidables con un estilo único desde su invención. Su capacidad para producir instantáneamente imágenes físicas ha conquistado el corazón de aficionados y profesionales de la fotografía. Pero, ¿qué hace especial a estas fotos? Gran parte de su magia reside en el <strong>tipo de papel</strong> utilizado, el cual exploraremos en profundidad en este artículo.</p>\n<h2 id=\"caracteristicas-unicas-del-papel-polaroid\">Características Únicas del Papel Polaroid</h2>\n\n<p>El papel Polaroid no es un papel fotográfico convencional. Posee una serie de características que lo hacen excepcionalmente apto para la tarea de revelar imágenes en el momento:</p>\n<ul>\n<li><strong>Capas Químicas:</strong> Al contrario de la fotografía tradicional que requiere un proceso de revelado en cuarto oscuro, el papel Polaroid contiene todas las sustancias químicas necesarias para el revelado dentro de sí.</li>\n<li><strong>Sensibilidad a la Luz:</strong> Está diseñado para responder inmediatamente a la luz, permitiendo que la imagen se revele rápidamente.</li>\n<li><strong>Acabado Brillante o Mate:</strong> Los papeles Polaroid ofrecen distintos acabados, permitiendo a los fotógrafos elegir según sus preferencias estéticas.</li>\n</ul>\n<h2 id=\"tipos-de-papel-polaroid\">Tipos de Papel Polaroid</h2>\n<p>Existen varios tipos de papel Polaroid, cada uno adecuado para distintas cámaras y necesidades fotográficas:</p>\n<h3>i-Type</h3>\n<p>El papel <strong>i-Type</strong> es exclusivo para las cámaras Polaroid modernas, como la Polaroid Now. Se caracteriza por no contener batería en su interior, a diferencia de otros tipos de papel, ya que las cámaras modernas no necesitan una batería externa.</p>\n\n\n\n<h3>600 Film</h3>\n<p>El <strong>600 Film</strong> es uno de los más populares y versátiles. Compatible con una amplia gama de cámaras Polaroid vintage y modernas, ofrece una alta sensibilidad a la luz, ideal para todo tipo de situaciones.</p>\n<h3>SX-70 Film</h3>\n<p>Destinado a las cámaras Polaroid SX-70, este papel tiene una menor sensibilidad a la luz comparado con el 600 Film. Esto permite realizar capturas más detalladas en condiciones de iluminación controlada, como en estudios fotográficos.</p>\n<h2 id=\"consejos-para-elegir-el-papel-polaroid-adecuado\">Consejos para Elegir el Papel Polaroid Adecuado</h2>\n<p>Seleccionar el tipo correcto de papel Polaroid es esencial para lograr las fotos que deseas. Aquí unos consejos para hacer una elección informada:</p>\n<ul>\n<li><strong>Conoce tu cámara:</strong> Verifica la compatibilidad del papel con tu modelo de cámara Polaroid.</li>\n<li><strong>Evaluá el estilo de tus fotos:</strong> Si prefieres imágenes más claras o detalladas, considera el tipo de sensibilidad a la luz del papel.</li>\n<li><strong>Presupuesto:</strong> Ten en cuenta que algunos papeles pueden ser más costosos que otros. Decide cuánto estás dispuesto a invertir en papel fotográfico.</li>\n</ul>\n<h2 id=\"conclusiones\">Conclusiones</h2>\n\n<p>El papel Polaroid es una parte integral de la experiencia única que ofrece esta técnica fotográfica. Comprender los diferentes tipos disponibles y saber cómo elegir el adecuado puede marcar una gran diferencia en tus fotografías. Experimenta con diferentes papeles y descubre cuál se adapta mejor a tu estilo y necesidades fotográficas.</p>",
-  "words": 496,
+  "html": "<p>Las fotografías Polaroid tradicionales no se imprimen sobre papel de celulosa ni usan tinta: emplean <strong>película instantánea integral</strong>, un soporte multicapa sellado que actúa como laboratorio portátil. Su respaldo es una lámina rígida de poliéster negro, el núcleo aloja emulsiones sensibles a la luz y el borde blanco inferior de 18 mm esconde una cápsula con pasta alcalina reveladora.</p> <p>Al disparar, dos rodillos metálicos internos aplastan esa cápsula mientras expulsan la copia y extienden un gel químico uniforme de apenas micras entre el negativo y la capa positiva. Si buscas <strong>qué tipo de papel son las fotos Polaroid</strong> o cómo pedirlo sin equivocarte de cartucho, aquí tienes la guía técnica con nombres comerciales, medidas exactas, sensibilidad ISO y trucos de revelado.</p> <h2 id=\"como-se-llama-el-papel-para-fotos-polaroid-y-como-funciona\">Cómo se llama el papel para fotos Polaroid y cómo funciona</h2> <p>Técnicamente se denomina <strong>película instantánea integral</strong> (<em>integral instant film</em>) porque reúne en una pieza sellada el negativo, los tintes CMY (cian, magenta y amarillo), el revelador y la ventana frontal de poliéster. A diferencia del antiguo sistema de despegado (<em>peel-apart</em>), hoy no separas ni desechas residuos químicos tras la toma.</p> <p>Si deseas comparar esta arquitectura química frente a otras marcas, consulta nuestra guía sobre <a href=\"/curiosidades/que-tipo-de-papel-usan-las-camaras-instantaneas/\">todo sobre el papel de cámaras instantáneas: tipos y características</a>. En las Polaroid clásicas intervienen cuatro capas clave:</p> <ul>\n<li><strong>Capas de haluro de plata (RGB):</strong> captan luz azul, verde y roja con margen dinámico estrecho, exigiendo una medición cuidada en altas luces.</li>\n<li><strong>Pod de reactivo alcalino:</strong> alojado en la franja inferior de 18 mm, contiene el revelador y el opacificador que blinda la imagen recién expulsada frente al sol.</li>\n<li><strong>Capa de sincronización ácida:</strong> neutraliza la reacción entre los 10 y 15 minutos para fijar los tonos y evitar que la imagen siga oscureciéndose.</li>\n<li><strong>Batería plana de 6 voltios (solo cartuchos vintage):</strong> los paquetes 600 y SX-70 integran una pila de 6 V en la base que alimenta el motor, fotómetro y flash de las cámaras antiguas.</li>\n</ul> <blockquote>Identificación rápida: si el marco inferior mide 18 mm (frente a 4,5 mm en laterales y 6 mm arriba) y la lámina completa alcanza 88 × 107 mm, utilizas película integral Polaroid clásica.</blockquote> <h2 id=\"los-5-tipos-de-papel-polaroid-medidas-iso-y-compatibilidad\">Los 5 tipos de papel Polaroid: medidas, ISO y compatibilidad</h2> <p>En tiendas de España, México y Latinoamérica existen cinco formatos bajo marca Polaroid: cuatro son películas químicas analógicas y el quinto es papel térmico para impresora portátil:</p> <ul>\n<li><strong>Polaroid i-Type (ISO 640):</strong> el estándar moderno. Mide <strong>88 × 107 mm</strong> (8,8 × 10,7 cm) con imagen cuadrada de <strong>79 × 79 mm</strong>. Cada cartucho incluye <strong>8 fotos</strong> y prescinde de pila, pues cámaras como Polaroid Now Gen 2, Now+ Gen 2, I-2 o OneStep+ llevan batería recargable USB-C.</li>\n<li><strong>Polaroid 600 (ISO 640):</strong> idénticas dimensiones (88 × 107 mm), 8 copias y emulsión química que i-Type, pero integra una pila de 6 V en el cartucho. Es obligatorio en cámaras Polaroid 600 clásicas y también funciona en modelos i-Type modernos.</li>\n<li><strong>Polaroid SX-70 (ISO 160):</strong> diseñado para cámaras plegables SX-70 de los años 70. Tiene cuatro veces menos sensibilidad (dos pasos menos) e incluye pila de 6 V, logrando grano más contenido bajo luz solar intensa.</li>\n<li><strong>Polaroid Go (ISO 640):</strong> versión miniatura de <strong>53,9 × 66,6 mm</strong> e imagen de <strong>46 × 47 mm</strong>. Sin batería interna, se vende normalmente en packs dobles de 16 exposiciones (2 × 8) exclusivas para Polaroid Go y Go Gen 2.</li>\n<li><strong>Papel Polaroid Hi-Print 2×3 (tecnología 4PASS):</strong> papel fotográfico térmico por sublimación CMYK con laminado protector y reverso adhesivo. Mide <strong>54 × 86 mm</strong>, imprime desde el móvil en ~60 segundos (10 hojas por cartucho) y reduce el coste a unos 0,60 € ($0.65 USD) por copia.</li>\n</ul> <h2 id=\"cual-es-el-mejor-tipo-de-papel-para-fotos-polaroid-segun-tu-uso\">Cuál es el mejor tipo de papel para fotos Polaroid según tu uso</h2> <p>Elegir el <strong>mejor papel para fotos Polaroid</strong> depende ante todo del sistema eléctrico de tu equipo y después del coste por disparo o el acabado del marco:</p> <ul>\n<li><strong>Mejor relación calidad-precio en cámara moderna:</strong> elige <strong>Polaroid i-Type en pack doble (16 fotos) o múltiple (40 fotos)</strong>. Al no pagar batería en cada caja, ahorras entre un 15 % y un 20 % frente al 600, situando cada copia en torno a 1,90–2,00 € ($2.05–$2.15 USD).</li>\n<li><strong>Mejor opción para cámaras heredadas:</strong> si usas una Polaroid Sun 600 o Impulse, necesitas obligatoriamente <strong>película Polaroid 600</strong>. Un cartucho i-Type encaja físicamente, pero la cámara no tendrá energía para disparar.</li>\n<li><strong>Mejor alternativa económica para eventos y móvil:</strong> si priorizas fidelidad cromática, edición previa y menor gasto por foto, opta por impresoras portátiles como <strong>Polaroid Hi-Print 2×3</strong> (4PASS) o modelos Instax y ZINK.</li>\n</ul> <p>En la gama i-Type y 600 también dispones de ediciones creativas: marco blanco clásico, <strong>Black Frame</strong> (borde negro que refuerza el contraste), <strong>Color Frames</strong>, <strong>Duochrome</strong> y película <strong>Blanco y Negro (B&amp;W)</strong>, cuyo revelado completo se estabiliza antes, en unos 5–10 minutos.</p> <h2 id=\"como-cargar-exponer-y-revelar-el-papel-polaroid-paso-a-paso\">Cómo cargar, exponer y revelar el papel Polaroid paso a paso</h2> <p>Con un precio cercano a 17–20 € ($18–$22 USD) por cada cartucho de 8 fotos, conviene seguir este protocolo técnico para no desperdiciar copias:</p> <ul>\n<li><strong>1. Almacena en frío (4 °C a 18 °C):</strong> guarda los packs cerrados en horizontal dentro de la nevera, jamás en el congelador. Sácalos al menos 60 minutos antes de fotografiar para evitar condensación.</li>\n<li><strong>2. Revisa la fecha de fabricación:</strong> la química Polaroid mantiene su balance óptimo durante <strong>12 meses</strong> desde la fecha impresa en la caja.</li>\n<li><strong>3. No abras la compuerta a mitad de cartucho:</strong> al cerrar la tapa tras cargar, la cámara expulsa el cartón protector (<em>darkslide</em>). Abrirla antes de terminar las 8 fotos vela inmediatamente la lámina superior.</li>\n<li><strong>4. Controla el exceso de luz:</strong> con ISO 640 a pleno sol, los cielos tienden a quemarse. Aprende <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-now-gen-2/\">cómo regular la compensación de exposición (+/- EV) en la Polaroid Now Gen 2</a> para subexponer un paso cuando hay reflejos fuertes.</li>\n<li><strong>5. Protege la foto los primeros 15 minutos:</strong> deja actuar la lengüeta negra (<em>frog tongue</em>) unos segundos, sujeta la copia solo por el borde ancho de 18 mm y déjala boca abajo entre 13 °C y 28 °C durante 10 a 15 minutos.</li>\n</ul> <h2 id=\"errores-comunes-con-el-papel-polaroid-y-soluciones-practicas\">Errores comunes con el papel Polaroid y soluciones prácticas</h2> <p>La propia fotografía te indica qué falló durante el disparo o el revelado químico:</p> <ul>\n<li><strong>Dominante verde o azulada:</strong> temperatura inferior a <strong>13 °C</strong>. La pasta fría no transfirió bien el tinte rojo; guarda la foto recién expulsada en un bolsillo interior junto al cuerpo.</li>\n<li><strong>Tonos naranjas, magentas o lavados:</strong> calor superior a <strong>28 °C</strong>. Mantén las copias en una funda opaca a la sombra mientras se revelan.</li>\n<li><strong>Copia totalmente blanca:</strong> entró luz directa antes de fijarse el opacificador o disparaste con el flash rebotando en cristal. Si también trabajas con Fujifilm y sufres este fallo, revisa <a href=\"/guias-y-soluciones/fotos-salen-totalmente-blancas-en-instax-square-sq1-y-sq40/\">por qué las fotos salen totalmente blancas en Instax Square SQ1 y SQ40: solución paso a paso</a>.</li>\n<li><strong>Manchas repetidas cada 3 cm en vertical:</strong> hay restos de pasta seca en los rodillos internos; límpialos con un bastoncillo húmedo antes del siguiente cartucho.</li>\n<li><strong>Líneas blancas tipo telaraña:</strong> doblaste o agitaste la foto con la emulsión húmeda. Déjala plana y espera 30 días de curado al aire antes de guardarla en un álbum sellado.</li>\n</ul>",
+  "words": 1689,
   "image": {
     "src": "/img/wp/que-tipo-de-papel-son-las-fotos-polaroid.webp",
     "alt": "Descubre el Tipo de Papel Utilizado en las Fotos Polaroid: Una Guía Completa",
@@ -125,5 +156,6 @@
       "oldPath": "/curiosidades/que-papel-se-utiliza-para-fotos-polaroid/",
       "title": "Descubre el Mejor Papel Para Fotos Polaroid: Guía Completa"
     }
-  ]
+  ],
+  "boostedV2": true
 }

@@ -15,11 +15,32 @@ import { SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
+const HOME_TITLE = "FotoBonita: Cámaras Instax, Polaroid e Impresoras Móviles";
+const HOME_DESCRIPTION =
+  "Comparativas técnicas de cámaras Instax y Polaroid, impresoras portátiles, medidas de cartuchos en mm, costo real por foto y solución de fallos comunes.";
+const HOME_OG_URL = `${SITE_URL}/api/og/?title=${encodeURIComponent(HOME_TITLE)}&cat=${encodeURIComponent(
+  "Fotografía Instantánea"
+)}&badge=${encodeURIComponent("Guía Especializada · España y Latam")}`;
+
 export const metadata: Metadata = {
-  title: `${SITE_NAME} — Cámaras Instantáneas Instax, Polaroid, Películas e Impresoras Portátiles`,
-  description:
-    "Comparativas técnicas de cámaras Fujifilm Instax y Polaroid, impresoras fotográficas portátiles para celular, compatibilidad de cartuchos, costo por foto y soluciones reales.",
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/` },
+  openGraph: {
+    type: "website",
+    locale: "es_ES",
+    url: `${SITE_URL}/`,
+    siteName: SITE_NAME,
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+    images: [{ url: HOME_OG_URL, width: 1200, height: 630, alt: HOME_TITLE }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+    images: [HOME_OG_URL],
+  },
 };
 
 const HOME_FAQS = [
@@ -47,7 +68,7 @@ export default function HomePage() {
   const catNames = Object.fromEntries(allCategories.map((c) => [c.slug, c.name]));
   const published = getPublishedArticles();
   const featuredVisual = getFeaturedVisualArticles(20);
-  const searchCatalog = getActiveSearchCatalog(480);
+  const searchCatalog = getActiveSearchCatalog(36);
 
   const countByCategory: Record<string, number> = {};
   for (const a of published) {
@@ -87,11 +108,22 @@ export default function HomePage() {
     })),
   };
 
+  const homeFaqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: HOME_FAQS.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   return (
     <>
       <JsonLd data={websiteLd} />
       <JsonLd data={orgLd} />
       <JsonLd data={itemListLd} />
+      <JsonLd data={homeFaqLd} />
 
       {/* HERO EDITORIAL MODERNO-NOSTÁLGICO */}
       <section className="relative overflow-hidden border-b border-[#e4dacb] bg-gradient-to-b from-[#fffdf9] via-[#faf7f2] to-[#f3ebe0]">
@@ -154,12 +186,20 @@ export default function HomePage() {
                   </div>
                 ))}
               </div>
-              <Link
-                href="/peliculas-y-papel/"
-                className="mt-4 inline-block text-xs font-extrabold text-[#d94e34] hover:underline"
-              >
-                Explorar todas las guías de películas y compatibilidad →
-              </Link>
+              <div className="mt-4 flex flex-col gap-1.5">
+                <Link
+                  href="/curiosidades/cual-es-el-tamano-de-las-fotos-polaroid/"
+                  className="inline-block text-xs font-extrabold text-[#1f7a5c] hover:underline"
+                >
+                  Ver tabla completa de medidas Polaroid e Instax en cm y mm →
+                </Link>
+                <Link
+                  href="/peliculas-y-papel/"
+                  className="inline-block text-xs font-extrabold text-[#d94e34] hover:underline"
+                >
+                  Explorar todas las guías de películas y compatibilidad →
+                </Link>
+              </div>
             </div>
           </div>
         </div>

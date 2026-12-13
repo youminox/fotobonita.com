@@ -9,104 +9,127 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2026-01-18",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Guía Rápida: ¿Por Qué las Fotos Polaroid se Doblan y Cómo Solucionarlo?",
-  "seoTitle": "Guía Rápida: ¿Por Qué las Fotos Polaroid se Doblan y Cómo",
-  "metaDescription": "Las fotos Polaroid, a pesar de su estética icónica y vintage, pueden presentar problemas de doblado debido a varias razones. Uno de los motivos más…",
+  "seoTitle": "Polaroid: las fotos se doblan, guía rápida (5 soluciones)",
+  "metaDescription": "¿Tus Polaroid se curvan al salir? Ocurre por contracción química tras 15 min de revelado o rodillos sucios. Aplánalas en 24 h sin dañar la emulsión.",
   "primaryKeyword": "polaroid las fotos se doblan guia rapida",
-  "quickAnswer": "Las fotos Polaroid, a pesar de su estética icónica y vintage, pueden presentar problemas de doblado debido a varias razones. Uno de los motivos más comunes es la manipulación inadecuada durante el proceso de revelado. Cuando las fotos todavía están húmedas, son especialmente vulnerables a los daños físicos.",
+  "quickAnswer": "Las fotos Polaroid se doblan porque su pasta reveladora húmeda se contrae al secarse entre la lámina frontal plástica y el dorso, o por rodillos sucios durante la expulsión. Para evitarlo, no agites la foto, déjala revelar boca abajo de 10 a 15 minutos entre 13 y 28 °C y aplánala bajo peso plano tras 24 horas.",
   "keyPoints": [
-    "¿Por qué se doblan las fotos Polaroid? Principales causas",
-    "Consejos para prevenir que tus fotos Polaroid se doblen",
-    "Paso a paso: ¿Cómo arreglar una foto Polaroid doblada?",
-    "Las mejores prácticas para almacenar y cuidar tus fotos Polaroid"
+    "La película Polaroid i-Type y 600 (107 × 88 mm, ISO 640) tarda de 600 a 900 segundos en revelar y hasta 30 días en curar su humedad interna: guardarla en fundas selladas antes de tiempo agrava la curvatura.",
+    "Exponer o secar las copias fuera del rango óptimo de 13 °C a 28 °C acelera la contracción desigual entre el frontal plástico y el dorso, provocando un arqueo de 2 a 5 mm en los bordes.",
+    "Espera al menos 24 horas tras el disparo antes de corregir una copia arqueada y prénsala entre papel libre de ácido bajo 2 a 3 kg planos durante 24 a 48 horas, nunca con calor.",
+    "Limpiar los rodillos de acero con agua destilada en cada cambio de paquete (8 fotos, unos 18 € o 20 USD) elimina restos alcalinos que fuerzan el marco durante los primeros 1,5 segundos de salida."
   ],
   "comparison": {
     "columns": [
-      "Parámetro técnico",
-      "Instax Mini (Fujifilm)",
-      "Polaroid i-Type",
-      "Impresora portátil (4PASS/ZINK)"
+      "Formato / Película",
+      "Dimensiones (mm)",
+      "Sensibilidad y revelado",
+      "Tendencia a doblarse",
+      "Cuidado recomendado"
     ],
     "rows": [
       [
-        "Formato físico",
-        "54 × 86 mm",
-        "88 × 107 mm",
-        "50 × 76 mm / 76 × 76 mm"
+        "Polaroid i-Type (Color)",
+        "107 × 88 mm (marco)",
+        "ISO 640 · 10–15 min",
+        "Alta si seca con calor o humedad",
+        "Secar boca abajo 15 min; esperar 30 días antes de sellar"
       ],
       [
-        "Fotos por cartucho",
-        "10 copias",
-        "8 copias",
-        "10 a 30 hojas según modelo"
+        "Polaroid 600 (Color)",
+        "107 × 88 mm (batería 6 V)",
+        "ISO 640 · 10–15 min",
+        "Alta (sensible a rodillos sucios)",
+        "Limpiar rodillos cada 8 fotos; prensar en plano tras 24 h"
       ],
       [
-        "Costo medio por foto",
-        "0,80 € / $0.85",
-        "2,00 € / $2.10",
-        "0,40 – 0,60 € / $0.45"
+        "Polaroid Go (Color)",
+        "66,6 × 53,9 mm",
+        "ISO 640 · 10–15 min",
+        "Media-alta (formato compacto)",
+        "Proteger de luz UV 10 min; sujetar solo por el borde inferior"
       ],
       [
-        "Ventaja principal",
-        "Fiabilidad y revelado en 90 s",
-        "Estética vintage y gran tamaño",
-        "Eliges y editas desde el móvil"
+        "Instax Mini (Fujifilm)",
+        "86 × 54 mm",
+        "ISO 800 · ~90 s",
+        "Muy baja (base poliéster rígida)",
+        "Evitar calor >40 °C; almacenar en álbum sin PVC"
+      ],
+      [
+        "Instax Square (Fujifilm)",
+        "86 × 72 mm",
+        "ISO 800 · ~90 s",
+        "Baja (curva leve solo por calor)",
+        "Mantener plana los primeros 2 min; guardar en funda PP"
+      ],
+      [
+        "Kodak 4PASS (Cartucho)",
+        "76 × 76 mm / 54 × 86 mm",
+        "Sublimación térmica · ~50 s",
+        "Nula (laminado protector seco)",
+        "No requiere curado húmedo; evitar sol directo prolongado"
       ]
     ]
   },
   "products": [
     {
-      "id": "polaroid-now-gen2",
-      "role": "Polaroid Now Gen 2 (enfoque automático)"
-    },
-    {
       "id": "polaroid-film-itype-doble",
-      "role": "Pack doble película Polaroid i-Type"
+      "role": "Película i-Type recomendada tras limpiar rodillos"
     },
     {
-      "id": "polaroid-go-gen2",
-      "role": "Alternativa ultracompacta Polaroid Go Gen 2"
+      "id": "polaroid-film-600-color",
+      "role": "Película clásica con batería de 6 V integrada"
+    },
+    {
+      "id": "polaroid-now-gen2",
+      "role": "Cámara i-Type con lengüeta protectora y rodillos accesibles"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa instantánea en formato rígido con menor deformación"
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuántas fotos trae cada cartucho actual de Polaroid?",
-      "a": "Todos los cartuchos modernos Polaroid i-Type, 600, SX-70 y Polaroid Go incluyen 8 exposiciones por paquete (los packs dobles de Polaroid Go contienen 2 cartuchos de 8 = 16 fotos)."
+      "q": "¿Se puede enderezar una foto Polaroid doblada con plancha o secador?",
+      "a": "No, nunca apliques calor directo con plancha, secador o radiador. La película Polaroid i-Type y 600 tiene capas plásticas selladas que se deforman por encima de 45 °C, provocando burbujas, delaminación y desviaciones de color irreversibles. Usa siempre prensado en frío entre papel libre de ácido."
     },
     {
-      "q": "¿Debo agitar una foto Polaroid para que se revele más rápido?",
-      "a": "No. Agitar la copia puede separar las capas químicas internas y crear manchas o líneas. Colócala boca abajo en un lugar templado (13–28 °C) durante 10 a 15 minutos."
+      "q": "¿Cuánto tiempo debo esperar antes de aplanar o guardar una Polaroid en un álbum?",
+      "a": "Espera mínimo 24 horas antes de aplicar peso plano para no desplazar la pasta química húmeda del marco. Además, Polaroid recomienda dejar secar las copias al aire libre de polvo durante 30 días completos antes de cerrarlas en fundas plásticas o álbumes herméticos."
     },
     {
-      "q": "¿Qué diferencia hay entre película Polaroid i-Type y 600?",
-      "a": "La película Polaroid 600 lleva una batería integrada para alimentar cámaras vintage de los años 80 y 90; la i-Type no lleva batería, es más económica y funciona con Polaroid Now, Now+, OneStep+ e I-2."
+      "q": "¿Por qué las fotos Polaroid se curvan más que las Fujifilm Instax?",
+      "a": "Las copias Polaroid usan un cartucho más grueso (107 × 88 mm) con pasta reveladora acuosa que tarda de 10 a 15 minutos en reaccionar y semanas en evaporar humedad. En cambio, la película Instax emplea una base de poliéster más rígida que revela en unos 90 segundos."
+    },
+    {
+      "q": "¿Cómo limpiar los rodillos de mi Polaroid si las fotos salen dobladas o con marcas?",
+      "a": "Abre la compuerta frontal sin cartucho instalado, gira manualmente los dos rodillos metálicos y límpialos con un paño de microfibra o bastoncillo humedecido únicamente con agua destilada. No uses alcohol ni disolventes. Repite esta limpieza cada 8 disparos para evitar acumulaciones químicas y atascos."
     }
   ],
   "toc": [
     {
-      "id": "por-que-se-doblan-las-fotos-polaroid-principales-causas",
-      "text": "¿Por qué se doblan las fotos Polaroid? Principales causas"
+      "id": "por-que-las-fotos-polaroid-se-doblan-4-causas-tecnicas",
+      "text": "Por qué las fotos Polaroid se doblan: 4 causas técnicas"
     },
     {
-      "id": "consejos-para-prevenir-que-tus-fotos-polaroid-se-doblen",
-      "text": "Consejos para prevenir que tus fotos Polaroid se doblen"
+      "id": "solucion-paso-a-paso-para-arreglar-fotos-polaroid-dobladas",
+      "text": "Solución paso a paso para arreglar fotos Polaroid dobladas"
     },
     {
-      "id": "paso-a-paso-como-arreglar-una-foto-polaroid-doblada",
-      "text": "Paso a paso: ¿Cómo arreglar una foto Polaroid doblada?"
+      "id": "como-evitar-que-las-fotos-se-doblen-al-disparar",
+      "text": "Cómo evitar que las fotos se doblen al disparar"
     },
     {
-      "id": "las-mejores-practicas-para-almacenar-y-cuidar-tus-fotos-polaroid",
-      "text": "Las mejores prácticas para almacenar y cuidar tus fotos Polaroid"
-    },
-    {
-      "id": "errores-comunes-al-manejar-fotos-polaroid-lo-que-debes-evitar",
-      "text": "Errores comunes al manejar fotos Polaroid: lo que debes evitar"
+      "id": "errores-comunes-y-conservacion-de-calidad-a-largo-plazo",
+      "text": "Errores comunes y conservación de calidad a largo plazo"
     }
   ],
-  "html": "<h2 id=\"por-que-se-doblan-las-fotos-polaroid-principales-causas\">¿Por qué se doblan las fotos Polaroid? Principales causas</h2>\n\n<p>Las fotos Polaroid, a pesar de su estética icónica y vintage, pueden presentar problemas de doblado debido a varias razones. Uno de los motivos más comunes es la manipulación inadecuada durante el proceso de revelado. Cuando las fotos todavía están húmedas, son especialmente <strong>vulnerables</strong> a los daños físicos.</p>\n\n<h3>Humedad y temperatura</h3>\n<p>El <strong>entorno</strong> en el que se almacenan las fotos Polaroid juega un papel crucial en su integridad. La <strong>humedad</strong> y las temperaturas extremas pueden hacer que el papel se expanda o contraiga, lo que provoca doblamientos u ondulaciones. Es recomendable guardar las fotos en lugares secos para evitar estos problemas.</p>\n\n<h3>Presión incorrecta</h3>\n<p>Otro factor a considerar es la aplicación de <strong>presión</strong> indebida sobre las fotos. Una vez desarrolladas, si se colocan objetos pesados sobre ellas o se almacenan en pilas desordenadas, las fotos pueden doblarse con el tiempo. Utilizar álbumes de fotos con bolsillos puede ser una buena solución para mantenerlas planas.</p>\n\n<h3>Calidad del material</h3>\n<p>Finalmente, la <strong>calidad</strong> del material fotográfico también afecta a su durabilidad. Las fotos Polaroid de calidad inferior suelen ser más propensas a doblarse. Invertir en papel fotográfico de alta calidad no solo mejora la apariencia de las fotos, sino que también las protege de deformaciones.</p><h2 id=\"consejos-para-prevenir-que-tus-fotos-polaroid-se-doblen\">Consejos para prevenir que tus fotos Polaroid se doblen</h2>\n\n<p>Las fotos Polaroid son conocidas por su estilo vintage y la instantaneidad de obtener una imagen tangible en segundos. No obstante, su material es sensible, y es común que se doblen si no se manejan adecuadamente. A continuación, te ofrecemos algunos <strong>consejos clave</strong> para asegurarte de que tus fotos Polaroid se mantengan en perfecto estado.</p>\n\n<h3>Almacenamiento adecuado</h3>\n<p>El almacenamiento es fundamental para prevenir el doblado de las fotos Polaroid. Guarda tus imágenes en un <strong>lugar fresco y seco</strong>, preferiblemente en cajas de archivo diseñadas para fotos. Evita exponerlas a la <strong>luz solar directa</strong> o a fuentes de calor que puedan deformarlas con el tiempo.</p>\n\n<h3>Uso de fundas protectoras</h3>\n<p>Considera utilizar fundas o álbumes con protectores de plástico para las fotografías, que ofrecen una barrera adicional contra elementos que podrían dañarlas. Los <strong>álbumes con esquineras</strong> son ideales, ya que sujetan la foto sin aplicar presión directa.</p>\n\n<h3>Manejo cuidadoso</h3>\n<p>Al manipular tus fotos Polaroid, asegúrate de sostenerlas por los bordes para evitar aplicar presión en el centro, lo cual podría causar que se doblen. Siempre maneja con <strong>manos limpias</strong> o utiliza guantes de algodón para prevenir manchas o daños.</p><h2 id=\"paso-a-paso-como-arreglar-una-foto-polaroid-doblada\">Paso a paso: ¿Cómo arreglar una foto Polaroid doblada?</h2>\n<p>Las fotos Polaroid son recuerdos físicos invaluables, pero al ser impresas en un papel más delicado, a menudo pueden resultar dobladas o dañadas. Afortunadamente, hay métodos efectivos para tratar de restaurarlas a su estado original sin causar daños adicionales. En este artículo te explicaremos <strong>cómo arreglar una foto Polaroid doblada</strong> de manera segura.</p>\n\n<h3>Materiales necesarios</h3>\n<ul>\n  <li>Peso plano y pesado (como un libro)</li>\n  <li>Papel encerado o pergamino</li>\n  <li>Superficie plana y limpia</li>\n</ul>\n\n<h3>Instrucciones paso a paso</h3>\n<p>1. <strong>Limpia la superficie:</strong> Coloca la foto Polaroid boca arriba sobre una superficie plana y limpia. Asegúrate de que no haya polvo ni suciedad que pueda adherirse a la superficie de la foto.</p>\n<p>2. <strong>Protege la foto:</strong> Coloca una hoja de papel encerado o pergamino sobre la foto. Esto protegerá la impresión de cualquier daño cuando se aplique peso.</p>\n<p>3. <strong>Aplica peso:</strong> Coloca un libro pesado y plano sobre el papel encerado. Asegúrate de que el peso esté distribuido uniformemente sobre toda la superficie de la foto.</p>\n<p>4. <strong>Espera pacientemente:</strong> Deja la foto bajo el peso durante al menos 24 horas. Este tiempo permitirá que las fibras del papel vuelvan a su posición original de manera natural sin aplicar calor, lo cual podría dañar la imagen.</p><h2 id=\"las-mejores-practicas-para-almacenar-y-cuidar-tus-fotos-polaroid\">Las mejores prácticas para almacenar y cuidar tus fotos Polaroid</h2>\n<p>Almacenar y cuidar adecuadamente tus fotos Polaroid es esencial para preservar tus recuerdos favoritos y asegurarte de que duren muchos años. La exposición a la luz solar directa es uno de los principales factores que puede dañar las imágenes, causando la descomposición de los colores. Por lo tanto, es vital mantener tus fotos alejadas de ventanas y otras fuentes de luz intensa.</p>\n\n<h3>Uso de álbumes de fotos adecuados</h3>\n<p>Utilizar <strong>álbumes de fotos sin ácido</strong> es otra recomendación clave para proteger tus Polaroids. Este tipo de álbumes aseguran que tus fotos no se degraden con el tiempo debido a los químicos que se encuentran en materiales comunes como el papel o adhesivos tradicionales. Además, si prefieres colocar tus fotos en marcos, asegúrate de que el vidrio tenga protección UV para evitar el daño por exposición solar indirecta.</p>\n\n<h3>Condiciones de almacenamiento óptimas</h3>\n<p>El ambiente en el que almacenas tus fotos también juega un papel crucial. Intenta mantener tus Polaroids en un lugar seco, fresco y oscuro, ya que el exceso de humedad puede causar la aparición de moho en las imágenes. Considera el uso de deshumidificadores o paquetes de gel de sílice en tu espacio de almacenamiento para mantener el nivel de humedad bajo control.</p>\n\n<h3>Manejo y organización</h3>\n<p>Al manipular tus fotos Polaroid, siempre es recomendable hacerlo con las manos limpias y secas para evitar dejar marcas de huellas dactilares o manchas de grasa. Puedes organizarlas cronológicamente o según eventos especiales para facilitar su acceso. Siempre que sea posible, manipula las fotos por los bordes y evita aplicar presión directa sobre la superficie de la imagen.</p><h2 id=\"errores-comunes-al-manejar-fotos-polaroid-lo-que-debes-evitar\">Errores comunes al manejar fotos Polaroid: lo que debes evitar</h2>\n\n<p>Las fotos Polaroid siguen siendo un medio popular para capturar momentos únicos, pero su manipulación incorrecta puede llevar a resultados no deseados. Uno de los <strong>errores más comunes</strong> es agitar la foto recién salida de la cámara. A pesar de la creencia popular, esto no ayuda al secado del revelado y, al contrario, puede causar manchas o líneas en la imagen final. Lo mejor es dejar la foto quieta sobre una superficie plana para que se revele correctamente.</p>\n\n<h3>Manejo incorrecto de la temperatura</h3>\n<p>El entorno también juega un papel crucial en el desarrollo de las fotos Polaroid. Exponerlas a <strong>temperaturas extremas</strong> puede afectar la calidad de la imagen. Para obtener los mejores resultados, mantén las fotos alejadas de temperaturas muy altas o muy bajas. Las condiciones óptimas suelen ser ambientes templados, donde el proceso de revelado pueda llevarse a cabo sin interferencias.</p>\n\n<p>Otro error muy frecuente es no proteger las fotos del luz solar directa inmediatamente después de la toma. La luz intensa puede alterar el proceso químico interno de las Polaroids, generando imágenes con <strong>colores desvanecidos o inconsistentes</strong>. Es aconsejable colocar la foto boca abajo o dentro de un libro para protegerla durante al menos un par de minutos hasta que el revelado esté finalizado.</p>\n\n<h3>Manipulación física indebida</h3>\n<p>El manejo físico de las Polaroids necesita ser delicado. Evita tocar la superficie de la imagen hasta que esté completamente revelada. Las huellas dactilares pueden dejar <strong>marcas permanentes</strong> y arruinar el acabado visual. Usa siempre las orillas de la foto para manipularla. Estar atento a estos detalles puede marcar la diferencia entre una foto perfecta y una con imperfecciones.</p>",
-  "words": 1217,
+  "html": "<p>Cuando una foto Polaroid sale de la cámara y se arquea en forma de U o levanta las esquinas, no es un defecto aleatorio del cartucho. La película integral de 107 × 88 mm (i-Type, 600 y SX-70) combina una ventana frontal transparente de Mylar, emulsiones químicas multicapa y un respaldo más absorbente. Esa estructura asimétrica reacciona a la humedad, la temperatura y la presión de los rodillos durante los 10 a 15 minutos de revelado y las semanas posteriores de secado.</p> <h2 id=\"por-que-las-fotos-polaroid-se-doblan-4-causas-tecnicas\">Por qué las fotos Polaroid se doblan: 4 causas técnicas</h2> <p>Para aplicar el remedio correcto sin dañar la imagen, conviene identificar qué fuerza física o química está arqueando el marco de 88 mm de ancho.</p> <h3>1. Contracción desigual de la pasta reveladora</h3>\n<p>En la base blanca más ancha de cada foto se esconde una bolsa sellada con pasta alcalina reveladora. Al pasar por los rodillos, esa bolsa revienta y reparte el reactivo húmedo sobre el área útil de 79 × 79 mm. Conforme la humedad se evapora hacia los bordes, la capa interna se encoge mientras el frontal plástico conserva su rigidez. Ese diferencial produce un arqueo cóncavo de 2 a 5 mm si la copia seca demasiado rápido o sobre una superficie irregular.</p> <h3>2. Rodillos sucios o con restos químicos secos</h3>\n<p>Durante los primeros 1,5 segundos de expulsión, la cámara empuja la fotografía entre dos rodillos metálicos con tolerancia milimétrica. Si queda pasta seca incrustada en un extremo del eje, un lado recibe más presión que el otro. Esto provoca reparto desigual del revelador, bandas transversales y una torsión mecánica permanente desde el borde inferior hasta arriba.</p> <h3>3. Temperatura extrema y humedad ambiental</h3>\n<p>La química Polaroid trabaja de forma estable entre 13 °C y 28 °C, con una humedad relativa del 40 al 50 %. Por encima de 28 °C o bajo sol directo, los bordes se deshidratan antes que el centro y la foto se retuerce en minutos. Por debajo de 13 °C, la pasta se vuelve viscosa y tensiona el soporte. Para entender cómo responden otros soportes químicos al clima, consulta <a href=\"/curiosidades/que-tipo-de-papel-usan-las-camaras-instantaneas/\">Todo sobre el Papel de Cámaras Instantáneas: Tipos y Características</a>.</p> <h3>4. Guardado prematuro en fundas cerradas</h3>\n<p>Aunque la imagen sea visible a los 15 minutos, la reacción interna continúa. Una copia integral necesita hasta 30 días (720 horas) para liberar su humedad residual. Guardarla antes de tiempo en fundas plásticas ajustadas atrapa el vapor, reblandece las capas y fija ondas permanentes.</p> <h2 id=\"solucion-paso-a-paso-para-arreglar-fotos-polaroid-dobladas\">Solución paso a paso para arreglar fotos Polaroid dobladas</h2> <p>Si ya tienes copias arqueadas, puedes recuperar la planitud mediante prensado en frío controlado. Nunca fuerces la curvatura con los dedos ni apliques peso mientras la emulsión siga blanda.</p> <ul>\n<li><strong>Paso 1. Verifica el tiempo mínimo de secado:</strong> Comprueba que hayan pasado al menos 24 horas desde el disparo. Prensar una Polaroid recién expulsada (en los primeros 60 minutos) puede desplazar las capas húmedas o dejar marcas alrededor del marco.</li>\n<li><strong>Paso 2. Revisa que no haya fugas ni grietas:</strong> Inspecciona los bordes traseros y la bolsa inferior. Si hay pasta blanca reseca o fisuras en la lámina frontal, retira el exceso seco con un paño suave antes de apoyar nada encima.</li>\n<li><strong>Paso 3. Coloca la foto entre papel libre de ácido:</strong> Sitúa la copia boca abajo sobre papel archivo libre de ácido o cartulina blanca lisa, y cubre el dorso con una segunda hoja para evitar que la cara brillante se adhiera.</li>\n<li><strong>Paso 4. Aplica peso plano y uniforme:</strong> Pon encima una superficie rígida (como un libro de tapa dura mayor de 12 × 12 cm) y reparte entre 2 y 3 kg de peso estable sobre los 107 × 88 mm sin puntos de presión aislados.</li>\n<li><strong>Paso 5. Espera de 24 a 48 horas en entorno estable:</strong> Deja el conjunto entre 18 °C y 22 °C durante 24 horas. Revisa la planitud; si queda una curva leve de 1 a 2 mm, repite otras 24 horas.</li>\n</ul> <blockquote><strong>Advertencia técnica:</strong> Jamás utilices secador de pelo, plancha de ropa, vapor ni microondas para alisar una Polaroid. Superar los 45 °C ablanda el polímero frontal, altera los tintes cian y magenta y puede separar las capas del marco.</blockquote> <h2 id=\"como-evitar-que-las-fotos-se-doblen-al-disparar\">Cómo evitar que las fotos se doblen al disparar</h2> <p>Prevenir la deformación desde la toma es más seguro que corregir copias ya curadas. Aplica estas cinco rutinas en cada cartucho de 8 fotos:</p> <ul>\n<li><strong>Limpia los rodillos en cada cambio de paquete:</strong> Sin cartucho dentro, abre la compuerta frontal, gira ambos rodillos y límpialos con microfibra humedecida solo con agua destilada. Evita el alcohol o disolventes.</li>\n<li><strong>No agites ni dobles la fotografía al salir:</strong> Agitar una Polaroid moderna rompe la cohesión de la pasta interna y crea pliegues centrales. Sujétala siempre por el borde blanco inferior, sin presionar el cuadrado de 79 × 79 mm.</li>\n<li><strong>Respeta la lengüeta protectora y el secado boca abajo:</strong> Déjala bajo la lengüeta negra unos 1,5 segundos tras la expulsión y colócala boca abajo sobre una mesa plana durante 10 a 15 minutos en color (5 a 10 en blanco y negro).</li>\n<li><strong>Controla la exposición bajo sol intenso:</strong> Disparar a pleno sol sin ajuste acelera el secado térmico del borde. Aprende a regular la luz en nuestra guía sobre <a href=\"/camaras-polaroid/control-exposicion-ev-polaroid-now-gen-2/\">Cómo Regular la Compensación de Exposición (+/- EV) en la Polaroid Now Gen 2</a>.</li>\n<li><strong>Conserva los paquetes sin abrir entre 4 °C y 18 °C:</strong> Guardarlos en plano dentro del frigorífico (nunca congelador) mantiene la pasta fluida. Sácalos 1 hora antes de usar para evitar condensación.</li>\n</ul> <h2 id=\"errores-comunes-y-conservacion-de-calidad-a-largo-plazo\">Errores comunes y conservación de calidad a largo plazo</h2> <p>Muchos usuarios estropean copias bien reveladas por pequeños errores de archivo:</p> <ul>\n<li><strong>Apilar copias cara con espalda recién hechas:</strong> Durante las primeras 48 horas, restos alcalinos del borde pueden manchar la foto superior.</li>\n<li><strong>Usar fundas con PVC:</strong> El policloruro de vinilo amarillea el marco y pega la emulsión. Usa álbumes de polipropileno o poliéster libres de ácido (12 € a 22 € / 14 a 25 USD).</li>\n<li><strong>Pegarlas con cinta adhesiva común:</strong> El adhesivo acrílico traspasa el papel en meses; emplea esquineras de montaje libre de ácido.</li>\n</ul> <p>Si disparas eventos al aire libre con calor intenso y buscas copias planas en 90 segundos sin curado húmedo, revisa <a href=\"/peliculas-y-papel/camaras-compatibles-y-alternativas-instax-mini-contact-sheet/\">Qué Cámaras Usan Instax Mini Contact Sheet y Mejores Alternativas Compatibles</a>. Si prefieres Polaroid i-Type o 600 (ISO 640, unos 18 € por 8 fotos), respetar el secado boca abajo de 15 minutos, esperar 30 días antes de sellarlas y limpiar los rodillos mantendrá tus fotos planas durante años.</p>",
+  "words": 1538,
   "image": {
     "src": "/img/wp/polaroid-las-fotos-se-doblan-guia-rapida.webp",
     "alt": "Guía Rápida: ¿Por Qué las Fotos Polaroid se Doblan y Cómo Solucionarlo?",
@@ -153,5 +176,6 @@
       "oldPath": "/problemas-y-soluciones/polaroid-las-fotos-se-doblan-causas-y-soluciones/",
       "title": "Polaroid: Causas y Soluciones para Fotos Dobladas"
     }
-  ]
+  ],
+  "boostedV2": true
 }

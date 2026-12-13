@@ -9,95 +9,139 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2024-05-26",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Descubre el Tipo de Película Compatible con la Cámara Instax Mini Evo",
-  "seoTitle": "Descubre el Tipo de Película Compatible con la Cámara",
-  "metaDescription": "La cámara Instax Mini Evo ha captado la atención de fotógrafos aficionados y profesionales por igual, gracias a su diseño elegante y su capacidad para…",
+  "seoTitle": "Qué película usa Instax Mini Evo: 86×54 mm, packs y precio",
+  "metaDescription": "La Instax Mini Evo usa película Fujifilm Instax Mini de 86×54 mm e ISO 800. Compara packs de 20 y 40 fotos, precios y bordes para no fallar al comprar.",
   "primaryKeyword": "que pelicula usa instax mini evo",
-  "quickAnswer": "La cámara Instax Mini Evo ha captado la atención de fotógrafos aficionados y profesionales por igual, gracias a su diseño elegante y su capacidad para fusionar la fotografía instantánea con la tecnología digital. Pero, para sacar el máximo provecho de este dispositivo, es crucial entender qué tipo de película utiliza.",
+  "quickAnswer": "La Fujifilm Instax Mini Evo utiliza exclusivamente película instantánea Fujifilm Instax Mini de 86×54 mm (imagen útil de 62×46 mm) con sensibilidad ISO 800. Cada cartucho carga 10 hojas que revelan en 90 segundos y es incompatible con formatos Square, Wide o Polaroid. Para reducir el costo por fotografía, conviene comprar multipacks de 20 o 40 copias.",
   "keyPoints": [
-    "Tipos de Película para Instax Mini Evo",
-    "Consejos para Maximizar la Calidad de las Fotos",
-    "Conclusiones"
+    "Formato físico único: la Mini Evo solo admite cartuchos Instax Mini de 86 × 54 mm (imagen útil de 62 × 46 mm y 10 hojas), excluyendo Square (86 × 72 mm) y Wide (86 × 108 mm).",
+    "Química ISO 800 frente a sensor digital: la película revela en 90 segundos entre 5 °C y 40 °C, mientras el sensor con lente de 28 mm (enfoque desde 10 cm) ajusta entre ISO 100 e ISO 1600 antes de imprimir.",
+    "Impresión OLED de alta precisión: expone en 16 segundos a 25 × 12,5 puntos/mm (635 × 318 dpi) desde memoria interna y rinde ~100 copias por carga con su batería de 3,7 voltios.",
+    "Ahorro real por disparo: los cartuchos individuales cuestan 1,00–1,20 € ($22–$26 MXN) por foto, mientras los packs de 40 unidades bajan el costo a 0,75–0,85 € ($17–$19 MXN)."
   ],
   "comparison": {
     "columns": [
-      "Parámetro técnico",
-      "Instax Mini (Fujifilm)",
-      "Polaroid i-Type",
-      "Impresora portátil (4PASS/ZINK)"
+      "Película / Formato",
+      "Compatibilidad Mini Evo",
+      "Medidas lámina / imagen",
+      "Sensibilidad e ISO",
+      "Hojas y costo aprox. por foto"
     ],
     "rows": [
       [
-        "Formato físico",
-        "54 × 86 mm",
-        "88 × 107 mm",
-        "50 × 76 mm / 76 × 76 mm"
+        "Fujifilm Instax Mini Classic (Pack 20)",
+        "100 % Compatible",
+        "86 × 54 mm / 62 × 46 mm",
+        "ISO 800 (color)",
+        "20 fotos · ~0,85–1,00 € / $18–$21 MXN"
       ],
       [
-        "Fotos por cartucho",
-        "10 copias",
-        "8 copias",
-        "10 a 30 hojas según modelo"
+        "Fujifilm Instax Mini Value Pack (40 hojas)",
+        "100 % Compatible",
+        "86 × 54 mm / 62 × 46 mm",
+        "ISO 800 (color)",
+        "40 fotos · ~0,75–0,85 € / $17–$19 MXN"
       ],
       [
-        "Costo medio por foto",
-        "0,80 € / $0.85",
-        "2,00 € / $2.10",
-        "0,40 – 0,60 € / $0.45"
+        "Fujifilm Instax Mini Monochrome B&N",
+        "100 % Compatible",
+        "86 × 54 mm / 62 × 46 mm",
+        "ISO 800 (blanco y negro)",
+        "10 fotos · ~1,10–1,25 € / $23–$26 MXN"
       ],
       [
-        "Ventaja principal",
-        "Fiabilidad y revelado en 90 s",
-        "Estética vintage y gran tamaño",
-        "Eliges y editas desde el móvil"
+        "Fujifilm Instax Mini Macaron / Contact Sheet",
+        "100 % Compatible",
+        "86 × 54 mm / 62 × 46 mm",
+        "ISO 800 (borde decorativo)",
+        "10 fotos · ~1,05–1,20 € / $22–$25 MXN"
+      ],
+      [
+        "Fujifilm Instax Square Film",
+        "Incompatible (más ancha)",
+        "86 × 72 mm / 62 × 62 mm",
+        "ISO 800 (color)",
+        "10 o 20 fotos · No cabe en el chasis"
+      ],
+      [
+        "Fujifilm Instax Wide Film",
+        "Incompatible (formato panorámico)",
+        "86 × 108 mm / 62 × 99 mm",
+        "ISO 800 (color)",
+        "10 o 20 fotos · No entra en la ranura"
       ]
     ]
   },
   "products": [
     {
-      "id": "instax-mini-evo",
-      "role": "Fujifilm Instax Mini Evo (híbrida con pantalla)"
+      "id": "instax-mini-film-40",
+      "role": "Mejor relación costo por foto (40 hojas)"
     },
     {
-      "id": "instax-mini-film-40",
-      "role": "Pack ahorro 40 fotos Instax Mini"
+      "id": "instax-mini-film-20",
+      "role": "Pack doble estándar (20 hojas)"
+    },
+    {
+      "id": "instax-mini-evo",
+      "role": "Cámara híbrida protagonista"
     },
     {
       "id": "funda-instax-mini-evo",
-      "role": "Funda protectora a medida Mini Evo"
+      "role": "Protección a medida para Mini Evo"
+    },
+    {
+      "id": "album-instax-mini-128",
+      "role": "Archivo para 128 copias de 86 × 54 mm"
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuántas fotos incluye un cartucho de Fujifilm Instax?",
-      "a": "Cada cartucho individual de Instax Mini, Instax Square o Instax Wide contiene exactamente 10 fotos con sensibilidad ISO 800 y revelado completo en unos 90 segundos."
+      "q": "¿La Instax Mini Evo funciona sin película o sin tarjeta microSD?",
+      "a": "Sí. Puedes disparar y guardar alrededor de 45 fotografías en su memoria interna sin insertar película ni tarjeta microSD. Cuando coloques un cartucho Instax Mini de 10 hojas, podrás elegir exactamente qué imágenes imprimir tirando de la palanca lateral, evitando desperdiciar papel en fotos movidas."
     },
     {
-      "q": "¿Se estropea el cartucho si abro la tapa trasera de la Instax?",
-      "a": "Si abres la tapa con fotos pendientes, la lámina superior expuesta a la luz saldrá completamente blanca; cierra la tapa de inmediato para intentar salvar las exposiciones inferiores del cartucho."
+      "q": "¿Cuántas fotos trae cada cartucho y cuánto dura la batería de la Mini Evo?",
+      "a": "Cada cartucho Instax Mini incluye exactamente 10 exposiciones de 86 × 54 mm. Por su parte, la batería interna de 3,7 V recargable por USB tarda entre 2 y 3 horas en cargarse por completo y ofrece autonomía aproximada para imprimir hasta 100 fotografías seguidas."
     },
     {
-      "q": "¿Qué pilas debo usar en una Instax Mini 9, 11 o 12?",
-      "a": "Fujifilm recomienda pilas alcalinas AA de marca reconocida (LR6). Las pilas recargables NiMH suelen entregar menor voltaje (1,2 V frente a 1,5 V) y provocan parpadeos de error en el flash."
+      "q": "¿Puedo usar película Instax Square, Instax Wide o papel Zink en la Mini Evo?",
+      "a": "No. La ranura trasera y los rodillos de revelado están calibrados exclusivamente para cartuchos Fujifilm Instax Mini de 86 × 54 mm. Las películas Square (86 × 72 mm) y Wide (86 × 108 mm) no caben físicamente, y el papel térmico Zink carece de emulsión fotosensible compatible."
+    },
+    {
+      "q": "¿Por qué salen fotos demasiado oscuras, pálidas o negras al imprimir?",
+      "a": "Si la copia sale totalmente negra, probablemente abriste la tapa trasera antes de agotar las 10 fotos y la luz veló el cartucho. Los tonos apagados o verdosos suelen aparecer al revelar por debajo de 5 °C, mientras que una foto lavada indica sobreexposición digital o calor superior a 40 °C."
     }
   ],
   "toc": [
     {
-      "id": "tipos-de-pelicula-para-instax-mini-evo",
-      "text": "Tipos de Película para Instax Mini Evo"
+      "id": "que-pelicula-usa-la-fujifilm-instax-mini-evo-y-sus-medidas-exact",
+      "text": "Qué película usa la Fujifilm Instax Mini Evo y sus medidas exactas"
     },
     {
-      "id": "consejos-para-maximizar-la-calidad-de-las-fotos",
-      "text": "Consejos para Maximizar la Calidad de las Fotos"
+      "id": "tipos-de-cartuchos-instax-mini-compatibles-y-costo-por-fotografi",
+      "text": "Tipos de cartuchos Instax Mini compatibles y costo por fotografía"
     },
     {
-      "id": "conclusiones",
-      "text": "Conclusiones"
+      "id": "como-influye-la-arquitectura-hibrida-de-la-mini-evo-en-la-impres",
+      "text": "Cómo influye la arquitectura híbrida de la Mini Evo en la impresión"
+    },
+    {
+      "id": "como-cargar-un-cartucho-paso-a-paso-sin-velar-las-10-fotos",
+      "text": "Cómo cargar un cartucho paso a paso sin velar las 10 fotos"
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-o-revelar-pelicula-instax-mini-y-c",
+      "text": "Errores frecuentes al comprar o revelar película Instax Mini y cómo evitarlos"
+    },
+    {
+      "id": "que-pack-comprar-segun-tu-uso-y-accesorios-recomendados-para-tu-",
+      "text": "Qué pack comprar según tu uso y accesorios recomendados para tu Mini Evo"
     }
   ],
-  "html": "<p>\n        La <strong>cámara Instax Mini Evo</strong> ha captado la atención de fotógrafos aficionados y profesionales por igual, gracias a su diseño elegante y su capacidad para fusionar la fotografía instantánea con la tecnología digital. Pero, para sacar el máximo provecho de este dispositivo, es crucial entender qué tipo de película utiliza.\n    </p>\n<h2 id=\"tipos-de-pelicula-para-instax-mini-evo\">Tipos de Película para Instax Mini Evo</h2>\n<p>\n        La Instax Mini Evo es compatible con un tipo específico de película que maximiza la calidad de las instantáneas. Este artículo profundiza en los detalles de la película adecuada y ofrece consejos para su uso.\n    </p>\n<h3>Película Instax Mini</h3>\n<p>\n        El tipo de película diseñada específicamente para usar con la <strong>Instax Mini Evo</strong> es la <strong>Película Instax Mini</strong>. Esta película garantiza imágenes claras y vívidas, con colores ricos y detalles finos. Sus dimensiones son de 86 x 54 mm, con un área de imagen de 62 x 46 mm, perfecta para capturar recuerdos en un formato compacto y llevarlos consigo.\n    </p>\n<h3>Características de la Película Instax Mini</h3>\n<ul>\n<li><strong>Dimensiones:</strong> 86 x 54 mm.</li>\n<li><strong>Área de imagen:</strong> 62 x 46 mm.</li>\n<li><strong>Emulsión:</strong> ISO 800, ideal para todo tipo de condiciones de iluminación.</li>\n<li><strong>Compatibilidad:</strong> Exclusiva para la línea Instax Mini, incluida la Instax Mini Evo.</li>\n</ul>\n\n\n\n<h2 id=\"consejos-para-maximizar-la-calidad-de-las-fotos\">Consejos para Maximizar la Calidad de las Fotos</h2>\n<p>\n        Para garantizar que cada foto capturada con tu Instax Mini Evo sea memorable, sigue estos consejos:\n    </p>\n<ul>\n<li><strong>Iluminación:</strong> Aprovecha la luz natural siempre que sea posible. La emulsión ISO 800 de la película es bastante flexible, pero la luz natural ofrece resultados superiores.</li>\n<li><strong>Encuadre:</strong> Utiliza el visor digital de la Instax Mini Evo para planificar tus tomas. Aunque la película tiene un tamaño limitado, una composición cuidadosa puede resultar en imágenes sorprendentes.</li>\n<li><strong>Exposición:</strong> Experimenta con las configuraciones de exposición de la cámara para encontrar el balance perfecto para cada situación.</li>\n</ul>\n<h3>¿Dónde comprar la Película Instax Mini?</h3>\n<p>\n        La película Instax Mini está disponible en una variedad de tiendas, tanto en línea como físicas, incluyendo:\n    </p>\n<ul>\n<li>Tiendas de electrónica y fotografía.</li>\n<li>Tiendas grandes de retail.</li>\n<li>Sitios de eCommerce especializados en fotografía.</li>\n<li>Distribuidores oficiales de Fujifilm.</li>\n</ul>\n<p>\n        Asegúrate de comprar tu película de vendedores confiables para garantizar la autenticidad y la calidad del producto.\n    </p>\n\n<h2 id=\"conclusiones\">Conclusiones</h2>\n<p>\n        La <strong>Instax Mini Evo</strong> es una cámara innovadora que ofrece la satisfacción inmediata de la fotografía instantánea con la flexibilidad de la tecnología digital. Usando la película Instax Mini adecuada y siguiendo los consejos proporcionados, puedes capturar momentos memorables con calidad y estilo. No olvides revisar la fecha de caducidad de la película y almacenarla correctamente para mantener su calidad hasta su uso.\n    </p>",
-  "words": 467,
+  "html": "<h2 id=\"que-pelicula-usa-la-fujifilm-instax-mini-evo-y-sus-medidas-exact\">Qué película usa la Fujifilm Instax Mini Evo y sus medidas exactas</h2>\n<p>La <strong>Fujifilm Instax Mini Evo</strong> utiliza exclusivamente <strong>película instantánea Fujifilm Instax Mini</strong>, el estándar compacto tipo tarjeta de crédito del fabricante. Ningún otro formato analógico ni papel térmico portátil encaja en su compuerta trasera ni responde a su módulo de exposición OLED.</p>\n<p>Antes de comprar consumibles, comprueba estas especificaciones físicas y químicas exactas:</p>\n<ul>\n<li><strong>Medidas exteriores de la lámina:</strong> 86 × 54 mm (8,6 × 5,4 cm), diseñadas para avanzar con precisión entre los rodillos metálicos de revelado.</li>\n<li><strong>Área de imagen útil impresa:</strong> 62 × 46 mm (6,2 × 4,6 cm) en orientación vertical u horizontal, rodeada de un marco rígido con borde inferior más ancho.</li>\n<li><strong>Capacidad por cartucho:</strong> 10 exposiciones selladas en un casete plástico rígido protegido por una lámina negra inicial (dark slide).</li>\n<li><strong>Sensibilidad química nativa:</strong> ISO 800 calibrada para luz día (~5500 K), con tonos de piel naturales y buen contraste.</li>\n<li><strong>Tiempos de expulsión y revelado:</strong> la copia sale en unos <strong>16 segundos</strong> tras tirar de la palanca física y completa su revelado en aproximadamente <strong>90 segundos</strong> entre <strong>5 °C y 40 °C</strong>.</li>\n</ul>\n<blockquote><strong>Compatibilidad estricta:</strong> la Mini Evo no admite cartuchos Fujifilm Instax Square (86 × 72 mm), Instax Wide (86 × 108 mm), películas Polaroid (i-Type, 600 o Go) ni papel térmico Zink sin tinta.</blockquote> <h2 id=\"tipos-de-cartuchos-instax-mini-compatibles-y-costo-por-fotografi\">Tipos de cartuchos Instax Mini compatibles y costo por fotografía</h2>\n<p>Todas las ediciones oficiales de <strong>película Instax Mini</strong> comparten idéntico tamaño de 86 × 54 mm y sensibilidad ISO 800, por lo que funcionan sin ajustes en la Mini Evo. La elección depende del acabado del marco, el tipo de emulsión y el ahorro según el volumen del pack.</p>\n<ul>\n<li><strong>Instax Mini Classic (marco blanco):</strong> la opción más versátil y económica. Como la cámara ofrece 100 combinaciones entre 10 efectos de lente y 10 efectos de película, el borde liso evita recargar la imagen. Se vende en cajas de 10, packs dobles de 20 y multipacks de 40 o 50 hojas.</li>\n<li><strong>Instax Mini Monochrome (blanco y negro):</strong> usa una emulsión monocroma real en lugar de simular escala de grises sobre capas de color, logrando negros profundos y transiciones limpias. Consulta las <a href=\"/peliculas-y-papel/medidas-y-compatibilidad-instax-mini-monochrome-b-n/\">Medidas Exactas en mm y Cámaras Compatibles con Instax Mini Monochrome B&N</a> antes de combinarla con los filtros de la cámara.</li>\n<li><strong>Ediciones con bordes creativos (Macaron, Contact Sheet, Stone Gray, Sprinkles):</strong> conservan el área útil de 62 × 46 mm y la química ISO 800, añadiendo marcos pastel o diseño de tira de contactos. Si dudas entre blanco y negro puro o bordes de color, revisa <a href=\"/peliculas-y-papel/instax-mini-monochrome-b-n-vs-instax-mini-macaron/\">Instax Mini Monochrome B&N vs Instax Mini Macaron: Diferencias en Color, Medidas y Costo por Foto</a>.</li>\n<li><strong>Original Fujifilm frente a compatibles:</strong> la emulsión original mantiene tolerancias exactas en las bolsas de reactivo líquido, reduciendo atascos en rodillos y desviaciones cromáticas al imprimir desde el móvil.</li>\n</ul>\n<p>Comprar cartuchos individuales de 10 hojas encarece cada disparo: ronda los <strong>10–12 €</strong> en España (1,00–1,20 € por foto), <strong>$220–$260 MXN</strong> en México o <strong>$11–$13 USD</strong> en Latinoamérica. Con un pack doble de 20 fotos (17–20 € / $370–$430 MXN) bajas a <strong>0,85–1,00 € por copia</strong>, y con un Value Pack de 40 unidades (30–34 € / $650–$750 MXN) reduces el costo a <strong>0,75–0,85 €</strong>, ahorrando cerca de un 25 %. Para calcular el presupuesto de un viaje o evento, usa nuestra <a href=\"/herramientas/calculadora-cartuchos-y-costo-foto/\">Calculadora de cartuchos y costo por foto</a>.</p> <h2 id=\"como-influye-la-arquitectura-hibrida-de-la-mini-evo-en-la-impres\">Cómo influye la arquitectura híbrida de la Mini Evo en la impresión</h2>\n<p>Conviene distinguir la sensibilidad fija de la película (ISO 800) del funcionamiento interno de la cámara. A diferencia de modelos analógicos puros como la Instax Mini 12, la <strong>Instax Mini Evo es híbrida digital-analógica</strong> y separa la captura de la impresión.</p>\n<p>Cuando pulsas el disparador no consumes película. Su sensor CMOS de 1/5 de pulgada (unos 4,9 MP, 2560 × 1920 px) capta la escena mediante un objetivo de <strong>28 mm f/2.0</strong> con enfoque mínimo a <strong>10 cm</strong>. La electrónica ajusta automáticamente la sensibilidad digital entre <strong>ISO 100 e ISO 1600</strong> y la obturación entre <strong>1/4 s y 1/8000 s</strong>, guardando los archivos en memoria interna (~45 fotos) o tarjeta microSD.</p>\n<p>Solo gastas una lámina ISO 800 al revisar la pantalla LCD de 3 pulgadas y tirar de la palanca lateral de impresión:</p>\n<ul>\n<li><strong>Resolución desde la cámara:</strong> al imprimir capturas de memoria interna o microSD, el módulo OLED expone a <strong>25 × 12,5 puntos/mm (635 × 318 dpi)</strong> para ofrecer máxima nitidez.</li>\n<li><strong>Resolución desde el teléfono:</strong> las fotografías enviadas por Bluetooth desde la app móvil se imprimen a <strong>12,5 puntos/mm (318 dpi)</strong>, suficientes para un tamaño de 62 × 46 mm sin pixelado visible.</li>\n<li><strong>Modos Instax-Rich e Instax-Natural:</strong> permiten elegir entre colores vibrantes y contrastados o tonos suaves clásicos sobre el mismo cartucho Classic.</li>\n<li><strong>Batería y alimentación:</strong> incorpora una batería interna de <strong>3,7 voltios</strong> recargable a 5 V por USB (USB-C en la versión actual o Micro-USB en el modelo original) en <strong>2 a 3 horas</strong>, con autonomía para unas <strong>100 impresiones por carga</strong> (10 cartuchos).</li>\n</ul> <h2 id=\"como-cargar-un-cartucho-paso-a-paso-sin-velar-las-10-fotos\">Cómo cargar un cartucho paso a paso sin velar las 10 fotos</h2>\n<p>Manipular mal el casete puede velar la primera copia por entrada de luz o dañar los sobres químicos. Sigue estos cinco pasos al recargar tu cámara:</p>\n<ul>\n<li><strong>1. Revisa el contador antes de abrir:</strong> verifica en la pantalla que el indicador marca <strong>0</strong>. Abrir la puerta con hojas dentro expone la emulsión ISO 800 a la luz ambiente y arruina las exposiciones restantes.</li>\n<li><strong>2. Sujeta el cartucho solo por los bordes:</strong> abre el sobre metalizado a la sombra y toma el casete negro por los laterales rígidos. Nunca presiones las dos ventanas rectangulares traseras ni toques la lámina negra protectora.</li>\n<li><strong>3. Alinea las marcas amarillas:</strong> abre la compuerta posterior deslizando el pestillo superior y haz coincidir la pestaña amarilla del cartucho con la muesca amarilla del compartimento interno.</li>\n<li><strong>4. Cierra hasta escuchar el clic:</strong> la Mini Evo expulsará automáticamente la tapa negra protectora (dark slide) por la ranura superior en unos segundos y mostrará <strong>10</strong> fotos disponibles.</li>\n<li><strong>5. Protege el revelado durante 90 segundos:</strong> cuando la foto salga en unos 16 segundos, tómala por el borde inferior blanco y colócala boca abajo lejos del sol directo mientras se forma la imagen.</li>\n</ul> <h2 id=\"errores-frecuentes-al-comprar-o-revelar-pelicula-instax-mini-y-c\">Errores frecuentes al comprar o revelar película Instax Mini y cómo evitarlos</h2>\n<p>Casi todos los fallos de color o atascos se deben a errores evitables de compra, temperatura o almacenamiento:</p>\n<ul>\n<li><strong>Comprar Instax Square o Wide por descuido:</strong> en tiendas online las cajas lucen muy similares. Verifica siempre que el envase indique Instax Mini y medidas de <strong>86 × 54 mm</strong>.</li>\n<li><strong>Agitar la fotografía recién expulsada:</strong> sacudir la copia en el aire no acelera los 90 segundos; al contrario, puede desplazar el reactivo líquido interno y provocar manchas o líneas blancas.</li>\n<li><strong>Imprimir por debajo de 5 °C sin abrigo:</strong> con frío intenso el revelado se vuelve lento y arroja dominantes verdosas. Guarda la lámina recién salida dentro de un bolsillo interior junto al cuerpo durante los dos primeros minutos.</li>\n<li><strong>Exponer cartuchos a escáneres CT de aeropuerto:</strong> la película ISO 800 es sensible a rayos X potentes en equipaje facturado y tomógrafos modernos. Lleva los packs en cabina y solicita inspección manual.</li>\n<li><strong>Almacenar cajas cerca de fuentes de calor:</strong> conserva los sobres cerrados por debajo de 25 °C y respeta la fecha de caducidad (habitualmente 24 meses desde fabricación) para evitar tintes magenta o negros lavados.</li>\n</ul> <h2 id=\"que-pack-comprar-segun-tu-uso-y-accesorios-recomendados-para-tu-\">Qué pack comprar según tu uso y accesorios recomendados para tu Mini Evo</h2>\n<p>Como la Mini Evo permite previsualizar y descartar capturas antes de imprimir, puedes ajustar la compra de película a tu ritmo real:</p>\n<ul>\n<li><strong>Uso ocasional o regalo inicial:</strong> el <strong>pack doble de 20 hojas Classic</strong> cubre dos cargas completas sin gastar de más ni dejar cartuchos almacenados durante meses.</li>\n<li><strong>Viajes, bodas o impresión frecuente desde el móvil:</strong> el <strong>Value Pack de 40 hojas</strong> reduce alrededor de un 25 % el precio por copia y cabe sobradamente dentro de la autonomía de 100 disparos de la batería de 3,7 V. Para retratos con estética clásica, suma una caja de <strong>Instax Mini Monochrome B&N</strong>.</li>\n<li><strong>Protección y archivo:</strong> la carcasa retro y la pantalla trasera de 3 pulgadas agradecen una <strong>funda específica para Instax Mini Evo</strong> que proteja el objetivo de 28 mm al transportarla. Para guardar tus copias de 86 × 54 mm sin polvo ni humedad, un <strong>álbum Instax Mini de 128 bolsillos</strong> organiza más de doce cartuchos sin doblar los marcos.</li>\n</ul>",
+  "words": 1884,
   "image": {
     "src": "/img/wp/que-pelicula-usa-instax-mini-evo.webp",
     "alt": "Descubre el Tipo de Película Compatible con la Cámara Instax Mini Evo",
@@ -107,5 +151,6 @@
   "wpThumbUrl": "https://fotobonita.com/wp-content/uploads/2024/05/¿Que-tipo-de-pelicula-utiliza-la-camara-Instax-Mini-Evo.jpg",
   "originalWpPath": "/curiosidades/que-tipo-de-pelicula-utiliza-la-camara-instax-mini-evo/",
   "wpDecision": "change_url_301",
-  "mergedFrom": []
+  "mergedFrom": [],
+  "boostedV2": true
 }

@@ -121,10 +121,27 @@ for (const { doc, file, src } of allDocs) {
       }
     }
   } else {
-    // Validación WP depurados
-    for (const re of [/t[íi]tulo seo\s*:/i, /\[final\]/i, /play on youtube/i]) {
+    // Validación estricta de artículos WP potenciados
+    const minW = doc.type === "transactional" ? 1100 : 850;
+    if (words < minW) {
+      errors.push(`${file}: palabras insuficientes en WP (${words} < ${minW} para ${doc.type})`);
+    }
+    const md = (doc.metaDescription || "").trim();
+    if (md.length < 115 || md.endsWith("…")) {
+      errors.push(`${file}: metaDescription WP débil o truncada (${md.length} chars)`);
+    }
+    if (!doc.faqs || doc.faqs.length < 3) {
+      errors.push(`${file}: faltan FAQs en WP (mínimo 3)`);
+    }
+    if (!doc.products || doc.products.length < 1) {
+      errors.push(`${file}: faltan productos Amazon en WP`);
+    }
+    if (!doc.comparison?.rows?.length || doc.comparison.rows.length < 3) {
+      errors.push(`${file}: falta tabla técnica en WP`);
+    }
+    for (const re of BANNED_RE) {
       if (re.test(fullText)) {
-        errors.push(`${file}: residuo WP detectado (${re})`);
+        errors.push(`${file}: frase prohibida o residuo WP detectado (${re})`);
       }
     }
   }

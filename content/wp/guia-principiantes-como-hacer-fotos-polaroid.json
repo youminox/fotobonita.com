@@ -9,104 +9,150 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2024-05-26",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Cómo Hacer Fotos en Polaroid: Guía Completa Para Principiantes",
-  "seoTitle": "Cómo Hacer Fotos en Polaroid",
-  "metaDescription": "Tener una cámara Polaroid en tus manos es como tener un trozo de historia de la fotografía instantánea. Este icono de la cultura popular no solo ha…",
+  "seoTitle": "Guía Principiantes: Cómo Hacer Fotos Polaroid (7 Pasos)",
+  "metaDescription": "Aprende cómo hacer fotos Polaroid sin desperdiciar cartuchos de 8 copias (~2 €/foto): distancia mínima, luz, revelado en 15 min y qué cámara elegir.",
   "primaryKeyword": "guia principiantes como hacer fotos polaroid",
-  "quickAnswer": "Tener una cámara Polaroid en tus manos es como tener un trozo de historia de la fotografía instantánea. Este icono de la cultura popular no solo ha resistido la prueba del tiempo, sino que también ha visto un resurgimiento en la era digital. Si eres un principiante en este arte, aquí encontrarás una guía completa para…",
+  "quickAnswer": "Para hacer fotos Polaroid nítidas carga un cartucho de 8 copias (i-Type o 600 según tu cámara), colócate a más de 55 cm del sujeto con luz natural a tu espalda y mantén firme la cámara al disparar. Cuando salga la foto, protégela bajo la lengüeta negra unos segundos y déjala revelar boca abajo a 13–28 °C durante 10–15 minutos sin agitarla.",
   "keyPoints": [
-    "Eligiendo tu Cámara Polaroid",
-    "Entendiendo la Película Polaroid",
-    "Consejos para Tomar la Foto Perfecta",
-    "Cuidado y Mantenimiento de tu Cámara Polaroid"
+    "Cada cartucho Polaroid i-Type o 600 incluye 8 copias de 88 × 107 mm (área útil 79 × 79 mm) a ISO 640, con un costo medio de 1,90–2,20 € (~$2.00–$2.30 USD) por disparo.",
+    "La película Polaroid 600 integra una pila de 6 voltios para cámaras vintage, mientras que la i-Type carece de batería y ahorra 2–4 € por pack en cuerpos USB-C como Polaroid Now Gen 2.",
+    "La óptica dual de Polaroid Now Gen 2 enfoca entre 55–130 cm en primer plano y 60 cm–infinito; disparar por debajo de 55 cm produce retratos borrosos incluso con luz solar.",
+    "El revelado completo tarda 10 a 15 minutos entre 13 °C y 28 °C (90 segundos en Instax); agitar la copia o bajar de 10 °C genera vetas blancas y tonos azulados."
   ],
   "comparison": {
     "columns": [
-      "Parámetro técnico",
-      "Instax Mini (Fujifilm)",
-      "Polaroid i-Type",
-      "Impresora portátil (4PASS/ZINK)"
+      "Modelo / Cámara",
+      "Película compatible (mm)",
+      "Distancia mín. enfoque",
+      "Control de exposición",
+      "Alimentación",
+      "Precio aprox. (ES / USD)"
     ],
     "rows": [
       [
-        "Formato físico",
-        "54 × 86 mm",
-        "88 × 107 mm",
-        "50 × 76 mm / 76 × 76 mm"
+        "Polaroid Now Gen 2",
+        "i-Type y 600 (88 × 107 mm)",
+        "55 cm (doble lente AF)",
+        "Compensación -0,5 / 0 / +0,5 EV + doble exp.",
+        "Batería interna USB-C (15 packs)",
+        "~125–139 € / $115–130"
       ],
       [
-        "Fotos por cartucho",
-        "10 copias",
-        "8 copias",
-        "10 a 30 hojas según modelo"
+        "Polaroid Now+ Gen 2",
+        "i-Type y 600 (88 × 107 mm)",
+        "40 cm (cerca) / 100 cm (estándar)",
+        "App Bluetooth (f/11–f/64, trípode) + 5 filtros",
+        "Batería interna USB-C",
+        "~145–165 € / $135–150"
       ],
       [
-        "Costo medio por foto",
-        "0,80 € / $0.85",
-        "2,00 € / $2.10",
-        "0,40 – 0,60 € / $0.45"
+        "Polaroid Go Gen 2",
+        "Polaroid Go (53,9 × 66,6 mm)",
+        "45 cm (lente fija)",
+        "Automática f/9–f/42 + doble exposición",
+        "Batería interna USB-C",
+        "~85–95 € / $80–90"
       ],
       [
-        "Ventaja principal",
-        "Fiabilidad y revelado en 90 s",
-        "Estética vintage y gran tamaño",
-        "Eliges y editas desde el móvil"
+        "Polaroid I-2",
+        "i-Type, 600 y SX-70 (88 × 107 mm)",
+        "40 cm (enfoque LiDAR)",
+        "Manual completo (f/8–f/64, 1/250 s–30 s)",
+        "Batería interna USB-C",
+        "~580–650 € / $599–649"
+      ],
+      [
+        "Polaroid 600 Vintage (ej. OneStep)",
+        "Solo Polaroid 600 (88 × 107 mm)",
+        "60–120 cm según modelo",
+        "Deslizador mecánico claro / oscuro",
+        "Pila 6 V en el cartucho",
+        "~50–90 € / $55–95 (usada)"
+      ],
+      [
+        "Fujifilm Instax Mini 12 (Alternativa)",
+        "Instax Mini (54 × 86 mm)",
+        "30–50 cm (modo close-up)",
+        "Exposición automática (revelado 90 s)",
+        "2 pilas AA",
+        "~85–95 € / $75–85"
       ]
     ]
   },
   "products": [
     {
       "id": "polaroid-now-gen2",
-      "role": "Polaroid Now Gen 2 (enfoque automático)"
+      "role": "Mejor Polaroid para empezar (i-Type con autofocus)"
     },
     {
-      "id": "polaroid-film-itype-doble",
-      "role": "Pack doble película Polaroid i-Type"
+      "id": "polaroid-now-plus-gen2",
+      "role": "Control manual por App y 5 filtros creativos"
     },
     {
       "id": "polaroid-go-gen2",
-      "role": "Alternativa ultracompacta Polaroid Go Gen 2"
+      "role": "Opción ultracompacta de bolsillo USB-C"
+    },
+    {
+      "id": "polaroid-film-itype-doble",
+      "role": "Pack ahorro 16 fotos i-Type (sin batería)"
+    },
+    {
+      "id": "polaroid-film-600-color",
+      "role": "Película con batería 6 V para cámaras vintage"
+    },
+    {
+      "id": "instax-mini-12",
+      "role": "Alternativa más económica por foto (10 copias/pack)"
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuántas fotos trae cada cartucho actual de Polaroid?",
-      "a": "Todos los cartuchos modernos Polaroid i-Type, 600, SX-70 y Polaroid Go incluyen 8 exposiciones por paquete (los packs dobles de Polaroid Go contienen 2 cartuchos de 8 = 16 fotos)."
+      "q": "¿Qué película debo comprar para una cámara Polaroid si soy principiante?",
+      "a": "Depende del modelo. Las cámaras modernas (Polaroid Now Gen 2, Now+ Gen 2 e I-2) usan película i-Type sin batería, unos 2 a 4 € más barata por cartucho. Las Polaroid vintage de los años 80 y 90 exigen película Polaroid 600 (con pila de 6 V integrada) o SX-70."
     },
     {
-      "q": "¿Debo agitar una foto Polaroid para que se revele más rápido?",
-      "a": "No. Agitar la copia puede separar las capas químicas internas y crear manchas o líneas. Colócala boca abajo en un lugar templado (13–28 °C) durante 10 a 15 minutos."
+      "q": "¿Por qué mis primeras fotos Polaroid salen negras, borrosas o quemadas?",
+      "a": "Salen negras si disparas en interiores sin flash porque la película ISO 640 exige mucha luz. Salen borrosas por acercarte a menos de 55 cm o mover el pulso. Salen quemadas al apuntar a contraluz directo o dejar el selector en +0,5 EV bajo sol intenso."
     },
     {
-      "q": "¿Qué diferencia hay entre película Polaroid i-Type y 600?",
-      "a": "La película Polaroid 600 lleva una batería integrada para alimentar cámaras vintage de los años 80 y 90; la i-Type no lleva batería, es más económica y funciona con Polaroid Now, Now+, OneStep+ e I-2."
+      "q": "¿Cuánto tiempo tarda en revelarse una foto Polaroid y cómo cuidarla al salir?",
+      "a": "Una copia Polaroid en color tarda entre 10 y 15 minutos en revelarse por completo (en blanco y negro, de 5 a 10 minutos). No la agites ni la dobles: déjala bajo la lengüeta negra unos segundos y colócala boca abajo sobre una superficie plana entre 13 °C y 28 °C."
+    },
+    {
+      "q": "¿Conviene más comprar una Polaroid Now Gen 2 o una Fujifilm Instax para empezar?",
+      "a": "Si buscas el formato clásico cuadrado de 88 × 107 mm y estética retro con doble exposición, elige la Polaroid Now Gen 2 (~2,00 € por disparo). Si priorizas ahorrar en recambios (~0,80–0,95 € por foto) y revelado en 90 segundos, te conviene una Fujifilm Instax Mini 12."
     }
   ],
   "toc": [
     {
-      "id": "eligiendo-tu-camara-polaroid",
-      "text": "Eligiendo tu Cámara Polaroid"
+      "id": "que-camara-y-pelicula-polaroid-elegir-antes-de-tu-primer-carrete",
+      "text": "Qué cámara y película Polaroid elegir antes de tu primer carrete"
     },
     {
-      "id": "entendiendo-la-pelicula-polaroid",
-      "text": "Entendiendo la Película Polaroid"
+      "id": "como-preparar-la-camara-y-cargar-el-cartucho-sin-velar-fotos",
+      "text": "Cómo preparar la cámara y cargar el cartucho sin velar fotos"
     },
     {
-      "id": "consejos-para-tomar-la-foto-perfecta",
-      "text": "Consejos para Tomar la Foto Perfecta"
+      "id": "como-hacer-fotos-en-polaroid-paso-a-paso-luz-enfoque-y-exposicio",
+      "text": "Cómo hacer fotos en Polaroid paso a paso: luz, enfoque y exposición"
     },
     {
-      "id": "cuidado-y-mantenimiento-de-tu-camara-polaroid",
-      "text": "Cuidado y Mantenimiento de tu Cámara Polaroid"
+      "id": "revelado-temperatura-y-conservacion-de-tus-copias-polaroid",
+      "text": "Revelado, temperatura y conservación de tus copias Polaroid"
     },
     {
-      "id": "conclusion",
-      "text": "Conclusión"
+      "id": "errores-frecuentes-de-principiantes-y-como-solucionarlos",
+      "text": "Errores frecuentes de principiantes y cómo solucionarlos"
+    },
+    {
+      "id": "como-ahorrar-en-pelicula-y-que-pack-comprar-para-empezar",
+      "text": "Cómo ahorrar en película y qué pack comprar para empezar"
     }
   ],
-  "html": "<p>Tener una <strong>cámara Polaroid</strong> en tus manos es como tener un trozo de historia de la fotografía instantánea. Este icono de la cultura popular no solo ha resistido la prueba del tiempo, sino que también ha visto un resurgimiento en la era digital. Si eres un principiante en este arte, aquí encontrarás una guía completa para capturar esos momentos mágicos con tu cámara Polaroid.</p>\n<h2 id=\"eligiendo-tu-camara-polaroid\">Eligiendo tu Cámara Polaroid</h2>\n\n\n\n<p>Antes de sumergirte en el mundo de la fotografía Polaroid, lo primero es elegir la cámara perfecta. Hay varios modelos disponibles, desde las clásicas <strong>Polaroid 600</strong> y <strong>SX-70</strong>, hasta las más modernas como la <strong>Polaroid Now</strong> o la <strong>OneStep+</strong>.</p>\n<h3>Consideraciones al elegir una cámara Polaroid</h3>\n<ul>\n<li><strong>Modelo de la cámara:</strong> Investiga las características y capacidades de cada modelo.</li>\n<li><strong>Tipo de película:</strong> Asegúrate de conocer el tipo de película que utiliza cada cámara, como la i-Type o 600.</li>\n<li><strong>Funciones adicionales:</strong> Algunas cámaras ofrecen características como conexión Bluetooth, modos de exposición múltiple y filtros de lente.</li>\n</ul>\n<h2 id=\"entendiendo-la-pelicula-polaroid\">Entendiendo la Película Polaroid</h2>\n<p>El alma de la fotografía Polaroid es su película. Elegir el tipo correcto de película es crucial para el resultado final de tus fotos.</p>\n<h3>Tipos de película Polaroid</h3>\n<ul>\n<li><strong>Color:</strong> Perfecta para capturar la vida en toda su gama cromática.</li>\n<li><strong>Blanco y negro:</strong> Ideal para agregar un toque nostálgico y artístico a tus imágenes.</li>\n<li><strong>Especiales:</strong> Películas con marcos de diseño y ediciones limitadas para darle un estilo único a tus fotos.</li>\n</ul>\n\n<h2 id=\"consejos-para-tomar-la-foto-perfecta\">Consejos para Tomar la Foto Perfecta</h2>\n<p>Tomar una buena fotografía con una Polaroid implica más que simplemente presionar el botón. Aquí hay algunos consejos para mejorar tus habilidades fotográficas:</p>\n<h3>Antes de disparar</h3>\n<ul>\n<li>Comprueba la iluminación. La luz natural es tu mejor aliada.</li>\n<li>Elige bien el encuadre. Experimenta con distintas composiciones.</li>\n<li>Ten en cuenta la distancia. La mayoría de las cámaras Polaroid tienen una distancia mínima de enfoque.</li>\n</ul>\n<h3>Al tomar la foto</h3>\n<ul>\n<li>Mantenla cámara estable. Usa ambas manos o un trípode para evitar fotos borrosas.</li>\n<li>Considera el tiempo de exposición. Algunas cámaras permiten modificarlo para adaptarse a la luz disponible.</li>\n<li>No tengas miedo de experimentar. La belleza de la fotografía instantánea es su imprevisibilidad.</li>\n</ul>\n<h2 id=\"cuidado-y-mantenimiento-de-tu-camara-polaroid\">Cuidado y Mantenimiento de tu Cámara Polaroid</h2>\n<p>Mantener tu cámara Polaroid en buenas condiciones garantizará su funcionamiento óptimo a lo largo de los años. Aquí tienes algunos consejos de mantenimiento:</p>\n<ul>\n<li>Guarda tu cámara en un lugar seco y fresco.</li>\n<li>Limpiar regularmente la lente con un paño suave para evitar manchas en las fotos.</li>\n<li>Cambia las baterías o carga tu cámara según sea necesario para estar siempre listo para disparar.</li>\n</ul>\n<h2 id=\"conclusion\">Conclusión</h2>\n\n<p>Hacer fotos en Polaroid es una experiencia única que combina nostalgia y creatividad. Siguiendo esta <strong>guía para principiantes</strong>, estarás un paso más cerca de dominar el arte de la fotografía instantánea. No olvides disfrutar del proceso y dejar que tu estilo personal se refleje en cada imagen que captures.</p>",
-  "words": 526,
+  "html": "<p>Disparar con una cámara Polaroid cuesta entre <strong>1,90 € y 2,20 € (~$2.00–$2.30 USD) por foto</strong> en cartuchos de solo 8 exposiciones. Dominar la distancia de enfoque, la luz y el tipo de película antes de apretar el obturador evita perder decenas de euros en copias negras, borrosas o lavadas desde el primer carrete.</p> <p>En esta guía técnica para principiantes verás qué cámara y película elegir según tu presupuesto, cómo cargar el cartucho paso a paso, qué ajustes usar en interior o exterior y cómo proteger la química durante los 15 minutos de revelado.</p> <h2 id=\"que-camara-y-pelicula-polaroid-elegir-antes-de-tu-primer-carrete\">Qué cámara y película Polaroid elegir antes de tu primer carrete</h2> <p>El fallo más caro al empezar es confundir los cuatro formatos de película Polaroid actuales. Comprueba la compatibilidad exacta de tu equipo antes de comprar recambios:</p> <ul>\n<li><strong>Polaroid i-Type (88 × 107 mm, 8 fotos, ISO 640):</strong> No lleva batería interna porque las cámaras modernas cargan por USB-C. Un pack doble de 16 copias cuesta ~30–35 € (~1,88–2,18 €/foto) y funciona en Polaroid Now Gen 2, Now+ Gen 2, OneStep 2/+, Lab e I-2.</li>\n<li><strong>Polaroid 600 (88 × 107 mm, 8 fotos, ISO 640):</strong> Integra una pila plana de <strong>6 voltios</strong> en el cartucho para alimentar cámaras vintage de los años 80 y 90. Cuesta ~19–22 € por 8 disparos; sirve en cuerpos i-Type, aunque pagas la batería sin necesitarla.</li>\n<li><strong>Polaroid Go (53,9 × 66,6 mm, 16 fotos por pack doble):</strong> Exclusiva para Polaroid Go y Go Gen 2. Baja el costo a ~1,20–1,38 € por foto con imagen útil de 47 × 46 mm.</li>\n<li><strong>Polaroid SX-70 (88 × 107 mm, 8 fotos, ISO 160):</strong> Para cámaras plegables clásicas SX-70; requiere cuatro veces más luz que i-Type.</li>\n</ul> <p>Si estás eligiendo cámara nueva, la <strong>Polaroid Now Gen 2</strong> (~125–139 € / $115–130) es la compra más equilibrada: doble lente autofocus, batería USB-C para 15 cartuchos, temporizador y doble exposición. Si quieres control manual desde el móvil (prioridad de apertura f/11–f/64, modo trípode y 5 filtros físicos), sube a la <strong>Polaroid Now+ Gen 2</strong> (~145–165 € / $135–150); tienes todos los detalles frente al modelo anterior en <a href=\"/camaras-polaroid/polaroid-now-plus-gen-2-vs-polaroid-onestep-plus/\">Polaroid Now+ Gen 2 vs Polaroid OneStep+: Comparativa de Óptica, Película y Costo por Foto</a>.</p> <p>Si buscas disparar en fiestas con un presupuesto por copia más bajo, revisa <a href=\"/camaras-polaroid/polaroid-now-gen-2-vs-now-plus-vs-instax/\">Polaroid Now Gen 2 vs Now+ vs Instax: Comparativa de Costo por Foto y Calidad</a>, ya que una Fujifilm Instax Mini 12 reduce el gasto a ~0,80–0,95 € por fotografía en packs de 40.</p> <h2 id=\"como-preparar-la-camara-y-cargar-el-cartucho-sin-velar-fotos\">Cómo preparar la cámara y cargar el cartucho sin velar fotos</h2> <p>Una película mal almacenada o una puerta abierta antes de tiempo arruina las 8 láminas. Sigue esta secuencia cada vez que cargues un paquete nuevo:</p> <ul>\n<li><strong>Paso 1 — Comprueba la caducidad:</strong> Usa la película dentro de los <strong>12 meses posteriores a la fecha de producción</strong> impresa en la caja. Conserva los packs cerrados en nevera (4–18 °C, nunca congelador) y sácalos 1 hora antes para evitar condensación.</li>\n<li><strong>Paso 2 — Revisa la carga:</strong> En Now Gen 2, Now+ Gen 2 y Go Gen 2 verifica el LED verde de batería USB-C. En modelos 600 vintage, el motor depende de la pila de 6 V del cartucho.</li>\n<li><strong>Paso 3 — Limpia los rodillos:</strong> Abre la compuerta frontal y limpia los dos rodillos metálicos con un paño de microfibra ligeramente húmedo. La pasta química seca provoca puntos blancos repetidos en cada foto.</li>\n<li><strong>Paso 4 — Inserta el cartucho plano:</strong> Sujétalo solo por los bordes laterales, deslízalo hasta el clic y cierra la puerta. La cámara expulsará el cartón negro protector (<em>dark slide</em>) y el contador trasero marcará <strong>8</strong>.</li>\n</ul> <blockquote><strong>Regla crítica:</strong> Una vez expulsado el cartón negro, no vuelvas a abrir la compuerta hasta que el contador marque 0. Medio segundo de luz directa velará la primera lámina y estropeará los bordes del resto.</blockquote> <h2 id=\"como-hacer-fotos-en-polaroid-paso-a-paso-luz-enfoque-y-exposicio\">Cómo hacer fotos en Polaroid paso a paso: luz, enfoque y exposición</h2> <p>La película Polaroid ofrece menor rango dinámico que un móvil: no recupera sombras negras ni cielos quemados. Controla estas tres variables antes de disparar.</p> <h3>Iluminación y uso obligatorio del flash</h3> <p>Coloca el sol o la ventana principal <strong>a tu espalda o a 45 grados</strong> iluminando de frente al sujeto. Evita retratos con ventanas brillantes detrás: el fotómetro medirá el fondo y la cara saldrá oscura.</p> <p>En interiores dispara <strong>siempre con el flash activado</strong>. A ISO 640 y apertura máxima f/11 (Now Gen 2) o f/9 (Go Gen 2), apagar el flash en una sala fuerza velocidades lentas de hasta 1 segundo, generando fotos movidas y subexpuestas. Mantén al sujeto dentro del alcance efectivo del flash: entre <strong>0,6 y 3 metros</strong>.</p> <h3>Distancia mínima de enfoque y error de paralaje</h3> <p>Respeta la distancia mínima de cada óptica para evitar retratos desenfocados:</p> <ul>\n<li><strong>Polaroid Now Gen 2:</strong> Doble lente automática (55–130 cm en retrato y 60 cm–infinito en paisaje). No bajes de <strong>55 cm</strong>.</li>\n<li><strong>Polaroid Now+ Gen 2:</strong> Llega hasta <strong>40 cm</strong> en zona cercana.</li>\n<li><strong>Polaroid Go Gen 2:</strong> Mínimo de <strong>45 cm</strong>, ideal para selfies con el espejo frontal a brazo estirado.</li>\n<li><strong>Polaroid I-2:</strong> Enfoque LiDAR preciso desde <strong>40 cm</strong> hasta infinito.</li>\n</ul> <p>Recuerda el <strong>error de paralaje</strong>: el visor óptico está ligeramente arriba y a la izquierda respecto al objetivo. Entre 55 cm y 1 metro deja un poco más de aire sobre la cabeza para no recortar la frente.</p> <h3>Compensación de exposición (-0,5 / 0 / +0,5 EV)</h3> <p>En Polaroid Now Gen 2, Now+ y Go Gen 2 mantén pulsado 1 segundo el botón del flash para cambiar la exposición:</p> <ul>\n<li><strong>Menos (-0,5 EV):</strong> Playas, nieve, sol de mediodía o fachadas blancas.</li>\n<li><strong>Centro (0 EV):</strong> Días nublados, sombra luminosa o interiores estándar con flash.</li>\n<li><strong>Más (+0,5 EV):</strong> Contraluces suaves, escenas oscuras o sujetos lejos del flash.</li>\n</ul> <h2 id=\"revelado-temperatura-y-conservacion-de-tus-copias-polaroid\">Revelado, temperatura y conservación de tus copias Polaroid</h2> <p>Pulsa el disparador suavemente y mantén la cámara inmóvil 1 segundo mientras sale la foto. Déjala bajo la <strong>lengüeta negra protectora (frog tongue)</strong> entre <strong>5 y 10 segundos</strong> para bloquear la luz UV inicial, y retírala sujetándola únicamente por el borde blanco inferior más ancho.</p> <ul>\n<li><strong>Tiempos reales:</strong> El revelado completo tarda <strong>10 a 15 minutos</strong> en color (i-Type/600) y <strong>5 a 10 minutos</strong> en blanco y negro.</li>\n<li><strong>Temperatura ideal (13 °C a 28 °C):</strong> Bajo 13 °C los tonos viran a azul o verde; guarda la foto recién salida en el bolsillo interior del abrigo para darle calor corporal. Por encima de 28 °C los blancos tienden a rosa o naranja; protege cámara y cartuchos en una bolsa a la sombra.</li>\n<li><strong>Prohibido agitar o doblar la foto:</strong> Ese hábito viene de películas despegables de los años 70. Las copias modernas son sobres sellados herméticamente: agitarlas crea burbujas, vetas blancas y manchas en las esquinas.</li>\n<li><strong>Secado y archivo:</strong> Coloca la foto boca abajo sobre una superficie plana durante 15 minutos y espera <strong>24 a 48 horas</strong> (hasta 30 días para álbumes sellados) antes de meterla en fundas sin PVC.</li>\n</ul> <h2 id=\"errores-frecuentes-de-principiantes-y-como-solucionarlos\">Errores frecuentes de principiantes y cómo solucionarlos</h2> <ul>\n<li><strong>Foto totalmente negra:</strong> Interiores sin flash o sujeto a más de 3 metros. Activa el flash y acércate a 1–2,5 metros.</li>\n<li><strong>Foto blanca o quemada:</strong> Sol frontal intenso sobre el sensor, compensación en +0,5 EV o puerta abierta con película cargada. Cambia a -0,5 EV y dispara en sombra.</li>\n<li><strong>Imagen borrosa:</strong> Menos de 55 cm de distancia (45 cm en Go) o movimiento al disparar. Da un paso atrás y apoya los codos en el torso.</li>\n<li><strong>Líneas en abanico o puntos repetidos:</strong> Doblaste la copia fresca o los rodillos tienen pasta seca. Sujeta siempre por el marco inferior y limpia los rodillos entre cartuchos.</li>\n</ul> <p>Si la cámara expulsa dos láminas juntas o parpadea el LED tras cargarla por USB-C, sigue los pasos de <a href=\"/camaras-polaroid/solucion-fallos-comunes-polaroid-now-plus-gen-2/\">Fallos Frecuentes de la Polaroid Now+ Gen 2: Diagnóstico Rápido y Arreglo</a>.</p> <h2 id=\"como-ahorrar-en-pelicula-y-que-pack-comprar-para-empezar\">Cómo ahorrar en película y qué pack comprar para empezar</h2> <p>Comprar cajas sueltas de 8 fotos eleva el precio hasta ~2,50–2,75 € por copia. Adquirir <strong>packs dobles de Polaroid i-Type (16 fotos)</strong> o multipacks de 40 baja el costo a <strong>1,80–1,95 € (~$1.95–$2.10 USD)</strong> por disparo.</p> <p>Para acertar con tu primer equipo, combina la <strong>Polaroid Now Gen 2</strong> con un pack doble i-Type si buscas simplicidad clásica de 88 × 107 mm; elige la <strong>Polaroid Now+ Gen 2</strong> si quieres filtros y modo manual por Bluetooth; o apuesta por la <strong>Polaroid Go Gen 2</strong> si prefieres formato bolsillo y gastar menos en cada carrete.</p>",
+  "words": 1886,
   "image": {
     "src": "/img/wp/guia-principiantes-como-hacer-fotos-polaroid.webp",
     "alt": "Cómo Hacer Fotos en Polaroid: Guía Completa Para Principiantes",
@@ -116,5 +162,6 @@
   "wpThumbUrl": "https://fotobonita.com/wp-content/uploads/2024/05/¿Como-hacer-mis-fotos-en-Polaroid.jpg",
   "originalWpPath": "/curiosidades/como-hacer-mis-fotos-en-polaroid/",
   "wpDecision": "change_url_301",
-  "mergedFrom": []
+  "mergedFrom": [],
+  "boostedV2": true
 }

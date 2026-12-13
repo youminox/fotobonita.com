@@ -9,104 +9,127 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2025-12-29",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Guía Rápida: ¿Por Qué Tu Polaroid Saca Fotos Quemadas y Cómo Solucionarlo?",
-  "seoTitle": "Polaroid Saca Fotos Quemadas o Blancas: Causas y Solución",
-  "metaDescription": "Las cámaras Polaroid son queridas por su capacidad de producir fotografías instantáneas llenas de nostalgia y encanto. Sin embargo, es común…",
+  "seoTitle": "Polaroid saca fotos quemadas: guía rápida (6 soluciones)",
+  "metaDescription": "¿Tu Polaroid saca fotos blancas o quemadas? Ajusta el dial -1 EV, respeta 1 m mínimo con flash y protege el revelado 15 min para recuperar color real.",
   "primaryKeyword": "polaroid saca fotos quemadas guia rapida",
-  "quickAnswer": "Las cámaras Polaroid son queridas por su capacidad de producir fotografías instantáneas llenas de nostalgia y encanto. Sin embargo, es común encontrarse con el problema de las fotos quemadas , que son aquellas imágenes que aparecen excesivamente brillantes o con áreas completamente blancas. Examinemos algunas de las razones por las que tu Polaroid podría estar produciendo estas fotos indeseadas.",
+  "quickAnswer": "Una Polaroid saca fotos quemadas por sobreexposición del carrete ISO 640, disparo con flash a menos de 1 metro, luz directa al revelar o un fotómetro sucio. Para evitarlo, ajusta el control de exposición a oscuro, limpia la célula fotoeléctrica, aléjate del sujeto al usar flash y guarda la foto boca abajo 15 minutos.",
   "keyPoints": [
-    "¿Por Qué Mi Polaroid Saca Fotos Quemadas?",
-    "Consejos Para Corregir Fotos Quemadas en Cámaras Polaroid",
-    "Ajustes de Exposición para Evitar Fotos Quemadas con Polaroid",
-    "Errores Comunes que Causan Fotos Quemadas en Polaroid"
+    "La película Polaroid i-Type, 600 y Go opera a ISO 640 (cuatro veces más sensible que los ISO 160 de una SX-70): usar carrete 600 en cámara SX-70 sin filtro ND sobreexpone la toma +2 EV y quema por completo las luces.",
+    "El flash de modelos como la Polaroid Now Gen 2 o 600 satura los tonos de piel por debajo de 60 a 100 cm; mantener al sujeto entre 1,2 m y 2,5 m evita rostros blancos y ahorra unos 2 € ($2,20 USD) por disparo perdido.",
+    "La capa opacificadora necesita de 6 a 10 segundos bajo la lengüeta negra para sellar la emulsión; retirar la copia al sol antes de completar los 15 minutos de revelado vela el químico y genera áreas quemadas.",
+    "Compensar a -0,5 EV o -1 EV en exteriores soleados y conservar la batería integrada de 6 V (en película 600) o la carga USB-C por encima del 20 % estabilizan la velocidad del obturador electrónico."
   ],
   "comparison": {
     "columns": [
-      "Síntoma detectado",
-      "Causa más probable",
-      "Solución inmediata",
-      "Prevención clave"
+      "Modelo o formato",
+      "Película e ISO",
+      "Distancia mínima (cm)",
+      "Control de exposición",
+      "Ajuste clave para evitar quemados"
     ],
     "rows": [
       [
-        "Foto blanca o quemada",
-        "Exceso de luz directa o rodillos sucios",
-        "Activa compensación -EV y limpia rodillos",
-        "Evita disparar contra sol fuerte"
+        "Polaroid Now Gen 2",
+        "i-Type / 600 (ISO 640)",
+        "55 cm (lente close-up)",
+        "Botón ±0,5 EV (3 pasos)",
+        "Aplicar -0,5 EV con sol directo y flash apagado"
       ],
       [
-        "Foto muy oscura",
-        "Sujeto fuera del alcance del flash (> 2,5 m)",
-        "Acércate a 1,2 – 2 m y activa flash",
-        "Usa flash incluso en interiores claros"
+        "Polaroid Now+ Gen 2",
+        "i-Type / 600 (ISO 640)",
+        "40 cm (app) / 55 cm óptico",
+        "±0,5 EV + modo manual en app",
+        "Subir obturación hasta 1/200 s o cerrar a f/64"
       ],
       [
-        "Papel atascado",
-        "Batería baja o cartucho mal asentado",
-        "Carga al 100 % USB-C y retira en oscuridad",
-        "No fuerces la lengüeta de salida"
+        "Polaroid Go Gen 2",
+        "Polaroid Go (ISO 640)",
+        "45 cm",
+        "Automático (sin dial EV)",
+        "Apagar flash en exterior y no bajar de 1 m con flash"
       ],
       [
-        "Foto borrosa",
-        "Distancia menor a 55 cm o vibración",
-        "Respeta distancia mínima (0,55 m)",
-        "Sujeta con ambas manos al disparar"
+        "Polaroid I-2",
+        "i-Type / 600 / SX-70 (ISO 640/160)",
+        "40 cm (enfoque LiDAR)",
+        "Dial físico ±2 EV (1/3 EV)",
+        "Ajustar -1 EV en playa/nieve y revisar f/ y s en visor"
+      ],
+      [
+        "Polaroid 600 (vintage)",
+        "Polaroid 600 (ISO 640, pila 6 V)",
+        "60–120 cm según modelo",
+        "Deslizador ±1 EV (oscuro/claro)",
+        "Mover palanca hacia flecha negra y limpiar fotocélula"
+      ],
+      [
+        "Polaroid SX-70 (vintage)",
+        "Polaroid SX-70 (ISO 160)",
+        "26 cm",
+        "Rueda ±1,5 EV (blanco/negro)",
+        "Si cargas película 600, usar filtro ND -2 EV obligatorio"
       ]
     ]
   },
   "products": [
     {
       "id": "polaroid-now-gen2",
-      "role": "Polaroid Now Gen 2 (enfoque automático)"
+      "role": "Cámara con compensación rápida (±0,5 EV)"
+    },
+    {
+      "id": "polaroid-now-plus-gen2",
+      "role": "Control manual por app contra sobreexposición"
+    },
+    {
+      "id": "polaroid-i2",
+      "role": "Dial dedicado ±2 EV y fotómetro de precisión"
     },
     {
       "id": "polaroid-film-itype-doble",
-      "role": "Pack doble película Polaroid i-Type"
-    },
-    {
-      "id": "polaroid-go-gen2",
-      "role": "Alternativa ultracompacta Polaroid Go Gen 2"
+      "role": "Carrete ISO 640 fresco para cámaras i-Type"
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuántas fotos trae cada cartucho actual de Polaroid?",
-      "a": "Todos los cartuchos modernos Polaroid i-Type, 600, SX-70 y Polaroid Go incluyen 8 exposiciones por paquete (los packs dobles de Polaroid Go contienen 2 cartuchos de 8 = 16 fotos)."
+      "q": "¿Por qué mi Polaroid saca todas las fotos completamente blancas?",
+      "a": "Ocurre por una sobreexposición extrema o fallo del obturador: la cámara dejó pasar demasiada luz (por ejemplo, película ISO 640 en una SX-70 sin filtro ND o sensor del fotómetro tapado), la foto recibió sol antes de que actuara el opacificador o el obturador se quedó atascado abierto."
     },
     {
-      "q": "¿Debo agitar una foto Polaroid para que se revele más rápido?",
-      "a": "No. Agitar la copia puede separar las capas químicas internas y crear manchas o líneas. Colócala boca abajo en un lugar templado (13–28 °C) durante 10 a 15 minutos."
+      "q": "¿Cómo ajustar la Polaroid Now Gen 2 para que no queme las fotos?",
+      "a": "Mantén presionado el botón del flash durante 2 segundos hasta que en la pequeña pantalla LED aparezca la línea inferior, que aplica -0,5 EV hacia oscuro. Además, en exteriores soleados pulsa una vez el botón del flash para desactivarlo antes de disparar."
     },
     {
-      "q": "¿Qué diferencia hay entre película Polaroid i-Type y 600?",
-      "a": "La película Polaroid 600 lleva una batería integrada para alimentar cámaras vintage de los años 80 y 90; la i-Type no lleva batería, es más económica y funciona con Polaroid Now, Now+, OneStep+ e I-2."
+      "q": "¿A qué distancia mínima debo usar el flash en una Polaroid?",
+      "a": "Aunque cámaras como la Polaroid Now Gen 2 enfocan desde 55 cm y la Polaroid Go Gen 2 desde 45 cm, el flash quema los rostros por debajo de 1 metro. Mantén al sujeto entre 1,2 m y 2,5 m al disparar con flash."
+    },
+    {
+      "q": "¿Se puede salvar una foto Polaroid que ya salió quemada?",
+      "a": "No es posible recuperar detalle en zonas completamente blancas de una copia física ya revelada, porque no existe información química en esa área. Sin embargo, si tiene tonos muy claros pero conserva textura, escanéala en alta resolución y baja las altas luces digitalmente."
     }
   ],
   "toc": [
     {
-      "id": "por-que-mi-polaroid-saca-fotos-quemadas",
-      "text": "¿Por Qué Mi Polaroid Saca Fotos Quemadas?"
+      "id": "por-que-tu-polaroid-saca-fotos-quemadas-las-5-causas-reales",
+      "text": "¿Por qué tu Polaroid saca fotos quemadas? Las 5 causas reales"
     },
     {
-      "id": "consejos-para-corregir-fotos-quemadas-en-camaras-polaroid",
-      "text": "Consejos Para Corregir Fotos Quemadas en Cámaras Polaroid"
+      "id": "solucion-paso-a-paso-para-fotos-quemadas-en-camaras-polaroid",
+      "text": "Solución paso a paso para fotos quemadas en cámaras Polaroid"
     },
     {
-      "id": "ajustes-de-exposicion-para-evitar-fotos-quemadas-con-polaroid",
-      "text": "Ajustes de Exposición para Evitar Fotos Quemadas con Polaroid"
+      "id": "como-reparar-una-polaroid-que-sigue-quemando-las-fotos-mantenimi",
+      "text": "Cómo reparar una Polaroid que sigue quemando las fotos: mantenimiento básico"
     },
     {
-      "id": "errores-comunes-que-causan-fotos-quemadas-en-polaroid",
-      "text": "Errores Comunes que Causan Fotos Quemadas en Polaroid"
-    },
-    {
-      "id": "como-mejorar-la-calidad-de-tus-fotos-instantaneas-polaroid",
-      "text": "Cómo Mejorar la Calidad de tus Fotos Instantáneas Polaroid"
+      "id": "errores-comunes-y-ajustes-recomendados-segun-la-luz",
+      "text": "Errores comunes y ajustes recomendados según la luz"
     }
   ],
-  "html": "<h2 id=\"por-que-mi-polaroid-saca-fotos-quemadas\">¿Por Qué Mi Polaroid Saca Fotos Quemadas?</h2>\n<p>Las cámaras Polaroid son queridas por su capacidad de producir fotografías instantáneas llenas de nostalgia y encanto. Sin embargo, es común encontrarse con el problema de las <strong>fotos quemadas</strong>, que son aquellas imágenes que aparecen excesivamente brillantes o con áreas completamente blancas. Examinemos algunas de las razones por las que tu Polaroid podría estar produciendo estas fotos indeseadas.</p>\n\n<h3>Exposición Incorrecta</h3>\n<p>Una de las razones principales por las que una Polaroid saca fotos quemadas es la <strong>exposición incorrecta</strong>. Las cámaras instantáneas, incluidas las Polaroid, tienen un sistema de medición de luz que a veces puede verse afectado por condiciones de iluminación variables. Cuando hay demasiada luz en el entorno, como la luz solar directa, la cámara puede sobreexponer la imagen, resultando en una fotografía quemada.</p>\n\n<h3>Configuración de la Cámara</h3>\n<p>Otra causa para las fotos quemadas podría ser la configuración incorrecta de la cámara. Asegúrate de que los ajustes de tu Polaroid estén calibrados correctamente según las condiciones de luz. Muchas cámaras tienen un dial que se puede ajustar para diferentes situaciones de iluminación. Verifica que no esté configurado en una posición que permita demasiada luz al momento de la captura.</p>\n\n<h3>Fallo en el Flash</h3>\n<p>El funcionamiento defectuoso del flash también puede contribuir a que las fotografías se quemen. Si el flash se dispara innecesariamente o es muy potente para la distancia a la cual te encuentras del sujeto, puede causar una sobreexposición en la imagen. Probar la cámara con y sin flash en diferentes condiciones de luz puede ayudarte a determinar si este es el problema subyacente.</p><h2 id=\"consejos-para-corregir-fotos-quemadas-en-camaras-polaroid\">Consejos Para Corregir Fotos Quemadas en Cámaras Polaroid</h2>\n<p>Las fotos quemadas son un problema común al utilizar <strong>cámaras Polaroid</strong>, especialmente en condiciones de alta luminosidad. Para mejorar la calidad de tus imágenes, es crucial aprender a ajustar correctamente los controles de exposición. Uno de los primeros pasos para evitar imágenes sobreexpuestas es utilizar el <strong>dial de luz/oscuridad</strong> presente en muchas cámaras Polaroid.</p>\n<h3>Utiliza el Dial de Luz/Oscuridad</h3>\n<p>El dial de luz/oscuridad permite reducir la cantidad de luz que afecta al sensor de la cámara, lo cual es esencial para tomar <strong>fotos balanceadas</strong>. Si tus imágenes salen quemadas, intenta mover el dial hacia la posición de oscuridad. Experimenta con diferentes configuraciones para encontrar la que mejor se adapte a las condiciones de luz presentes.</p>\n<h3>Elige Escenarios de Fotografía Favorables</h3>\n<p>Seleccionar un entorno adecuado es crucial para evitar que tus fotos se quemen. Intenta sacar fotos durante las horas doradas del amanecer o el atardecer cuando la luz es más suave. Si las condiciones no son las mejores para la fotografía instantánea, considera utilizar sombras naturales para mitigar la sobreexposición.</p>\n<p>Además, es posible que necesites proteger la lente de la cámara del <strong>contacto directo con la luz solar intensa</strong>. Utiliza un filtro o pantalla protectora si es necesario. Siguiendo estos consejos, podrás minimizar el riesgo de obtener fotos quemadas y disfrutar al máximo de tu experiencia con la cámara Polaroid.</p><h2 id=\"ajustes-de-exposicion-para-evitar-fotos-quemadas-con-polaroid\">Ajustes de Exposición para Evitar Fotos Quemadas con Polaroid</h2>\n<p>El reto de captar la imagen perfecta con una cámara Polaroid radica frecuentemente en ajustar la exposición correcta para evitar fotos quemadas. Las cámaras Polaroid tradicionales, conocidas por su estética retro y conveniencia, requieren un manejo cuidadoso de la luz. Regular la exposición adecuada es clave para obtener instantáneas bien equilibradas. En este proceso, entender cómo la luz interactúa con la película fotográfica instantánea es fundamental.</p>\n\n<h3>Entendiendo el Control de Exposición en Polaroid</h3>\n<p>El <strong>control de exposición</strong> en las cámaras Polaroid está diseñado para permitir ajustes manuales que compensen condiciones de luz variables. Usualmente, las Polaroid cuentan con un dial de exposición que oscila entre ajustes más claros y más oscuros. Ajustar este dial correctamente puede hacer una gran diferencia cuando se dispara en ambientes con iluminación intensa o sobras pronunciadas.</p>\n\n<h3>Prácticas Recomendadas para Ajustar la Exposición</h3>\n<p>Para evitar fotos quemadas, es recomendable iniciar ajustando el dial de exposición hacia el lado oscuro en escenarios con <strong>mucha luz natural</strong> o cuando se fotografía en exteriores bajo el sol directo. De manera similar, al disparar al interior con iluminación insuficiente, ajustar hacia el lado claro puede prevenir imágenes con sombras profundas o detalles perdidos.</p>\n\n<ul>\n  <li><strong>Evaluar la intensidad de la luz:</strong> Antes de tomar una fotografía, evalúa cuánta luz ilumina la escena y ajusta el dial en consecuencia.</li>\n  <li><strong>Prueba de disparo:</strong> Realizar un disparo de prueba puede ayudar a calibrar el nivel de exposición antes de capturar una imagen importante.</li>\n  <li><strong>Observación de resultados:</strong> Aprende a interpretar las instantáneas para determinar si necesitas ajustar el dial en futuros disparos.</li>\n</ul><h2 id=\"errores-comunes-que-causan-fotos-quemadas-en-polaroid\">Errores Comunes que Causan Fotos Quemadas en Polaroid</h2>\n\n<p>Las cámaras Polaroid son conocidas por su encanto vintage y el toque instantáneo que imprimen a cada imagen. Sin embargo, uno de los problemas más frustrantes que puede ocurrir es obtener fotos quemadas, lo cual arruina la estética deseada. Identificar y corregir estos <strong>errores comunes</strong> es esencial para capturar las mejores instantáneas posibles.</p>\n\n<h3>Mala Exposición a la Luz</h3>\n<p>Uno de los errores clásicos es permitir una <strong>mala exposición a la luz</strong>. La excesiva luz directa, ya sea del sol o de una lámpara potente, puede quemar la imagen rápidamente. Siempre es recomendable disparar en condiciones de luz controladas y, si es necesario, buscar la sombra o reducir el tiempo de exposición para evitar este problema.</p>\n\n<h3>Uso Incorrecto del Rollo de Película</h3>\n<p>Las Polaroid utilizan un rollo de película especialmente delicado. Al cargar el rollo, es fundamental asegurarse de que esté correctamente alineado y cerrado. Un error acá puede derivar en problemas de exposición. Además, utilizar películas caducadas o almacenadas de manera inadecuada puede comprometer su rendimiento, resultando en <strong>fotos sobreexpuestas</strong>.</p>\n\n<h3>Modos de Disparo Inapropiados</h3>\n<p>Cada modelo de Polaroid suele venir con una serie de configuraciones predeterminadas para distintas condiciones de luz. No seleccionar el modo adecuado puede causar que la foto termine quemada. Por ejemplo, usar el modo de flash para imágenes al aire libre en un día soleado probablemente incrementará el riesgo de sobreexposición.</p><h2 id=\"como-mejorar-la-calidad-de-tus-fotos-instantaneas-polaroid\">Cómo Mejorar la Calidad de tus Fotos Instantáneas Polaroid</h2>\n\n<p>Las cámaras instantáneas Polaroid permiten capturar momentos espontáneos, pero a menudo enfrentamos el desafío de obtener imágenes de alta calidad. Para mejorar tus fotos Polaroid, familiarízate con el uso de la luz natural y evita usar el flash en interiores. Siempre que sea posible, toma tus fotos a plena luz del día para asegurarte de que los detalles salgan nítidos.</p>\n\n<h3>Consejos para Obtener una Exposición Óptima</h3>\n<p>La exposición correcta es fundamental cuando trabajamos con instantáneas Polaroid. Utiliza la rueda de ajuste de exposición de tu cámara para evitar imágenes sobreexpuestas o subexpuestas. Experimenta con los ajustes de brillo y toma nota de los escenarios que producen los mejores resultados. Las Polaroids de hoy en día a menudo disponen de guías y símbolos que te ayudan a seleccionar la configuración adecuada para cada tipo de luz.</p>\n\n<h3>Consideraciones sobre el Enfoque y la Composición</h3>\n<p>Otra clave para mejorar la calidad de tus fotos instantáneas es cuidar el <strong>enfoque</strong> y la composición. Asegúrate de mantener una distancia adecuada del sujeto, generalmente entre 60 cm y 1.2 metros, dependiendo de la cámara. Además, utiliza la regla de los tercios para estructurar tus imágenes y darles equilibrio visual. Esta técnica puede mejorar significativamente cómo se perciben tus fotos.</p>\n\n<ul>\n  <li><strong>Usa fondos simples:</strong> Ayuda a destacar al sujeto sin distracciones.</li>\n  <li><strong>Limpia la lente regularmente:</strong> La suciedad puede afectar la calidad de la imagen.</li>\n  <li><strong>Considera el entorno:</strong> Elementos en movimiento pueden añadir dramatismo si se capturan correctamente.</li>\n</ul>",
-  "words": 1303,
+  "html": "<p>Cuando una <strong>Polaroid saca fotos quemadas</strong> —copias casi blancas, tonos lavados sin contraste o manchas cian y anaranjadas— el problema casi nunca es un defecto irreparable de fábrica. La película instantánea integral (i-Type, 600 y Go) trabaja con sensibilidad <strong>ISO 640</strong> y un rango dinámico estrecho cercano a 5 pasos de luz: si entra demasiada iluminación al obturador o durante los primeros segundos de revelado, las altas luces se saturan por completo.</p> <h2 id=\"por-que-tu-polaroid-saca-fotos-quemadas-las-5-causas-reales\">¿Por qué tu Polaroid saca fotos quemadas? Las 5 causas reales</h2>\n<p>Identificar el origen exacto evita desperdiciar un paquete doble de 16 copias, cuyo coste ronda los <strong>32 € ($35 USD / $680 MXN)</strong>, es decir, unos <strong>2 € por disparo</strong>. Estas son las cinco causas técnicas más frecuentes:</p>\n<ul> <li><strong>Sobreexposición por luz solar directa:</strong> disparar a mediodía en exteriores sin compensar hacia oscuro supera el límite del obturador automático, especialmente sobre arena, nieve o paredes blancas.</li> <li><strong>Flash a menos de 1 metro:</strong> aunque el enfoque de modelos como la Polaroid Now Gen 2 llega a 55 cm, el destello del flash a corta distancia blanquea rostros y satura la emulsión.</li> <li><strong>Fotómetro bloqueado o sucio:</strong> la célula fotoeléctrica (el pequeño orificio junto al objetivo) mide la luz ambiente. Si la tapas con un dedo o tiene grasa, la cámara cree que estás a oscuras, alarga la exposición y dispara el flash a máxima potencia, quemando la toma.</li> <li><strong>Velado químico al expulsar la copia:</strong> la capa opacificadora necesita entre <strong>6 y 10 segundos</strong> bajo la lengüeta negra para proteger el negativo. Si retiras la foto al sol antes de tiempo, la luz ultravioleta quema la imagen.</li> <li><strong>Película incorrecta o degradada por calor:</strong> cargar película 600 (ISO 640) en una Polaroid SX-70 clásica (ISO 160) sobreexpone la foto en <strong>+2 EV</strong>. Además, almacenar carretes por encima de <strong>28 °C</strong> o caducados hace más de 12 meses degrada los químicos reveladores.</li>\n</ul> <h2 id=\"solucion-paso-a-paso-para-fotos-quemadas-en-camaras-polaroid\">Solución paso a paso para fotos quemadas en cámaras Polaroid</h2>\n<p>Antes de disparar tu próximo cartucho, aplica esta secuencia de cuatro ajustes en orden:</p> <h3>1. Mueve la compensación de exposición hacia oscuro (-0,5 EV a -1 EV)</h3>\n<p>Todas las cámaras Polaroid permiten corregir la lectura del exposímetro. En las <strong>Polaroid Now Gen 2 y Now+ Gen 2</strong>, mantén pulsado el botón del flash durante 2 segundos hasta que el indicador LED muestre una línea inferior (<strong>-0,5 EV</strong>). En la <strong>Polaroid I-2</strong> puedes girar el dial físico hasta <strong>-1 EV o -2 EV</strong> en tercios de paso. En las <strong>Polaroid 600 clásicas</strong>, desliza la palanca bajo el objetivo hacia la flecha negra (lado oscuro).</p> <h3>2. Respeta la distancia mínima y apaga el flash con luz de día</h3>\n<p>El flash integrado viene activado por defecto al encender la cámara. En exteriores luminosos, pulsa una vez el botón del rayo para desactivarlo antes de encuadrar. En interiores o de noche, mantén al sujeto entre <strong>1,2 m y 2,5 m</strong> de la lente. Si buscas entender cómo cambia esta regla en otros formatos instantáneos, revisa esta guía sobre <a href=\"/camaras-instax/distancia-enfoque-y-flash-instax-mini-40/\">distancia mínima de enfoque y alcance del flash en cámaras instantáneas</a>, donde los límites de 30 a 60 cm se comportan de forma distinta al sensor de Polaroid.</p> <h3>3. Protege la copia durante los 15 minutos de revelado</h3>\n<p>Al salir la fotografía, déjala reposar bajo la lengüeta protectora opaca durante al menos <strong>6 segundos</strong>. Después, tómala por el marco inferior grueso sin doblarla y guárdala boca abajo en un bolsillo o caja cerrada entre <strong>13 °C y 28 °C</strong> durante <strong>15 minutos</strong>. Como detallamos al analizar <a href=\"/peliculas-y-papel/tiempo-revelado-y-temperatura-instax-mini-contact-sheet/\">cómo afecta el frío o el calor al revelado de película instantánea</a>, superar los 30 °C acelera la reacción química, reduce el contraste y blanquea las zonas claras.</p> <h3>4. Comprueba compatibilidad entre carrete y modelo</h3>\n<p>Las cámaras modernas USB-C aceptan película <strong>i-Type</strong> (sin batería) y <strong>600</strong> (con pila interna). En cambio, una Polaroid 600 vintage necesita exclusivamente cartuchos 600, mientras que una SX-70 requiere película SX-70 (ISO 160) o un filtro de densidad neutra (ND) de 2 pasos sobre el carrete 600 para no quemar cada toma.</p> <blockquote><strong>Regla práctica de exposición:</strong> con sol directo o fondos muy claros, aplica -0,5 EV y apaga el flash; si disparas retrato con flash en interior, nunca bajes de 1 metro de distancia ni dispares perpendicularmente frente a espejos o ventanas.</blockquote> <h2 id=\"como-reparar-una-polaroid-que-sigue-quemando-las-fotos-mantenimi\">Cómo reparar una Polaroid que sigue quemando las fotos: mantenimiento básico</h2>\n<p>Si ya ajustaste el dial y la distancia pero las copias continúan saliendo quemadas o con veladuras blancas, realiza esta revisión física sin necesidad de desmontar la carcasa:</p>\n<ul> <li><strong>Limpia la ventana del fotómetro y la lente:</strong> pasa un bastoncillo ligeramente humedecido en limpiador óptico o alcohol isopropílico por el cristal del sensor de luz y el objetivo, y seca con paño de microfibra.</li> <li><strong>Limpia los rodillos metálicos:</strong> abre la compuerta frontal (en modelos 600/i-Type) cuando termines un cartucho. Si ves restos secos de pasta reveladora blanca o azulada en los dos rodillos, límpialos con un paño húmedo sin pelusa mientras los giras con el dedo; la suciedad impide que el químico opacificador cubra bien la copia.</li> <li><strong>Revisa la lengüeta protectora (frog tongue):</strong> si el plástico negro se queda atascado y no cubre la foto al salir, recolócalo suavemente o sustitúyelo; sin él, el sol directo vela la copia en menos de 2 segundos.</li> <li><strong>Mide el voltaje y la carga:</strong> en cartuchos Polaroid 600, los dos contactos de cobre traseros deben marcar al menos <strong>5,8 V</strong> con un multímetro (un paquete nuevo ronda los <strong>6,0–6,3 V</strong>). En cámaras i-Type recargables, mantén la batería USB-C por encima del <strong>20 %</strong> para que las láminas del obturador cierren a su velocidad nominal (hasta 1/200 s en modelos Now/Now+).</li>\n</ul>\n<p>Si tras limpiar rodillos, comprobar la batería y probar un paquete fresco a -1 EV las fotos siguen saliendo completamente blancas incluso en interior oscuro, puede existir un atasco mecánico en las cortinillas del obturador. Puedes contrastar síntomas similares en nuestra guía sobre <a href=\"/curiosidades/como-saber-si-mi-instax-esta-danada/\">cómo saber si una cámara instantánea está dañada</a> para decidir si conviene reparar o renovar el equipo.</p> <h2 id=\"errores-comunes-y-ajustes-recomendados-segun-la-luz\">Errores comunes y ajustes recomendados según la luz</h2>\n<p>Evita estos tres fallos habituales que arruinan las luces altas:</p>\n<ul> <li><strong>Agitar la foto recién expulsada:</strong> no acelera el revelado; al contrario, separa las capas químicas, introduce burbujas y expone la esquina superior a más luz residual.</li> <li><strong>Disparar de frente a cristales o espejos:</strong> un ángulo de 90° devuelve el destello directo al sensor y quema el centro. Inclina la cámara entre <strong>30° y 45°</strong> respecto al vidrio.</li> <li><strong>Dejar la cámara en el coche o mochila al sol:</strong> dentro de un vehículo cerrado la temperatura supera los 45 °C y daña de forma permanente las bolsas de reactivo del cartucho instalado.</li>\n</ul>\n<p>Como referencia rápida de campo: en <strong>sol de mediodía, playa o nieve</strong> usa -0,5 a -1 EV con flash apagado; en <strong>interiores nocturnos</strong> activa el flash con el sujeto a 1,5 m y un fondo cercano a menos de 3 m; y en <strong>primeros planos (45–80 cm)</strong> aprovecha luz natural suave de ventana con el flash desconectado.</p>",
+  "words": 1609,
   "image": {
     "src": "/img/wp/polaroid-saca-fotos-quemadas-guia-rapida.webp",
     "alt": "Guía Rápida: ¿Por Qué Tu Polaroid Saca Fotos Quemadas y Cómo Solucionarlo?",
@@ -153,5 +176,6 @@
       "oldPath": "/problemas-y-soluciones/polaroid-saca-fotos-quemadas-causas-y-soluciones/",
       "title": "Polaroid Saca Fotos Quemadas: Causas Comunes y Soluciones Efectivas"
     }
-  ]
+  ],
+  "boostedV2": true
 }

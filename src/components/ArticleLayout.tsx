@@ -2,9 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ArticleDocument, ArticleIndexEntry, CategoryHub } from "@/lib/articles-server";
 import { AUTHOR_TEAM, SITE_NAME, SITE_URL } from "@/lib/site";
+import AdSenseInArticle from "./AdSenseInArticle";
 import AmazonAffiliateBox from "./AmazonAffiliateBox";
 import ArticleCard from "./ArticleCard";
 import Breadcrumbs, { JsonLd } from "./Breadcrumbs";
+import ComparisonTable from "./ComparisonTable";
 import ReadingProgress from "./ReadingProgress";
 
 export default function ArticleLayout({
@@ -22,6 +24,12 @@ export default function ArticleLayout({
   const displayDate = doc.seoStatus === "vault" ? doc.releaseAt : doc.dateModified || doc.datePublished;
   const hasImage = Boolean(doc.image?.src);
 
+  const ogFallbackUrl = `${SITE_URL}/api/og/?title=${encodeURIComponent(
+    doc.title
+  )}&cat=${encodeURIComponent(category.name)}&badge=${encodeURIComponent(
+    doc.type === "transactional" ? "Comparativa Técnica" : "Guía Práctica"
+  )}`;
+
   const articleLd: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -32,27 +40,36 @@ export default function ArticleLayout({
     datePublished: doc.seoStatus === "vault" ? doc.releaseAt : doc.datePublished,
     dateModified: displayDate,
     author: {
-      "@type": "Organization",
-      name: AUTHOR_TEAM.name,
+      "@type": "Person",
+      name: "Carlos Lingán Borja",
+      jobTitle: "Editor Jefe y Especialista en Fotografía Instantánea",
       url: `${SITE_URL}${AUTHOR_TEAM.aboutUrl}`,
+      worksFor: {
+        "@type": "Organization",
+        name: SITE_NAME,
+        url: SITE_URL,
+      },
     },
     publisher: {
       "@type": "Organization",
       name: SITE_NAME,
       url: SITE_URL,
     },
-    ...(hasImage && doc.image
-      ? {
-          image: [
-            {
-              "@type": "ImageObject",
-              url: `${SITE_URL}${doc.image.src}`,
-              width: doc.image.width || 1200,
-              height: doc.image.height || 675,
-            },
-          ],
-        }
-      : {}),
+    image: [
+      hasImage && doc.image
+        ? {
+            "@type": "ImageObject",
+            url: `${SITE_URL}${doc.image.src}`,
+            width: doc.image.width || 1200,
+            height: doc.image.height || 675,
+          }
+        : {
+            "@type": "ImageObject",
+            url: ogFallbackUrl,
+            width: 1200,
+            height: 630,
+          },
+    ],
   };
 
   const faqLd =
@@ -157,35 +174,11 @@ export default function ArticleLayout({
             )}
 
             {doc.comparison && doc.comparison.rows.length > 0 && (
-              <section className="mb-8 rounded-2xl border border-[#e4dacb] bg-white p-5 sm:p-6">
-                <h2 className="text-lg font-extrabold text-[#16181d] mb-3">
-                  Tabla Técnica Comparativa
-                </h2>
-                <div className="overflow-x-auto">
-                  <table className="w-full border-collapse text-left text-xs sm:text-sm">
-                    <thead>
-                      <tr className="bg-[#16181d] text-white">
-                        {doc.comparison.columns.map((c, idx) => (
-                          <th key={idx} className="px-3.5 py-2.5 font-bold whitespace-nowrap">
-                            {c}
-                          </th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {doc.comparison.rows.map((row, rIdx) => (
-                        <tr key={rIdx} className="border-t border-[#e4dacb] even:bg-[#faf7f2]/70">
-                          {row.map((cell, cIdx) => (
-                            <td key={cIdx} className={`px-3.5 py-2.5 ${cIdx === 0 ? "font-bold text-[#16181d]" : "text-[#3a404c]"}`}>
-                              {cell}
-                            </td>
-                          ))}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
+              <ComparisonTable
+                columns={doc.comparison.columns}
+                rows={doc.comparison.rows}
+                docType={doc.type}
+              />
             )}
 
             {doc.products.length > 0 && (
@@ -194,6 +187,8 @@ export default function ArticleLayout({
                 products={doc.products}
               />
             )}
+
+            <AdSenseInArticle slot="5970091293" className="my-7" />
 
             <div
               className="article-prose"
@@ -211,6 +206,8 @@ export default function ArticleLayout({
                 products={doc.products}
               />
             )}
+
+            <AdSenseInArticle slot="5970091293" className="my-7" />
 
             {doc.faqs.length > 0 && (
               <section className="my-10 rounded-2xl border border-[#e4dacb] bg-white p-5 sm:p-6">
@@ -239,7 +236,9 @@ export default function ArticleLayout({
                 FB
               </div>
               <div>
-                <div className="text-sm font-extrabold text-[#16181d]">{AUTHOR_TEAM.name}</div>
+                <div className="text-sm font-extrabold text-[#16181d]">
+                  Carlos Lingán Borja · {AUTHOR_TEAM.name}
+                </div>
                 <div className="text-xs font-semibold text-[#1f7a5c]">{AUTHOR_TEAM.role}</div>
                 <p className="mt-1.5 text-xs text-[#4b5563] leading-relaxed">{AUTHOR_TEAM.bio}</p>
                 <Link

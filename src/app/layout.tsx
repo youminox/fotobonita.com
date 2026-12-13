@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
+import AdSenseRecovery from "@/components/AdSenseRecovery";
 import ChatWidget from "@/components/ChatWidget";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
@@ -20,10 +21,16 @@ const inter = Inter({
   display: "swap",
 });
 
+const DEFAULT_OG_URL = `${SITE_URL}/api/og/?title=${encodeURIComponent(
+  "FotoBonita: Cámaras Instax, Polaroid e Impresoras Móviles"
+)}&cat=${encodeURIComponent("Fotografía Instantánea")}&badge=${encodeURIComponent(
+  "Comparativas y Guías Técnicas"
+)}`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — Cámaras Instantáneas Instax, Polaroid e Impresoras Portátiles`,
+    default: `${SITE_NAME}: Cámaras Instax, Polaroid e Impresoras Móviles`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_TAGLINE,
@@ -33,8 +40,15 @@ export const metadata: Metadata = {
     locale: "es_ES",
     url: `${SITE_URL}/`,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — Guía Definitiva de Fotografía Instantánea e Impresión Portátil`,
+    title: `${SITE_NAME}: Cámaras Instax, Polaroid e Impresoras Móviles`,
     description: SITE_TAGLINE,
+    images: [{ url: DEFAULT_OG_URL, width: 1200, height: 630, alt: SITE_NAME }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SITE_NAME}: Cámaras Instax, Polaroid e Impresoras Móviles`,
+    description: SITE_TAGLINE,
+    images: [DEFAULT_OG_URL],
   },
   robots: { index: true, follow: true },
 };
@@ -53,6 +67,7 @@ export default function RootLayout({
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
           crossOrigin="anonymous"
         />
+        <AdSenseRecovery />
       </head>
       <body className="min-h-screen flex flex-col antialiased">
         <Header />

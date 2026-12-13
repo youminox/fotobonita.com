@@ -198,6 +198,10 @@
   animation: fbFadeUp 0.45s ease both;
 }
 
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .fb-reveal,
   .polaroid-card,
