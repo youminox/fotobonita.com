@@ -14,7 +14,14 @@ export default function Footer() {
             {SITE_TAGLINE}
           </p>
           <p className="mt-4 text-xs text-[#8b95a5] leading-relaxed">
-            Titular editorial: <strong className="text-white">{LEGAL_OWNER.name}</strong> ({LEGAL_OWNER.location}) · Contacto:{" "}
+            Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#e89b3c] underline-offset-4 hover:text-[#e89b3c] transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . ({LEGAL_OWNER.location}) · Contacto:{" "}
             <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">
               {LEGAL_OWNER.email}
             </a>
@@ -57,7 +64,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-5 text-center text-xs text-[#8b95a5]">
-        © {new Date().getFullYear()} {SITE_NAME}.com — Propiedad de {LEGAL_OWNER.name}. Todos los derechos reservados.
+        © {new Date().getFullYear()} {SITE_NAME}.com — Todos los derechos reservados.
       </div>
     </footer>
   );

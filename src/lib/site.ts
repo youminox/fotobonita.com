@@ -11,7 +11,7 @@ export const AMAZON_TAG_ES = "charlielingan-21";
 export const AMAZON_TAG_US = "charlielingan-20";
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   location: "Lima, Perú",
   email: "info@charlielingan.com",
   domain: "fotobonita.com",

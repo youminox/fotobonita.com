@@ -21,6 +21,7 @@ export async function GET(
       { p: "/", pr: "1.0" },
       { p: "/herramientas/calculadora-cartuchos-y-costo-foto/", pr: "0.9" },
       { p: "/sobre-nosotros/", pr: "0.6" },
+      { p: "/carlos-eden-lingan-borja/", pr: "0.7" },
       { p: "/hola-hablamos/", pr: "0.6" },
       { p: "/aviso-de-afiliados/", pr: "0.4" },
       { p: "/aviso-legal/", pr: "0.4" },
