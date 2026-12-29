@@ -6,6 +6,7 @@ import ChatWidget from "@/components/ChatWidget";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { ADSENSE_CLIENT, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -74,6 +75,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <ChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
