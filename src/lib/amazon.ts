@@ -4,6 +4,7 @@ export type AmazonRegion = "ES" | "US";
 
 export interface ProductRecommendation {
   id: string;
+  asin?: string;
   role?: string;
   name?: string;
   badge?: string;
@@ -15,6 +16,7 @@ export interface ProductRecommendation {
 
 export interface CatalogProduct {
   id: string;
+  asin?: string;
   name: string;
   badge: string;
   queryEs: string;
@@ -257,6 +259,17 @@ export const AMAZON_CATALOG: Record<string, CatalogProduct> = {
     priceHintUs: "~$125–145",
     categoryType: "printer",
   },
+  "kodak-mini-3-retro": {
+    id: "kodak-mini-3-retro",
+    name: "Kodak Mini 3 Retro (4PASS)",
+    badge: "Mejor impresora cuadrada 4PASS",
+    queryEs: "Kodak Mini 3 Retro impresora fotografica portatil 4PASS",
+    queryUs: "Kodak Mini 3 Retro 4PASS portable photo printer",
+    specs: "Impresora Bluetooth de sublimación 4PASS · Copias 76×76 mm laminadas resistentes al agua · Costo bajo por foto",
+    priceHintEs: "~105–125 €",
+    priceHintUs: "~$99–119",
+    categoryType: "printer",
+  },
   "xiaomi-pocket-photo-printer": {
     id: "xiaomi-pocket-photo-printer",
     name: "Xiaomi Mi Portable Photo Printer",
@@ -468,6 +481,7 @@ export function resolveProduct(rec: ProductRecommendation): CatalogProduct & { r
   if (base) {
     return {
       ...base,
+      asin: rec.asin || base.asin,
       name: rec.name || base.name,
       badge: rec.role || rec.badge || base.badge,
       specs: rec.specs || base.specs,
@@ -477,6 +491,7 @@ export function resolveProduct(rec: ProductRecommendation): CatalogProduct & { r
   const fallbackName = rec.name || rec.id.replace(/-/g, " ");
   return {
     id: rec.id,
+    asin: rec.asin,
     name: fallbackName,
     badge: rec.role || rec.badge || "Recomendado en Amazon",
     queryEs: rec.query || fallbackName,

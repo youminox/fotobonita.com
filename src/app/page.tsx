@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
 import ArticleCard from "@/components/ArticleCard";
 import { JsonLd } from "@/components/Breadcrumbs";
 import InstantPhotoCalculator from "@/components/InstantPhotoCalculator";
@@ -60,6 +61,12 @@ const HOME_FAQS = [
     q: "¿Qué formato de papel instantáneo es el más económico a largo plazo?",
     a: "En impresoras portátiles de sublimación, los recambios Kodak 4PASS y Canon SELPHY ofrecen el costo por foto más bajo (~0,35–0,45 €). Entre las cámaras químicas analógicas, los packs ahorro de 40 o 60 películas Instax Mini son la opción más económica.",
   },
+];
+
+const HOME_STAR_PRODUCTS = [
+  { id: "canon-selphy-cp1500", role: "Calidad laboratorio 10×15" },
+  { id: "kodak-mini-3-retro", role: "Mejor impresora cuadrada 4PASS" },
+  { id: "instax-mini-12", role: "Cámara Instax más vendida" },
 ];
 
 export default function HomePage() {
@@ -234,6 +241,16 @@ export default function HomePage() {
             />
           ))}
         </div>
+      </section>
+
+      {/* SELECCIÓN ESTRELLA EN AMAZON (CREATORS API ES EN VIVO + TABLA COMPARATIVA) */}
+      <section className="wrap py-2">
+        <AmazonAffiliateBox
+          variant="showcase"
+          title="Impresoras Fotográficas y Cámaras Estrella en Amazon"
+          subtitle="Comparativa rápida con fotos, disponibilidad y opciones actualizadas de nuestras 3 favoritas para imprimir desde el móvil o disparar al instante."
+          products={HOME_STAR_PRODUCTS}
+        />
       </section>
 
       {/* CALCULADORA INTERACTIVA DE CARTUCHOS Y COSTO POR FOTO */}

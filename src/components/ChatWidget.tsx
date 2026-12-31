@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useEffect, useRef, useState } from "react";
+import { type AmazonRegion, detectUserAmazonRegion } from "@/lib/amazon";
 import { CHAT_ENDPOINT, OPEN_CHAT_EVENT } from "@/lib/site";
 
 interface RecommendedArticle {
@@ -11,11 +12,29 @@ interface RecommendedArticle {
   url: string;
 }
 
+interface RecommendedProduct {
+  id?: string;
+  asin?: string | null;
+  title: string;
+  badge?: string | null;
+  url: string;
+  image_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  live?: boolean;
+  region?: AmazonRegion;
+  specs?: string | null;
+}
+
 interface ChatMsg {
   id: string;
   role: "user" | "assistant";
   content: string;
   articles?: RecommendedArticle[];
+  products?: RecommendedProduct[];
   options?: string[];
 }
 
@@ -25,8 +44,8 @@ const K_VIS = "fb_chat_visitor_v1";
 
 const INITIAL_QUICK = [
   "¿Instax Mini 12 o Mini Evo?",
+  "¿Canon SELPHY CP1500 o Kodak Mini 3 Retro?",
   "¿Qué cartucho usa mi Polaroid?",
-  "Mejor impresora portátil móvil",
   "Mi Instax parpadea y no dispara",
 ];
 
@@ -43,6 +62,27 @@ function getVisitorId(): string {
   }
 }
 
+function trackChatClick(
+  sessionId: string | null,
+  url: string,
+  title: string,
+  category?: string
+) {
+  fetch(CHAT_ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      mode: "track_click",
+      session_id: sessionId,
+      visitor_id: getVisitorId(),
+      article_title: title,
+      category: category || undefined,
+      target_url: url,
+      page_url: typeof window !== "undefined" ? window.location.href : "",
+    }),
+  }).catch(() => {});
+}
+
 function RichMessage({
   text,
   sessionId,
@@ -50,21 +90,6 @@ function RichMessage({
   text: string;
   sessionId: string | null;
 }) {
-  const trackClick = (url: string, title: string) => {
-    fetch(CHAT_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        mode: "track_click",
-        session_id: sessionId,
-        visitor_id: getVisitorId(),
-        article_title: title,
-        target_url: url,
-        page_url: typeof window !== "undefined" ? window.location.href : "",
-      }),
-    }).catch(() => {});
-  };
-
   return (
     <>
       {text.split("\n").map((line, li) => {
@@ -75,11 +100,21 @@ function RichMessage({
             {parts.map((p, i) => {
               const linkMatch = p.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/);
               if (linkMatch) {
+                const isAmazon = /^https?:\/\/(?:www\.)?amazon\./i.test(linkMatch[2]);
                 return (
                   <a
                     key={i}
                     href={linkMatch[2]}
-                    onClick={() => trackClick(linkMatch[2], linkMatch[1])}
+                    target={isAmazon ? "_blank" : undefined}
+                    rel={isAmazon ? "nofollow sponsored noopener noreferrer" : undefined}
+                    onClick={() =>
+                      trackChatClick(
+                        sessionId,
+                        linkMatch[2],
+                        linkMatch[1],
+                        isAmazon ? "amazon-inline" : "article-inline"
+                      )
+                    }
                     className="font-bold text-[#d94e34] underline decoration-[#e89b3c] underline-offset-2"
                   >
                     {linkMatch[1]}
@@ -97,9 +132,92 @@ function RichMessage({
   );
 }
 
+function ChatProductCard({
+  product,
+  sessionId,
+}: {
+  product: RecommendedProduct;
+  sessionId: string | null;
+}) {
+  const [imgErr, setImgErr] = useState(false);
+  const showLiveEsPrice =
+    product.live === true &&
+    product.region === "ES" &&
+    Boolean(product.price_display) &&
+    !product.is_out_of_stock;
+  const storeName = product.region === "US" ? "Amazon.com" : "Amazon.es";
+
+  return (
+    <div className="rounded-xl border border-[#e4dacb] bg-white p-2.5 shadow-2xs flex gap-2.5 items-start">
+      {product.image_url && !imgErr && (
+        <div className="h-14 w-14 shrink-0 rounded-lg border border-[#f0e8dc] bg-white p-1 flex items-center justify-center">
+          <img
+            src={product.image_url}
+            alt={product.title}
+            loading="lazy"
+            decoding="async"
+            onError={() => setImgErr(true)}
+            className="max-h-full max-w-full object-contain"
+          />
+        </div>
+      )}
+      <div className="min-w-0 flex-1">
+        {product.badge && (
+          <span className="inline-block rounded-full bg-[#16181d] px-2 py-0.5 text-[10px] font-bold text-[#faf7f2]">
+            {product.badge}
+          </span>
+        )}
+        <div className="mt-1 text-xs font-extrabold text-[#16181d] leading-snug line-clamp-2">
+          {product.title}
+        </div>
+
+        {product.live === true && product.region === "ES" && product.is_out_of_stock ? (
+          <div className="mt-1 text-[10px] font-bold text-amber-700">
+            ⚠ Temporalmente sin stock
+          </div>
+        ) : showLiveEsPrice ? (
+          <div className="mt-1 flex flex-wrap items-center gap-1.5">
+            <span className="text-xs font-extrabold text-[#16181d]">
+              {product.price_display}
+            </span>
+            {product.list_price_display &&
+              product.list_price_display !== product.price_display && (
+                <span className="text-[10px] text-[#7c8594] line-through">
+                  {product.list_price_display}
+                </span>
+              )}
+            {typeof product.savings_percentage === "number" &&
+              product.savings_percentage > 0 && (
+                <span className="rounded-full bg-[#eaf5f0] px-1.5 py-0.5 text-[10px] font-extrabold text-[#1f7a5c]">
+                  -{product.savings_percentage}%
+                </span>
+              )}
+            {product.in_stock && (
+              <span className="text-[10px] font-bold text-[#1f7a5c]">✓ En stock</span>
+            )}
+          </div>
+        ) : null}
+
+        <a
+          href={product.url}
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+          onClick={() =>
+            trackChatClick(sessionId, product.url, product.title, "amazon-chat-card")
+          }
+          className="mt-2 inline-flex items-center gap-1 rounded-full bg-[#d94e34] px-3 py-1 text-[11px] font-bold text-white hover:bg-[#b83c25] transition-colors"
+        >
+          Ver en {storeName} ↗
+        </a>
+      </div>
+    </div>
+  );
+}
+
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [enabled, setEnabled] = useState(true);
+  const [region, setRegion] = useState<AmazonRegion>("ES");
   const [welcome, setWelcome] = useState(
     "¡Hola! Soy el asesor virtual de FotoBonita. Pregúntame qué cámara instantánea o impresora portátil elegir, qué cartucho es compatible o cómo arreglar fotos borrosas o quemadas."
   );
@@ -111,6 +229,7 @@ export default function ChatWidget() {
   const loadedCfg = useRef(false);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
     try {
       const m = localStorage.getItem(K_MSG);
       const s = localStorage.getItem(K_SESS);
@@ -119,9 +238,17 @@ export default function ChatWidget() {
     } catch {
       // ignore
     }
-    const handler = () => setOpen(true);
-    window.addEventListener(OPEN_CHAT_EVENT, handler);
-    return () => window.removeEventListener(OPEN_CHAT_EVENT, handler);
+    const openHandler = () => setOpen(true);
+    const regionHandler = (ev: Event) => {
+      const next = (ev as CustomEvent<AmazonRegion>).detail;
+      if (next === "ES" || next === "US") setRegion(next);
+    };
+    window.addEventListener(OPEN_CHAT_EVENT, openHandler);
+    window.addEventListener("fb-region-change", regionHandler);
+    return () => {
+      window.removeEventListener(OPEN_CHAT_EVENT, openHandler);
+      window.removeEventListener("fb-region-change", regionHandler);
+    };
   }, []);
 
   useEffect(() => {
@@ -145,6 +272,7 @@ export default function ChatWidget() {
   const sendText = async (text: string) => {
     const clean = text.trim();
     if (!clean || loading) return;
+    const currentRegion = detectUserAmazonRegion() || region;
     const userMsg: ChatMsg = { id: `u_${Date.now()}`, role: "user", content: clean };
     const nextMsgs = [...msgs, userMsg];
     setMsgs(nextMsgs);
@@ -160,6 +288,7 @@ export default function ChatWidget() {
           session_id: sessionId,
           visitor_id: getVisitorId(),
           page_url: window.location.href,
+          region: currentRegion,
         }),
       });
       const data = await res.json();
@@ -170,8 +299,10 @@ export default function ChatWidget() {
       const botMsg: ChatMsg = {
         id: `a_${Date.now()}`,
         role: "assistant",
-        content: data.reply || "No pude responder ahora mismo. Inténtalo de nuevo en unos segundos.",
+        content:
+          data.reply || "No pude responder ahora mismo. Inténtalo de nuevo en unos segundos.",
         articles: Array.isArray(data.recommended_articles) ? data.recommended_articles : [],
+        products: Array.isArray(data.recommended_products) ? data.recommended_products : [],
         options: Array.isArray(data.suggested_options) ? data.suggested_options : [],
       };
       const updated = [...nextMsgs, botMsg];
@@ -209,11 +340,13 @@ export default function ChatWidget() {
           Asesor Instantáneo
         </button>
       ) : (
-        <div className="w-[min(370px,calc(100vw-24px))] rounded-2xl border border-[#e4dacb] bg-white shadow-2xl overflow-hidden flex flex-col max-h-[540px]">
+        <div className="w-[min(390px,calc(100vw-24px))] rounded-2xl border border-[#e4dacb] bg-white shadow-2xl overflow-hidden flex flex-col max-h-[580px]">
           <div className="flex items-center justify-between bg-[#16181d] px-4 py-3 text-white">
             <div>
               <div className="text-sm font-extrabold">Asesor FotoBonita</div>
-              <div className="text-[11px] text-[#e89b3c]">Cámaras, impresoras y cartuchos</div>
+              <div className="text-[11px] text-[#e89b3c]">
+                Cámaras, impresoras y cartuchos · {region === "ES" ? "Amazon.es" : "Amazon.com"}
+              </div>
             </div>
             <button
               type="button"
@@ -244,13 +377,13 @@ export default function ChatWidget() {
               </div>
             )}
 
-            {msgs.map((m) => (
+            {msgs.map((m, idx) => (
               <div
                 key={m.id}
-                className={`flex flex-col ${m.role === "user" ? "items-end" : "items-start"}`}
+                className={`flex flex-col gap-2 ${m.role === "user" ? "items-end" : "items-start"}`}
               >
                 <div
-                  className={`max-w-[88%] rounded-xl px-3.5 py-2.5 text-[13px] ${
+                  className={`max-w-[90%] rounded-xl px-3.5 py-2.5 text-[13px] ${
                     m.role === "user"
                       ? "bg-[#16181d] text-white"
                       : "bg-white border border-[#e4dacb] text-[#16181d]"
@@ -258,6 +391,36 @@ export default function ChatWidget() {
                 >
                   <RichMessage text={m.content} sessionId={sessionId} />
                 </div>
+
+                {m.role === "assistant" && m.products && m.products.length > 0 && (
+                  <div className="w-full max-w-[94%] space-y-2">
+                    {m.products.slice(0, 3).map((prod, pi) => (
+                      <ChatProductCard
+                        key={`${m.id}-p-${prod.asin || prod.id || pi}`}
+                        product={prod}
+                        sessionId={sessionId}
+                      />
+                    ))}
+                  </div>
+                )}
+
+                {m.role === "assistant" &&
+                  idx === msgs.length - 1 &&
+                  m.options &&
+                  m.options.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5 max-w-[94%]">
+                      {m.options.slice(0, 3).map((opt) => (
+                        <button
+                          key={opt}
+                          type="button"
+                          onClick={() => sendText(opt)}
+                          className="rounded-full border border-[#e4dacb] bg-white px-2.5 py-1 text-[11px] font-semibold text-[#3a404c] hover:border-[#d94e34] hover:text-[#b83c25] transition-colors cursor-pointer"
+                        >
+                          {opt}
+                        </button>
+                      ))}
+                    </div>
+                  )}
               </div>
             ))}
             {loading && (
