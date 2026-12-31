@@ -901,22 +901,24 @@ ${contextArticles ? `\nGuías relevantes del sitio:\n${contextArticles}` : ""}`;
     ];
 
     if (sessionId) {
-      await supabase.from("fotobonita_chat_messages").insert([
-        { session_id: sessionId, role: "user", content: userMessage },
-        {
-          session_id: sessionId,
-          role: "assistant",
-          content: reply,
-          recommended_articles: matched,
-          recommended_products: recommendedProducts,
-          suggested_options: suggestedOptions,
-          model: activeModel,
-          prompt_tokens: promptTokens,
-          completion_tokens: completionTokens,
-          total_tokens: totalTokens,
-          cost_usd: costUsd,
-        },
-      ]);
+      await supabase.from("fotobonita_chat_messages").insert({
+        session_id: sessionId,
+        role: "user",
+        content: userMessage,
+      });
+      await supabase.from("fotobonita_chat_messages").insert({
+        session_id: sessionId,
+        role: "assistant",
+        content: reply,
+        recommended_articles: matched,
+        recommended_products: recommendedProducts,
+        suggested_options: suggestedOptions,
+        model: activeModel,
+        prompt_tokens: promptTokens,
+        completion_tokens: completionTokens,
+        total_tokens: totalTokens,
+        cost_usd: costUsd,
+      });
       await supabase
         .from("fotobonita_chat_sessions")
         .update({
