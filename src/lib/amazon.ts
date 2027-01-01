@@ -462,16 +462,10 @@ export const AMAZON_CATALOG: Record<string, CatalogProduct> = {
 export function detectUserAmazonRegion(): AmazonRegion {
   if (typeof window === "undefined") return "ES";
   try {
-    const saved = window.localStorage.getItem("fb_amazon_region");
+    const saved = window.localStorage.getItem("fb_amazon_region_v2");
     if (saved === "ES" || saved === "US") return saved;
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (tz.startsWith("Europe/") || lang === "es-es" || lang === "ca" || lang === "eu" || lang === "gl") {
-      return "ES";
-    }
-    if (tz.startsWith("America/")) return "US";
   } catch {
-    // ignore
+    // ignore storage errors
   }
   return "ES";
 }

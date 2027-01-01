@@ -45,7 +45,7 @@ export default function ComparisonTable({
   const switchRegion = (next: AmazonRegion) => {
     setRegion(next);
     try {
-      window.localStorage.setItem("fb_amazon_region", next);
+      window.localStorage.setItem("fb_amazon_region_v2", next);
     } catch {
       // ignore
     }
